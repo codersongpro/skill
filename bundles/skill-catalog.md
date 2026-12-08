@@ -138,3 +138,9 @@ description: "스킬: '/스킬', '스킬', '스킬 목록', '무슨 스킬 있�
 | 문자답장코치 | 애매한 메시지에 답장 쓰기 | coach-message-reply |
 
 출력할 때는 카탈로그의 `스킬` 열을 빼고 `부르는 말 | 하는 일` 2열만 보여 준다. 사용자가 스킬 ID를 물으면 그때 함께 보여 준다.
+
+---
+
+# 저작권 및 이용 약관: skill-catalog
+
+© 2026 송동석 (Songpro / Dustin) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시), 상업적 배포는 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md

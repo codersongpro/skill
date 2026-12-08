@@ -68,3 +68,10 @@ python .../hwpx_tool.py text /mnt/user-data/outputs/결과.hwpx
 - 날짜와 요일이 맞는지 직접 계산한다.
 - `present_files`로 결과 파일을 전달하고, 채우지 못한 빈칸 목록을 짧게 적는다.
 - 서버에서는 한글로 열어 볼 수 없으므로 "한글에서 열어 줄 간격·표 넘침을 확인해 달라"는 한 줄을 붙인다.
+
+
+---
+
+# 저작권 및 이용 약관: new-hwpx-master
+
+© 2026 송동석 (Songpro / Dustin) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시), 상업적 배포는 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md

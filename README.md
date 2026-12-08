@@ -95,12 +95,17 @@ python3 scripts/build.py
 AI Product Builder · Educator · Data Analyst
 즐거움은 더하고, 불편함은 덜고.
 
-- © 2026 송동석. 이 저장소의 자체 제작 스킬 저작권은 제작자에게 있습니다.
-- 개인·교육 목적(수업, 교사 연수, 개인 업무)의 사용·수정은 자유롭게 허용합니다. 출처(제작자명과 저장소 링크)를 밝혀 주세요.
-- 상업적 재배포·판매, 제작자 표기 삭제 후 재게시는 사전 동의가 필요합니다.
-- 일부 스킬은 외부 오픈소스를 한국어로 옮기거나 변형했으며, 해당 부분은 원 라이선스를 따릅니다.
-  - `sp-*` : [obra/superpowers](https://github.com/obra/superpowers) (MIT)
-  - `dev-*` : [mattpocock/skills](https://github.com/mattpocock/skills) 기반 (MIT)
-  - `humanize-korean`, `songpro-munche` 일부 : epoko77-ai/im-not-ai (MIT, `skills/songpro-munche/references/LICENSE-humanize-korean`)
-  - `karpathy-guidelines` : MIT
-- 스킬 결과물은 AI가 생성한 초안입니다. 공문·평가·생활기록부 등 공식 문서는 반드시 사람이 최종 검토하세요.
+© 2026 송동석. 제작자 스킬은 **CC BY-NC 4.0**(저작자표시-비영리)으로 공개합니다. 전문: [LICENSE.md](LICENSE.md)
+
+| 구분 | 내용 |
+|---|---|
+| ✅ 자유롭게 | 개인 업무·수업·학교 업무·교사 연수에서 사용, 수정·번역, 비영리 공유 (출처 표시) |
+| ⚠️ 사전 동의 | 스킬(또는 수정본)의 판매·유료 상품 포함, 영리 서비스 탑재, 제작자 표시 삭제 |
+| 📎 외부 저작물 | `sp-*`, `dev-*`, `humanize-korean`, `karpathy-guidelines` 등은 원 저작물의 MIT License 적용 → [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) |
+| ⚖️ 면책 | 결과물은 AI 초안입니다. 공문·평가·생활기록부 등 공식 문서는 사용자가 최종 검토하고 책임집니다. 결과물의 권리는 사용자에게 있습니다. |
+
+출처 표시 예시:
+
+```text
+출처: 송동석(Songpro), 송프로 스킬 모음 https://github.com/codersongpro/skill (CC BY-NC 4.0)
+```

@@ -57,6 +57,28 @@ def frontmatter(text):
     return meta
 
 
+# 외부 MIT 저작물 기반 스킬 → licenses/ 의 원문 파일
+THIRD_PARTY = [
+    (lambda n: n.startswith("sp-"), "MIT-superpowers.txt", "obra/superpowers"),
+    (lambda n: n.startswith("dev-"), "MIT-mattpocock-skills.txt", "mattpocock/skills"),
+    (lambda n: n in {"humanize-korean", "songpro-munche"}, "MIT-im-not-ai.txt", "epoko77-ai/im-not-ai"),
+    (lambda n: n == "karpathy-guidelines", "MIT-andrej-karpathy-skills.txt", "forrestchang/andrej-karpathy-skills"),
+]
+OWN_NOTICE = ("© 2026 송동석 (Songpro / Dustin) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시), "
+              f"상업적 배포는 사전 동의 필요 · 전문: https://github.com/{REPO}/blob/{BRANCH}/LICENSE.md")
+
+
+def license_notice(name):
+    """스킬별 저작권 고지 문자열 (번들 끝과 zip 안에 넣는다)."""
+    text = f"# 저작권 및 이용 약관: {name}\n\n{OWN_NOTICE}\n"
+    for match, fname, src in THIRD_PARTY:
+        if match(name):
+            mit = (ROOT / "licenses" / fname).read_text(encoding="utf-8")
+            text += (f"\n이 스킬은 {src} 의 MIT 저작물을 번역·재구성했으며, 해당 부분에는 아래 MIT License가 적용됩니다.\n\n"
+                     f"```text\n{mit.strip()}\n```\n")
+    return text
+
+
 def text_files(d):
     for p in sorted(d.rglob("*")):
         if p.is_file() and p.suffix.lower() in TEXT_EXT:
@@ -81,13 +103,16 @@ def main():
                 continue
             body = (d / rel).read_text(encoding="utf-8", errors="replace")
             parts.append(f"\n\n---\n\n<!-- 참고 파일: {rel} -->\n## 📎 참고 파일: `{rel}`\n\n{body}")
+        notice = license_notice(name)
+        parts.append(f"\n\n---\n\n{notice}")
         (ROOT / "bundles" / f"{name}.md").write_text("".join(parts), encoding="utf-8")
 
-        # Claude.ai 업로드용 zip (폴더째 압축)
+        # Claude.ai 업로드용 zip (폴더째 압축 + 저작권 고지)
         with zipfile.ZipFile(ROOT / "dist" / f"{name}.zip", "w", zipfile.ZIP_DEFLATED) as z:
             for p in sorted(d.rglob("*")):
                 if p.is_file():
                     z.write(p, f"{name}/{p.relative_to(d).as_posix()}")
+            z.writestr(f"{name}/LICENSE.md", notice)
 
         index.append({
             "name": name,

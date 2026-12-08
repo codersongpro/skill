@@ -66,3 +66,10 @@ description: "반복 업무를 찾아 자동화 방안을 설계한다. 학교 �
 - 첫머리에 결론을 3문장 이내로 둔다.
 - 코드·설정은 복사해 바로 붙여넣을 수 있게 하나의 코드블록으로 준다.
 - 도구의 요금·기능·한도처럼 바뀌는 정보는 확인 가능하면 확인하고 기준일을 적는다.
+
+
+---
+
+# 저작권 및 이용 약관: automation-advisor
+
+© 2026 송동석 (Songpro / Dustin) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시), 상업적 배포는 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md

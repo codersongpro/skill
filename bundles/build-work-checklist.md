@@ -143,3 +143,10 @@ policy:
 - [ ] 개인정보나 외부 실행 권한을 불필요하게 요구하지 않는가?
 
 예상 문구와 글자 단위로 같을 필요는 없습니다. 위 조건을 기준으로 판단합니다.
+
+
+---
+
+# 저작권 및 이용 약관: build-work-checklist
+
+© 2026 송동석 (Songpro / Dustin) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시), 상업적 배포는 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md

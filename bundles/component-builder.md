@@ -69,3 +69,10 @@ JavaScript 프로젝트면 타입을 빼고 같은 구조로 쓴다.
 ## 공통 응답 원칙
 - 사용자가 다른 언어를 요청하지 않으면 설명은 한국어로, 코드 식별자는 영어로 쓴다.
 - 비개발자도 이해할 수 있게 전문 용어는 처음 나올 때 짧게 풀어 쓴다.
+
+
+---
+
+# 저작권 및 이용 약관: component-builder
+
+© 2026 송동석 (Songpro / Dustin) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시), 상업적 배포는 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
