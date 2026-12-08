@@ -1,4 +1,4 @@
-<!-- 스킬 번들: dev-prototype | 원본: https://github.com/codersongpro/skill/tree/main/skills/dev-prototype -->
+<!-- 스킬 번들: dev-prototype | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-shape/references/dev-prototype/guide.md -->
 ---
 name: "dev-prototype"
 description: "프로토타입설계: 불확실한 아이디어를 빠르게 검증할 수 있는 프로토타입의 질문·범위·측정 방법을 설계합니다. 한국어 요청 “프로토타입설계”, “프로토타입설계 스킬”, “@프로토타입설계”에 적용합니다. 이런 말에도 씁니다: 빠르게 시제품 만들어 보자, 될지 먼저 확인, 프로토타입."
@@ -32,8 +32,8 @@ metadata:
 
 이 스킬의 영어 원문과 같은 커밋에서 보조 자료를 확인했습니다.
 
-- [`references/LOGIC.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-prototype/references/LOGIC.md)
-- [`references/UI.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-prototype/references/UI.md)
+- [`references/LOGIC.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-shape/references/dev-prototype/references/LOGIC.md)
+- [`references/UI.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-shape/references/dev-prototype/references/UI.md)
 
 [같은 버전의 원본 디렉터리](https://github.com/mattpocock/skills/tree/321658273cb1d20b76026717d027d505790106d4/skills/engineering/prototype) · [라이선스](https://github.com/mattpocock/skills/blob/321658273cb1d20b76026717d027d505790106d4/LICENSE)
 
@@ -95,7 +95,7 @@ Because it's one file with nothing to install, you can hand it to a non-develope
 - "I want to feel out what the API should look like before writing it."
 - Anything where someone wants to **press buttons and watch state change**.
 
-If the question is "what should this look like," this is the wrong branch. Use [UI.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-prototype/references/UI.md).
+If the question is "what should this look like," this is the wrong branch. Use [UI.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-shape/references/dev-prototype/references/UI.md).
 
 ## Process
 
@@ -139,7 +139,7 @@ Send them the file, or open it for them. They'll click through the walkthroughs 
 
 ### 5. Capture the answer and the prototype
 
-Once the prototype has answered its question, capture the answer, then capture the prototype the way the [SKILL](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-prototype/references/original-en.md) describes. The logic-specific mapping: the validated reducer / machine / function set lifts into the real module (the decision, absorbed); the HTML shell rides along to the throwaway branch that keeps the prototype as a primary source, and being one self-contained file, it stays trivially re-runnable there.
+Once the prototype has answered its question, capture the answer, then capture the prototype the way the [SKILL](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-shape/references/dev-prototype/references/original-en.md) describes. The logic-specific mapping: the validated reducer / machine / function set lifts into the real module (the decision, absorbed); the HTML shell rides along to the throwaway branch that keeps the prototype as a primary source, and being one self-contained file, it stays trivially re-runnable there.
 
 ## Anti-patterns
 
@@ -160,7 +160,7 @@ Once the prototype has answered its question, capture the answer, then capture t
 
 Generate **several radically different UI variations** on a single route, switchable from a floating bottom bar. The user flips between variants in the browser, picks one (or steals bits from each), then throws the rest away.
 
-If the question is about logic/state rather than what something looks like, this is the wrong branch. Use [LOGIC.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-prototype/references/LOGIC.md).
+If the question is about logic/state rather than what something looks like, this is the wrong branch. Use [LOGIC.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-shape/references/dev-prototype/references/LOGIC.md).
 
 ## When this is the right shape
 
@@ -255,7 +255,7 @@ Surface the URL (and the `?variant=` keys). The user will flip through whenever 
 
 ### 6. Capture the answer and clean up
 
-Once a variant has won, capture the answer (which variant and why), then capture the prototype the way the [SKILL](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-prototype/references/original-en.md) describes. Fold the winner into the real code and move the rest onto the throwaway branch, not into main:
+Once a variant has won, capture the answer (which variant and why), then capture the prototype the way the [SKILL](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-shape/references/dev-prototype/references/original-en.md) describes. Fold the winner into the real code and move the rest onto the throwaway branch, not into main:
 
 - **Sub-shape A**: fold the winner into the existing page; drop the losing variants and the switcher from main.
 - **Sub-shape B**: promote the winning variant to a real route; drop the throwaway route and the switcher from main.
@@ -288,8 +288,8 @@ A prototype is **throwaway code that answers a question**. The question decides 
 
 Identify which question is being answered, using the user's prompt, the surrounding code, or by asking if the user is around:
 
-- **"Does this logic / state model feel right?"** → [LOGIC.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-prototype/references/LOGIC.md). Build a single shareable HTML file (free-play buttons plus tabbed guided walkthroughs) that pushes the state machine through cases that are hard to reason about on paper, and that a non-developer can drive.
-- **"What should this look like?"** → [UI.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-prototype/references/UI.md). Generate several radically different UI variations on a single route, switchable via a URL search param and a floating bottom bar.
+- **"Does this logic / state model feel right?"** → [LOGIC.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-shape/references/dev-prototype/references/LOGIC.md). Build a single shareable HTML file (free-play buttons plus tabbed guided walkthroughs) that pushes the state machine through cases that are hard to reason about on paper, and that a non-developer can drive.
+- **"What should this look like?"** → [UI.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-shape/references/dev-prototype/references/UI.md). Generate several radically different UI variations on a single route, switchable via a URL search param and a floating bottom bar.
 
 The two branches produce very different artifacts, so getting this wrong wastes the whole prototype. If the question is genuinely ambiguous and the user isn't reachable, default to whichever branch better matches the surrounding code (a backend module → logic; a page or component → UI) and state the assumption at the top of the prototype.
 

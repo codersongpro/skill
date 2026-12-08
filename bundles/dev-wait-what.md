@@ -1,4 +1,4 @@
-<!-- 스킬 번들: dev-wait-what | 원본: https://github.com/codersongpro/skill/tree/main/skills/dev-wait-what -->
+<!-- 스킬 번들: dev-wait-what | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-flow/references/dev-wait-what/guide.md -->
 ---
 name: "dev-wait-what"
 description: "맥락점검: 복잡하거나 어긋난 대화·작업에서 현재 목표와 결정 상태를 짧게 재정렬합니다. 한국어 요청 “맥락점검”, “맥락점검 스킬”, “@맥락점검”에 적용합니다. 이런 말에도 씁니다: 잠깐 지금 뭐 하는 거지, 맥락 다시 정리, 방향 확인."

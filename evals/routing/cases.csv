@@ -1,0 +1,219 @@
+id,expected,accept,type,prompt
+c001,automation-advisor,,positive,매주 월요일마다 학년 선생님들한테 주간 계획 취합 메일 보내는 게 너무 귀찮아. 손 덜 가는 방법 없을까?
+c002,automation-advisor,,positive,공문 접수할 때마다 담당자별로 엑셀에 옮겨 적는데 이거 매일 하기 싫어. 자동으로 안 될까?
+c003,build-packing-list,,positive,다음 달 아이 둘 데리고 2박 3일 캠핑 가는데 뭘 챙겨야 할지 목록 좀 만들어줘
+c004,build-packing-list,,positive,친구 넷이 오사카 가는데 각자 챙길 거랑 같이 쓸 거 나눠줘
+c005,build-work-checklist,,positive,운동회 날짜 확정됐어. 이제 준비할 일을 순서대로 빠짐없이 정리해줘
+c006,build-work-checklist,,positive,교육청 공모사업 선정됐는데 이제 해야 할 일들을 단계별 할 일 목록으로 만들어 줘
+c007,calendar-ics-maker,,positive,학사일정표 엑셀 받았는데 이걸 내 구글 캘린더에 한꺼번에 넣고 싶어
+c008,calendar-ics-maker,,positive,아이 학원 시간표를 아이폰 달력에 반복 일정으로 등록할 파일 만들어줘
+c009,canva-create,songpro-slide,positive,다음 주 교사 연수 90분짜리 강의 원고 쓰고 캔바로 발표 자료까지 만들어줘
+c010,canva-create,songpro-slide,positive,캔바로 학부모 설명회 슬라이드 만들어 줘
+c011,choose,dev-grilling,positive,"제주도 숙소 세 군데 중에 어디로 할지 못 정하겠어, 같이 고민 좀 해줘"
+c012,choose,dev-grilling,positive,아이를 영어유치원 보낼지 일반 유치원 보낼지 결정을 못 하겠어
+c013,coach-message-reply,,positive,동료가 주말에 자기 일 좀 대신 해달라고 카톡 왔는데 거절하고 싶어. 뭐라고 답하지?
+c014,coach-message-reply,,positive,시어머니한테 온 문자에 서운하지 않게 답장하고 싶은데 도와줘
+c015,compare-total-prices,,positive,쿠팡이랑 11번가에 같은 세제가 있는데 배송비랑 쿠폰까지 따지면 어디가 더 싸?
+c016,compare-total-prices,,positive,1.5L 6개 묶음이랑 2L 4개 묶음 중에 리터당 뭐가 더 싼지 계산해줘
+c017,component-builder,,positive,리액트 앱에서 화면마다 버튼 모양이 다 달라. 하나로 통일한 공통 버튼 만들어줘
+c018,component-builder,,positive,재사용 가능한 모달 컴포넌트를 만들어 줘. 닫기 버튼이랑 ESC 지원해야 해
+c019,convert-school-notice,songpro-hakbumo,positive,현장체험학습 계획서 내용을 학부모님께 보낼 가정통신문으로 바꿔줘
+c020,convert-school-notice,songpro-hakbumo,positive,이 행사 계획 메모를 학교 알림앱 공지랑 짧은 문자 두 가지로 바꿔줘
+c021,cook-from-fridge,,positive,"냉장고에 두부 반 모, 애호박, 계란 4개, 김치 있어. 오늘 저녁 뭐 해먹지?"
+c022,cook-from-fridge,,positive,장 보기 전에 집에 있는 재료로 사흘치 반찬 계획 세워줘
+c023,coordinate-family-schedule,,positive,"다음 주 화요일에 큰애 병원, 작은애 태권도, 나는 야근이야. 누가 언제 픽업할지 정리해줘"
+c024,coordinate-family-schedule,,positive,남편이랑 나 출장이 겹치는 주에 아이 돌봄을 어떻게 나눌지 짜줘
+c025,dca-backtest,,positive,2015년부터 매달 S&P500 ETF를 50만원씩 샀으면 지금 얼마 됐을지 계산해줘
+c026,dca-backtest,,positive,나스닥100 적립식 투자를 10년 했을 때 최대 손실이 얼마였는지 과거 데이터로 보고 싶어
+c027,decide-purchase,,positive,로봇청소기 살까 말까 고민돼. 한 달에 몇 번 쓸지 생각하면 살 가치가 있을까?
+c028,decide-purchase,,positive,1년에 세 번 정도 캠핑 가는데 장비를 사는 게 나을지 빌리는 게 나을지 판단해줘
+c029,dev-ask-matt,sp-using-superpowers|sp-brainstorming,positive,앱 만들고 싶은 아이디어가 있는데 뭐부터 해야 할지 모르겠어. 어떤 순서로 개발을 진행하면 돼?
+c030,dev-ask-matt,sp-using-superpowers|sp-brainstorming,positive,버그도 있고 새 기능도 넣고 싶은데 지금 무슨 단계부터 하는 게 맞는지 안내해줘
+c031,dev-code-review,sp-requesting-code-review,positive,이 PR 변경 내용 좀 검토해 줘. 명세대로 됐는지랑 코드 품질 둘 다 봐줘
+c032,dev-code-review,sp-requesting-code-review,positive,내가 짠 함수 코드 리뷰해줘. 문제 있는 부분 근거랑 같이 알려줘
+c033,dev-codebase-design,dev-wayfinder,positive,출결 관리 기능을 새로 넣으려는데 모듈을 어떻게 나누고 데이터는 어떻게 흐르게 할지 설계해줘
+c034,dev-codebase-design,dev-wayfinder,positive,새 결제 시스템 붙이기 전에 전체 구조와 경계를 먼저 잡아보자
+c035,dev-diagnosing-bugs,sp-systematic-debugging,positive,로그인하면 가끔 빈 화면이 떠. 원인을 찾아줘
+c036,dev-diagnosing-bugs,sp-systematic-debugging,positive,배포 후에만 API가 500 에러를 내는데 왜 그런지 좁혀보자
+c037,dev-domain-modeling,,positive,"우리 학원 관리 앱에서 수강, 반, 결제 개념이 헷갈려. 용어랑 관계를 명확히 정의해줘"
+c038,dev-domain-modeling,,positive,도서 대출 시스템의 핵심 개념과 규칙을 먼저 정리하고 싶어
+c039,dev-grill-me,dev-grilling|songpro-idea,positive,내 사업 계획서 읽고 허점을 집요하게 질문해서 파고들어 줘
+c040,dev-grill-me,dev-grilling|songpro-idea,positive,이 앱 기획에 대해 날카롭게 따져 물어줘. 대충 넘어가지 말고
+c041,dev-grill-with-docs,dev-grill-me,positive,우리 기존 설계 문서를 근거로 이번 새 기능 명세에 빈틈이 있는지 따져줘
+c042,dev-grill-with-docs,dev-grill-me,positive,첨부한 요구사항 문서랑 비교해서 이 계획이 어디서 어긋나는지 검토해줘
+c043,dev-grilling,dev-grill-me|choose,positive,이직할지 말지 결정하기 전에 나한테 질문을 던져서 생각 정리하게 도와줘
+c044,dev-grilling,dev-grill-me|choose,positive,서비스 DB를 뭘로 할지 성급하게 정하지 않게 질문으로 인터뷰해줘
+c045,dev-handoff,songpro-maengnak,positive,내일부터 다른 개발자가 이 작업을 이어받는데 인수인계 문서 써줘
+c046,dev-handoff,songpro-maengnak,positive,이 세션에서 한 작업을 다음 세션이 바로 이어갈 수 있게 정리해줘
+c047,dev-implement,sp-executing-plans,positive,승인된 명세대로 이 기능 구현하고 테스트까지 돌려줘
+c048,dev-implement,sp-executing-plans,positive,계획 문서 3단계까지 코드로 구현해줘. 범위 넘어가지 말고
+c049,dev-improve-codebase-architecture,,positive,우리 코드가 너무 얽혀 있어. 구조적인 문제를 찾아서 단계적으로 개선하는 방법 제안해줘
+c050,dev-improve-codebase-architecture,,positive,리팩터링하고 싶은데 어디부터 손대야 할지 코드베이스 구조를 진단해줘
+c051,dev-prototype,,positive,이 기능이 정말 쓸모 있을지 확인하고 싶어. 빠르게 시험해볼 시제품 범위를 잡아줘
+c052,dev-prototype,,positive,아이디어 검증용 프로토타입을 만들 때 뭘 측정해야 할지 설계해줘
+c053,dev-research,,positive,Supabase랑 Firebase 중에 뭘 쓸지 최신 자료로 비교 조사해줘
+c054,dev-research,,positive,요즘 프론트엔드 상태관리 라이브러리 추세랑 선택 기준 조사해줘
+c055,dev-resolving-merge-conflicts,,positive,git merge 했더니 충돌이 잔뜩 났어. 안전하게 풀어줘
+c056,dev-resolving-merge-conflicts,,positive,rebase 중에 conflict 나서 멈췄어. 어떻게 해결해?
+c057,dev-setup-matt-pocock-skills,sp-using-superpowers,positive,내 프로젝트에 개발용 스킬들을 연결하려는데 설정을 어떻게 해야 해?
+c058,dev-setup-matt-pocock-skills,sp-using-superpowers,positive,개발 스킬 설치가 제대로 됐는지 지금 상태를 점검하고 설정 방법 알려줘
+c059,dev-tdd,sp-test-driven-development,positive,테스트 먼저 쓰고 구현하는 방식으로 이 계산 함수 만들어줘
+c060,dev-tdd,sp-test-driven-development,positive,실패하는 테스트부터 작성해서 장바구니 기능 개발하자
+c061,dev-teach,redesign-lesson,positive,신규 선생님들이 구글 시트를 실제로 쓸 수 있게 되는 실습 중심 수업을 설계해줘
+c062,dev-teach,redesign-lesson,positive,초보자가 파이썬으로 실제 데이터 정리를 할 수 있을 때까지 단계별 학습 과정을 짜줘
+c063,dev-to-questionnaire,,positive,학부모 만족도 조사 문항 만들어줘. 나중에 분석하기 쉽게
+c064,dev-to-questionnaire,,positive,신규 기능에 대해 사용자 의견 받을 설문지를 부담 적게 짜줘
+c065,dev-to-spec,prd,positive,'선생님들이 쓸 출석 앱'이라는 막연한 요청을 개발 가능한 명세로 정리해줘
+c066,dev-to-spec,prd,positive,이 요구사항을 사용자 이야기와 완료 기준으로 구체화해줘
+c067,dev-to-tickets,sp-writing-plans,positive,이 기능 요구사항을 작은 이슈 여러 개로 쪼개줘
+c068,dev-to-tickets,sp-writing-plans,positive,명세를 개발자들이 하나씩 가져갈 수 있는 작업 단위로 나눠줘
+c069,dev-triage,,positive,깃허브 이슈가 40개 쌓였는데 뭐부터 처리할지 우선순위 정리해줘
+c070,dev-triage,,positive,들어온 버그 신고랑 기능 요청들을 급한 순서로 분류해줘
+c071,dev-wait-what,songpro-maengnak,positive,"잠깐, 지금 우리가 뭘 하고 있었지? 목표랑 결정된 거 다시 정리해줘"
+c072,dev-wait-what,songpro-maengnak,positive,대화가 너무 산으로 간 것 같아. 현재 상태를 짧게 재정렬해줘
+c073,dev-wayfinder,sp-writing-plans|dev-codebase-design,positive,"코드 고치기 전에 지금 구조, 바꿀 목표, 검증 방법을 한 장으로 정리해줘"
+c074,dev-wayfinder,sp-writing-plans|dev-codebase-design,positive,이 리팩터링을 시작하기 전에 구현 지도를 그려줘
+c075,dev-wizard,,positive,처음 쓰는 사람이 한 단계씩 따라 하며 회원가입 설정을 끝낼 수 있는 안내 흐름을 설계해줘
+c076,dev-wizard,,positive,복잡한 신청 절차를 질문에 답하면서 한 단계씩 진행하는 마법사형 안내로 만들어줘
+c077,dev-writing-for-agents,,positive,AI 에이전트가 읽고 그대로 실행할 수 있는 작업 지침 문서를 써줘
+c078,dev-writing-for-agents,,positive,우리 저장소의 AGENTS.md를 사람과 코딩 에이전트 모두 따라 할 수 있게 다시 써줘
+c079,dividend-calendar,,positive,내가 가진 배당주들로 매달 배당금이 얼마씩 들어오는지 달력처럼 보여줘
+c080,dividend-calendar,,positive,월 100만원 배당 받으려면 지금 포트폴리오에서 얼마 더 넣어야 해?
+c081,draft-school-plan,songpro-gyehoek,positive,학교 독서 행사 운영계획서랑 예산안 초안 써줘
+c082,draft-school-plan,songpro-gyehoek,positive,2학기 진로체험의 날 계획서를 만들어줘
+c083,etf-overlap,,positive,QQQ랑 SPY를 같이 들고 있는데 겹치는 종목이 얼마나 되는지 알고 싶어
+c084,etf-overlap,,positive,ETF 세 개 갖고 있는데 결국 애플에 실제로 얼마가 들어가 있는지 계산해줘
+c085,extract-official-tasks,,positive,이 공문에서 내가 해야 할 일이랑 제출 기한만 뽑아줘
+c086,extract-official-tasks,,positive,"교육청 안내문 받았는데 담임교사가 할 일, 학생이 낼 것 정리해줘"
+c087,field-trip-manager,,positive,우리 반 교외체험학습 신청 현황 엑셀인데 학생별로 며칠 썼는지 계산해줘
+c088,field-trip-manager,,positive,체험학습 다녀오고 보고서 안 낸 학생이랑 연간 일수 넘은 학생 찾아줘
+c089,file-organizer,,positive,다운로드 폴더가 엉망이야. 파일 종류별로 정리해줘
+c090,file-organizer,,positive,핸드폰에서 옮긴 사진 수천 장을 찍은 날짜별 폴더로 나눠줘
+c091,financial-statement-analyzer,songpro-tuja,positive,삼성전자 최근 5년 재무제표로 영업이익률이랑 ROE 추이 분석해줘
+c092,financial-statement-analyzer,songpro-tuja,positive,이 회사 현금흐름이 건전한지 재무제표 숫자로 확인해줘
+c093,find-spending-leaks,,positive,카드 내역 엑셀 줄게. 매달 새고 있는 돈이 어디인지 찾아줘
+c094,find-spending-leaks,,positive,구독 서비스랑 자동이체로 나가는 돈 중에 줄일 만한 거 골라줘
+c095,form-response-organizer,,positive,구글폼 응답 엑셀인데 중복 제출 정리하고 아직 안 낸 학생 알려줘
+c096,form-response-organizer,,positive,학부모 설문 결과를 문항별로 집계해서 표로 만들어줘
+c097,humanize-korean,songpro-munche,positive,챗GPT가 써준 글인데 너무 AI 같아. 사람이 쓴 것처럼 고쳐줘
+c098,humanize-korean,songpro-munche,positive,번역투 문장들 자연스럽게 다듬어줘
+c099,insurance-organizer,,positive,우리 가족 보험 증권들 사진 보낼게. 누가 뭘 보장받는지 표로 정리해줘
+c100,insurance-organizer,,positive,실비를 두 개 들고 있는 것 같은데 겹치는 보험 확인해줘
+c101,item-analysis,songpro-seongjeok,positive,단원평가 학생 답안 엑셀인데 문항별 정답률이랑 많이 고른 오답 분석해줘
+c102,item-analysis,songpro-seongjeok,positive,이 시험에서 변별력 없는 문항이랑 정답 키가 틀린 것 같은 문항 찾아줘
+c103,karpathy-guidelines,,positive,코드 짤 때 쓸데없이 범위 넓히지 말고 꼭 필요한 것만 고치는 원칙대로 작업해줘
+c104,karpathy-guidelines,,positive,LLM이 코딩할 때 흔히 하는 실수를 피하는 가이드라인 지켜서 이 함수 고쳐줘
+c105,loan-savings-calculator,,positive,3억 주담대 30년 원리금균등이면 월 상환액이 얼마야?
+c106,loan-savings-calculator,,positive,적금 월 50만원 2년 넣으면 세후 이자 얼마 받아?
+c107,new-hwpx-master,,positive,첨부한 한글 기안문 양식에 학부모 연수 내용 채워서 hwpx로 줘
+c108,new-hwpx-master,,positive,이 hwpx 공문 서식 그대로 두고 내용만 체육대회 안내로 바꿔줘
+c109,overseas-stock-tax,,positive,올해 미국 주식 판 거 양도세 얼마 나올지 계산해줘
+c110,overseas-stock-tax,,positive,테슬라 팔아서 번 돈 중에 환율 때문에 생긴 이익이 얼마인지 따로 보고 싶어
+c111,performance-assessment,review-assessment-items,positive,6학년 과학 수행평가 과제랑 채점기준표 만들어줘
+c112,performance-assessment,review-assessment-items,positive,이 채점기준표에 모호한 기준이나 점수 합계 오류 없는지 봐줘
+c113,plan-booking,,positive,다음 달 인기 캠핑장 예약 오픈이 언제인지랑 예약 성공 전략 정리해줘
+c114,plan-booking,,positive,대학병원 교수님 진료 예약 잡으려는데 준비할 것과 대안 알려줘
+c115,plan-trip,,positive,"4인 가족 부산 2박 3일 예산 120만원으로 일정이랑 숙소, 맛집 짜줘"
+c116,plan-trip,,positive,교토 여행 동선을 하루 단위로 효율적으로 짜줘
+c117,portfolio-check,,positive,증권사 보유 종목 엑셀인데 비중이랑 쏠림 점검하고 목표 비중으로 맞추려면 몇 주 사야 하는지 알려줘
+c118,portfolio-check,,positive,내 계좌가 미국 기술주에 너무 쏠렸는지 확인해줘
+c119,prd,dev-to-spec,positive,학급 관리 웹앱 아이디어가 있는데 개발자한테 넘길 제품 요구사항 문서 만들어줘
+c120,prd,dev-to-spec,positive,이 앱 기획을 인터뷰해서 Cursor에 넣을 명세로 정리해줘
+c121,prepare-parent-meeting,songpro-sangdam,positive,다음 주 수업 중 자주 다투는 학생의 학부모님과 상담이 있어. 어떤 순서로 말할지 준비해줘
+c122,prepare-parent-meeting,songpro-sangdam,positive,숙제를 계속 안 하는 아이 어머니와 면담하는데 질문이랑 합의할 내용 정리해줘
+c123,prepare-secondhand-sale,,positive,3년 쓴 아이패드 당근에 팔려는데 가격 얼마로 하고 글 어떻게 쓸까?
+c124,prepare-secondhand-sale,,positive,유모차 중고로 팔 건데 상태 설명이랑 판매글 써줘
+c125,redesign-lesson,,positive,내 수학 수업에서 아이들이 너무 참여를 안 해. 수업을 어떻게 바꾸면 좋을까?
+c126,redesign-lesson,,positive,40분 안에 실험 수업이 항상 시간이 모자라. 수업 흐름을 고쳐줘
+c127,review-assessment-items,,positive,내가 만든 국어 시험 문제 20개 정답이랑 표현 이상한 데 없는지 검토해줘
+c128,review-assessment-items,,positive,기말고사 문항에 정답이 두 개일 수 있는 문제 있는지 봐줘
+c129,school-budget,,positive,에듀파인 집행 내역이랑 세부사업 예산인데 집행률 늦은 사업 찾아줘
+c130,school-budget,,positive,학년말까지 남은 예산 매달 얼마씩 써야 하는지 사업별로 알려줘
+c131,seat-planner,,positive,우리 반 26명 다음 달 자리 바꿔야 해. 지난번 짝이랑 안 겹치게 해줘
+c132,seat-planner,,positive,모둠 6개로 나누는데 남녀 섞고 수준 고르게 편성해줘
+c133,skill-catalog,,positive,여기 무슨 스킬들 있어?
+c134,skill-catalog,,positive,투자 관련해서 쓸 수 있는 스킬 목록 보여줘
+c135,songpro-boan,,positive,내가 만든 웹앱에 API 키가 노출돼 있는지 보안 점검해줘
+c136,songpro-boan,,positive,Supabase RLS 설정이 안전한지 봐줘
+c137,songpro-geomto,,positive,내가 쓴 연수 자료에 틀린 내용이나 과장된 표현 없는지 검토해줘
+c138,songpro-geomto,,positive,이 보고서 사실 관계 확인하고 논리 빈 곳 찾아줘
+c139,songpro-gyehoek,draft-school-plan,positive,교육청 공모사업 신청서의 추진계획 부분을 결재 올릴 수준으로 써줘
+c140,songpro-gyehoek,draft-school-plan,positive,2027년 교사 AI 연수 운영계획서 작성해줘
+c141,songpro-hakbumo,convert-school-notice|coach-message-reply,positive,체육복 안 챙겨오는 아이 부모님께 보낼 정중한 문자 써줘
+c142,songpro-hakbumo,convert-school-notice|coach-message-reply,positive,학부모 민원에 대한 답변을 차분하게 써줘
+c143,songpro-haksaengbu,write-student-observations,positive,우리 반 학생 관찰 메모로 행동특성 및 종합의견 써줘
+c144,songpro-haksaengbu,write-student-observations,positive,과학 세특 문장 다듬어줘
+c145,songpro-idea,dev-grill-me,positive,교사용 AI 채점 앱 만들면 사람들이 쓸까? 냉정하게 평가해줘
+c146,songpro-idea,dev-grill-me,positive,주말에 부업으로 온라인 강의 팔 생각인데 가능성 있어?
+c147,songpro-ipsi,,positive,내신 2.3등급 이과 학생인데 학종이랑 교과 중 어디 쓰는 게 나을까?
+c148,songpro-ipsi,,positive,중3인데 과학고 준비 가능성이랑 전략 상담 자료 만들어줘
+c149,songpro-jinro,,positive,그림 그리기 좋아하고 컴퓨터에 관심 많은 초6에게 맞는 진로 탐색 활동 짜줘
+c150,songpro-jinro,,positive,고1 학생이 고교학점제 과목 선택을 진로에 맞게 하도록 도와줘
+c151,songpro-landing,,positive,내가 만든 앱 소개하는 랜딩페이지 만들어줘
+c152,songpro-landing,,positive,교사 연수 홍보용 웹페이지 하나 만들어줘
+c153,songpro-maengnak,dev-handoff|dev-wait-what,positive,이 대화 내용 새 채팅에서 이어갈 수 있게 요약해줘
+c154,songpro-maengnak,dev-handoff|dev-wait-what,positive,지금까지 작업을 Codex에 넘길 인수인계 메모로 정리해줘
+c155,songpro-munche,humanize-korean,positive,이 결과보고서를 보고서 문체로 다듬어줘
+c156,songpro-munche,humanize-korean,positive,이 메모를 공문 문체로 바꿔줘
+c157,songpro-project,,positive,"공모전 준비, 앱 개발, 연수 강의가 다 겹쳐서 일이 너무 많아. 정리 좀 해줘"
+c158,songpro-project,,positive,교재 집필 프로젝트를 마일스톤이랑 다음 할 일로 구조화해줘
+c159,songpro-sangdam,prepare-parent-meeting,positive,학생이랑 교우관계 상담할 때 쓸 질문지랑 상담일지 양식 만들어줘
+c160,songpro-sangdam,prepare-parent-meeting,positive,학부모 상담주간 전화 상담 대본 짜줘
+c161,songpro-seongjeok,item-analysis,positive,우리 아이 중간고사 성적표 보고 어떤 과목부터 공부해야 할지 알려줘
+c162,songpro-seongjeok,item-analysis,positive,반 학생들 성취기준 도달도 결과 해석해서 학부모 안내문까지 만들어줘
+c163,songpro-slide,canva-create,positive,이 원고로 발표 슬라이드 만들어줘
+c164,songpro-slide,canva-create,positive,연수 메모를 깔끔한 슬라이드 10장으로 만들어줘
+c165,songpro-tuja,,positive,요즘 AI 관련주 중에 살만한 거 있어?
+c166,songpro-tuja,,positive,엔비디아 지금 사도 될까? 산업 구조랑 밸류에이션으로 봐줘
+c167,sp-brainstorming,dev-ask-matt,positive,"앱 만들기 전에 목표랑 사용자, 제약을 질문으로 같이 정리하자"
+c168,sp-brainstorming,dev-ask-matt,positive,코드 쓰기 전에 이 기능 설계안부터 합의하고 싶어
+c169,sp-dispatching-parallel-agents,sp-subagent-driven-development,positive,서로 독립적인 조사 다섯 개를 에이전트 여러 개로 동시에 돌리고 싶어
+c170,sp-dispatching-parallel-agents,sp-subagent-driven-development,positive,이 작업들을 병렬로 나눠서 처리할 계획 세워줘
+c171,sp-executing-plans,dev-implement,positive,작성한 구현 계획대로 하나씩 실행해줘
+c172,sp-executing-plans,dev-implement,positive,플랜 파일에 있는 작업 순서대로 진행하고 단계마다 확인 남겨줘
+c173,sp-finishing-a-development-branch,,positive,기능 개발 다 끝났어. 이제 머지할지 PR 올릴지 정리해줘
+c174,sp-finishing-a-development-branch,,positive,브랜치 작업 마무리하려는데 뭘 확인하고 끝내야 해?
+c175,sp-receiving-code-review,,positive,리뷰어가 코멘트 12개 남겼는데 타당한 것만 반영해줘
+c176,sp-receiving-code-review,,positive,PR에 달린 리뷰 의견 처리해줘
+c177,sp-requesting-code-review,dev-code-review,positive,내 변경사항을 리뷰 받기 전에 리뷰어가 보기 좋게 정리해줘
+c178,sp-requesting-code-review,dev-code-review,positive,완료 전에 코드 검토 요청 준비해줘
+c179,sp-subagent-driven-development,sp-dispatching-parallel-agents,positive,큰 구현 계획을 하위 에이전트들한테 나눠 맡기고 검토까지 하는 방식으로 진행해줘
+c180,sp-subagent-driven-development,sp-dispatching-parallel-agents,positive,에이전트 협업으로 이 기능 개발해줘
+c181,sp-systematic-debugging,dev-diagnosing-bugs,positive,버그 고쳐줘. 추측으로 막 고치지 말고 재현부터
+c182,sp-systematic-debugging,dev-diagnosing-bugs,positive,테스트가 간헐적으로 실패하는데 원인 추적해서 재발 안 하게 해줘
+c183,sp-test-driven-development,dev-tdd,positive,테스트 먼저 작성하고 개발해줘
+c184,sp-test-driven-development,dev-tdd,positive,레드-그린-리팩터 사이클로 이 기능 만들어줘
+c185,sp-using-git-worktrees,,positive,지금 작업 건드리지 않고 별도 작업 공간에서 새 기능 시작하고 싶어
+c186,sp-using-git-worktrees,,positive,git worktree 만들어서 실험 브랜치 따로 돌려줘
+c187,sp-using-superpowers,dev-ask-matt,positive,개발 시작하자. 작업 성격에 맞는 흐름으로 진행해줘
+c188,sp-using-superpowers,dev-ask-matt,positive,이 작업에 어떤 개발 절차를 적용할지 정하고 시작해줘
+c189,sp-verification-before-completion,,positive,다 됐다고 하기 전에 실제로 테스트 돌려서 확인해줘
+c190,sp-verification-before-completion,,positive,정말 완료됐어? 근거 보여줘
+c191,sp-writing-plans,dev-wayfinder|dev-to-tickets,positive,승인된 설계를 파일별 작업 단위로 나눈 구현 계획 써줘
+c192,sp-writing-plans,dev-wayfinder|dev-to-tickets,positive,이 설계를 실행 계획으로 바꿔줘
+c193,sp-writing-skills,,positive,반복 업무용 새 에이전트 스킬 만들어줘
+c194,sp-writing-skills,,positive,SKILL.md 작성하는 거 도와줘
+c195,summarize-meeting-decisions,,positive,"학년 협의회 회의록에서 결정된 것과 미결 안건, 담당자 정리해줘"
+c196,summarize-meeting-decisions,,positive,회의 녹취 텍스트에서 누가 뭘 하기로 했는지 뽑아줘
+c197,timetable-checker,,positive,시간표 엑셀에서 교사 중복 배정이나 특별실 겹치는 거 찾아줘
+c198,timetable-checker,,positive,학급 시간표 시수가 기준이랑 맞는지 검사해줘
+c199,transform-learning-material,,positive,이 교과서 지문으로 활동지랑 퀴즈 만들어줘
+c200,transform-learning-material,,positive,이 기사로 수준별 과제 세 단계 만들어줘
+c201,trip-expense-settlement,,positive,여행 경비 정산해줘. 누가 얼마 냈고 누구한테 얼마 보내면 되는지
+c202,trip-expense-settlement,,positive,동호회 회식비를 일부만 참석한 사람 빼고 나눠줘
+c203,write-student-observations,songpro-haksaengbu,positive,내 관찰 메모를 학생 기록 초안 문장으로 정리해줘
+c204,write-student-observations,songpro-haksaengbu,positive,수업 중 관찰한 내용으로 학생별 기록 문장 써줘
+c205,year-end-tax,,positive,올해 연말정산 환급 얼마나 받을지 미리 계산해줘
+c206,year-end-tax,,positive,연말까지 연금저축에 더 넣으면 세금 얼마나 줄어?
+c207,none,,negative,오늘 서울 날씨 어때?
+c208,none,,negative,파이썬에서 리스트 정렬하는 법 알려줘
+c209,none,,negative,고마워!
+c210,none,,negative,광합성이 뭐야?
+c211,none,,negative,영어로 '수고하셨습니다' 어떻게 말해?
+c212,none,,negative,3의 12제곱 계산해줘
+c213,none,,negative,세종대왕에 대해 짧게 알려줘
+c214,none,cook-from-fridge,negative,내일 저녁 메뉴 추천해줘
+c215,none,,negative,비 오는 날 듣기 좋은 노래 추천해줘
+c216,none,,negative,'안되요'가 맞아 '안돼요'가 맞아?
+c217,none,,negative,피곤할 때 도움 되는 스트레칭 알려줘
+c218,none,,negative,고양이가 밥을 잘 안 먹어요. 왜 그럴까요?

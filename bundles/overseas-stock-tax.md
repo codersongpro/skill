@@ -1,4 +1,4 @@
-<!-- 스킬 번들: overseas-stock-tax | 원본: https://github.com/codersongpro/skill/tree/main/skills/overseas-stock-tax -->
+<!-- 스킬 번들: overseas-stock-tax | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/overseas-stock-tax/SKILL.md -->
 ---
 name: overseas-stock-tax
 description: 해외주식세금 — 해외주식 거래내역과 환율로 양도소득세를 계산한다. 결제일 기준환율로 원화 환산, 선입선출·이동평균 취득가, 주가 차익과 환차손익 분리, 연간 손익 통산, 기본공제 250만원, 세율 22%, 국내시장 복귀계좌(RIA) 감면 시나리오, 연말 전 공제 활용·손실 실현 효과까지 보여 준다. '미국 주식 양도세 얼마야', '해외주식 세금 계산', '환율 때문에 세금', '연말에 팔까 말까', '250만원 공제', 'RIA 계좌'처럼 호출어가 없어도 해외주식 세금 계산이면 이 스킬을 쓴다.

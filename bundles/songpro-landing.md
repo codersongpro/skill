@@ -1,4 +1,4 @@
-<!-- 스킬 번들: songpro-landing | 원본: https://github.com/codersongpro/skill/tree/main/skills/songpro-landing -->
+<!-- 스킬 번들: songpro-landing | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-landing/SKILL.md -->
 ---
 name: songpro-landing
 description: "랜딩페이지 제작: 직접 만든 앱·도구, 연수·행사·공모전 소개 페이지를 그 프로젝트에 맞춰 만든다. 정해진 테마 없이 대상·분위기·앱 화면을 보고 가장 어울리는 디자인을 에이전트가 직접 고르고, 폰트도 그에 맞게 고른다. 호출어: 랜딩페이지 제작, /랜딩페이지 제작."
@@ -74,7 +74,7 @@ description: "랜딩페이지 제작: 직접 만든 앱·도구, 연수·행사�
 
 ## 2. 디자인 고르기
 
-사용자가 `디자인`을 함께 지정하면 [디자인 스킬](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/ui-ux-design.md)에서 테마를 고르고 아래 랜딩 제작 절차에 적용한다.
+사용자가 `디자인`을 함께 지정하면 [디자인 스킬](https://raw.githubusercontent.com/codersongpro/skill/main/skills/ui-ux-design/SKILL.md)에서 테마를 고르고 아래 랜딩 제작 절차에 적용한다.
 
 테마를 미리 정해 두지 않는다. 아래 순서로 이 프로젝트에 가장 어울리는 디자인을 에이전트가 직접 정한다.
 
@@ -455,7 +455,7 @@ Keep the tone conversational: plain verbs, sentence case, no filler, with tone m
 
 # 포함된 자료의 출처와 라이선스
 
-- humanize-korean.md: epoko77-ai/im-not-ai v2.3.2를 채팅용으로 옮긴 것. MIT License, Copyright (c) 2026 epoko77-ai (MIT-humanize-korean.txt 참고)
+- songpro-munche.md: epoko77-ai/im-not-ai v2.3.2를 채팅용으로 옮긴 것. MIT License, Copyright (c) 2026 epoko77-ai (MIT-humanize-korean.txt 참고)
 - frontend-design.md, theme-factory.md, themes/: Anthropic 예제 스킬. Apache License 2.0 (Apache-2.0.txt 참고)
 - security-check.md, SKILL.md: 송동석(Songpro)
 

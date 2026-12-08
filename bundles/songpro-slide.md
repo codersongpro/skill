@@ -1,4 +1,4 @@
-<!-- 스킬 번들: songpro-slide | 원본: https://github.com/codersongpro/skill/tree/main/skills/songpro-slide -->
+<!-- 스킬 번들: songpro-slide | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-slide/SKILL.md -->
 ---
 name: "songpro-slide"
 description: "슬라이드제작: 원고·메모, 주제와 연수 조건, 기존 슬라이드 캡처를 반복 없이 간결하고 AI 문체 없는 Claude 슬라이드로 만들 때 사용합니다. Canva 제작 요청은 canva-create를 씁니다."
@@ -28,7 +28,7 @@ description: "슬라이드제작: 원고·메모, 주제와 연수 조건, 기�
 
 ## 3. 디자인
 
-사용자가 `디자인`을 함께 지정하면 [디자인 스킬](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/ui-ux-design.md)의 슬라이드 절차로 테마, 마스터와 시각 위계를 정한다.
+사용자가 `디자인`을 함께 지정하면 [디자인 스킬](https://raw.githubusercontent.com/codersongpro/skill/main/skills/ui-ux-design/SKILL.md)의 슬라이드 절차로 테마, 마스터와 시각 위계를 정한다.
 
 주제에 맞춰 매번 고릅니다. 6장 이상이면 목차와 함께 한 줄로 제안하고, 5장 이하면 고른 방향을 결과 안내에 한 줄로 밝힙니다.
 

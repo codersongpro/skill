@@ -1,4 +1,4 @@
-<!-- 스킬 번들: timetable-checker | 원본: https://github.com/codersongpro/skill/tree/main/skills/timetable-checker -->
+<!-- 스킬 번들: timetable-checker | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/timetable-checker/SKILL.md -->
 ---
 name: timetable-checker
 description: "학교 시간표(엑셀·CSV)를 코드로 검사해 교사 중복 배정, 특별실·강당 중복, 학급 칸 충돌, 기준 시수 과부족, 교사 연속·하루 수업 과다, 같은 날 같은 과목 몰림을 찾고 교사별 주간표를 만든다. 시간표 편성·변경, 강사·전담 시간 조정, 특별실 배정 확인 때 '시간표 겹치는 거 있나 봐줘', '시수 맞는지 확인', '전담 시간표 충돌', '강당 사용 겹쳐?', '시간표 바꿨는데 문제없어?'처럼 호출어가 없어도 시간표 점검이면 이 스킬을 쓴다. 호출어: 시간표검사, /시간표검사."

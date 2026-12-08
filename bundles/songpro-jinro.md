@@ -1,4 +1,4 @@
-<!-- 스킬 번들: songpro-jinro | 원본: https://github.com/codersongpro/skill/tree/main/skills/songpro-jinro -->
+<!-- 스킬 번들: songpro-jinro | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-jinro/SKILL.md -->
 ---
 name: songpro-jinro
 description: "학생의 흥미, 강점, 좋아하는 과목, 활동 경험을 연결해 학교급에 맞는 진로 탐색 방향과 활동을 설계한다. 진로군 추천, 진로 탐색 수업·활동지, 탐구 주제, 독서·체험 연결, 과목 선택(고교학점제) 연계, 진로 발표 문장을 만든다. '꿈이 없는 아이', '진로 활동 뭐 하지', '진로 수업 설계', '관심 분야랑 연결되는 탐구 주제'처럼 호출어가 없어도 진로 탐색 요청이면 이 스킬을 쓴다. 호출어: 진로, /진로."

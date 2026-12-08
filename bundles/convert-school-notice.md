@@ -1,4 +1,4 @@
-<!-- 스킬 번들: convert-school-notice | 원본: https://github.com/codersongpro/skill/tree/main/skills/convert-school-notice -->
+<!-- 스킬 번들: convert-school-notice | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-hakbumo/references/convert-school-notice/guide.md -->
 ---
 name: "convert-school-notice"
 description: "가정통신문변환: 학교 계획서·확정 메모를 가정통신문·문자·학교앱 공지·학생 안내로 바꿀 때 사용합니다. 간편 호출어: 가정통신문변환."
@@ -89,7 +89,7 @@ metadata:
 계획을 네 채널 안내문으로 바꿔 주세요. 5학년 독서 행사, 2026-10-16 09:00~11:00, 각 교실, 참가비 없음, 준비물 읽고 싶은 책 1권, 별도 신청 없음. 문의는 담임교사에게 학교앱으로. 문자판은 180자 이내로 부탁합니다.
 ```
 
-다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/convert-school-notice/examples.md)를 참조합니다.
+다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-hakbumo/references/convert-school-notice/examples.md)를 참조합니다.
 
 ## 참고 파일
 

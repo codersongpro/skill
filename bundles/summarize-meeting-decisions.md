@@ -1,4 +1,4 @@
-<!-- 스킬 번들: summarize-meeting-decisions | 원본: https://github.com/codersongpro/skill/tree/main/skills/summarize-meeting-decisions -->
+<!-- 스킬 번들: summarize-meeting-decisions | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/summarize-meeting-decisions/SKILL.md -->
 ---
 name: "summarize-meeting-decisions"
 description: "회의결정정리: 회의 메모·녹취에서 실제 결정과 미결 안건·담당 업무를 구분할 때 사용합니다. 간편 호출어: 회의결정정리."

@@ -1,4 +1,4 @@
-<!-- 스킬 번들: extract-official-tasks | 원본: https://github.com/codersongpro/skill/tree/main/skills/extract-official-tasks -->
+<!-- 스킬 번들: extract-official-tasks | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/build-work-checklist/references/extract-official-tasks/guide.md -->
 ---
 name: "extract-official-tasks"
 description: "공문업무추출: 공문·안내문에서 적용 대상별 의무, 제출물, 기한을 추출할 때 사용합니다. 간편 호출어: 공문업무추출."
@@ -89,7 +89,7 @@ metadata:
 가상 공문입니다. 기준일 2026-09-15. 희망교는 2026-10-02 16:00까지 교내 업무시스템으로 신청서를 제출합니다. 선정교만 2026-10-09까지 운영계획서를 제출합니다. 담당자는 정하지 않았습니다. 우리 학교는 신청을 검토 중입니다. 적용 대상별로 정리해 주세요.
 ```
 
-다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/extract-official-tasks/examples.md)를 참조합니다.
+다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/build-work-checklist/references/extract-official-tasks/examples.md)를 참조합니다.
 
 ## 참고 파일
 

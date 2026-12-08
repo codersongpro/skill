@@ -1,4 +1,4 @@
-<!-- 스킬 번들: dev-teach | 원본: https://github.com/codersongpro/skill/tree/main/skills/dev-teach -->
+<!-- 스킬 번들: dev-teach | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/lesson-design/references/dev-teach/guide.md -->
 ---
 name: "dev-teach"
 description: "수업학습설계: 학습자의 현재 수준에서 실제 수행까지 연결되는 수업·실습·피드백 구조를 설계합니다. 한국어 요청 “수업학습설계”, “수업학습설계 스킬”, “@수업학습설계”에 적용합니다. 이런 말에도 씁니다: 이 개념 가르쳐줘, 학습 계획 세워줘, 단계별로 배우고 싶어."
@@ -32,10 +32,10 @@ metadata:
 
 이 스킬의 영어 원문과 같은 커밋에서 보조 자료를 확인했습니다.
 
-- [`references/MISSION-FORMAT.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-teach/references/MISSION-FORMAT.md)
-- [`references/RESOURCES-FORMAT.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-teach/references/RESOURCES-FORMAT.md)
-- [`references/LEARNING-RECORD-FORMAT.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-teach/references/LEARNING-RECORD-FORMAT.md)
-- [`references/GLOSSARY-FORMAT.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-teach/references/GLOSSARY-FORMAT.md)
+- [`references/MISSION-FORMAT.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/lesson-design/references/dev-teach/references/MISSION-FORMAT.md)
+- [`references/RESOURCES-FORMAT.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/lesson-design/references/dev-teach/references/RESOURCES-FORMAT.md)
+- [`references/LEARNING-RECORD-FORMAT.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/lesson-design/references/dev-teach/references/LEARNING-RECORD-FORMAT.md)
+- [`references/GLOSSARY-FORMAT.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/lesson-design/references/dev-teach/references/GLOSSARY-FORMAT.md)
 
 프로젝트에 이미 정한 용어집 파일명이 있으면 그 이름을 우선합니다.
 
@@ -247,7 +247,7 @@ When a later record contradicts an earlier one (the user's understanding deepene
 
 - **High-trust only.** Prefer primary sources, recognised experts, peer-reviewed work, and communities with strong moderation. If a resource is marketing dressed as education, leave it out.
 - **Annotate every entry.** A bare link is useless in three months. Add one line: what it covers and when to reach for it.
-- **Group by Knowledge / Wisdom.** Mirrors the philosophy in [SKILL.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-teach/references/original-en.md). It is fine for a resource to appear in only one group.
+- **Group by Knowledge / Wisdom.** Mirrors the philosophy in [SKILL.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/lesson-design/references/dev-teach/references/original-en.md). It is fine for a resource to appear in only one group.
 - **Surface gaps explicitly.** If no good resource exists for an area the mission needs, write a `## Gaps` section listing what is missing. This drives future search.
 - **Prune ruthlessly.** A resource that turned out to be wrong, shallow, or off-mission should be removed, not buried. Better five sharp sources than thirty mediocre ones.
 - **Record community preferences.** If the user has opted out of joining communities, note it here so future sessions don't keep proposing them.
@@ -271,10 +271,10 @@ The user has asked you to teach them something. This is a stateful request - the
 
 Treat the current directory as a teaching workspace. The state of their learning is captured in this directory in several files:
 
-- `MISSION.md`: A document capturing the _reason_ the user is interested in the topic. This should be used to ground all teaching. Use the format in [MISSION-FORMAT.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-teach/references/MISSION-FORMAT.md).
+- `MISSION.md`: A document capturing the _reason_ the user is interested in the topic. This should be used to ground all teaching. Use the format in [MISSION-FORMAT.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/lesson-design/references/dev-teach/references/MISSION-FORMAT.md).
 - `./reference/*.html`: A directory of reference materials. These are the compressed learnings from the lessons - cheat sheets, reference algorithms, syntax, yoga poses, glossaries. They are the raw units of learning. They should be beautiful documents which print out well, and are designed for quick reference.
-- `RESOURCES.md`: A list of resources which can be explored to ground your teaching in contextual knowledge, or to acquire knowledge and wisdom. Use the format in [RESOURCES-FORMAT.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-teach/references/RESOURCES-FORMAT.md).
-- `./learning-records/*.md`: A directory of learning records, which capture what the user has learned. These are loosely equivalent to architectural decision records in software development - they capture non-obvious lessons and key insights that may need to be revised later, or drive future sessions. These should be used to calculate the zone of proximal development. They are titled `0001-<dash-case-name>.md`, where the number increments each time. Use the format in [LEARNING-RECORD-FORMAT.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-teach/references/LEARNING-RECORD-FORMAT.md).
+- `RESOURCES.md`: A list of resources which can be explored to ground your teaching in contextual knowledge, or to acquire knowledge and wisdom. Use the format in [RESOURCES-FORMAT.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/lesson-design/references/dev-teach/references/RESOURCES-FORMAT.md).
+- `./learning-records/*.md`: A directory of learning records, which capture what the user has learned. These are loosely equivalent to architectural decision records in software development - they capture non-obvious lessons and key insights that may need to be revised later, or drive future sessions. These should be used to calculate the zone of proximal development. They are titled `0001-<dash-case-name>.md`, where the number increments each time. Use the format in [LEARNING-RECORD-FORMAT.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/lesson-design/references/dev-teach/references/LEARNING-RECORD-FORMAT.md).
 - `./lessons/*.html`: A directory of lessons. A **lesson** is a single, self-contained HTML output that teaches one tightly-scoped thing tied to the mission. This is the primary unit of teaching in this workspace.
 - `./assets/*`: Reusable **components** shared across lessons. See [Assets](#assets).
 - `NOTES.md`: A scratchpad for you to jot down user preferences, or working notes.

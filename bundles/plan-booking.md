@@ -1,4 +1,4 @@
-<!-- 스킬 번들: plan-booking | 원본: https://github.com/codersongpro/skill/tree/main/skills/plan-booking -->
+<!-- 스킬 번들: plan-booking | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/plan-trip/references/plan-booking/guide.md -->
 ---
 name: "plan-booking"
 description: "예약전략: 여행·식당·공연·진료 등의 예약 오픈 시점·자격·준비·대안을 정리할 때 사용합니다. 간편 호출어: 예약전략."
@@ -89,7 +89,7 @@ metadata:
 가상 체험관 예약 전략입니다. 공식 안내로 제공된 조건: 이용일 30일 전 오전 10시 Asia/Seoul에 오픈, 달력일 기준. 이용일 2026-11-15, 성인 2명, 1인 12000원, 결제 후 이용일 2일 전 18시까지 무료취소. 그 뒤 환불 조건은 미기재. 이 자료만 사용해 주세요.
 ```
 
-다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/plan-booking/examples.md)를 참조합니다.
+다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/plan-trip/references/plan-booking/examples.md)를 참조합니다.
 
 ## 참고 파일
 

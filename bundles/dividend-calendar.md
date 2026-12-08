@@ -1,4 +1,4 @@
-<!-- 스킬 번들: dividend-calendar | 원본: https://github.com/codersongpro/skill/tree/main/skills/dividend-calendar -->
+<!-- 스킬 번들: dividend-calendar | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dividend-calendar/SKILL.md -->
 ---
 name: dividend-calendar
 description: "보유 배당주·배당 ETF의 월별 배당 현금흐름(세전·세후), 연 배당, 배당수익률, 배당이 비는 달, 계좌(일반·ISA·연금)·국가(국내·미국)별 세금, 금융소득 2천만원 기준 점검, 목표 월배당까지 필요한 투자금을 코드로 계산하고 월별 캘린더 엑셀을 만든다. '배당금 월별로 얼마 들어와?', '배당 캘린더 만들어줘', '월배당 100만원 받으려면 얼마 필요해?', '배당 비는 달 채우고 싶어', '금융소득종합과세 걸려?'처럼 호출어가 없어도 배당 현금흐름 계산이면 이 스킬을 쓴다. 종목 추천은 하지 않는다. 호출어: 배당캘린더, /배당."

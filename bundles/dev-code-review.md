@@ -1,4 +1,4 @@
-<!-- 스킬 번들: dev-code-review | 원본: https://github.com/codersongpro/skill/tree/main/skills/dev-code-review -->
+<!-- 스킬 번들: dev-code-review | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-review/references/dev-code-review/guide.md -->
 ---
 name: "dev-code-review"
 description: "코드검토: 명세와 품질 기준 두 축으로 변경 코드를 검토하고 근거 있는 수정 의견을 만듭니다. 한국어 요청 “코드검토”, “코드검토 스킬”, “@코드검토”에 적용합니다. 이런 말에도 씁니다: 코드 리뷰해줘, 이 변경 검토해줘, PR 봐줘, diff 확인해줘."

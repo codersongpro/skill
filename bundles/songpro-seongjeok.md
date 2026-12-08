@@ -1,4 +1,4 @@
-<!-- 스킬 번들: songpro-seongjeok | 원본: https://github.com/codersongpro/skill/tree/main/skills/songpro-seongjeok -->
+<!-- 스킬 번들: songpro-seongjeok | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-seongjeok/SKILL.md -->
 ---
 name: songpro-seongjeok
 description: "성적·평가 결과(단원평가, 성취기준 도달도, 수행평가, 지필고사, 성취도, 등급, 모의고사, 성적 엑셀·CSV)를 해석해 원인을 진단하고 과목별 우선순위, 학습 계획, 시험 대비 루틴, 학부모 안내 문장으로 바꾼다. 학급 전체 결과 분석(부진 학생 파악, 문항별 오답률)도 포함한다. '성적 떨어졌어', '공부 계획 짜줘', '단원평가 결과 분석', '반 평균 분석'처럼 호출어가 없어도 성적 해석·학습 처방 요청이면 이 스킬을 쓴다. 호출어: 성적, /성적."
@@ -128,8 +128,8 @@ python scripts/grade_tool.py 성적.csv --cutoffs "A:90,B:80,C:70,D:60" --flag 6
 ```text
 | 문항(단원) | 정답률 | 주요 오답 유형 | 재지도 방법 |
 |---|---|---|---|
-추가 지도 필요 학생 번호: 
-다음 차시 보충 활동 1개: 
+추가 지도 필요 학생 번호:
+다음 차시 보충 활동 1개:
 ```
 
 ## 3. CSV 분석 코드 (학생 이름은 번호로 바꿔 출력)

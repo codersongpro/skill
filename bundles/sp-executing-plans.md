@@ -1,4 +1,4 @@
-<!-- 스킬 번들: sp-executing-plans | 원본: https://github.com/codersongpro/skill/tree/main/skills/sp-executing-plans -->
+<!-- 스킬 번들: sp-executing-plans | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-executing-plans/guide.md -->
 ---
 name: "sp-executing-plans"
 description: "계획실행: 승인된 구현 계획을 작은 작업 단위로 실행하고 단계별 확인을 남깁니다. 한국어 요청 “계획실행”, “계획실행 스킬”에 적용합니다. 이런 말에도 씁니다: 계획대로 실행해줘, 작성한 플랜 진행."

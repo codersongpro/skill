@@ -1,4 +1,4 @@
-<!-- 스킬 번들: cook-from-fridge | 원본: https://github.com/codersongpro/skill/tree/main/skills/cook-from-fridge -->
+<!-- 스킬 번들: cook-from-fridge | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/cook-from-fridge/SKILL.md -->
 ---
 name: "cook-from-fridge"
 description: "냉장고털기: 보유 식재료를 먼저 활용해 짧은 식사 계획과 최소 추가 구매 목록을 만들 때 사용합니다. 간편 호출어: 냉장고털기."

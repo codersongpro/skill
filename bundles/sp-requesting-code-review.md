@@ -1,4 +1,4 @@
-<!-- 스킬 번들: sp-requesting-code-review | 원본: https://github.com/codersongpro/skill/tree/main/skills/sp-requesting-code-review -->
+<!-- 스킬 번들: sp-requesting-code-review | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-review/references/sp-requesting-code-review/guide.md -->
 ---
 name: "sp-requesting-code-review"
 description: "코드리뷰요청: 완료 전 코드 변경을 명세·테스트·위험 중심으로 검토받기 좋게 정리합니다. 한국어 요청 “코드리뷰요청”, “코드리뷰요청 스킬”에 적용합니다. 이런 말에도 씁니다: 리뷰 요청 준비, 검토받기 전 점검."
@@ -32,7 +32,7 @@ metadata:
 
 이 스킬의 영어 원문과 같은 커밋에서 보조 자료를 확인했습니다.
 
-- [`references/code-reviewer.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-requesting-code-review/references/code-reviewer.md)
+- [`references/code-reviewer.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-review/references/sp-requesting-code-review/references/code-reviewer.md)
 
 [같은 버전의 원본 디렉터리](https://github.com/obra/superpowers/tree/cfb6281371ef2d2b7937b22eb475a11a9644ff87/skills/requesting-code-review) · [라이선스](https://github.com/obra/superpowers/blob/cfb6281371ef2d2b7937b22eb475a11a9644ff87/LICENSE)
 
@@ -293,7 +293,7 @@ HEAD_SHA=$(git rev-parse HEAD)
 
 **2. Dispatch code reviewer subagent:**
 
-Dispatch a `general-purpose` subagent, filling the template at [code-reviewer.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-requesting-code-review/references/code-reviewer.md)
+Dispatch a `general-purpose` subagent, filling the template at [code-reviewer.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-review/references/sp-requesting-code-review/references/code-reviewer.md)
 
 **Placeholders:**
 - `{DESCRIPTION}` - Brief summary of what you built
@@ -354,7 +354,7 @@ You: [Fix progress indicators]
 - Show code/tests that prove it works
 - Request clarification
 
-See template at: [code-reviewer.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-requesting-code-review/references/code-reviewer.md)
+See template at: [code-reviewer.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-review/references/sp-requesting-code-review/references/code-reviewer.md)
 
 
 ---

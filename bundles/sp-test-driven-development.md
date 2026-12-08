@@ -1,4 +1,4 @@
-<!-- 스킬 번들: sp-test-driven-development | 원본: https://github.com/codersongpro/skill/tree/main/skills/sp-test-driven-development -->
+<!-- 스킬 번들: sp-test-driven-development | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-test-driven-development/guide.md -->
 ---
 name: "sp-test-driven-development"
 description: "검증우선개발: 실패하는 테스트를 먼저 만든 뒤 최소 구현과 정리를 반복하는 개발 방식을 적용합니다. 한국어 요청 “검증우선개발”, “검증우선개발 스킬”에 적용합니다. 이런 말에도 씁니다: 테스트 먼저, 기능 추가 전에 테스트, TDD."
@@ -328,7 +328,7 @@ PASS
 
 이 스킬의 영어 원문과 같은 커밋에서 보조 자료를 확인했습니다.
 
-- [`references/writing-good-tests.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-test-driven-development/references/writing-good-tests.md)
+- [`references/writing-good-tests.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-test-driven-development/references/writing-good-tests.md)
 
 [같은 버전의 원본 디렉터리](https://github.com/obra/superpowers/tree/b9e75dddec7a384f42ce08532ec17bb1ef5d9459/skills/test-driven-development) · [라이선스](https://github.com/obra/superpowers/blob/b9e75dddec7a384f42ce08532ec17bb1ef5d9459/LICENSE)
 
@@ -561,7 +561,7 @@ Next failing test for next feature.
 | **Clear** | Name describes behavior | `test('test1')` |
 | **Shows intent** | Demonstrates desired API | Obscures what code should do |
 
-When writing or changing any test, read [writing-good-tests.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-test-driven-development/references/writing-good-tests.md) for the rules that keep tests honest:
+When writing or changing any test, read [writing-good-tests.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-test-driven-development/references/writing-good-tests.md) for the rules that keep tests honest:
 - Name the production change that would make the test fail — before writing it
 - Assert on real behavior, never on mock behavior
 - Keep test-only code in test utilities, out of production classes

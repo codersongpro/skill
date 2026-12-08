@@ -10,8 +10,8 @@
     {
       "name": "songpro-all",
       "source": "./",
-      "description": "학교·문서·생활·투자·개발 스킬 모두 스킬 106개",
-      "version": "1.0.0",
+      "description": "학교·문서·생활·투자·개발 스킬 모두 스킬 65개",
+      "version": "2.0.0",
       "author": {
         "name": "송동석 (Songpro)"
       },
@@ -22,8 +22,8 @@
     {
       "name": "songpro-school",
       "source": "./",
-      "description": "학생부·상담·학부모·수업·평가·공문 등 교사 업무 스킬 28개",
-      "version": "1.0.0",
+      "description": "학생부·상담·학부모·수업·평가·공문 등 교사 업무 스킬 21개",
+      "version": "2.0.0",
       "author": {
         "name": "송동석 (Songpro)"
       },
@@ -32,29 +32,22 @@
       "strict": false,
       "skills": [
         "./skills/songpro-haksaengbu",
-        "./skills/write-student-observations",
         "./skills/songpro-sangdam",
-        "./skills/prepare-parent-meeting",
         "./skills/songpro-hakbumo",
-        "./skills/convert-school-notice",
         "./skills/songpro-seongjeok",
         "./skills/songpro-jinro",
         "./skills/songpro-ipsi",
+        "./skills/lesson-design",
         "./skills/transform-learning-material",
-        "./skills/redesign-lesson",
-        "./skills/review-assessment-items",
-        "./skills/dev-teach",
-        "./skills/item-analysis",
         "./skills/performance-assessment",
+        "./skills/item-analysis",
         "./skills/songpro-gyehoek",
-        "./skills/draft-school-plan",
-        "./skills/extract-official-tasks",
         "./skills/build-work-checklist",
         "./skills/summarize-meeting-decisions",
-        "./skills/dev-to-questionnaire",
+        "./skills/questionnaire",
+        "./skills/form-response-organizer",
         "./skills/automation-advisor",
         "./skills/new-hwpx-master",
-        "./skills/form-response-organizer",
         "./skills/timetable-checker",
         "./skills/seat-planner",
         "./skills/field-trip-manager",
@@ -64,8 +57,8 @@
     {
       "name": "songpro-docs",
       "source": "./",
-      "description": "보고서·발표자료·기획서·문체 다듬기 스킬 13개",
-      "version": "1.0.0",
+      "description": "보고서·발표자료·기획서·문체 다듬기 스킬 11개",
+      "version": "2.0.0",
       "author": {
         "name": "송동석 (Songpro)"
       },
@@ -82,17 +75,15 @@
         "./skills/songpro-project",
         "./skills/songpro-idea",
         "./skills/songpro-landing",
-        "./skills/prd",
         "./skills/songpro-maengnak",
-        "./skills/humanize-korean",
         "./skills/skill-catalog"
       ]
     },
     {
       "name": "songpro-life",
       "source": "./",
-      "description": "여행·장보기·가계부·일정 등 생활 스킬 16개",
-      "version": "1.0.0",
+      "description": "여행·장보기·가계부·일정 등 생활 스킬 13개",
+      "version": "2.0.0",
       "author": {
         "name": "송동석 (Songpro)"
       },
@@ -102,27 +93,24 @@
       "skills": [
         "./skills/choose",
         "./skills/plan-trip",
-        "./skills/plan-booking",
-        "./skills/build-packing-list",
+        "./skills/trip-expense-settlement",
         "./skills/cook-from-fridge",
         "./skills/coordinate-family-schedule",
+        "./skills/calendar-ics-maker",
         "./skills/decide-purchase",
-        "./skills/compare-total-prices",
         "./skills/find-spending-leaks",
         "./skills/prepare-secondhand-sale",
         "./skills/coach-message-reply",
         "./skills/loan-savings-calculator",
         "./skills/file-organizer",
-        "./skills/trip-expense-settlement",
-        "./skills/calendar-ics-maker",
         "./skills/insurance-organizer"
       ]
     },
     {
       "name": "songpro-invest",
       "source": "./",
-      "description": "포트폴리오·재무제표·세금 계산 스킬 8개",
-      "version": "1.0.0",
+      "description": "포트폴리오·재무제표·세금 계산 스킬 7개",
+      "version": "2.0.0",
       "author": {
         "name": "송동석 (Songpro)"
       },
@@ -130,21 +118,20 @@
       "homepage": "https://github.com/codersongpro/skill",
       "strict": false,
       "skills": [
+        "./skills/songpro-tuja",
         "./skills/portfolio-check",
         "./skills/financial-statement-analyzer",
         "./skills/dca-backtest",
         "./skills/dividend-calendar",
-        "./skills/etf-overlap",
         "./skills/overseas-stock-tax",
-        "./skills/year-end-tax",
-        "./skills/songpro-tuja"
+        "./skills/year-end-tax"
       ]
     },
     {
       "name": "songpro-dev",
       "source": "./",
-      "description": "기획 검토·설계·TDD·디버깅 등 개발 워크플로 스킬 41개",
-      "version": "1.0.0",
+      "description": "기획 검토·설계·TDD·디버깅 등 개발 워크플로 스킬 13개",
+      "version": "2.0.0",
       "author": {
         "name": "송동석 (Songpro)"
       },
@@ -152,47 +139,19 @@
       "homepage": "https://github.com/codersongpro/skill",
       "strict": false,
       "skills": [
-        "./skills/dev-ask-matt",
-        "./skills/sp-using-superpowers",
-        "./skills/sp-brainstorming",
-        "./skills/dev-grill-me",
-        "./skills/dev-grill-with-docs",
-        "./skills/dev-grilling",
-        "./skills/dev-to-spec",
-        "./skills/dev-domain-modeling",
-        "./skills/dev-codebase-design",
-        "./skills/dev-prototype",
+        "./skills/dev-flow",
+        "./skills/dev-shape",
+        "./skills/prd",
+        "./skills/dev-plan",
+        "./skills/dev-build",
+        "./skills/dev-debug",
+        "./skills/dev-review",
+        "./skills/dev-ship",
         "./skills/dev-research",
-        "./skills/dev-wayfinder",
-        "./skills/sp-writing-plans",
-        "./skills/dev-to-tickets",
-        "./skills/dev-triage",
-        "./skills/dev-implement",
-        "./skills/sp-executing-plans",
-        "./skills/dev-tdd",
-        "./skills/sp-test-driven-development",
-        "./skills/sp-subagent-driven-development",
-        "./skills/sp-dispatching-parallel-agents",
-        "./skills/sp-using-git-worktrees",
         "./skills/component-builder",
         "./skills/ui-ux-design",
-        "./skills/karpathy-guidelines",
-        "./skills/dev-diagnosing-bugs",
-        "./skills/sp-systematic-debugging",
-        "./skills/dev-code-review",
-        "./skills/sp-requesting-code-review",
-        "./skills/sp-receiving-code-review",
-        "./skills/dev-improve-codebase-architecture",
-        "./skills/dev-resolving-merge-conflicts",
         "./skills/songpro-boan",
-        "./skills/sp-verification-before-completion",
-        "./skills/sp-finishing-a-development-branch",
-        "./skills/dev-handoff",
-        "./skills/dev-writing-for-agents",
-        "./skills/dev-wizard",
-        "./skills/dev-wait-what",
-        "./skills/sp-writing-skills",
-        "./skills/dev-setup-matt-pocock-skills"
+        "./skills/dev-agent-docs"
       ]
     }
   ]

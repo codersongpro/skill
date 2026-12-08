@@ -1,4 +1,4 @@
-<!-- 스킬 번들: dev-wayfinder | 원본: https://github.com/codersongpro/skill/tree/main/skills/dev-wayfinder -->
+<!-- 스킬 번들: dev-wayfinder | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-plan/references/dev-wayfinder/guide.md -->
 ---
 name: "dev-wayfinder"
 description: "구현계획지도: 코드를 바꾸기 전에 현재 구조·목적지·결정·검증 방법을 한 장의 구현 계획으로 만듭니다. 한국어 요청 “구현계획지도”, “구현계획지도 스킬”, “@구현계획지도”에 적용합니다. 이런 말에도 씁니다: 구현 계획 지도, 어디를 고쳐야 할지 정리, 작업 경로 설계."

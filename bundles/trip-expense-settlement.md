@@ -1,4 +1,4 @@
-<!-- 스킬 번들: trip-expense-settlement | 원본: https://github.com/codersongpro/skill/tree/main/skills/trip-expense-settlement -->
+<!-- 스킬 번들: trip-expense-settlement | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/trip-expense-settlement/SKILL.md -->
 ---
 name: trip-expense-settlement
 description: "여행·모임·동호회·학년 협의회 경비를 코드로 정산한다. 누가 얼마를 냈는지와 항목별로 누가 함께 썼는지(일부만 참여, 어른·아이 가중치, 특정인 제외, 환불), 외화 환율을 반영해 1인 부담액과 잔액을 정리하는 추천 송금 목록, 단톡방 공유 문구, 정산표 엑셀을 만든다. '여행 경비 정산해줘', 'N빵 계산', '누가 누구한테 얼마 보내야 해?', '회비 정산', '엔화로 쓴 것도 같이 나눠줘'처럼 호출어가 없어도 여러 사람 비용 나누기면 이 스킬을 쓴다. 호출어: 경비정산, 정산, /정산."

@@ -1,4 +1,4 @@
-<!-- 스킬 번들: dev-domain-modeling | 원본: https://github.com/codersongpro/skill/tree/main/skills/dev-domain-modeling -->
+<!-- 스킬 번들: dev-domain-modeling | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-shape/references/dev-domain-modeling/guide.md -->
 ---
 name: "dev-domain-modeling"
 description: "도메인모델링: 업무 언어와 실제 상황을 바탕으로 핵심 개념·관계·규칙을 명확히 정의합니다. 한국어 요청 “도메인모델링”, “도메인모델링 스킬”, “@도메인모델링”에 적용합니다. 이런 말에도 씁니다: 용어 정리해줘, 개념 모델 만들어줘, 데이터 구조 정의, ADR 작성."
@@ -32,8 +32,8 @@ metadata:
 
 이 스킬의 영어 원문과 같은 커밋에서 보조 자료를 확인했습니다.
 
-- [`references/ADR-FORMAT.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-domain-modeling/references/ADR-FORMAT.md)
-- [`references/CONTEXT-FORMAT.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-domain-modeling/references/CONTEXT-FORMAT.md)
+- [`references/ADR-FORMAT.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-shape/references/dev-domain-modeling/references/ADR-FORMAT.md)
+- [`references/CONTEXT-FORMAT.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-shape/references/dev-domain-modeling/references/CONTEXT-FORMAT.md)
 
 [같은 버전의 원본 디렉터리](https://github.com/mattpocock/skills/tree/321658273cb1d20b76026717d027d505790106d4/skills/engineering/domain-modeling) · [라이선스](https://github.com/mattpocock/skills/blob/321658273cb1d20b76026717d027d505790106d4/LICENSE)
 
@@ -264,7 +264,7 @@ When the user states how something works, check whether the code agrees. If you 
 
 ### Update CONTEXT.md inline
 
-When a term is resolved, update `CONTEXT.md` right there. Don't batch these up: capture them as they happen. Use the format in [CONTEXT-FORMAT.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-domain-modeling/references/CONTEXT-FORMAT.md).
+When a term is resolved, update `CONTEXT.md` right there. Don't batch these up: capture them as they happen. Use the format in [CONTEXT-FORMAT.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-shape/references/dev-domain-modeling/references/CONTEXT-FORMAT.md).
 
 `CONTEXT.md` should be totally devoid of implementation details. Do not treat `CONTEXT.md` as a spec, a scratch pad, or a repository for implementation decisions. It is a glossary and nothing else.
 
@@ -276,7 +276,7 @@ Only offer to create an ADR when all three are true:
 2. **Surprising without context**: a future reader will wonder "why did they do it this way?"
 3. **The result of a real trade-off**: there were genuine alternatives and you picked one for specific reasons
 
-If any of the three is missing, skip the ADR. Use the format in [ADR-FORMAT.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-domain-modeling/references/ADR-FORMAT.md).
+If any of the three is missing, skip the ADR. Use the format in [ADR-FORMAT.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-shape/references/dev-domain-modeling/references/ADR-FORMAT.md).
 
 
 ---

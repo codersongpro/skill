@@ -1,6 +1,6 @@
 ---
 name: component-builder
-description: "Use when creating, refactoring, extracting, or standardizing frontend components such as buttons, cards, modals, forms, tables, tabs, sidebars, headers, or reusable UI blocks. 프론트엔드 컴포넌트를 만들거나 중복 UI를 공통 컴포넌트로 분리·정리할 때 사용한다. '버튼 통일해줘', '모달 만들어줘', '카드 컴포넌트로 빼줘', '입력 폼 만들어줘', '화면마다 디자인이 달라'처럼 호출어가 없어도 재사용 UI 작업이면 이 스킬을 쓴다. 페이지 전체의 디자인 방향과 랜딩페이지는 songpro-landing(랜딩페이지 제작), 코드 수정 범위 원칙은 karpathy-guidelines를 함께 참고한다."
+description: "프론트엔드 컴포넌트(버튼·카드·모달·폼·표·탭·사이드바·단계형 마법사)를 만들거나 중복 UI를 공통 컴포넌트로 분리·정리한다. '버튼 통일해줘', '모달 만들어줘', '카드 컴포넌트로 빼줘', '입력 폼 만들어줘', '화면마다 디자인이 달라', '단계별 안내 화면(마법사) 설계' 요청이면 호출어가 없어도 이 스킬을 쓴다. 페이지 전체 디자인과 랜딩페이지는 songpro-landing. Use when creating or standardizing reusable frontend components. 호출어: 컴포넌트, 절차안내."
 ---
 
 # 컴포넌트 빌더 스킬
@@ -72,3 +72,7 @@ JavaScript 프로젝트면 타입을 빼고 같은 구조로 쓴다.
 ## 참고 파일
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+
+## 단계형 안내(마법사) 설계
+
+회원가입·신청·설정처럼 단계가 많은 절차는 한 화면에 다 넣지 않고 질문형 단계로 나눈다: 단계마다 한 가지 결정, 진행 표시, 이전으로 돌아가기, 입력 보존, 마지막에 요약 확인. 자세히: `references/dev-wizard/guide.md` (MIT)

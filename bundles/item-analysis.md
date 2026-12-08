@@ -1,4 +1,4 @@
-<!-- 스킬 번들: item-analysis | 원본: https://github.com/codersongpro/skill/tree/main/skills/item-analysis -->
+<!-- 스킬 번들: item-analysis | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/item-analysis/SKILL.md -->
 ---
 name: item-analysis
 description: "학생 응답표(엑셀·CSV·구글폼 퀴즈 결과)로 문항별 정답률·변별도·선택지 분포·매력 오답·정답 키 오류 의심 문항을 코드로 계산하고, 재지도 문항과 보충 지도 계획으로 바꾼다. 단원평가·지필평가·형성평가 채점 후 '문항 분석해줘', '어느 문제를 많이 틀렸어?', '정답률 뽑아줘', '변별도 계산', '오답 분석', '정답 잘못 넣은 문제 있나 봐줘'처럼 호출어가 없어도 문항 단위 분석이면 이 스킬을 쓴다. 학생별 성적 해석·학습 계획은 songpro-seongjeok, 문항 자체의 출제 품질 검토는 review-assessment-items를 쓴다. 호출어: 문항분석, /문항분석."

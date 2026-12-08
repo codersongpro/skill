@@ -15,6 +15,8 @@ from urllib.parse import quote, unquote, urlsplit, urlunsplit
 
 import yaml
 
+from merge_map import MERGED
+
 ROOT = Path(__file__).resolve().parent.parent
 SKILLS = ROOT / "skills"
 REPO = "codersongpro/skill"
@@ -101,11 +103,12 @@ def skill_files(directory):
 
 # 외부 MIT 저작물 기반 스킬 → licenses/ 의 원문 파일
 THIRD_PARTY = [
-    (lambda n: n.startswith("sp-"), "MIT-superpowers.txt", "obra/superpowers"),
-    (lambda n: n.startswith("dev-"), "MIT-mattpocock-skills.txt", "mattpocock/skills"),
+    (lambda n: n.startswith("sp-") or any(old.startswith("sp-") and new == n for old, new in MERGED.items()), "MIT-superpowers.txt", "obra/superpowers"),
+    (lambda n: n == "dev-research" or (n.startswith("dev-") and n not in MERGED.values())
+     or any(old.startswith("dev-") and new == n for old, new in MERGED.items()), "MIT-mattpocock-skills.txt", "mattpocock/skills"),
     (lambda n: n in {"humanize-korean", "songpro-munche", "songpro-landing"}, "MIT-im-not-ai.txt", "epoko77-ai/im-not-ai"),
     (lambda n: n == "songpro-landing", "Apache-2.0-anthropic-skills.txt", "Anthropic 예제 스킬(frontend-design, theme-factory)"),
-    (lambda n: n == "karpathy-guidelines", "MIT-andrej-karpathy-skills.txt", "forrestchang/andrej-karpathy-skills"),
+    (lambda n: n in {"karpathy-guidelines", MERGED["karpathy-guidelines"]}, "MIT-andrej-karpathy-skills.txt", "forrestchang/andrej-karpathy-skills"),
 ]
 OWN_NOTICE = ("송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.\n"
               "© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요"
@@ -124,9 +127,8 @@ def license_notice(name):
     return text
 
 
-def code_links(name, rels):
+def code_links(base, rels):
     """번들 끝에 붙이는 '실행 코드 링크' 절. 코드 본문은 넣지 않아 번들이 가벼워진다."""
-    base = f"{RAW}/skills/{name}"
     rows = "\n".join(f"- `{r}`: {base}/{quote(r)}" for r in rels)
     return ("\n\n---\n\n## 🧰 실행 코드·예시 파일 (링크)\n\n"
             "이 스킬의 계산 코드와 예시 데이터는 번들에 넣지 않고 아래 원본 링크로만 둡니다.\n\n"
@@ -141,8 +143,8 @@ def code_links(name, rels):
             "4. Claude에 스킬을 설치했다면(zip) 코드가 이미 들어 있으므로 링크를 쓸 필요가 없습니다.\n")
 
 
-def binary_reference_links(name, rels):
-    rows = "\n".join(f"- [`{rel}`]({RAW}/skills/{name}/{quote(rel)})" for rel in rels)
+def binary_reference_links(base, rels):
+    rows = "\n".join(f"- [`{rel}`]({base}/{quote(rel)})" for rel in rels)
     return f"\n\n---\n\n## 📎 다운로드용 참고 파일\n\n{rows}\n"
 
 
@@ -169,73 +171,84 @@ def bundle_links(text, source, skill_dir):
     return "".join(parts)
 
 
+def publish_skill(name, directory, entry):
+    source = entry.read_text(encoding="utf-8")
+    meta = frontmatter(source, name)
+    matched_aliases = aliases(meta)
+    assets = skill_files(directory)
+    relative_directory = directory.relative_to(ROOT).as_posix()
+    base = f"{RAW}/{quote(relative_directory)}"
+    files = [p.relative_to(directory).as_posix() for p in assets]
+    parts = [f"<!-- 스킬 번들: {name} | 원본: {base}/{entry.name} -->\n",
+             bundle_links(source, entry, directory)]
+    linked, binary_refs = [], []
+    for file, relative in zip(assets, files):
+        if file == entry:
+            continue
+        if {"scripts", "examples"} & set(file.relative_to(directory).parts[:-1]):
+            linked.append(relative)
+            continue
+        if relative.startswith(("references/licenses/", "references/LICENSE")) and file.suffix != ".md":
+            continue
+        if file.suffix.lower() not in TEXT_EXT:
+            binary_refs.append(relative)
+            continue
+        body = file.read_text(encoding="utf-8", errors="replace")
+        if file.suffix == ".md":
+            body = bundle_links(body, file, directory)
+        parts.append(f"\n\n---\n\n<!-- 참고 파일: {relative} -->\n## 📎 참고 파일: `{relative}`\n\n{body}")
+    if linked:
+        parts.append(code_links(base, linked))
+    if binary_refs:
+        parts.append(binary_reference_links(base, binary_refs))
+    notice = license_notice(name)
+    parts.append(f"\n\n---\n\n{notice}")
+    # Preserve Markdown hard breaks (two spaces); remove stray single trailing spaces.
+    bundle = re.sub(r"(?<=\S) (?=\n)", "", "".join(parts))
+    (ROOT / "bundles" / f"{name}.md").write_text(bundle, encoding="utf-8")
+
+    # Compatibility ZIPs preserve the previous skill name, entry point, and relative asset paths.
+    with zipfile.ZipFile(ROOT / "dist" / f"{name}.zip", "w", zipfile.ZIP_DEFLATED) as archive:
+        for file, relative in zip(assets, files):
+            write_zip_entry(archive, f"{name}/{('SKILL.md' if file == entry else relative)}", file.read_bytes(),
+                            executable=bool(file.stat().st_mode & 0o111))
+        write_zip_entry(archive, f"{name}/LICENSE.md", notice)
+    return {
+        "name": name,
+        "category": category(name),
+        "description": meta["description"],
+        **({"aliases": matched_aliases} if matched_aliases else {}),
+        "skill_md": f"{base}/{entry.name}",
+        "bundle": f"{RAW}/bundles/{name}.md",
+        "zip": f"https://github.com/{REPO}/raw/{BRANCH}/dist/{name}.zip",
+        "files": files,
+    }
+
+
 def main():
     (ROOT / "bundles").mkdir(exist_ok=True)
     (ROOT / "dist").mkdir(exist_ok=True)
-    index = []
-    for d in sorted(p for p in SKILLS.iterdir() if (p / "SKILL.md").is_file()):
-        name = d.name
-        source = (d / "SKILL.md").read_text(encoding="utf-8")
-        meta = frontmatter(source, name)
-        desc = meta["description"]
-        matched_aliases = aliases(meta)
-        assets = skill_files(d)
-        files = [p.relative_to(d).as_posix() for p in assets]
+    index = [
+        publish_skill(directory.name, directory, directory / "SKILL.md")
+        for directory in sorted(SKILLS.iterdir())
+        if (directory / "SKILL.md").is_file()
+    ]
+    legacy = {}
+    for old, current in sorted(MERGED.items()):
+        stage = SKILLS / current / "references" / old
+        published = publish_skill(old, stage, stage / "guide.md")
+        legacy[old] = {"skill": current, **{key: published[key] for key in ("skill_md", "bundle", "zip")}}
 
-        # 단일 파일 번들: SKILL.md 먼저, 나머지 참고 파일 뒤에
-        parts = [f"<!-- 스킬 번들: {name} | 원본: https://github.com/{REPO}/tree/{BRANCH}/skills/{name} -->\n",
-                 bundle_links(source, d / "SKILL.md", d)]
-        linked, binary_refs = [], []
-        for rel in files:
-            if rel == "SKILL.md":
-                continue
-            if rel.startswith(LINK_DIRS):
-                linked.append(rel)  # 코드는 본문 대신 링크로
-                continue
-            if rel.startswith(("references/licenses/", "references/LICENSE")) and not rel.endswith(".md"):
-                continue  # 라이선스 원문은 번들 끝 고지에 한 번만 (zip에는 그대로 포함)
-            if Path(rel).suffix.lower() not in TEXT_EXT:
-                binary_refs.append(rel)
-                continue
-            body = (d / rel).read_text(encoding="utf-8", errors="replace")
-            if rel.endswith(".md"):
-                body = bundle_links(body, d / rel, d)
-            parts.append(f"\n\n---\n\n<!-- 참고 파일: {rel} -->\n## 📎 참고 파일: `{rel}`\n\n{body}")
-        if linked:
-            parts.append(code_links(name, linked))
-        if binary_refs:
-            parts.append(binary_reference_links(name, binary_refs))
-        notice = license_notice(name)
-        parts.append(f"\n\n---\n\n{notice}")
-        (ROOT / "bundles" / f"{name}.md").write_text("".join(parts), encoding="utf-8")
-
-        # Claude.ai 업로드용 zip (폴더째 압축 + 저작권 고지)
-        with zipfile.ZipFile(ROOT / "dist" / f"{name}.zip", "w", zipfile.ZIP_DEFLATED) as z:
-            for p in assets:
-                write_zip_entry(z, f"{name}/{p.relative_to(d).as_posix()}", p.read_bytes(),
-                                executable=bool(p.stat().st_mode & 0o111))
-            write_zip_entry(z, f"{name}/LICENSE.md", notice)
-
-        index.append({
-            "name": name,
-            "category": category(name),
-            "description": desc,
-            **({"aliases": matched_aliases} if matched_aliases else {}),
-            "skill_md": f"{RAW}/skills/{name}/SKILL.md",
-            "bundle": f"{RAW}/bundles/{name}.md",
-            "zip": f"https://github.com/{REPO}/raw/{BRANCH}/dist/{name}.zip",
-            "files": files,
-        })
-
-    (ROOT / "skills.json").write_text(json.dumps({"repo": REPO, "count": len(index), "skills": index},
-                                                 ensure_ascii=False, indent=2), encoding="utf-8")
+    (ROOT / "skills.json").write_text(json.dumps(
+        {"repo": REPO, "count": len(index), "skills": index, "legacy": legacy},
+        ensure_ascii=False, indent=2), encoding="utf-8")
 
     # 사람·AI 공용 목록
     lines = ["# 스킬 목록", "",
-             f"총 {len(index)}개. 각 스킬의 **번들**에 본문과 텍스트 참고 자료가 있습니다. 실행 코드, 예시 데이터, PDF 등 다운로드가 필요한 자료는 원본 링크로 제공합니다.",
+             f"총 {len(index)}개. 요청과 가장 가까운 스킬의 **본문**을 먼저 열고, 선택한 단계에 필요한 자료를 이어서 읽으세요. 번들은 오프라인에서 본문과 참고 자료를 함께 쓸 때 받습니다.",
              "", "> 이 파일은 `python3 scripts/build.py` 로 자동 생성됩니다. 직접 고치지 마세요.", ""]
     for cat in dict.fromkeys(s["category"] for s in sorted(index, key=lambda s: s["category"])):
-        lines += [f"## {cat}", "", "| 스킬 | 설명 | 번들(한 파일) |", "|---|---|---|"]
+        lines += [f"## {cat}", "", "| 스킬 본문 | 설명 | 번들(한 파일) |", "|---|---|---|"]
         for s in index:
             if s["category"] == cat:
                 short = s["description"].replace("|", "/")

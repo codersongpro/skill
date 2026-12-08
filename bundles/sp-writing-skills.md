@@ -1,4 +1,4 @@
-<!-- 스킬 번들: sp-writing-skills | 원본: https://github.com/codersongpro/skill/tree/main/skills/sp-writing-skills -->
+<!-- 스킬 번들: sp-writing-skills | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-agent-docs/references/sp-writing-skills/guide.md -->
 ---
 name: "sp-writing-skills"
 description: "스킬작성: 반복 업무를 안정적으로 처리하는 새 Agent Skill을 설계·작성·검증합니다. 한국어 요청 “스킬작성”, “스킬작성 스킬”에 적용합니다. 이런 말에도 씁니다: 스킬 만들어줘, SKILL.md 작성, 새 스킬 설계."
@@ -32,10 +32,10 @@ metadata:
 
 이 스킬의 영어 원문과 같은 커밋에서 보조 자료를 확인했습니다.
 
-- [`references/persuasion-principles.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-writing-skills/references/persuasion-principles.md)
-- [`references/testing-skills-with-subagents.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-writing-skills/references/testing-skills-with-subagents.md)
-- [`scripts/graphviz-conventions.dot`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-writing-skills/scripts/graphviz-conventions.dot)
-- [`scripts/render-graphs.js`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-writing-skills/scripts/render-graphs.js)
+- [`references/persuasion-principles.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-agent-docs/references/sp-writing-skills/references/persuasion-principles.md)
+- [`references/testing-skills-with-subagents.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-agent-docs/references/sp-writing-skills/references/testing-skills-with-subagents.md)
+- [`scripts/graphviz-conventions.dot`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-agent-docs/references/sp-writing-skills/scripts/graphviz-conventions.dot)
+- [`scripts/render-graphs.js`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-agent-docs/references/sp-writing-skills/scripts/render-graphs.js)
 
 공식 작성 요건은 [Claude 스킬 작성 가이드](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices)와 [Agent Skills 명세](https://agentskills.io/specification)를 확인합니다. Graphviz가 있으면 `node scripts/render-graphs.js <그림을 만들 스킬 폴더>`로 도식을 만듭니다. 하위 에이전트 검증은 세션이 지원하고 허용된 경우에만 수행합니다.
 
@@ -672,7 +672,7 @@ Full pressure-scenario runs are the final gate, but they are slow and expensive 
 
 Micro-tests verify wording; they do not replace pressure scenarios for discipline skills.
 
-**Testing methodology:** See [testing-skills-with-subagents.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-writing-skills/references/testing-skills-with-subagents.md) for the complete testing methodology:
+**Testing methodology:** See [testing-skills-with-subagents.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-agent-docs/references/sp-writing-skills/references/testing-skills-with-subagents.md) for the complete testing methodology:
 - How to write pressure scenarios
 - Pressure types (time, sunk cost, authority, exhaustion)
 - Plugging holes systematically
@@ -1358,8 +1358,8 @@ From applying TDD to TDD skill itself (2025-10-03):
 
 이 스킬의 계산 코드와 예시 데이터는 번들에 넣지 않고 아래 원본 링크로만 둡니다.
 
-- `scripts/graphviz-conventions.dot`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-writing-skills/scripts/graphviz-conventions.dot
-- `scripts/render-graphs.js`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-writing-skills/scripts/render-graphs.js
+- `scripts/graphviz-conventions.dot`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-agent-docs/references/sp-writing-skills/scripts/graphviz-conventions.dot
+- `scripts/render-graphs.js`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-agent-docs/references/sp-writing-skills/scripts/render-graphs.js
 
 쓰는 법
 1. 코드를 실행할 수 있는 환경이면 위 링크에서 파일을 그대로 내려받아 실행합니다. 예: `curl -sLO <링크>` 또는 파이썬 `urllib.request.urlretrieve(<링크>, <파일이름>)`. 본문에 나오는 `scripts/…` 경로는 내려받은 파일 위치로 바꿔 씁니다.

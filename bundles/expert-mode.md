@@ -1,4 +1,4 @@
-<!-- 스킬 번들: expert-mode | 원본: https://github.com/codersongpro/skill/tree/main/skills/expert-mode -->
+<!-- 스킬 번들: expert-mode | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/expert-mode/SKILL.md -->
 ---
 name: expert-mode
 metadata:

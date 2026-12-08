@@ -8,6 +8,7 @@
 """
 import html as H, json, re, shutil, sys
 from pathlib import Path
+from merge_map import MERGED
 
 ROOT = Path(__file__).resolve().parent.parent
 CATALOG = ROOT / "skills/skill-catalog/SKILL.md"
@@ -63,10 +64,14 @@ def refs(name):
     out, dirs = [], set()
     for f in sorted(d.rglob("*")):
         rel = f.relative_to(d).as_posix()
-        if not f.is_file() or rel == "SKILL.md" or rel.startswith("agents/") \
+        if not f.is_file() or rel == "SKILL.md" or "agents" in f.parts or "__pycache__" in f.parts \
                 or "/licenses/" in rel or f.name.startswith("LICENSE"):
             continue
         parts = rel.split("/")
+        if len(parts) > 2 and parts[0] == "references" and MERGED.get(parts[1]) == name:
+            if parts[2:] == ["guide.md"]:
+                out.append([f"단계별 지침 · {parts[1]}", rel, 0])
+            continue
         if len(parts) > 2:  # references/themes/*.md 처럼 하위 폴더는 폴더 하나로 묶는다
             folder = "/".join(parts[:-1])
             if folder not in dirs:
@@ -223,7 +228,7 @@ def main():
         source = ROOT / "skills" / r["id"] / "SKILL.md"
         r["aliases"] = build.aliases(build.frontmatter(source.read_text(encoding="utf-8"), r["id"]))
     groups = list(dict.fromkeys(r["group"] for r in rows))
-    data = json.dumps({"groups": groups, "skills": rows}, ensure_ascii=False, separators=(",", ":"))
+    data = json.dumps({"groups": groups, "skills": rows, "legacy": MERGED}, ensure_ascii=False, separators=(",", ":"))
     data = data.replace("</", "<\\/")  # <script> 안에 넣어도 안전하게
     html = TEMPLATE.read_text(encoding="utf-8")
     import build_packs  # 묶음별 스킬 수 (설치 섹션 버튼)

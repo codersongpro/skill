@@ -1,4 +1,4 @@
-<!-- 스킬 번들: songpro-ipsi | 원본: https://github.com/codersongpro/skill/tree/main/skills/songpro-ipsi -->
+<!-- 스킬 번들: songpro-ipsi | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-ipsi/SKILL.md -->
 ---
 name: songpro-ipsi
 description: "학생의 성적·학생부·진로 희망을 바탕으로 고입·대입 지원 전략과 상담 자료를 만든다. 전형별 준비도, 강점·약점·위험 요소, 기간별 보완 전략, 대안 경로, 학부모 상담 문장을 정리한다. '어느 전형이 유리해', '이 성적으로 지원 전략', '특목고·자사고·일반고 고민', '학종 준비', '입시 상담자료'처럼 호출어가 없어도 진학 전략 요청이면 이 스킬을 쓴다. 호출어: 입시, /입시."

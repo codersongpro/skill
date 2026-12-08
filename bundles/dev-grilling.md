@@ -1,4 +1,4 @@
-<!-- 스킬 번들: dev-grilling | 원본: https://github.com/codersongpro/skill/tree/main/skills/dev-grilling -->
+<!-- 스킬 번들: dev-grilling | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-shape/references/dev-grilling/guide.md -->
 ---
 name: "dev-grilling"
 description: "결정인터뷰: 중요한 결정을 성급히 확정하지 않도록 지금 답할 수 있는 질문을 한 라운드에 모아 묻고, 답을 받아 다음 라운드로 넘어가며 인터뷰합니다. 한국어 요청 “결정인터뷰”, “결정인터뷰 스킬”, “@결정인터뷰”에 적용합니다. 이런 말에도 씁니다: 질문으로 결정 정리해줘, 인터뷰해서 계획 다듬어줘, 꼬치꼬치 물어봐줘."

@@ -1,4 +1,4 @@
-<!-- 스킬 번들: seat-planner | 원본: https://github.com/codersongpro/skill/tree/main/skills/seat-planner -->
+<!-- 스킬 번들: seat-planner | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/seat-planner/SKILL.md -->
 ---
 name: seat-planner
 description: "자리배치: 학급 명렬표와 조건(떨어뜨릴 학생, 앞자리 필요, 성별 섞기, 지난번 짝·모둠 피하기, 수준 고르게)으로 짝 자리표나 모둠 편성표를 코드로 만들고, 조건을 지켰는지 근거까지 보여 준다. '자리 바꿔야 해', '짝 정해줘', '모둠 짜줘', '싸우는 애들 떨어뜨려서', '지난번이랑 안 겹치게'처럼 호출어가 없어도 자리·모둠 편성이면 이 스킬을 쓴다. 호출어: 자리배치, 모둠편성."

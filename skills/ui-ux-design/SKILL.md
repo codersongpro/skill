@@ -37,6 +37,6 @@ metadata:
 
 ## 함께 쓰는 스킬
 
-- 랜딩 제작은 [송프로 랜딩페이지 제작](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-landing.md)의 콘텐츠 흐름, 가독성, 제품 연속성, 화면 검증을 참고한다. 앱이나 문서는 기존 기술 스택과 형식을 유지한다.
-- 슬라이드는 [슬라이드 제작](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-slide.md)과 함께 쓸 수 있다. 문서는 해당 출력 도구나 서식 스킬과 함께 사용한다. 콘텐츠 제작 절차는 해당 스킬에서 따르고, 시각 체계는 이 스킬에서 정한다.
+- 랜딩 제작은 [송프로 랜딩페이지 제작](https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-landing/SKILL.md)의 콘텐츠 흐름, 가독성, 제품 연속성, 화면 검증을 참고한다. 앱이나 문서는 기존 기술 스택과 형식을 유지한다.
+- 슬라이드는 [슬라이드 제작](https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-slide/SKILL.md)과 함께 쓸 수 있다. 문서는 해당 출력 도구나 서식 스킬과 함께 사용한다. 콘텐츠 제작 절차는 해당 스킬에서 따르고, 시각 체계는 이 스킬에서 정한다.
 - 호출 예시로는 `디자인 이 앱의 모바일 가입 흐름을 정리하고 어울리는 UI를 적용해줘`, `슬라이드제작 + 디자인 이 연수자료를 스위스 스타일 중심으로 만들어줘`, `디자인 이 보고서의 표와 제목 스타일을 인쇄용으로 정리해줘`가 있다.

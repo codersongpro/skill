@@ -1,4 +1,4 @@
-<!-- 스킬 번들: dev-writing-for-agents | 원본: https://github.com/codersongpro/skill/tree/main/skills/dev-writing-for-agents -->
+<!-- 스킬 번들: dev-writing-for-agents | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-agent-docs/references/dev-writing-for-agents/guide.md -->
 ---
 name: "dev-writing-for-agents"
 description: "에이전트문서작성: 사람과 AI 에이전트가 같은 방식으로 실행할 수 있는 명확한 작업 문서를 작성합니다. 한국어 요청 “에이전트문서작성”, “에이전트문서작성 스킬”, “@에이전트문서작성”에 적용합니다. 이런 말에도 씁니다: AGENTS.md 써줘, 에이전트용 지침 작성, CLAUDE.md 정리."
@@ -32,7 +32,7 @@ metadata:
 
 이 스킬의 영어 원문과 같은 커밋에서 보조 자료를 확인했습니다.
 
-- [`references/SKILL-MECHANICS.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-writing-for-agents/references/SKILL-MECHANICS.md)
+- [`references/SKILL-MECHANICS.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-agent-docs/references/dev-writing-for-agents/references/SKILL-MECHANICS.md)
 
 [같은 버전의 원본 디렉터리](https://github.com/mattpocock/skills/tree/321658273cb1d20b76026717d027d505790106d4/skills/productivity/writing-for-agents) · [라이선스](https://github.com/mattpocock/skills/blob/321658273cb1d20b76026717d027d505790106d4/LICENSE)
 
@@ -83,7 +83,7 @@ policy:
 
 # Skill mechanics
 
-The skill-specific branch of [`writing-for-agents`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-writing-for-agents/references/original-en.md): what changes when the document is a skill (frontmatter, the invocation choice, and router skills). Everything else about writing it is the universal reference in `SKILL.md`.
+The skill-specific branch of [`writing-for-agents`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-agent-docs/references/dev-writing-for-agents/references/original-en.md): what changes when the document is a skill (frontmatter, the invocation choice, and router skills). Everything else about writing it is the universal reference in `SKILL.md`.
 
 ## Invocation
 
@@ -117,7 +117,7 @@ description: Writing documents for agents. Use when creating or editing skills, 
 
 Reference for writing any document an agent consumes: a skill, an `AGENTS.md` / `CLAUDE.md`, a doc reached by a pointer. The packaging differs; the writing does not: the same levers make each one predictable, since the agent takes the same _process_ every run rather than producing the same output.
 
-When the document you're writing is a skill, read [`SKILL-MECHANICS.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-writing-for-agents/references/SKILL-MECHANICS.md) for frontmatter, invocation choice, and router skills.
+When the document you're writing is a skill, read [`SKILL-MECHANICS.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-agent-docs/references/dev-writing-for-agents/references/SKILL-MECHANICS.md) for frontmatter, invocation choice, and router skills.
 
 ## Context pointers
 
@@ -168,7 +168,7 @@ The strongest criteria are both checkable and exhaustive.
 Splitting one document into two spends one of the two loads, so split only when the cut earns it:
 
 - **By sequence**: split a run of steps where the post-completion steps tempt the agent to rush the one in front of it. Keeping them out of view drives more legwork on the current task. Beware the reverse: merging sequences exposes each step's later steps to what follows, inviting premature completion.
-- **By invocation**, skill-specific: see [`SKILL-MECHANICS.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-writing-for-agents/references/SKILL-MECHANICS.md).
+- **By invocation**, skill-specific: see [`SKILL-MECHANICS.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-agent-docs/references/dev-writing-for-agents/references/SKILL-MECHANICS.md).
 
 ## Leading words
 

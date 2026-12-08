@@ -1,4 +1,4 @@
-<!-- 스킬 번들: critique | 원본: https://github.com/codersongpro/skill/tree/main/skills/critique -->
+<!-- 스킬 번들: critique | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/critique/SKILL.md -->
 ---
 name: critique
 description: "비판: 초안·글·아이디어·앱을 논증, 판단의 전제, 사실관계, 개념 이해의 네 갈래로 따로 반박한다. '비판', '/비판', '@비판', '네 갈래로 공격해 줘', '칭찬 빼고 반박만'처럼 오류와 반례만 요청할 때 사용한다."

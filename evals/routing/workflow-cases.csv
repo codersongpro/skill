@@ -1,0 +1,12 @@
+id,expected,accept,type,prompt
+w01,dev-debug,,positive,저장 버튼을 누르면 화면이 멈춰. 로그와 증상을 보고 원인을 좁혀서 고쳐줘
+w02,dev-review,,positive,이 변경 사항이 명세를 충족하는지 보고 리뷰어가 읽기 좋게 근거를 정리해줘
+w03,dev-plan,,positive,기능은 합의했어. 기존 저장소에서 어떤 파일을 어떤 순서로 고칠지 정리해줘
+w04,ui-ux-design,,positive,이 앱의 모바일 가입 흐름과 오류 메시지를 개선하고 사용자에게 맞는 화면 테마를 골라줘
+w05,songpro-landing,,positive,새 앱의 기능과 시작 버튼을 소개하는 한 페이지 웹사이트를 만들어줘
+w06,songpro-geomto,,positive,제출할 보고서의 수치와 논리를 확인하고 잘못된 문장과 수정안을 알려줘
+w07,critique,,positive,이 앱 소개의 논증과 가정과 사실과 개념을 각각 반박해줘. 칭찬 없이 반례만 줘
+w08,plan-trip,,positive,아이 두 명과 다음 달에 캠핑을 가는데 공용 짐과 아이별 짐을 나눠줘
+w09,portfolio-check,,positive,내 보유 ETF 세 개에 겹쳐 있는 종목과 실질 비중을 계산해줘
+w10,none,,negative,프랑스의 수도가 어디야?
+w11,none,,negative,안녕 오늘 하루 잘 보내

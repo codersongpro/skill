@@ -1,4 +1,4 @@
-<!-- 스킬 번들: dev-resolving-merge-conflicts | 원본: https://github.com/codersongpro/skill/tree/main/skills/dev-resolving-merge-conflicts -->
+<!-- 스킬 번들: dev-resolving-merge-conflicts | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-ship/references/dev-resolving-merge-conflicts/guide.md -->
 ---
 name: "dev-resolving-merge-conflicts"
 description: "병합충돌해결: 양쪽 변경의 의도를 비교해 충돌을 안전하게 해결하고 결과를 검증합니다. 한국어 요청 “병합충돌해결”, “병합충돌해결 스킬”, “@병합충돌해결”에 적용합니다. 이런 말에도 씁니다: 머지 충돌 해결해줘, conflict 났어, 병합 오류."

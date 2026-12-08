@@ -1,4 +1,4 @@
-<!-- 스킬 번들: transform-learning-material | 원본: https://github.com/codersongpro/skill/tree/main/skills/transform-learning-material -->
+<!-- 스킬 번들: transform-learning-material | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/transform-learning-material/SKILL.md -->
 ---
 name: "transform-learning-material"
 description: "수업자료변환: 제공된 학습 자료를 활동지·퀴즈·토론 질문·수준별 과제로 변환할 때 사용합니다. 간편 호출어: 수업자료변환."

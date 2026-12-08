@@ -1,4 +1,4 @@
-<!-- 스킬 번들: dca-backtest | 원본: https://github.com/codersongpro/skill/tree/main/skills/dca-backtest -->
+<!-- 스킬 번들: dca-backtest | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dca-backtest/SKILL.md -->
 ---
 name: dca-backtest
 description: "과거 가격 데이터(야후 파이낸스·인베스팅닷컴·증권사 CSV)로 '매달 일정 금액을 적립식으로 샀다면' 결과를 코드로 계산한다. 투자 원금·평가액·연환산 수익률(XIRR)·최대 낙폭·원금 손실 기간·일시 투자 비교·두 자산 비교·시작 시점별 결과 분포(최악·중앙·최고)를 보여 준다. '매달 50만원씩 S&P500 샀으면 지금 얼마?', '적립식 수익률 계산', '코스피 적립 10년 결과', '거치식이랑 적립식 비교', '언제 시작했느냐에 따라 얼마나 달라?'처럼 호출어가 없어도 적립식·과거 수익 시뮬레이션 요청이면 이 스킬을 쓴다. 미래 수익을 예측하거나 상품을 추천하지 않는다. 호출어: 적립식시뮬레이션, 백테스트, /적립식."

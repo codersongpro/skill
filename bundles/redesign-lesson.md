@@ -1,4 +1,4 @@
-<!-- 스킬 번들: redesign-lesson | 원본: https://github.com/codersongpro/skill/tree/main/skills/redesign-lesson -->
+<!-- 스킬 번들: redesign-lesson | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/lesson-design/references/redesign-lesson/guide.md -->
 ---
 name: "redesign-lesson"
 description: "수업재설계: 기존 수업의 참여 부족·시간 부족·도구 제약을 개선할 때 사용합니다. 간편 호출어: 수업재설계."
@@ -89,7 +89,7 @@ metadata:
 초등 5학년 40분 수업입니다. 목표는 같은 주제의 두 글에서 주장과 근거를 비교하는 것입니다. 현재는 교사 설명 25분, 문제 풀기 15분이라 6명만 발표합니다. 28명 모두 비교 근거를 말하게 바꿔 주세요. 학생 기기와 인터넷은 없습니다.
 ```
 
-다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/redesign-lesson/examples.md)를 참조합니다.
+다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/lesson-design/references/redesign-lesson/examples.md)를 참조합니다.
 
 ## 참고 파일
 
@@ -161,9 +161,9 @@ policy:
 
 ```text
 요약: 가장 중요한 변경 — [한 문장]
-학년·과목: / 차시 목표: / 시간: 40분 / 기기: 
+학년·과목: / 차시 목표: / 시간: 40분 / 기기:
 
-유지할 장점: 
+유지할 장점:
 | 기존 문제 | 변경 | 학생 행동·학습 증거 |
 |---|---|---|
 

@@ -1,4 +1,4 @@
-<!-- 스킬 번들: compare-total-prices | 원본: https://github.com/codersongpro/skill/tree/main/skills/compare-total-prices -->
+<!-- 스킬 번들: compare-total-prices | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/decide-purchase/references/compare-total-prices/guide.md -->
 ---
 name: "compare-total-prices"
 description: "최저가판단: 동일 제품 후보의 배송비·할인 조건·용량을 반영해 결제액과 단가를 비교할 때 사용합니다. 간편 호출어: 최저가판단."
@@ -88,7 +88,7 @@ metadata:
 검색 없이 아래 가상 가격을 비교해 주세요. 동일 일반 세제입니다. A: 1L 2개, 상품 합계 18000원, 배송 3000원, 사용 가능한 즉시쿠폰 2000원. B: 1.5L 2개, 상품 합계 24900원, 무료배송, 특정 카드 사후환급 3000원인데 저는 그 카드가 없습니다. 100mL 단가도 알려 주세요.
 ```
 
-다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/compare-total-prices/examples.md)를 참조합니다.
+다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/decide-purchase/references/compare-total-prices/examples.md)를 참조합니다.
 
 ## 참고 파일
 

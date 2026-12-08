@@ -1,4 +1,4 @@
-<!-- 스킬 번들: school-budget | 원본: https://github.com/codersongpro/skill/tree/main/skills/school-budget -->
+<!-- 스킬 번들: school-budget | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/school-budget/SKILL.md -->
 ---
 name: school-budget
 description: "학교예산: 세부사업별 예산과 에듀파인 집행 내역으로 집행률·잔액·품의 중 금액을 계산하고, 회계연도 경과율보다 늦은 사업, 초과 사업, 마감까지 매달 써야 할 금액, 남은 구입 계획이 잔액에 맞는지 점검한다. '예산 얼마 남았어?', '집행률 맞춰야 해', '연말 예산 소진', '이 돈으로 뭐 살 수 있어?', '불용액 줄이기'처럼 호출어가 없어도 학교 예산 집행 점검이면 이 스킬을 쓴다. 호출어: 학교예산, 예산점검."

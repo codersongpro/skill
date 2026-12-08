@@ -1,4 +1,4 @@
-<!-- 스킬 번들: coordinate-family-schedule | 원본: https://github.com/codersongpro/skill/tree/main/skills/coordinate-family-schedule -->
+<!-- 스킬 번들: coordinate-family-schedule | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/coordinate-family-schedule/SKILL.md -->
 ---
 name: "coordinate-family-schedule"
 description: "가족일정조정: 여러 가족 구성원의 고정 일정·이동·차량·돌봄 충돌을 해결할 때 사용합니다. 간편 호출어: 가족일정조정."

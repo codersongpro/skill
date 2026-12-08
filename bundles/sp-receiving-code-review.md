@@ -1,4 +1,4 @@
-<!-- 스킬 번들: sp-receiving-code-review | 원본: https://github.com/codersongpro/skill/tree/main/skills/sp-receiving-code-review -->
+<!-- 스킬 번들: sp-receiving-code-review | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-review/references/sp-receiving-code-review/guide.md -->
 ---
 name: "sp-receiving-code-review"
 description: "리뷰반영: 코드 리뷰 의견을 근거로 검토하고 타당한 항목을 안전하게 반영합니다. 한국어 요청 “리뷰반영”, “리뷰반영 스킬”에 적용합니다. 이런 말에도 씁니다: 리뷰 의견 반영해줘, 코멘트 처리, 피드백 대응."

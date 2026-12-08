@@ -1,7 +1,7 @@
-<!-- 스킬 번들: portfolio-check | 원본: https://github.com/codersongpro/skill/tree/main/skills/portfolio-check -->
+<!-- 스킬 번들: portfolio-check | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/portfolio-check/SKILL.md -->
 ---
 name: portfolio-check
-description: "보유 종목표(증권사 엑셀·직접 작성 CSV)로 평가액·손익·비중, 자산군·섹터·국가·통화·계좌별 쏠림, 집중도(HHI), 목표 비중 대비 리밸런싱 주문 수량(정수 주, 매수만 옵션)을 코드로 정확히 계산한다. '내 포트폴리오 점검해줘', '비중 계산', '리밸런싱 얼마나 사고팔아야 해?', '반도체에 너무 쏠렸나?', '추가 500만원 어디에 넣어야 비중이 맞아?', '주식 채권 6:4로 맞추려면'처럼 호출어가 없어도 보유 자산 숫자 점검이면 이 스킬을 쓴다. 개별 종목·산업 분석은 songpro-tuja를 쓴다. 매수·매도를 권하지 않고 계산과 판단 근거만 준다. 호출어: 포트폴리오점검, /포트폴리오."
+description: "포트폴리오: 보유 종목표(증권사 엑셀·CSV)로 평가액·손익·비중, 자산군·섹터·국가·통화·계좌별 쏠림, 집중도, 목표 비중 리밸런싱 주문 수량을 코드로 계산하고, ETF 구성종목을 펼쳐 ETF끼리 겹침과 종목별 실질 보유액까지 본다. '내 포트폴리오 점검', '리밸런싱 몇 주', '기술주에 쏠렸나', 'QQQ랑 SPY 겹치는 거', '애플에 실제로 얼마' 요청이면 호출어가 없어도 이 스킬을 쓴다. 투자 추천은 하지 않는다. 호출어: 포트폴리오, ETF겹침."
 ---
 
 # 포트폴리오점검
@@ -55,6 +55,74 @@ python scripts/portfolio.py 보유.csv --target 목표비중.csv --limit-one 15 
 
 예시: `examples/sample_holdings.csv`
 
+## 함께 들어온 기능
+
+- **ETF·종목 겹침 분석 (etf-overlap):** `scripts/overlap.py`로 ETF 구성종목을 펼쳐 실질 보유 상위 종목, ETF 쌍별 겹침률, 직접 보유와 ETF 속 중복을 계산한다.
+  ```bash
+  python3 scripts/overlap.py examples/sample_etf_holdings.csv --constituents examples/sample_constituents.csv
+  ```
+  자세히: `references/etf-overlap/guide.md`
+
+
+---
+
+<!-- 참고 파일: references/etf-overlap/guide.md -->
+## 📎 참고 파일: `references/etf-overlap/guide.md`
+
+---
+name: etf-overlap
+description: "ETF·종목 겹침 분석: 보유한 ETF의 구성종목 파일을 펼쳐(look-through) 실제로 어떤 종목에 얼마가 들어가 있는지, ETF끼리 몇 % 겹치는지, 직접 산 종목과 ETF 속 종목이 중복되는지, 상위 종목·섹터 집중도를 코드로 계산한다. 'S&P500이랑 나스닥100 같이 들어도 돼?', '내 ETF들 겹치는 거 확인', '애플이 실제로 몇 %야?', 'ETF 너무 많이 산 것 같아', '분산 잘 됐는지 봐줘'처럼 호출어가 없어도 ETF 중복·실질 보유 비중 질문이면 이 스킬을 쓴다. 자산군·계좌별 비중과 리밸런싱은 portfolio-check를 쓴다. 호출어: 종목겹침, ETF겹침, /종목겹침."
+---
+
+# ETF·종목 겹침 분석
+
+## 목적
+"ETF를 여러 개 샀는데 사실은 같은 종목을 여러 번 산 게 아닐까?"에 숫자로 답한다. 구성종목을 펼쳐 **실질 보유 비중**과 **ETF 간 겹침**을 계산한다. 매수·매도를 권하지 않는다.
+
+## 명령
+```bash
+python scripts/overlap.py 보유.csv --constituents 구성종목폴더/
+python scripts/overlap.py 보유.csv --constituents 구성종목.csv --top 20 --out 겹침분석.xlsx
+python scripts/overlap.py 보유.csv --constituents 구성종목폴더/ --aliases 별칭.csv --limit-one 8
+```
+- 보유 파일: `종목명, 평가금액`(또는 `수량, 현재가`). ETF 이름과 개별 종목을 같이 적는다.
+- 구성종목: ① 폴더에 ETF마다 파일 하나(파일 이름 = 보유 파일의 ETF 이름), 또는 ② `ETF, 종목명, 비중` 긴 표 하나. 섹터·국가 열이 있으면 함께 집계한다.
+- 같은 회사가 영문·한글로 다르게 적혀 있으면(예: `애플` ↔ `Apple Inc.`) 별칭 파일 `이름,대표이름`으로 묶는다. 영문 표기 차이(`APPLE INC`, `Apple Inc.`)와 Class A/C는 자동으로 합친다.
+- 예시: `examples/sample_holdings.csv`, `examples/sample_constituents.csv` (비중은 가상)
+
+## 구성종목 파일 받는 곳
+| ETF | 받는 곳 |
+|---|---|
+| 국내 상장 ETF | 각 운용사 상품 페이지의 '구성종목(PDF)' 엑셀 다운로드, 또는 KRX 정보데이터시스템 ETF 구성종목 |
+| 미국 상장 ETF | 운용사 상품 페이지의 Holdings 다운로드(CSV·XLSX) |
+
+- 위아래에 안내 문구가 있는 원본 파일을 그대로 넣어도 된다(머리글 줄을 찾아 읽는다). `.xls`는 `.xlsx`로 다시 저장한다.
+- 상위 10종목만 공개된 파일이면 나머지는 '공개 안 된 나머지'로 따로 두고, 겹침은 최소값이라고 표시된다.
+- 파일을 못 받으면 사용자에게 운용사 페이지 링크를 알려 주고 받아 달라고 한다. 구성종목 비중을 기억으로 지어내지 않는다.
+
+## 작업 절차
+1. 보유 목록과 구성종목 파일을 받는다. 구성종목 날짜를 확인한다(오래되면 다시 받기를 권함).
+2. 스크립트를 돌린다. '알 수 없는 이름'이 많으면 별칭 파일을 만들어 다시 돌린다.
+3. 결과를 읽는 법:
+   - **실질 비중**: 한 종목이 10%를 넘으면(기준은 `--limit-one`) 그 종목 하나의 움직임이 계좌 전체를 크게 흔든다.
+   - **겹침**: 50% 이상이면 두 ETF가 거의 같은 바구니다. 수수료, 환헤지 여부, 계좌(ISA·연금) 차이 같은 이유가 없으면 하나로 줄여도 분산은 거의 변하지 않는다.
+   - **실질 분산 종목 수(1/HHI)**: 펼친 비중으로 따진 '사실상 몇 종목에 나눠 투자했나'. ETF가 많아도 이 숫자가 작으면 분산이 덜 된 것이다.
+4. 정리할 때는 "무엇이 겹치는지"와 "겹침을 줄이려면 어떤 선택지가 있는지(유지, 비중 조절, 하나로 합치기)"를 장단점과 함께 보여 주고 결정은 사용자에게 맡긴다.
+
+## 출력 형식
+```text
+핵심: 상위 10종목 실질 ○% · 가장 큰 종목 ○○ ○% · 가장 많이 겹치는 ETF 쌍 ○% · 실질 분산 ○개
+실질 보유 상위 표
+ETF 겹침 표
+확인할 것 (기준 넘은 종목, 중복 보유, 일부만 공개된 구성종목)
+파일: 겹침분석.xlsx
+```
+
+## 하지 말 것
+- 특정 ETF 매수·매도를 권하지 않는다. 구조를 보여 주고 선택지를 설명하는 데서 멈춘다.
+- 구성종목 비중을 추정해서 채우지 않는다. 파일이 없으면 없다고 말한다.
+- 계좌번호, 증권사 로그인 정보는 받지 않는다.
+
 
 ---
 
@@ -62,7 +130,13 @@ python scripts/portfolio.py 보유.csv --target 목표비중.csv --limit-one 15 
 
 이 스킬의 계산 코드와 예시 데이터는 번들에 넣지 않고 아래 원본 링크로만 둡니다.
 
+- `examples/sample_constituents.csv`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/portfolio-check/examples/sample_constituents.csv
+- `examples/sample_etf_holdings.csv`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/portfolio-check/examples/sample_etf_holdings.csv
 - `examples/sample_holdings.csv`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/portfolio-check/examples/sample_holdings.csv
+- `references/etf-overlap/examples/sample_constituents.csv`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/portfolio-check/references/etf-overlap/examples/sample_constituents.csv
+- `references/etf-overlap/examples/sample_holdings.csv`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/portfolio-check/references/etf-overlap/examples/sample_holdings.csv
+- `references/etf-overlap/scripts/overlap.py`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/portfolio-check/references/etf-overlap/scripts/overlap.py
+- `scripts/overlap.py`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/portfolio-check/scripts/overlap.py
 - `scripts/portfolio.py`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/portfolio-check/scripts/portfolio.py
 
 쓰는 법

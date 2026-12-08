@@ -1,4 +1,4 @@
-<!-- 스킬 번들: coach-message-reply | 원본: https://github.com/codersongpro/skill/tree/main/skills/coach-message-reply -->
+<!-- 스킬 번들: coach-message-reply | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/coach-message-reply/SKILL.md -->
 ---
 name: "coach-message-reply"
 description: "문자답장코치: 부담스럽거나 애매한 메시지에 관계·목적·경계를 반영한 답장을 쓸 때 사용합니다. 간편 호출어: 문자답장코치."
@@ -180,7 +180,7 @@ policy:
 - 부드러운 안:
 - 단호한 안:
 
-표현 선택 이유: 
+표현 선택 이유:
 ```
 
 ## 3. 거절 문장 조각

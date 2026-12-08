@@ -1,4 +1,4 @@
-<!-- 스킬 번들: songpro-geomto | 원본: https://github.com/codersongpro/skill/tree/main/skills/songpro-geomto -->
+<!-- 스킬 번들: songpro-geomto | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-geomto/SKILL.md -->
 ---
 name: songpro-geomto
 description: "교육 자료·보고서·상담자료·입시/진로 자료·안내문·연수자료를 사실성, 논리, 누락, 위험 표현 기준으로 검토하고 위치별 수정안을 제시한다. '검토해줘', '틀린 데 없나 봐줘', '할루시네이션 찾아줘', '제출 전 점검', '팩트체크'처럼 호출어가 없어도 완성된 초안의 오류·빈틈 점검 요청이면 이 스킬을 쓴다. 문장 표현만 다듬는 요청은 songpro-munche를 쓴다. 호출어: 검토, 자료검토, 팩트체크, /검토."

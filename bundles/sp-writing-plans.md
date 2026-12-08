@@ -1,4 +1,4 @@
-<!-- 스킬 번들: sp-writing-plans | 원본: https://github.com/codersongpro/skill/tree/main/skills/sp-writing-plans -->
+<!-- 스킬 번들: sp-writing-plans | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-plan/references/sp-writing-plans/guide.md -->
 ---
 name: "sp-writing-plans"
 description: "구현계획작성: 승인된 설계를 실제 파일·작업·검증 단위로 나눈 실행 계획으로 만듭니다. 한국어 요청 “구현계획작성”, “구현계획작성 스킬”에 적용합니다. 이런 말에도 씁니다: 구현 계획 써줘, 작업 순서 계획, 플랜 문서 작성."

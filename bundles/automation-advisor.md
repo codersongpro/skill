@@ -1,4 +1,4 @@
-<!-- 스킬 번들: automation-advisor | 원본: https://github.com/codersongpro/skill/tree/main/skills/automation-advisor -->
+<!-- 스킬 번들: automation-advisor | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/automation-advisor/SKILL.md -->
 ---
 name: automation-advisor
 description: "반복 업무를 찾아 자동화 방안을 설계한다. 학교 행정·교무 업무, 문서 작성, 설문·신청 집계, 알림 발송, 파일 정리, 데이터 취합을 템플릿·스프레드시트 수식·Google Apps Script·노코드·API·AI 에이전트·앱 중 알맞은 수준으로 제안하고 시간 절감과 개인정보 위험을 함께 따진다. '매번 반복하는 일', '이거 자동으로 못 해?', '업무 줄이고 싶어', '구글폼 결과 자동으로', '스크립트로 처리'처럼 호출어가 없어도 반복 작업 감소 요청이면 이 스킬을 쓴다. Use for workflow automation, repetitive task reduction, AI agent workflows, scripts, no-code, and school administration automation."

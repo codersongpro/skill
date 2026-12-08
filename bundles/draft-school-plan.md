@@ -1,4 +1,4 @@
-<!-- 스킬 번들: draft-school-plan | 원본: https://github.com/codersongpro/skill/tree/main/skills/draft-school-plan -->
+<!-- 스킬 번들: draft-school-plan | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-gyehoek/references/draft-school-plan/guide.md -->
 ---
 name: "draft-school-plan"
 description: "학교계획서: 학교 행사·교육활동의 운영계획서와 예산 초안이 필요할 때 사용합니다. 간편 호출어: 학교계획서."
@@ -93,7 +93,7 @@ metadata:
 초등 5학년 60명 대상 협력 독서 행사 계획서를 만들어 주세요. 2026-10-16 09:00~11:00, 교실 2개, 교사 3명, 총예산 20만원입니다. 확정 단가: 활동지 1인 1000원, 재료 1인 2000원. 성공 기준은 모둠마다 책 추천 카드 1장 완성입니다. 실외 활동은 없습니다.
 ```
 
-다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/draft-school-plan/examples.md)를 참조합니다.
+다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-gyehoek/references/draft-school-plan/examples.md)를 참조합니다.
 
 ## 참고 파일
 

@@ -15,9 +15,37 @@ from openpyxl import load_workbook
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import build
+from merge_map import MERGED
 
 
 class PublishedSkillsTests(unittest.TestCase):
+    def test_link_pack_lists_active_skill_entries_without_embedded_guides(self):
+        index = json.loads((ROOT / "skills.json").read_text())
+        link_pack = ROOT / "bundles/packs/songpro-all-links.md"
+        content = link_pack.read_text()
+        for skill in index["skills"]:
+            self.assertIn(f"]({skill['skill_md']})", content)
+        self.assertEqual(content.count("/SKILL.md)"), index["count"])
+        self.assertNotIn("<!-- 참고 파일:", content)
+        self.assertLess(link_pack.stat().st_size, (ROOT / "bundles/packs/songpro-all.md").stat().st_size // 30)
+        self.assertEqual(link_pack.read_bytes(), (ROOT / "site/dl" / link_pack.name).read_bytes())
+
+    def test_old_urls_preserve_stage_without_adding_active_skill(self):
+        index = json.loads((ROOT / "skills.json").read_text())
+        website = (ROOT / "site/index.html").read_text()
+        data = json.loads(re.search(r"^const DATA = (.+);$", website, re.M)[1])
+        self.assertEqual(data["legacy"], MERGED)
+        self.assertFalse(set(MERGED) & {skill["name"] for skill in index["skills"]})
+        self.assertEqual(index["count"], len(data["skills"]))
+        for old, current in MERGED.items():
+            with self.subTest(skill=old):
+                stage = ROOT / "skills" / current / "references" / old
+                self.assertTrue((ROOT / "bundles" / f"{old}.md").is_file())
+                self.assertEqual(index["legacy"][old]["skill"], current)
+                self.assertIn(f"/skills/{current}/references/{old}/guide.md", index["legacy"][old]["skill_md"])
+                with ZipFile(ROOT / "dist" / f"{old}.zip") as archive:
+                    self.assertEqual(archive.read(f"{old}/SKILL.md"), (stage / "guide.md").read_bytes())
+
     def test_supporting_files_are_published_in_each_skill(self):
         declared_path = re.compile(r"(?:`|\]\()((?:references|examples|scripts)/[^\s`<>)]*)(?:`|\))")
         for source in sorted((ROOT / "skills").glob("*/SKILL.md")):
@@ -117,7 +145,7 @@ class PublishedSkillsTests(unittest.TestCase):
 
 class SkillScriptTests(unittest.TestCase):
     def test_task_brief_accepts_english_and_korean_plan_headings(self):
-        script = ROOT / "skills/sp-subagent-driven-development/scripts/task-brief"
+        script = ROOT / "skills/dev-build/references/sp-subagent-driven-development/scripts/task-brief"
         plan = self.temp / "plan.md"
         output = self.temp / "brief.md"
         for heading in ("Task", "작업"):
@@ -128,6 +156,15 @@ class SkillScriptTests(unittest.TestCase):
                 self.assertEqual(result.returncode, 0, result.stderr)
                 self.assertIn("first task", output.read_text())
                 self.assertNotIn("second task", output.read_text())
+
+    def test_etf_overlap_runs_with_the_documented_arguments(self):
+        skill = ROOT / "skills/portfolio-check"
+        instructions = (skill / "SKILL.md").read_text()
+        command = next(line for line in instructions.splitlines() if "scripts/overlap.py examples/" in line)
+        result = subprocess.run(command.split(), cwd=skill, capture_output=True, text=True, timeout=15)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertIn("35,000,000원", result.stdout)
+        self.assertIn("펼친 종목 21개", result.stdout)
 
     def setUp(self):
         temporary = TemporaryDirectory()

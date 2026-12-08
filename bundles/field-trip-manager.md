@@ -1,4 +1,4 @@
-<!-- 스킬 번들: field-trip-manager | 원본: https://github.com/codersongpro/skill/tree/main/skills/field-trip-manager -->
+<!-- 스킬 번들: field-trip-manager | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/field-trip-manager/SKILL.md -->
 ---
 name: field-trip-manager
 description: "체험학습관리: 교외체험학습 신청 현황으로 학생별 사용 수업일수(주말·공휴일·휴업일 제외)와 남은 일수를 계산하고, 연간 한도 초과, 신청 기한 지남, 보고서 미제출·지연, 기간 겹침을 찾아 담임이 확인할 목록을 만든다. 학부모 안내 문자와 보고서 독촉 문구도 쓴다. '체험학습 며칠 남았어?', '보고서 안 낸 학생', '가족여행 신청서 점검', '교외체험학습 일수 계산'처럼 호출어가 없어도 교외체험학습 관리면 이 스킬을 쓴다. 호출어: 체험학습관리."

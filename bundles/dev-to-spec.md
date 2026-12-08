@@ -1,4 +1,4 @@
-<!-- 스킬 번들: dev-to-spec | 원본: https://github.com/codersongpro/skill/tree/main/skills/dev-to-spec -->
+<!-- 스킬 번들: dev-to-spec | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/prd/references/dev-to-spec/guide.md -->
 ---
 name: "dev-to-spec"
 description: "구현명세작성: 모호한 요청을 개발 가능한 문제 정의·해결안·사용자 이야기·검증 기준으로 정리합니다. 한국어 요청 “구현명세작성”, “구현명세작성 스킬”, “@구현명세작성”에 적용합니다. 이런 말에도 씁니다: 명세서 써줘, PRD로 정리, 요구사항 문서화, 기획을 스펙으로."
