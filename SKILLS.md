@@ -1,6 +1,6 @@
 # 스킬 목록
 
-총 104개. 각 스킬의 **번들** 링크 하나만 읽으면 해당 스킬 전체(본문+참고 파일)를 쓸 수 있습니다. 실행 코드와 예시 데이터는 번들 끝에 원본 링크로 들어 있습니다.
+총 105개. 각 스킬의 **번들** 링크 하나만 읽으면 해당 스킬 전체(본문+참고 파일)를 쓸 수 있습니다. 실행 코드와 예시 데이터는 번들 끝에 원본 링크로 들어 있습니다.
 
 > 이 파일은 `python3 scripts/build.py` 로 자동 생성됩니다. 직접 고치지 마세요.
 
@@ -58,6 +58,7 @@
 | 스킬 | 설명 | 번들(한 파일) |
 |---|---|---|
 | [`component-builder`](skills/component-builder/SKILL.md) | Use when creating, refactoring, extracting, or standardizing frontend components such as buttons, cards, modals, forms, tables, tabs, sidebars, headers, or r… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/component-builder.md) |
+| [`critique`](skills/critique/SKILL.md) | 비판: 초안·글·아이디어·앱을 논증, 판단의 전제, 사실관계, 개념 이해의 네 갈래로 따로 반박한다. '비판', '/비판', '@비판', '네 갈래로 공격해 줘', '칭찬 빼고 반박만'처럼 오류와 반례만 요청할 때 사용한다. | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/critique.md) |
 | [`expert-mode`](skills/expert-mode/SKILL.md) | 전문가, /전문가, @전문가, 전문가 모드, 최고 전문가처럼, 원자료 기반 심층 분석, 더 크게 말고 더 깊게, 철저하게 검증해 달라는 요청에 사용한다. 분야를 가리지 않고 조사·분석·기획·제작·검토·의사결정의 전문성과 검증 가능성을 높이고 싶을 때 적용한다. Use when th… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/expert-mode.md) |
 | [`humanize-korean`](skills/humanize-korean/SKILL.md) | AI가 쓴 한글을 사람이 쓴 글처럼 윤문할 때 사용. 'AI 티 없애줘', '번역투 고쳐', 'AI문체 제거', '사람이 쓴 것처럼', '휴머나이저' 요청이면 호출어가 없어도 쓴다. 내용·수치는 건드리지 않는다. | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/humanize-korean.md) |
 | [`karpathy-guidelines`](skills/karpathy-guidelines/SKILL.md) | Behavioral guidelines to reduce common LLM coding mistakes. Use when writing, reviewing, or refactoring code to avoid overcomplication, make surgical changes… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/karpathy-guidelines.md) |
