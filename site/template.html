@@ -165,7 +165,11 @@ section{padding:88px 0}
 .refs summary::before{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg);transition:transform .15s}
 .refs[open] summary::before{transform:rotate(45deg)}
 .refs ul{list-style:none;margin:0 0 4px;padding:0;display:flex;flex-direction:column;gap:2px}
-.refs li{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;font-size:14px}
+.refs li{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:14px;padding:2px 0;border-bottom:1px solid var(--bg)}
+.ref-info{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px;min-width:0}
+.ref-copy{flex:none;display:inline-flex;align-items:center;gap:4px;min-height:36px;padding:0 10px;border-radius:8px;border:1.5px solid var(--line-2);background:var(--surface);font:inherit;font-size:13px;font-weight:700;color:var(--ink);cursor:pointer}
+.ref-copy:hover,.ref-all:hover{border-color:var(--green);color:var(--green)}
+.ref-all{width:100%;min-height:40px;margin:2px 0 8px;border-radius:10px;border:1.5px dashed var(--green);background:var(--green-soft);font:inherit;font-size:14px;font-weight:700;color:var(--green);cursor:pointer}
 .refs li a{font-weight:600;padding:3px 0}
 .refs li span{font-family:var(--mono);font-size:12px;color:var(--text-3)}
 .empty{padding:40px;text-align:center;color:var(--text-3);background:var(--surface);border:1px dashed var(--line-2);border-radius:var(--r)}
@@ -407,7 +411,7 @@ footer{background:#13281f;color:var(--chalk-2);padding:40px 0;font-size:14px}
     <div class="sec-head">
       <p class="eyebrow">스킬 찾기</p>
       <h2>부르는 말로 찾고, 바로 복사하세요</h2>
-      <p>카드의 '프롬프트 복사'를 누르면 그 스킬을 읽게 하는 문장이 복사됩니다. 붙여넣고 할 일만 이어 쓰면 됩니다.</p>
+      <p>카드의 '프롬프트 복사'는 스킬을, '참고 자료'의 복사 버튼은 템플릿·예시 같은 참고 파일을 읽게 하는 문장을 복사합니다. 붙여넣고 할 일만 이어 쓰면 됩니다.</p>
     </div>
     <div class="finder">
       <label class="search"><span class="sr">스킬 검색</span>
@@ -503,6 +507,7 @@ footer{background:#13281f;color:var(--chalk-2);padding:40px 0;font-size:14px}
 const DATA = /*__SKILLS__*/null;
 const RAW = "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/";
 const GH = "https://github.com/codersongpro/skill/";
+const RAWS = "https://raw.githubusercontent.com/codersongpro/skill/main/skills/";
 const $ = (s, el = document) => el.querySelector(s);
 
 /* 복사: clipboard API → 실패 시 textarea 대체 */
@@ -588,14 +593,32 @@ function render() {
     if (s.refs && s.refs.length) {
       const d = el("details", "refs"), sm = el("summary", null, "참고 자료");
       const ul = el("ul");
-      s.refs.forEach(([label, path, dir]) => {
-        const li = el("li"), a = el("a", null, label);
+      /* 참고 파일 → raw 링크 목록 (폴더는 안의 파일 전부) */
+      const rawOf = r => (r[2] ? r[3] : [r[1]]).map(f => RAWS + s.id + "/" + f);
+      const all = el("button", "ref-all", "참고 자료 모두 복사"); all.type = "button";
+      all.addEventListener("click", async () => {
+        const urls = s.refs.flatMap(rawOf);
+        const text = RAW + s.id + ".md 스킬을 따르고, 아래 참고 자료도 모두 읽고 참고해서 해줘.\n" + urls.join("\n") + "\n할 일: ";
+        toast(await copyText(text) ? "'" + s.call + "' 스킬과 참고 자료를 함께 복사했습니다." : "복사하지 못했습니다.");
+      });
+      d.append(sm, all);
+      s.refs.forEach(r => {
+        const [label, path, dir] = r;
+        const li = el("li"), info = el("div", "ref-info"), a = el("a", null, label);
         a.href = GH + (dir ? "tree" : "blob") + "/main/skills/" + s.id + "/" + path;
         a.target = "_blank"; a.rel = "noopener";
-        li.append(a, el("span", null, path.split("/").pop()));
-        ul.appendChild(li);
+        info.append(a, el("span", null, path.split("/").pop()));
+        const cp = el("button", "ref-copy"); cp.type = "button";
+        cp.setAttribute("aria-label", label + " 참고 자료 복사");
+        cp.innerHTML = '<svg width="16" height="16" aria-hidden="true"><use href="#i-copy"/></svg>';
+        cp.appendChild(document.createTextNode("복사"));
+        cp.addEventListener("click", async () => {
+          const text = rawOf(r).join("\n") + "\n위 참고 자료를 읽고 참고해서 해줘. 할 일: ";
+          toast(await copyText(text) ? "'" + label + "' 참고 자료를 복사했습니다. 붙여넣고 할 일을 이어 쓰세요." : "복사하지 못했습니다.");
+        });
+        li.append(info, cp); ul.appendChild(li);
       });
-      d.append(sm, ul); c.appendChild(d);
+      d.appendChild(ul); c.appendChild(d);
     }
     const acts = el("div", "acts");
     const copy = el("button", "mini primary", "프롬프트 복사"); copy.type = "button";

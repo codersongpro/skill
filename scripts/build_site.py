@@ -69,8 +69,8 @@ def refs(name):
             folder = "/".join(parts[:-1])
             if folder not in dirs:
                 dirs.add(folder)
-                n = sum(1 for x in (d / folder).glob("*") if x.is_file())
-                out.append([f"{DIR_LABELS.get(parts[-2], parts[-2])} 폴더 ({n}개)", folder, 1])
+                files = sorted(x.relative_to(d).as_posix() for x in (d / folder).glob("*") if x.is_file())
+                out.append([f"{DIR_LABELS.get(parts[-2], parts[-2])} 폴더 ({len(files)}개)", folder, 1, files])
             continue
         out.append([REF_LABELS.get(f.name, f.stem), rel, 0])
     return out
