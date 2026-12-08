@@ -28,10 +28,13 @@ CATEGORIES = [
 SCHOOL = {"convert-school-notice", "draft-school-plan", "extract-official-tasks", "prepare-parent-meeting",
           "redesign-lesson", "review-assessment-items", "transform-learning-material",
           "write-student-observations", "canva-create", "new-hwpx-master", "summarize-meeting-decisions",
-          "build-work-checklist", "automation-advisor"}
+          "build-work-checklist", "automation-advisor", "item-analysis", "form-response-organizer",
+          "timetable-checker"}
 LIFE = {"build-packing-list", "choose", "coach-message-reply", "compare-total-prices", "cook-from-fridge",
         "coordinate-family-schedule", "decide-purchase", "find-spending-leaks", "plan-booking", "plan-trip",
-        "prepare-secondhand-sale"}
+        "prepare-secondhand-sale", "loan-savings-calculator", "file-organizer", "trip-expense-settlement",
+        "calendar-ics-maker"}
+INVEST = {"portfolio-check", "financial-statement-analyzer", "dca-backtest", "dividend-calendar"}
 
 
 def category(name):
@@ -42,6 +45,8 @@ def category(name):
         return "학교·업무"
     if name in LIFE:
         return "생활·의사결정"
+    if name in INVEST:
+        return "투자·재무"
     return "글쓰기·기획·도구"
 
 

@@ -69,6 +69,25 @@ python .../hwpx_tool.py text /mnt/user-data/outputs/결과.hwpx
 - `present_files`로 결과 파일을 전달하고, 채우지 못한 빈칸 목록을 짧게 적는다.
 - 서버에서는 한글로 열어 볼 수 없으므로 "한글에서 열어 줄 간격·표 넘침을 확인해 달라"는 한 줄을 붙인다.
 
+## 일괄 생성: 명단 행마다 파일 하나씩 (가정통신문·상담 안내·개별 통지서)
+학생별·학급별로 이름·일시만 다른 문서를 여러 개 만들 때 쓴다.
+
+**자리표시 방식(추천)** — 사용자가 한글에서 양식에 `{{이름}}`, `{{반}}`, `{{상담일}}`처럼 적어 저장하고, 같은 이름의 열이 있는 명단(CSV·XLSX)을 준다.
+```bash
+python .../hwpx_tool.py batch 양식.hwpx 명단.xlsx /mnt/user-data/outputs/상담안내 --name "{반}반_{번호}_{이름}_상담안내"
+```
+**edits.json 방식** — 자리표시가 없는 기존 양식이면 dump로 문단 id를 찾고, edits.json 문자열 안에 `{열이름}`을 쓴다.
+```bash
+python .../hwpx_tool.py batch 양식.hwpx 명단.csv 출력폴더 edits.json --name "{반}_{이름}"
+```
+- 양식의 자리표시가 명단 열에 없으면 실행 전에 멈추고 알려 준다. 빈 값이 있는 행은 결과 목록에 `(빈 값: 열)`로 표시되므로 사용자에게 전달한다.
+- 자리표시가 든 문단은 첫 글자 모양으로 통일된다. 문단 안에서 일부만 굵게 하는 등의 서식이 필요하면 자리표시를 별도 문단이나 표 칸에 둔다.
+- 결과가 많으면 폴더를 zip으로 묶어 전달한다. 명단의 학생 개인정보는 결과 파일 외에 따로 출력하지 않는다.
+
+## 실행 환경
+- 코드 실행이 되는 환경(Claude.ai 코드 실행, Claude Code)에서만 동작한다. 위 경로(`/mnt/user-data/...`)는 Claude.ai 기준이며, Claude Code·로컬에서는 사용자가 준 파일 경로를 그대로 쓴다.
+- 코드를 실행할 수 없는 환경이면 파일을 만들 수 없다고 먼저 말하고, 양식에 붙여 넣을 본문 텍스트를 대신 준다.
+
 ## 참고 파일
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
@@ -153,6 +172,13 @@ Claude 이외 환경(ChatGPT 코드 실행 등)에서도 Python 3 + lxml이 있�
   python hwpx_tool.py dump 양식.hwpx                     # 문단 id 목록
   python hwpx_tool.py fill 양식.hwpx edits.json 결과.hwpx  # 문단 텍스트 교체
   python hwpx_tool.py text 결과.hwpx                     # 결과 본문 텍스트 확인
+  python hwpx_tool.py batch 양식.hwpx 명단.csv 출력폴더 [edits.json] [--name "{반}반_{번호}_{이름}"]
+                                                          # 행마다 파일 하나씩 일괄 생성
+
+batch 방식 두 가지:
+  1) 자리표시 방식(추천): 한글에서 양식에 {{이름}}, {{반}}, {{상담일}}처럼 적어 두면 명단의 같은 이름 열 값으로 바꾼다.
+  2) edits.json 방식: edits.json 의 문자열 안에 {열이름}을 쓰면 행마다 값이 들어간다.
+  명단은 CSV(UTF-8/CP949) 또는 XLSX, 첫 줄이 열 이름.
 
 문단 id: "s<구역번호>:<문단번호>" — 구역(Contents/section*.xml) 안 모든 <hp:p>를 문서 순서대로 센 번호.
 표시: [표] = 표 셀 안 문단, [개체포함] = 표·그림 등 개체를 품은 문단 (리스트로 나눌 수 없음).
@@ -259,7 +285,12 @@ def cmd_text(path):
 
 def cmd_fill(src, edits_path, dst):
     edits = json.load(open(edits_path, encoding="utf-8"))
-    sections = load_sections(src)
+    n = fill(src, edits, dst)
+    print(f"저장: {dst} (수정 {n}건)")
+
+
+def fill(src, edits, dst, sections=None):
+    sections = sections or load_sections(src)
     # 먼저 대상 문단을 모두 찾아 둔다 (리스트 복제로 번호가 밀리지 않게)
     targets = []
     for key, value in edits.items():
@@ -288,7 +319,11 @@ def cmd_fill(src, edits_path, dst):
                 anchor = np
         else:
             sys.exit(f"오류: {key} 값은 문자열 또는 문자열 리스트여야 합니다.")
+    save(src, sections, dst)
+    return len(targets)
 
+
+def save(src, sections, dst):
     changed = {name: etree.tostring(tree, xml_declaration=True, encoding="UTF-8", standalone=True)
                for name, tree in sections.values()}
     with zipfile.ZipFile(src) as zin, zipfile.ZipFile(dst, "w") as zout:
@@ -298,7 +333,99 @@ def cmd_fill(src, edits_path, dst):
             data = changed.get(info.filename, zin.read(info.filename))
             ctype = zipfile.ZIP_STORED if info.filename == "mimetype" else info.compress_type
             zout.writestr(info.filename, data, compress_type=ctype)
-    print(f"저장: {dst} (수정 {len(targets)}건)")
+
+
+# ---------- batch: 명단 행마다 파일 생성 ----------
+MARK_RE = re.compile(r"\{\{\s*([^{}]+?)\s*\}\}")
+
+
+def read_rows(path):
+    import csv, io
+    from pathlib import Path
+    p = Path(path)
+    if p.suffix.lower() == ".xls":
+        sys.exit("오류: .xls 는 읽을 수 없습니다. .xlsx 또는 CSV로 저장해 주세요.")
+    if p.suffix.lower() in (".xlsx", ".xlsm"):
+        from openpyxl import load_workbook
+        ws = load_workbook(p, read_only=True, data_only=True).worksheets[0]
+        rows = [["" if v is None else str(v).strip() for v in r] for r in ws.iter_rows(values_only=True)]
+    else:
+        raw = p.read_bytes()
+        text = next((raw.decode(e) for e in ("utf-8-sig", "cp949") if _ok(raw, e)), None)
+        if text is None:
+            sys.exit("오류: 명단 파일 인코딩을 알 수 없습니다.")
+        rows = [[c.strip() for c in r] for r in csv.reader(io.StringIO(text))]
+    rows = [r for r in rows if any(c for c in r)]
+    header = rows[0]
+    return header, [dict(zip(header, r + [""] * (len(header) - len(r)))) for r in rows[1:]]
+
+
+def _ok(raw, enc):
+    try:
+        raw.decode(enc)
+        return True
+    except UnicodeDecodeError:
+        return False
+
+
+def safe_name(s):
+    return re.sub(r'[\\/:*?"<>|\s]+', "_", s).strip("_") or "문서"
+
+
+def cmd_batch(src, data, outdir, edits_path=None, name_pat=None):
+    import os
+    header, rows = read_rows(data)
+    if not rows:
+        sys.exit("오류: 명단에 데이터 행이 없습니다.")
+    os.makedirs(outdir, exist_ok=True)
+    edits_tpl = json.load(open(edits_path, encoding="utf-8")) if edits_path else None
+
+    # 자리표시 방식이면 양식에 있는 {{열}}을 먼저 모두 찾아 명단 열과 대조
+    if not edits_tpl:
+        marks = set()
+        for _, (_, tree) in load_sections(src).items():
+            for p in paragraphs(tree):
+                marks |= set(MARK_RE.findall(p_text(p)))
+        if not marks:
+            sys.exit("오류: 양식에 {{열이름}} 자리표시가 없습니다. 한글에서 {{이름}}처럼 넣거나 edits.json 을 주세요.")
+        missing = sorted(m for m in marks if m not in header)
+        if missing:
+            sys.exit(f"오류: 명단에 없는 자리표시 {missing}. 명단 열: {header}")
+        print(f"자리표시 {len(marks)}개: {', '.join(sorted(marks))}")
+
+    name_pat = name_pat or "_".join("{%s}" % h for h in header[:3])
+    made, used = [], set()
+    for i, row in enumerate(rows, 1):
+        try:
+            fname = safe_name(name_pat.format(**row))
+        except KeyError as e:
+            sys.exit(f"오류: 파일 이름 패턴의 {e} 열이 명단에 없습니다.")
+        base, k = fname, 2
+        while fname in used:
+            fname, k = f"{base}_{k}", k + 1
+        used.add(fname)
+        dst = os.path.join(outdir, fname + ".hwpx")
+        if edits_tpl:
+            def sub(v):
+                try:
+                    return v.format(**row)
+                except KeyError as e:
+                    sys.exit(f"오류: edits.json 의 {e} 열이 명단에 없습니다.")
+            edits = {k2: (sub(v) if isinstance(v, str) else [sub(x) for x in v]) for k2, v in edits_tpl.items()}
+            fill(src, edits, dst)
+        else:
+            sections = load_sections(src)
+            for _, (_, tree) in sections.items():
+                for p in paragraphs(tree):
+                    t = p_text(p)
+                    if MARK_RE.search(t) and not has_object(p):
+                        set_text(p, MARK_RE.sub(lambda m: row.get(m.group(1).strip(), ""), t))
+            save(src, sections, dst)
+        empty = [h for h in header if not row.get(h)]
+        made.append((dst, empty))
+    print(f"생성 {len(made)}개 → {outdir}")
+    for dst, empty in made:
+        print(f"- {os.path.basename(dst)}" + (f"  (빈 값: {', '.join(empty)})" if empty else ""))
 
 
 def main():
@@ -309,6 +436,13 @@ def main():
         cmd_text(a[1])
     elif len(a) == 4 and a[0] == "fill":
         cmd_fill(a[1], a[2], a[3])
+    elif len(a) >= 4 and a[0] == "batch":
+        name_pat = None
+        if "--name" in a:
+            i = a.index("--name")
+            name_pat = a[i + 1]
+            a = a[:i] + a[i + 2:]
+        cmd_batch(a[1], a[2], a[3], a[4] if len(a) > 4 else None, name_pat)
     else:
         print(__doc__)
         sys.exit(1)

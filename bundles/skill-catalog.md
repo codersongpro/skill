@@ -53,6 +53,7 @@ description: "스킬: '/스킬', '스킬', '스킬 목록', '무슨 스킬 있�
 | 수업재설계 | 참여·시간·도구 문제가 있는 수업 개선 | redesign-lesson |
 | 평가문항검수 | 문항의 정답·표현·채점 기준 점검 | review-assessment-items |
 | 수업학습설계 | 수업·실습·피드백 흐름 설계 | dev-teach |
+| 문항분석 | 응답표로 정답률·변별도·매력 오답·정답 키 오류 계산(코드) | item-analysis |
 
 ### 학교 업무
 | 부르는 말 | 하는 일 | 스킬 |
@@ -65,6 +66,8 @@ description: "스킬: '/스킬', '스킬', '스킬 목록', '무슨 스킬 있�
 | 질문지제작 | 분석하기 쉬운 설문·질문지 작성 | dev-to-questionnaire |
 | "이거 자동으로 못 해?" | 반복 업무 자동화 방법 설계 | automation-advisor |
 | "hwpx 양식 채워줘" | 한글(HWPX) 양식에 내용 채워 서식 유지 | new-hwpx-master |
+| 설문정리 | 구글폼 응답 중복 정리·미제출자·문항별 집계(코드) | form-response-organizer |
+| 시간표검사 | 교사·특별실 중복, 기준 시수 과부족 검사(코드) | timetable-checker |
 
 ### 문서·발표·기획
 | 부르는 말 | 하는 일 | 스킬 |
@@ -137,8 +140,20 @@ description: "스킬: '/스킬', '스킬', '스킬 목록', '무슨 스킬 있�
 | 생활비새는곳찾기 | 지출 내역에서 줄일 비용 찾기 | find-spending-leaks |
 | 중고판매도우미 | 중고 판매가 범위와 게시글 초안 | prepare-secondhand-sale |
 | 문자답장코치 | 애매한 메시지에 답장 쓰기 | coach-message-reply |
+| 대출계산 | 대출 상환표·중도상환·예적금 세후 이자(코드) | loan-savings-calculator |
+| 파일정리 | 사진 날짜별·종류별 정리, 중복 찾기, 되돌리기(코드) | file-organizer |
+| 경비정산 | 여행·모임 경비 1인 부담과 최소 송금 목록(코드) | trip-expense-settlement |
+| 캘린더변환 | 일정표를 구글·애플 캘린더 .ics 파일로(코드) | calendar-ics-maker |
 
 출력할 때는 카탈로그의 `스킬` 열을 빼고 `부르는 말 | 하는 일` 2열만 보여 준다. 사용자가 스킬 ID를 물으면 그때 함께 보여 준다.
+### 투자·재무
+| 부르는 말 | 하는 일 | 스킬 |
+|---|---|---|
+| 포트폴리오점검 | 보유 비중·쏠림·리밸런싱 수량 계산(코드) | portfolio-check |
+| 재무분석 | OpenDART 재무제표로 성장·마진·ROE·FCF·경고 신호(코드) | financial-statement-analyzer |
+| 적립식 | 과거 가격으로 적립식 결과·시작 시점별 분포(코드) | dca-backtest |
+| 배당캘린더 | 월별 세후 배당·금융소득 기준 점검(코드) | dividend-calendar |
+
 ## 참고 파일
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
