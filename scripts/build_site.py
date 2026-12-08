@@ -222,6 +222,9 @@ def main():
     data = json.dumps({"groups": groups, "skills": rows}, ensure_ascii=False, separators=(",", ":"))
     data = data.replace("</", "<\\/")  # <script> 안에 넣어도 안전하게
     html = TEMPLATE.read_text(encoding="utf-8")
+    import build_packs  # 묶음별 스킬 수 (설치 섹션 버튼)
+    for pack, _, pgroups, _ in build_packs.PACKS:
+        html = html.replace(f"__N_{pack}__", str(len(build_packs.members(pgroups, build_packs.catalog()))))
     html = html.replace("/*__SKILLS__*/null", data).replace("__COUNT__", str(len(rows))).replace("__GROUPS__", str(len(groups)))
     OUT.write_text(html, encoding="utf-8")
     print(f"site/index.html: 스킬 {len(rows)}개, 분류 {len(groups)}개")

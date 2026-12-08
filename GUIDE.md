@@ -79,11 +79,15 @@ https://raw.githubusercontent.com/codersongpro/skill/main/bundles/[스킬이름]
 | 한글(HWPX) 양식 채우기 | "hwpx 양식 채워줘" | `new-hwpx-master` | (양식 첨부) 이 공문 양식에 연수 안내 내용 채워줘 |
 | 반복 업무 자동화 | "이거 자동으로 못 해?" | `automation-advisor` | 구글폼 신청 결과를 매주 집계하는 걸 자동으로 |
 | 설문지 만들기 | 질문지제작 | `dev-to-questionnaire` | 질문지제작 학부모 만족도 조사 10문항 |
+| 짝·모둠 정하기 | 자리배치 | `seat-planner` | 자리배치 24명, 3번·7번 떨어뜨리고 지난달 짝 피해서 |
+| 교외체험학습 일수·보고서 점검 | 체험학습관리 | `field-trip-manager` | 체험학습관리 (신청 현황 엑셀) 한도 20일 기준 |
+| 부서 예산 집행률·잔액 | 학교예산 | `school-budget` | 학교예산 (예산·집행 내역 엑셀) 1월 말 마감 기준 |
 
 ### 문서·발표·기획
 
 | 이럴 때 | 부르는 말 | 스킬 | 요청 예시 |
 |---|---|---|---|
+| 원자료와 독립 검증을 바탕으로 깊이 분석할 때 | 전문가 | `expert-mode` | 전문가 이 교육 정책의 효과를 공식 자료와 독립 연구로 검토해줘 |
 | 공문체·개조식·AI 티 빼기 | 문체 | `songpro-munche` | 문체 이 메모를 보고서 개조식으로 |
 | AI 문체만 걷어내기 | (휴머나이즈) | `humanize-korean` | 이 칼럼 AI 티 안 나게 가볍게 다듬어줘 |
 | 제출 전 사실·논리 점검 | 검토 | `songpro-geomto` | 검토 배포할 진로 설명회 안내문 최종 점검 |
@@ -101,7 +105,8 @@ https://raw.githubusercontent.com/codersongpro/skill/main/bundles/[스킬이름]
 | 이럴 때 | 부르는 말 | 스킬 |
 |---|---|---|
 | 여러 대안 중 고르기 | 선택 | `choose` |
-| 여행 숙소·맛집·동선 | 여행계획 | `plan-trip` |
+| 여행 숙소·맛집·동선, 일정 시간·예산 검산 | 여행계획 | `plan-trip` |
+| 가족 보험 겹침·빈 곳 정리 | 보험정리 | `insurance-organizer` |
 | 예약 오픈 준비 | 예약전략 | `plan-booking` |
 | 짐 목록 | 짐싸기자동화 | `build-packing-list` |
 | 냉장고 재료로 식사 | 냉장고털기 | `cook-from-fridge` |

@@ -10,7 +10,7 @@
     {
       "name": "songpro-all",
       "source": "./",
-      "description": "학교·문서·생활·투자·개발 스킬 모두 스킬 99개",
+      "description": "학교·문서·생활·투자·개발 스킬 모두 스킬 104개",
       "version": "1.0.0",
       "author": {
         "name": "송동석 (Songpro)"
@@ -22,7 +22,7 @@
     {
       "name": "songpro-school",
       "source": "./",
-      "description": "학생부·상담·학부모·수업·평가·공문 등 교사 업무 스킬 25개",
+      "description": "학생부·상담·학부모·수업·평가·공문 등 교사 업무 스킬 28개",
       "version": "1.0.0",
       "author": {
         "name": "송동석 (Songpro)"
@@ -55,13 +55,16 @@
         "./skills/automation-advisor",
         "./skills/new-hwpx-master",
         "./skills/form-response-organizer",
-        "./skills/timetable-checker"
+        "./skills/timetable-checker",
+        "./skills/seat-planner",
+        "./skills/field-trip-manager",
+        "./skills/school-budget"
       ]
     },
     {
       "name": "songpro-docs",
       "source": "./",
-      "description": "보고서·발표자료·기획서·문체 다듬기 스킬 11개",
+      "description": "보고서·발표자료·기획서·문체 다듬기 스킬 12개",
       "version": "1.0.0",
       "author": {
         "name": "송동석 (Songpro)"
@@ -70,6 +73,7 @@
       "homepage": "https://github.com/codersongpro/skill",
       "strict": false,
       "skills": [
+        "./skills/expert-mode",
         "./skills/songpro-munche",
         "./skills/songpro-geomto",
         "./skills/songpro-slide",
@@ -86,7 +90,7 @@
     {
       "name": "songpro-life",
       "source": "./",
-      "description": "여행·장보기·가계부·일정 등 생활 스킬 15개",
+      "description": "여행·장보기·가계부·일정 등 생활 스킬 16개",
       "version": "1.0.0",
       "author": {
         "name": "송동석 (Songpro)"
@@ -109,7 +113,8 @@
         "./skills/loan-savings-calculator",
         "./skills/file-organizer",
         "./skills/trip-expense-settlement",
-        "./skills/calendar-ics-maker"
+        "./skills/calendar-ics-maker",
+        "./skills/insurance-organizer"
       ]
     },
     {
