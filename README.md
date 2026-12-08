@@ -66,7 +66,40 @@ git clone https://github.com/codersongpro/skill.git $HOME\songpro-skill; New-Ite
 
 ---
 
-## 4. 폴더 구조
+## 4. 스마트폰에서 쓰기
+
+스마트폰의 Claude·ChatGPT·Gemini 앱에서도 쓸 수 있습니다. 스킬 설치와 파일 관리는 PC에서 하는 편이 쉽습니다.
+
+| 앱 | 방법 | 주의 |
+|---|---|---|
+| **Claude 앱** | PC 웹(claude.ai)에서 `dist/<스킬>.zip`을 업로드해 두면 같은 계정의 앱에서도 부르는 말만으로 사용 | 앱에서 스킬이 잡히지 않으면 아래 링크 문장 방식으로 사용 |
+| **ChatGPT 앱** | 1번의 링크 문장을 그대로 붙여넣기 | 웹 검색이 켜져 있어야 링크를 읽음 |
+| **Gemini 앱** | 1번의 링크 문장을 붙여넣기 | 링크를 못 읽으면 아래 복사 방식으로 |
+
+**링크를 못 읽을 때 (복사해서 붙여넣기)**
+
+1. 휴대폰 브라우저에서 `https://raw.githubusercontent.com/codersongpro/skill/main/bundles/<스킬이름>.md` 를 엽니다.
+2. 화면을 길게 눌러 **전체 선택 → 복사**합니다.
+3. AI 앱에 붙여넣고 "이 스킬대로 ○○ 해줘"라고 씁니다.
+
+**긴 문장을 짧게 입력하기 (키보드 단축 문구)**
+
+자주 쓰는 링크 문장을 키보드에 등록해 두면 `;스킬`만 쳐도 전체 문장이 나옵니다.
+
+- 아이폰: 설정 → 일반 → 키보드 → 텍스트 대치 → `+`
+- 갤럭시: 삼성 키보드 설정 → 스마트 입력 → 텍스트 바로가기 (메뉴 이름은 기종마다 조금 다를 수 있음)
+
+등록할 문장 (단축어 예: `;스킬`):
+
+```text
+https://raw.githubusercontent.com/codersongpro/skill/main/AGENTS.md 규칙대로 SKILLS.md에서 알맞은 스킬을 골라 bundle 링크를 읽고 적용해서 
+```
+
+**A4 안내문 (`docs/guide-a4.html`)**: 휴대폰에서도 열어서 고치고 Word로 내려받을 수 있습니다. 인쇄·PDF 저장은 PC를 권장합니다.
+
+---
+
+## 5. 폴더 구조
 
 ```text
 skills/<이름>/SKILL.md   원본 스킬 (Claude 스킬 표준 형식)
@@ -89,13 +122,13 @@ python3 scripts/build.py
 
 ---
 
-## 5. 참고 사항
+## 6. 참고 사항
 
 - Claude 전용 기능(파일 생성 도구, 하위 에이전트, 커넥터 등)을 가정한 단계는 ChatGPT·Gemini에서 **가능한 범위로 대체**해 실행됩니다. 결과 형식(표·문서 초안 등)은 동일하게 받을 수 있습니다.
 - 이 저장소는 **공개(public)** 입니다. 스킬에 학생·학부모 개인정보나 API 키를 넣지 마세요.
 - Anthropic 기본 제공 스킬(docx, pdf, pptx, xlsx 등)은 Claude에 이미 내장되어 있고 라이선스가 별도라 포함하지 않았습니다.
 
-## 6. 제작자 · 저작권 · 이용 약관
+## 7. 제작자 · 저작권 · 이용 약관
 
 **송동석 (Songpro / Dustin)**
 AI Product Builder · Educator · Data Analyst
