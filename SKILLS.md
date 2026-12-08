@@ -1,6 +1,6 @@
 # 스킬 목록
 
-총 103개. 각 스킬의 **번들** 링크 하나만 읽으면 해당 스킬 전체(본문+참고 파일)를 쓸 수 있습니다. 실행 코드와 예시 데이터는 번들 끝에 원본 링크로 들어 있습니다.
+총 104개. 각 스킬의 **번들** 링크 하나만 읽으면 해당 스킬 전체(본문+참고 파일)를 쓸 수 있습니다. 실행 코드와 예시 데이터는 번들 끝에 원본 링크로 들어 있습니다.
 
 > 이 파일은 `python3 scripts/build.py` 로 자동 생성됩니다. 직접 고치지 마세요.
 
@@ -58,6 +58,7 @@
 | 스킬 | 설명 | 번들(한 파일) |
 |---|---|---|
 | [`component-builder`](skills/component-builder/SKILL.md) | Use when creating, refactoring, extracting, or standardizing frontend components such as buttons, cards, modals, forms, tables, tabs, sidebars, headers, or r… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/component-builder.md) |
+| [`expert-mode`](skills/expert-mode/SKILL.md) | 전문가, /전문가, @전문가, 전문가 모드, 최고 전문가처럼, 원자료 기반 심층 분석, 더 크게 말고 더 깊게, 철저하게 검증해 달라는 요청에 사용한다. 분야를 가리지 않고 조사·분석·기획·제작·검토·의사결정의 전문성과 검증 가능성을 높이고 싶을 때 적용한다. Use when th… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/expert-mode.md) |
 | [`humanize-korean`](skills/humanize-korean/SKILL.md) | AI가 쓴 한글을 사람이 쓴 글처럼 윤문할 때 사용. 'AI 티 없애줘', '번역투 고쳐', 'AI문체 제거', '사람이 쓴 것처럼', '휴머나이저' 요청이면 호출어가 없어도 쓴다. 내용·수치는 건드리지 않는다. | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/humanize-korean.md) |
 | [`karpathy-guidelines`](skills/karpathy-guidelines/SKILL.md) | Behavioral guidelines to reduce common LLM coding mistakes. Use when writing, reviewing, or refactoring code to avoid overcomplication, make surgical changes… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/karpathy-guidelines.md) |
 | [`prd`](skills/prd/SKILL.md) | PRD, @PRD, 제품 요구사항 문서, 앱·웹서비스 기획을 요청하거나 아이디어를 인터뷰로 구체화해 개발 도구에 전달할 명세가 필요한 경우에 사용합니다. | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/prd.md) |

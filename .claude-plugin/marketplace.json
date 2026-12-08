@@ -10,7 +10,7 @@
     {
       "name": "songpro-all",
       "source": "./",
-      "description": "학교·문서·생활·투자·개발 스킬 모두 스킬 103개",
+      "description": "학교·문서·생활·투자·개발 스킬 모두 스킬 104개",
       "version": "1.0.0",
       "author": {
         "name": "송동석 (Songpro)"
@@ -64,7 +64,7 @@
     {
       "name": "songpro-docs",
       "source": "./",
-      "description": "보고서·발표자료·기획서·문체 다듬기 스킬 11개",
+      "description": "보고서·발표자료·기획서·문체 다듬기 스킬 12개",
       "version": "1.0.0",
       "author": {
         "name": "송동석 (Songpro)"
@@ -73,6 +73,7 @@
       "homepage": "https://github.com/codersongpro/skill",
       "strict": false,
       "skills": [
+        "./skills/expert-mode",
         "./skills/songpro-munche",
         "./skills/songpro-geomto",
         "./skills/songpro-slide",
