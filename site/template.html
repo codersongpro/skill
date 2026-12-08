@@ -197,7 +197,9 @@ section{padding:88px 0}
 .card h3{font-size:19px;font-weight:800}
 .card p{font-size:16px;color:var(--text-2)}
 .card .id{font-family:var(--mono);font-size:14px;color:var(--text-3)}
-.card .acts{display:flex;gap:8px;margin-top:auto;padding-top:10px}
+.grid[data-shared]{grid-template-columns:minmax(0,1fr);max-width:640px;margin-inline:auto}
+.card .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:10px}
+.card .acts .mini{padding-inline:8px;white-space:nowrap}
 .mini{flex:1;min-height:44px;border-radius:10px;border:1.5px solid var(--line-2);background:var(--surface);font:inherit;font-size:15px;font-weight:700;color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px;text-decoration:none}
 .mini.primary{background:var(--ink);border-color:var(--ink);color:#fff}
 .mini:hover{border-color:var(--ink)}
@@ -560,7 +562,7 @@ footer{background:#0e0f12;color:var(--on-night-2);padding:40px 0;font-size:16px}
     <div class="sec-head">
       <p class="eyebrow">스킬 찾기</p>
       <h2>부르는 말로 찾고, 바로 복사</h2>
-      <p>'프롬프트 복사'를 누르고 붙여넣은 뒤 할 일만 이어 쓰세요.</p>
+      <p>프롬프트를 복사해 쓰거나, 공유 링크를 복사해 스킬 하나만 보내세요.</p>
     </div>
     <div class="finder">
       <label class="search"><span class="sr">스킬 검색</span>
@@ -659,6 +661,7 @@ const DATA = /*__SKILLS__*/null;
 const RAW = "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/";
 const GH = "https://github.com/codersongpro/skill/";
 const RAWS = "https://raw.githubusercontent.com/codersongpro/skill/main/skills/";
+const SITE_URL = document.querySelector('meta[property="og:url"]').content;
 const $ = (s, el = document) => el.querySelector(s);
 const REDUCE = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -848,24 +851,41 @@ else {
 
 /* 스킬 찾기: 데이터는 textContent 로만 넣는다 */
 let group = "전체", showAll = false;
+const requestedSkill = new URLSearchParams(location.search).get("skill");
+let sharedSkill = DATA.skills.find(s => s.id === requestedSkill);
 const LIMIT = 12;
 const grid = $("#grid"), chips = $("#chips"), q = $("#q"), count = $("#count");
 function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+
+function clearSharedSkill() {
+  if (!sharedSkill) return;
+  sharedSkill = undefined;
+  const url = new URL(location.href);
+  url.searchParams.delete("skill");
+  history.replaceState(null, "", url);
+}
 
 function renderChips() {
   const groups = ["전체", ...DATA.groups];
   groups.forEach(g => {
     const b = el("button", "chip", g); b.type = "button";
     b.setAttribute("aria-pressed", g === group);
-    b.addEventListener("click", () => { group = g; showAll = false; chips.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", c === b)); render(); });
+    b.addEventListener("click", () => {
+      clearSharedSkill();
+      group = g;
+      showAll = false;
+      chips.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", c === b));
+      render();
+    });
     chips.appendChild(b);
   });
 }
 function render() {
   const term = q.value.trim().toLowerCase();
-  const list = DATA.skills.filter(s =>
+  const list = sharedSkill ? [sharedSkill] : DATA.skills.filter(s =>
     (group === "전체" || s.group === group) &&
     (!term || [s.call, s.what, s.id, s.group, ...s.aliases].some(value => value.toLowerCase().includes(term))));
+  grid.toggleAttribute("data-shared", Boolean(sharedSkill));
   grid.replaceChildren();
   if (!list.length) {
     grid.appendChild(el("div", "empty", "맞는 스킬이 없습니다. 다른 낱말로 찾거나 '전체'를 눌러 보세요."));
@@ -914,16 +934,40 @@ function render() {
     });
     const view = el("a", "mini", "내용 보기"); view.href = RAW + s.id + ".md"; view.target = "_blank"; view.rel = "noopener";
     view.setAttribute("aria-label", s.call + " 스킬 내용 보기 (새 창)");
-    acts.append(copy, view); c.appendChild(acts); frag.appendChild(c);
+    const share = el("button", "mini", "공유 링크 복사"); share.type = "button";
+    share.setAttribute("aria-label", s.call + " 스킬 공유 링크 복사");
+    share.addEventListener("click", async () => {
+      const url = new URL(SITE_URL);
+      url.searchParams.set("skill", s.id);
+      url.hash = "skills";
+      toast(await copyText(url.href) ? s.call + " 스킬 공유 링크를 복사했습니다." : "공유 링크를 복사하지 못했습니다.");
+    });
+    acts.append(copy, view, share);
+    if (sharedSkill) {
+      const zip = el("a", "mini", "개별 ZIP 받기");
+      zip.href = GH + "raw/main/dist/" + s.id + ".zip";
+      acts.appendChild(zip);
+    }
+    c.appendChild(acts); frag.appendChild(c);
   });
   grid.appendChild(frag);
-  more.hidden = !limited;
-  more.textContent = "전체 스킬 모두 보기";
-  count.textContent = term ? "'" + q.value.trim() + "' 검색 결과" : "";
+  more.hidden = !limited && !sharedSkill;
+  more.textContent = sharedSkill ? "전체 목록으로 돌아가기" : "전체 스킬 모두 보기";
+  count.textContent = sharedSkill ? "공유된 스킬" : term ? "'" + q.value.trim() + "' 검색 결과" : "";
 }
 const more = $("#more");
-more.addEventListener("click", () => { showAll = true; render(); grid.children[LIMIT]?.querySelector("button")?.focus(); });
-q.addEventListener("input", () => { showAll = false; render(); });
+more.addEventListener("click", () => {
+  if (sharedSkill) {
+    clearSharedSkill();
+    render();
+    q.focus();
+    return;
+  }
+  showAll = true;
+  render();
+  grid.children[LIMIT]?.querySelector("button")?.focus();
+});
+q.addEventListener("input", () => { clearSharedSkill(); showAll = false; render(); });
 renderChips(); render();
 </script>
 </body>
