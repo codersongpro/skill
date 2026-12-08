@@ -1,6 +1,6 @@
 # 송프로 스킬 모음 (Songpro Skills)
 
-Claude·ChatGPT·Gemini 어디서든 **이 저장소 링크만 주면** 바로 쓸 수 있는 개인 스킬 84개입니다.
+Claude·ChatGPT·Gemini 어디서든 **이 저장소 링크만 주면** 바로 쓸 수 있는 개인 스킬 95개입니다.
 
 - 🌐 소개 페이지 (스킬 검색·프롬프트 복사): https://skill.songpro.app
 - 🧭 상황별 스킬 안내문: [GUIDE.md](GUIDE.md)
@@ -55,6 +55,47 @@ git clone https://github.com/codersongpro/skill.git $HOME\songpro-skill; New-Ite
 
 업데이트는 `git -C ~/songpro-skill pull` 후 같은 복사 명령을 다시 실행합니다.
 
+### 설치 단계별 안내
+
+**Claude (claude.ai 웹·데스크톱·모바일 앱)**
+
+1. [dist](dist) 폴더에서 쓰고 싶은 스킬의 `.zip`을 내려받습니다. 압축은 풀지 않습니다.
+2. claude.ai → **설정 → 기능(Capabilities)** 에서 **코드 실행 및 파일 생성**을 켭니다. 스킬을 쓰려면 이 기능이 켜져 있어야 합니다.
+3. 같은 화면의 **스킬 → 스킬 업로드**로 zip을 올리고, 목록에서 스킬이 켜져 있는지 확인합니다.
+4. 새 대화에서 부르는 말(예: `학생부`, `학부모`, `대출계산`)로 요청합니다.
+5. 스킬을 고치거나 새 버전이 나오면 같은 이름의 zip을 다시 올립니다.
+
+**Claude Code (PC 터미널)**
+
+- 전체 설치: 위 명령. 모든 프로젝트에서 쓰려면 `~/.claude/skills/`, 한 프로젝트에서만 쓰려면 그 프로젝트의 `.claude/skills/`에 넣습니다.
+- 하나만 설치 (예: 성적 처리):
+
+```bash
+mkdir -p ~/.claude/skills && cp -r ~/songpro-skill/skills/songpro-seongjeok ~/.claude/skills/
+```
+
+- 설치 확인: Claude Code에서 `/skills`를 입력하거나 "어떤 스킬이 있어?"라고 묻습니다.
+
+**ChatGPT·Gemini**
+
+1. [bundles](bundles) 폴더에서 `<스킬>.md`를 내려받습니다.
+2. ChatGPT는 **GPT 만들기 → 지식** 또는 **프로젝트 → 파일**에, Gemini는 **Gem 만들기 → 지식**에 올립니다.
+3. 지침 칸에 `올린 스킬 파일의 절차와 형식을 그대로 따른다`를 적습니다.
+
+### 코드가 들어 있는 스킬 준비물
+
+`scripts/` 폴더가 있는 스킬(성적처리, 문항분석, 학생부 점검, 시간표 점검, 가계부, 대출·적금 계산, 파일 정리, 정산, 캘린더, 포트폴리오, 재무제표, 적립식 백테스트, 배당 달력, HWPX 등)은 파이썬 코드를 실행합니다.
+
+| 환경 | 준비 |
+|---|---|
+| Claude (claude.ai·앱) | **코드 실행 및 파일 생성** 켜기. 나머지는 Claude가 알아서 설치 |
+| Claude Code | Python 3.9 이상, `pip install openpyxl pillow lxml` |
+| ChatGPT | 파일을 올리면 데이터 분석 기능이 코드를 실행. 안 되면 계산 절차만 따라 함 |
+| Gemini | 코드 실행이 제한적이라 표·서식 위주로 쓰고, 숫자 계산은 Claude를 권장 |
+
+- 재무제표 스킬의 자동 수집은 OpenDART API 키가 필요합니다. 키는 채팅에 붙여넣지 말고 `DART_API_KEY` 환경 변수로 넣습니다.
+- 파일 정리 스킬은 기본이 미리보기이고 파일을 지우지 않습니다. `--apply`를 붙여야 실제로 옮깁니다.
+
 ---
 
 ## 3. 파일로 넣기 (링크를 못 읽을 때)
@@ -105,7 +146,7 @@ https://raw.githubusercontent.com/codersongpro/skill/main/AGENTS.md 규칙대로
 ```text
 skills/<이름>/SKILL.md   원본 스킬 (Claude 스킬 표준 형식)
 skills/<이름>/references/ 템플릿·점검표·예시 (모든 스킬)
-skills/<이름>/scripts/    실행 도구 (학생부 바이트 계산, HWPX 채우기, 랜딩페이지 점검)
+skills/<이름>/scripts/    실행 도구 (성적·문항 분석, 학생부 점검, HWPX 채우기, 가계부, 대출 계산 등)
 bundles/<이름>.md        단일 파일 번들 – ChatGPT·Gemini용
 dist/<이름>.zip          Claude.ai 업로드용 zip
 SKILLS.md / skills.json  자동 생성 목록

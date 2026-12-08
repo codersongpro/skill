@@ -8,6 +8,28 @@ description: 랜딩페이지 제작: 직접 만든 앱·도구, 연수·행사·
 
 송프로가 만든 앱이나 기획한 행사를 한 페이지로 소개한다. 페이지 디자인은 정해진 틀 하나로 찍어내지 않는다. 소개하는 대상, 보는 사람, 실제 앱 화면을 보고 가장 어울리는 디자인을 매번 새로 정한다. 예시는 참고만 하고 그대로 따르지 않는다.
 
+## 글씨·문체 원칙 (모든 단계에 적용)
+
+랜딩페이지는 훑어보는 글이다. 읽기 쉬운 것이 꾸밈보다 먼저다.
+
+문체: 장황하게 쓰지 않는다
+- 한 문장에 한 가지 내용. 문장은 40자 안팎, 길어도 60자를 넘기지 않는다
+- 설명 문단은 두 문장, 많아야 세 문장. 넘치면 목록이나 표로 바꾼다
+- 같은 말을 제목·설명·버튼에서 되풀이하지 않는다. "~할 수 있습니다", "다양한", "효과적으로", "편리하게" 같은 군말은 지운다
+- 어려운 말 대신 쉬운 말, 추상어 대신 구체적인 숫자·장면·동사
+
+가독성: 한눈에 읽히게
+- 섹션마다 제목 → 한두 줄 설명 → 내용(카드·목록·화면) 순서를 지킨다
+- 본문 줄 길이 640px(한글 약 35~40자) 이내, 줄 간격 1.6~1.7, 문단 사이 여백을 넉넉히
+- 글자색은 배경과 대비 4.5:1 이상. 연한 회색 본문은 쓰지 않는다
+- 강조는 굵기나 색 하나로만. 굵게·색·밑줄을 한꺼번에 쓰지 않는다
+
+폰트 크기: 너무 작게 하지 않는다
+- 본문 16px 이상(권장 17~18px), 보조 설명·캡션·라벨도 14px 이상. 12px 이하는 쓰지 않는다
+- 버튼 글자 16px 이상, 터치 영역 44px 이상
+- 제목은 모바일 28px 이상, 데스크톱 40px 이상. `clamp()`로 화면에 따라 키우되 최소값을 위 기준에 맞춘다
+- 목업 안의 글자도 실제로 읽혀야 하는 내용이면 14px 이상. 장식용 글자만 예외로 하고 `aria-hidden="true"`를 붙인다
+
 ## 폰트 원칙
 
 폰트도 디자인처럼 프로젝트마다 고른다. 따로 고를 이유가 없으면 Pretendard Variable로 시작하지만, 본문과 제목 모두 더 어울리는 폰트가 있으면 그걸 쓴다. 예를 들어 손글씨 느낌의 학생 행사면 본문까지 둥근 고딕으로, 공식 연수면 제목을 명조로 바꿀 수 있다.
@@ -76,7 +98,7 @@ description: 랜딩페이지 제작: 직접 만든 앱·도구, 연수·행사·
 - 제목은 사용자가 얻는 장면으로 쓴다. 예: "확대하고 짚고 쓰고 녹화까지 한 번에", "공문 정리부터 학생 기록까지 앱 하나로"
 - 숫자·고유명사·단축키처럼 구체적인 걸 넣는다. 예: "F7 · F8 · F9 · F10, 네 개면 충분합니다"
 - 고른 디자인에 말투를 맞춘다. 깔끔한 도구는 짧고 쉬운 말, 업무 앱은 차분한 설명, 개발·기술 쪽은 1인칭과 코드 표기를 섞는 식
-- 제목 두 줄, 설명 두 문장 이내
+- 제목 두 줄, 설명 두 문장 이내. 문장은 60자를 넘기지 않는다(위 "글씨·문체 원칙")
 - "혁신적인", "스마트한", "새로운 경험", "여정", "생태계"는 쓰지 않는다
 - 다 쓴 뒤 `references/humanize-korean.md` 기준으로 한 번 더 검사한다
 
@@ -87,7 +109,7 @@ description: 랜딩페이지 제작: 직접 만든 앱·도구, 연수·행사·
 - HTML 파일 하나에 CSS·JS를 모두 넣는다. 외부 리소스는 폰트만(CDN 링크 또는 함께 넘기는 `fonts/` 폴더)
   - Pretendard Variable을 쓸 때: https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css
   - 다른 폰트는 위 폰트 원칙대로 고르고 불러온다
-- 공통: `word-break:keep-all`, 제목에 `text-wrap:balance`, 본문 줄 길이 640px 이내, 본문 16~18px·줄 간격 1.6~1.7
+- 공통: `word-break:keep-all`, 제목에 `text-wrap:balance`, 본문 줄 길이 640px 이내, 본문 16~18px·줄 간격 1.6~1.7, 보조 글자 14px 이상(12px 이하 금지)
 - `<head>`에 title, description, og:title, og:description, og:image, theme-color(페이지 --bg), viewport
 - 이미지가 없으면 앱 화면을 HTML/CSS로 단순하게 그린 목업. 실제 스크린샷을 받으면 그것을 씀
 - 아이콘은 인라인 SVG. 이모지 헤더는 쓰지 않는다
@@ -114,7 +136,7 @@ AI Product Builder · Educator · Data Analyst
 
 완성 전에 브라우저에서 직접 열어 본다.
 
-먼저 자동 점검을 돌린다(Node.js 18+와 Playwright가 있을 때). 스크린샷 3장, 가로 스크롤·넘침, 폰트 로딩, 글자 대비, 빈 링크, `<head>` 메타태그를 한 번에 확인한다. `✗`로 나온 항목을 고친 뒤 다시 돌리고, 스크린샷은 직접 눈으로 본다.
+먼저 자동 점검을 돌린다(Node.js 18+와 Playwright가 있을 때). 스크린샷 3장, 가로 스크롤·넘침, 폰트 로딩, 글자 대비, 작은 글자(본문 16px·그 밖 14px 미만), 긴 문장(60자 초과)·긴 문단, 빈 링크, `<head>` 메타태그를 한 번에 확인한다. `✗`로 나온 항목을 고친 뒤 다시 돌리고, 스크린샷은 직접 눈으로 본다.
 
 ```
 node <이 스킬 폴더>/scripts/check_page.js index.html --out check-result --links
@@ -124,6 +146,8 @@ Playwright가 없으면 `npm i -D playwright && npx playwright install chromium`
 - 375px, 768px, 1280px 세 폭에서 스크린샷: 가로 스크롤, 글자 넘침, 버튼 줄바꿈
 - 고른 폰트가 실제로 불러와졌는지(`document.fonts` 확인), 한글 글자가 대체 폰트로 깨져 보이지 않는지
 - 어두운 디자인이면 대비, 밝은 디자인이면 연한 글자(--text-3, --text-4)가 너무 흐리지 않은지
+- 휴대폰 폭(375px)에서 본문이 16px 이상인지, 캡션·라벨이 14px 아래로 줄지 않았는지
+- 문장이 길거나 같은 말을 되풀이한 곳이 없는지. 있으면 줄이거나 목록으로 바꾼다
 - 소개하는 앱과 나란히 띄워 색과 느낌이 이어지는지
 - 모든 CTA 링크가 실제 주소로 가는지
 - 문구를 `references/humanize-korean.md` 기준으로 마지막 점검
@@ -854,6 +878,8 @@ Tech startups, software launches, innovation showcases, AI/ML presentations, dig
  *   4. 글자 대비: 보이는 글자마다 WCAG AA 기준(4.5:1, 큰 글자 3:1) 미달 여부
  *   5. 링크: 빈 링크, "#"만 있는 링크, (--links) 깨진 외부 링크
  *   6. <head>: title, description, og:*, theme-color, viewport
+ *   7. 가독성: 너무 작은 글자(본문 16px 미만, 그 밖의 글자 14px 미만),
+ *      너무 긴 문장(60자 초과), 너무 긴 문단(4문장 초과)
  *
  * 필요한 것: Node.js 18+, Playwright
  *   npm i -D playwright && npx playwright install chromium
@@ -980,14 +1006,52 @@ function inspectContrast() {
   return { fails: fails.slice(0, 15), total: fails.length, unknown };
 }
 
+// 가독성: 글자 크기, 문장·문단 길이
+function inspectReadability() {
+  const small = [];
+  const longSent = [];
+  const longPara = [];
+  const visible = (el) => {
+    const cs = getComputedStyle(el);
+    const r = el.getBoundingClientRect();
+    return cs.display !== 'none' && cs.visibility !== 'hidden' && r.width > 0 && r.height > 0;
+  };
+  const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  const seen = new Set();
+  let node;
+  while ((node = walker.nextNode())) {
+    const t = node.textContent.trim();
+    if (t.length < 2) continue;
+    const el = node.parentElement;
+    if (!el || seen.has(el) || el.closest('svg, code, pre, kbd, [aria-hidden="true"]')) continue;
+    seen.add(el);
+    if (!visible(el)) continue;
+    const size = parseFloat(getComputedStyle(el).fontSize);
+    const isBody = !!el.closest('p, li, dd, blockquote') && t.length >= 30;
+    const min = isBody ? 16 : 14;
+    if (size < min) small.push(`${size}px (기준 ${min}px) "${t.slice(0, 30)}"`);
+  }
+  for (const p of document.querySelectorAll('p, li, dd')) {
+    if (!visible(p) || p.closest('code, pre')) continue;
+    const t = p.innerText.trim().replace(/\s+/g, ' ');
+    const sents = p.innerText.split(/\n+/).flatMap((ln) => ln.trim().split(/(?<=[.!?。])\s+/)).filter((x) => x.length > 1);
+    sents.filter((x) => x.length > 60).forEach((x) => longSent.push(`${x.length}자 "${x.slice(0, 40)}…"`));
+    if (sents.length > 4) longPara.push(`${sents.length}문장 "${t.slice(0, 40)}…"`);
+  }
+  return { small, longSent, longPara };
+}
+
 async function inspectFonts() {
   await document.fonts.ready;
   const faces = [...document.fonts];
   const loaded = [...new Set(faces.filter((f) => f.status === 'loaded').map((f) => f.family.replace(/["']/g, '')))];
   const failed = [...new Set(faces.filter((f) => f.status === 'error').map((f) => f.family.replace(/["']/g, '')))];
   // 실제로 쓰겠다고 선언한 첫 번째 폰트
+  // 코드용 고정폭 글꼴(…, monospace)은 시스템 글꼴로 충분하므로 빼고 본다
   const used = [...new Set([...document.querySelectorAll('body, h1, h2, h3, p, a, button')]
-    .map((el) => getComputedStyle(el).fontFamily.split(',')[0].trim().replace(/["']/g, '')))];
+    .map((el) => getComputedStyle(el).fontFamily)
+    .filter((ff) => !/monospace\s*$/i.test(ff))
+    .map((ff) => ff.split(',')[0].trim().replace(/["']/g, '')))];
   const notLoaded = used.filter((u) =>
     !loaded.some((l) => l.toLowerCase() === u.toLowerCase()) &&
     !/^(sans-serif|serif|monospace|system-ui|-apple-system|inherit)$/i.test(u));
@@ -1039,6 +1103,17 @@ function inspectLinks() {
       const layout = await page.evaluate(inspectLayout);
       if (layout.hScroll) warn(`[${w}px] 가로 스크롤 생김 (페이지 폭 ${layout.scrollWidth}px > 화면 ${layout.vw}px)`);
       layout.overflow.forEach((o) => warn(`[${w}px] 화면 밖으로 넘침: ${o}`));
+
+      // 글자 크기는 폭마다 달라질 수 있으므로 모바일(375)과 데스크톱(1280)에서 본다
+      if (w === 375 || w === 1280) {
+        const rd = await page.evaluate(inspectReadability);
+        rd.small.slice(0, 10).forEach((m) => warn(`[${w}px] 글자가 작음 ${m}`));
+        if (rd.small.length > 10) warn(`[${w}px] 작은 글자 ${rd.small.length - 10}곳 더 있음`);
+        if (w === 1280) {
+          rd.longSent.slice(0, 8).forEach((m) => warn(`문장이 김 ${m}`));
+          rd.longPara.slice(0, 5).forEach((m) => warn(`문단이 김 ${m}`));
+        }
+      }
       console.log(`✓ ${w}px 스크린샷: ${file}`);
 
       // 폰트·대비·head·링크는 화면 폭과 상관없으므로 1280px에서 한 번만

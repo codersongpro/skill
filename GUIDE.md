@@ -21,6 +21,17 @@ https://raw.githubusercontent.com/codersongpro/skill/main/bundles/[스킬이름]
 `[스킬이름]`은 아래 표의 영문 이름입니다. 스킬 이름을 모르면 `SKILLS.md에서 알맞은 스킬을 골라서`라고 쓰면 AI가 고릅니다.
 링크를 못 읽는 앱이면 `bundles/[스킬이름].md` 파일 내용을 복사해 붙여넣습니다.
 
+### 설치해 두고 쓰기 (요약)
+
+| 어디서 | 무엇을 | 어떻게 |
+|---|---|---|
+| Claude 웹·앱 | `dist/<스킬>.zip` | 설정 → 기능 → **코드 실행 및 파일 생성** 켜기 → 스킬 → 스킬 업로드 |
+| Claude Code | `skills/<스킬>/` 폴더 | `~/.claude/skills/`(전체) 또는 프로젝트의 `.claude/skills/`에 복사 |
+| ChatGPT | `bundles/<스킬>.md` | GPT 만들기 → 지식, 또는 프로젝트 파일에 올리기 |
+| Gemini | `bundles/<스킬>.md` | Gem 만들기 → 지식에 올리기 |
+
+코드가 들어 있는 스킬(성적처리, 문항분석, 가계부, 대출계산 등)은 Claude에서 쓰는 것이 가장 정확합니다. 자세한 명령과 준비물은 [README.md 2번](README.md#2-서비스별-설치-한-번-해두면-계속-사용)에 있습니다.
+
 ---
 
 ## 2. 상황별로 찾기

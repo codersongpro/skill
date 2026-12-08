@@ -15,6 +15,8 @@
  *   4. 글자 대비: 보이는 글자마다 WCAG AA 기준(4.5:1, 큰 글자 3:1) 미달 여부
  *   5. 링크: 빈 링크, "#"만 있는 링크, (--links) 깨진 외부 링크
  *   6. <head>: title, description, og:*, theme-color, viewport
+ *   7. 가독성: 너무 작은 글자(본문 16px 미만, 그 밖의 글자 14px 미만),
+ *      너무 긴 문장(60자 초과), 너무 긴 문단(4문장 초과)
  *
  * 필요한 것: Node.js 18+, Playwright
  *   npm i -D playwright && npx playwright install chromium
@@ -141,14 +143,52 @@ function inspectContrast() {
   return { fails: fails.slice(0, 15), total: fails.length, unknown };
 }
 
+// 가독성: 글자 크기, 문장·문단 길이
+function inspectReadability() {
+  const small = [];
+  const longSent = [];
+  const longPara = [];
+  const visible = (el) => {
+    const cs = getComputedStyle(el);
+    const r = el.getBoundingClientRect();
+    return cs.display !== 'none' && cs.visibility !== 'hidden' && r.width > 0 && r.height > 0;
+  };
+  const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  const seen = new Set();
+  let node;
+  while ((node = walker.nextNode())) {
+    const t = node.textContent.trim();
+    if (t.length < 2) continue;
+    const el = node.parentElement;
+    if (!el || seen.has(el) || el.closest('svg, code, pre, kbd, [aria-hidden="true"]')) continue;
+    seen.add(el);
+    if (!visible(el)) continue;
+    const size = parseFloat(getComputedStyle(el).fontSize);
+    const isBody = !!el.closest('p, li, dd, blockquote') && t.length >= 30;
+    const min = isBody ? 16 : 14;
+    if (size < min) small.push(`${size}px (기준 ${min}px) "${t.slice(0, 30)}"`);
+  }
+  for (const p of document.querySelectorAll('p, li, dd')) {
+    if (!visible(p) || p.closest('code, pre')) continue;
+    const t = p.innerText.trim().replace(/\s+/g, ' ');
+    const sents = p.innerText.split(/\n+/).flatMap((ln) => ln.trim().split(/(?<=[.!?。])\s+/)).filter((x) => x.length > 1);
+    sents.filter((x) => x.length > 60).forEach((x) => longSent.push(`${x.length}자 "${x.slice(0, 40)}…"`));
+    if (sents.length > 4) longPara.push(`${sents.length}문장 "${t.slice(0, 40)}…"`);
+  }
+  return { small, longSent, longPara };
+}
+
 async function inspectFonts() {
   await document.fonts.ready;
   const faces = [...document.fonts];
   const loaded = [...new Set(faces.filter((f) => f.status === 'loaded').map((f) => f.family.replace(/["']/g, '')))];
   const failed = [...new Set(faces.filter((f) => f.status === 'error').map((f) => f.family.replace(/["']/g, '')))];
   // 실제로 쓰겠다고 선언한 첫 번째 폰트
+  // 코드용 고정폭 글꼴(…, monospace)은 시스템 글꼴로 충분하므로 빼고 본다
   const used = [...new Set([...document.querySelectorAll('body, h1, h2, h3, p, a, button')]
-    .map((el) => getComputedStyle(el).fontFamily.split(',')[0].trim().replace(/["']/g, '')))];
+    .map((el) => getComputedStyle(el).fontFamily)
+    .filter((ff) => !/monospace\s*$/i.test(ff))
+    .map((ff) => ff.split(',')[0].trim().replace(/["']/g, '')))];
   const notLoaded = used.filter((u) =>
     !loaded.some((l) => l.toLowerCase() === u.toLowerCase()) &&
     !/^(sans-serif|serif|monospace|system-ui|-apple-system|inherit)$/i.test(u));
@@ -200,6 +240,17 @@ function inspectLinks() {
       const layout = await page.evaluate(inspectLayout);
       if (layout.hScroll) warn(`[${w}px] 가로 스크롤 생김 (페이지 폭 ${layout.scrollWidth}px > 화면 ${layout.vw}px)`);
       layout.overflow.forEach((o) => warn(`[${w}px] 화면 밖으로 넘침: ${o}`));
+
+      // 글자 크기는 폭마다 달라질 수 있으므로 모바일(375)과 데스크톱(1280)에서 본다
+      if (w === 375 || w === 1280) {
+        const rd = await page.evaluate(inspectReadability);
+        rd.small.slice(0, 10).forEach((m) => warn(`[${w}px] 글자가 작음 ${m}`));
+        if (rd.small.length > 10) warn(`[${w}px] 작은 글자 ${rd.small.length - 10}곳 더 있음`);
+        if (w === 1280) {
+          rd.longSent.slice(0, 8).forEach((m) => warn(`문장이 김 ${m}`));
+          rd.longPara.slice(0, 5).forEach((m) => warn(`문단이 김 ${m}`));
+        }
+      }
       console.log(`✓ ${w}px 스크린샷: ${file}`);
 
       // 폰트·대비·head·링크는 화면 폭과 상관없으므로 1280px에서 한 번만
