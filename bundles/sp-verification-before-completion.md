@@ -1,4 +1,4 @@
-<!-- 스킬 번들: sp-verification-before-completion | 원본: https://github.com/codersongpro/skill/tree/main/skills/sp-verification-before-completion -->
+<!-- 스킬 번들: sp-verification-before-completion | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-review/references/sp-verification-before-completion/guide.md -->
 ---
 name: "sp-verification-before-completion"
 description: "완료전검증: 완료 선언 전에 실제 명령·결과·변경 내용을 확인해 근거 있는 마무리를 합니다. 한국어 요청 “완료전검증”, “완료전검증 스킬”에 적용합니다. 이런 말에도 씁니다: 다 됐어? 확인해줘, 완료 전에 검증, 진짜 되는지 테스트."

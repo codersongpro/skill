@@ -1,4 +1,4 @@
-<!-- 스킬 번들: file-organizer | 원본: https://github.com/codersongpro/skill/tree/main/skills/file-organizer -->
+<!-- 스킬 번들: file-organizer | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/file-organizer/SKILL.md -->
 ---
 name: file-organizer
 description: "내 컴퓨터의 폴더를 코드로 안전하게 정리한다. 사진·영상을 촬영일(EXIF) 기준 연/월 폴더로 나누고 날짜 이름으로 바꾸기, 다운로드 폴더를 문서·이미지·영상·압축·설치파일로 분류, 내용이 같은 중복 파일 찾기, 규칙대로 이름 일괄 변경, 정리 되돌리기. 기본은 미리보기이고 삭제는 하지 않는다. '사진 날짜별로 정리해줘', '다운로드 폴더 정리', '중복 사진 찾아줘', '파일 이름 한꺼번에 바꿔줘', '폰 백업 사진 정리'처럼 호출어가 없어도 로컬 파일 정리 요청이면 이 스킬을 쓴다. 호출어: 파일정리, /파일정리."

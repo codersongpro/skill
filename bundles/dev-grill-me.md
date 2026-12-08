@@ -1,4 +1,4 @@
-<!-- 스킬 번들: dev-grill-me | 원본: https://github.com/codersongpro/skill/tree/main/skills/dev-grill-me -->
+<!-- 스킬 번들: dev-grill-me | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-shape/references/dev-grill-me/guide.md -->
 ---
 name: "dev-grill-me"
 description: "아이디어검토: 아이디어·계획·문서를 라운드별 질문으로 집요하게 파고들어 결정을 하나씩 확정합니다. 한국어 요청 “아이디어검토”, “아이디어검토 스킬”, “@아이디어검토”에 적용합니다. 이런 말에도 씁니다: 내 아이디어 검증해줘, 계획 허점 찾아줘, 날카롭게 따져줘."

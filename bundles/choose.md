@@ -1,4 +1,4 @@
-<!-- 스킬 번들: choose | 원본: https://github.com/codersongpro/skill/tree/main/skills/choose -->
+<!-- 스킬 번들: choose | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/choose/SKILL.md -->
 ---
 name: choose
 description: "선택: 여러 대안(제품, 숙소, 여행지, 학교·전형, 일정, 진로, 서비스 등) 중 무엇을 고를지 고민될 때 정보 제공과 질문을 통해 사용자가 스스로 결정할 때까지 돕습니다. 간편 호출어: 선택, /선택."
@@ -191,7 +191,7 @@ policy:
 상황별 추천
 - ○○가 가장 중요하면 → A
 - ○○가 중요하면 → B
-- 결론이 바뀌는 조건: 
+- 결론이 바뀌는 조건:
 
 다음 질문 (최대 3개)
 1.

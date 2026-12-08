@@ -1,4 +1,4 @@
-<!-- 스킬 번들: songpro-idea | 원본: https://github.com/codersongpro/skill/tree/main/skills/songpro-idea -->
+<!-- 스킬 번들: songpro-idea | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-idea/SKILL.md -->
 ---
 name: songpro-idea
 description: "앱·웹서비스, 수업, 연수, 행사, 부업·사업 아이디어를 사용자 문제, 기존 대안, 차별성, 실행 가능성, 위험 기준으로 냉정하게 평가하고 MVP와 가장 싼 검증 방법을 제안한다. '이 아이디어 어때', '만들 가치가 있을까', '기능 뭐부터', '사업성 봐줘', '브레인스토밍한 거 골라줘'처럼 호출어가 없어도 아이디어 평가·선별 요청이면 이 스킬을 쓴다. 평가가 끝나고 개발 명세가 필요하면 prd 스킬로 넘긴다. 호출어: 아이디어, /아이디어."

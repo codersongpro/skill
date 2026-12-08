@@ -1,4 +1,4 @@
-<!-- 스킬 번들: dev-setup-matt-pocock-skills | 원본: https://github.com/codersongpro/skill/tree/main/skills/dev-setup-matt-pocock-skills -->
+<!-- 스킬 번들: dev-setup-matt-pocock-skills | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-flow/references/dev-setup-matt-pocock-skills/guide.md -->
 ---
 name: "dev-setup-matt-pocock-skills"
 description: "개발스킬설정안내: 프로젝트에 개발 스킬을 안전하게 설치·연결하기 위한 현재 상태 점검과 설정 절차를 안내합니다. 한국어 요청 “개발스킬설정안내”, “개발스킬설정안내 스킬”, “@개발스킬설정안내”에 적용합니다. 이런 말에도 씁니다: 개발 스킬 설정, 이슈 트래커 연결, 스킬 초기 세팅."
@@ -32,11 +32,11 @@ metadata:
 
 이 스킬의 영어 원문과 같은 커밋에서 보조 자료를 확인했습니다.
 
-- [`references/domain.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-setup-matt-pocock-skills/references/domain.md)
-- [`references/issue-tracker-github.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-setup-matt-pocock-skills/references/issue-tracker-github.md)
-- [`references/issue-tracker-gitlab.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-setup-matt-pocock-skills/references/issue-tracker-gitlab.md)
-- [`references/issue-tracker-local.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-setup-matt-pocock-skills/references/issue-tracker-local.md)
-- [`references/triage-labels.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-setup-matt-pocock-skills/references/triage-labels.md)
+- [`references/domain.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-flow/references/dev-setup-matt-pocock-skills/references/domain.md)
+- [`references/issue-tracker-github.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-flow/references/dev-setup-matt-pocock-skills/references/issue-tracker-github.md)
+- [`references/issue-tracker-gitlab.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-flow/references/dev-setup-matt-pocock-skills/references/issue-tracker-gitlab.md)
+- [`references/issue-tracker-local.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-flow/references/dev-setup-matt-pocock-skills/references/issue-tracker-local.md)
+- [`references/triage-labels.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-flow/references/dev-setup-matt-pocock-skills/references/triage-labels.md)
 
 [같은 버전의 원본 디렉터리](https://github.com/mattpocock/skills/tree/5c89081d4bbeb3d039a42093653f90bb698d780e/skills/engineering/setup-matt-pocock-skills) · [라이선스](https://github.com/mattpocock/skills/blob/5c89081d4bbeb3d039a42093653f90bb698d780e/LICENSE)
 
@@ -390,11 +390,11 @@ Include the `### Triage labels` sub-block, and write `docs/agents/triage-labels.
 
 Then write the docs files using the seed templates in this skill folder as a starting point:
 
-- [issue-tracker-github.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-setup-matt-pocock-skills/references/issue-tracker-github.md): GitHub issue tracker
-- [issue-tracker-gitlab.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-setup-matt-pocock-skills/references/issue-tracker-gitlab.md): GitLab issue tracker
-- [issue-tracker-local.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-setup-matt-pocock-skills/references/issue-tracker-local.md): local-markdown issue tracker
-- [triage-labels.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-setup-matt-pocock-skills/references/triage-labels.md): label mapping (only if `triage` is installed)
-- [domain.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-setup-matt-pocock-skills/references/domain.md): domain doc consumer rules + layout
+- [issue-tracker-github.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-flow/references/dev-setup-matt-pocock-skills/references/issue-tracker-github.md): GitHub issue tracker
+- [issue-tracker-gitlab.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-flow/references/dev-setup-matt-pocock-skills/references/issue-tracker-gitlab.md): GitLab issue tracker
+- [issue-tracker-local.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-flow/references/dev-setup-matt-pocock-skills/references/issue-tracker-local.md): local-markdown issue tracker
+- [triage-labels.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-flow/references/dev-setup-matt-pocock-skills/references/triage-labels.md): label mapping (only if `triage` is installed)
+- [domain.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-flow/references/dev-setup-matt-pocock-skills/references/domain.md): domain doc consumer rules + layout
 
 For "other" issue trackers, write `docs/agents/issue-tracker.md` from scratch using the user's description.
 

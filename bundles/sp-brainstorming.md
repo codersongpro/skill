@@ -1,4 +1,4 @@
-<!-- 스킬 번들: sp-brainstorming | 원본: https://github.com/codersongpro/skill/tree/main/skills/sp-brainstorming -->
+<!-- 스킬 번들: sp-brainstorming | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-shape/references/sp-brainstorming/guide.md -->
 ---
 name: "sp-brainstorming"
 description: "아이디어구체화: 코드를 작성하기 전에 목표·사용자·제약을 질문으로 정리하고 설계안을 합의합니다. 한국어 요청 “아이디어구체화”, “아이디어구체화 스킬”에 적용합니다. 이런 말에도 씁니다: 만들기 전에 아이디어 정리, 기능 설계 같이 하자, 브레인스토밍."
@@ -202,7 +202,7 @@ UI 주제의 질문이 곧 시각적 질문은 아니다. "여기서 '개성'은
 
 이 스킬의 영어 원문과 같은 커밋에서 보조 자료를 확인했습니다.
 
-- [`references/spec-document-reviewer-prompt.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-brainstorming/references/spec-document-reviewer-prompt.md)
+- [`references/spec-document-reviewer-prompt.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-shape/references/sp-brainstorming/references/spec-document-reviewer-prompt.md)
 
 시각 도우미는 [설치형 visual-companion.md](https://github.com/obra/superpowers/blob/b36e0829c6d0140e93cfef2ca599b1b07d4a7797/skills/brainstorming/visual-companion.md)와 [같은 버전의 실행 도구](https://github.com/obra/superpowers/tree/b36e0829c6d0140e93cfef2ca599b1b07d4a7797/skills/brainstorming/scripts)가 함께 필요합니다. 실행할 수 없는 환경에서는 대화 안에서 저해상도 화면 구조나 비교안을 보여 줍니다.
 

@@ -1,4 +1,4 @@
-<!-- 스킬 번들: sp-subagent-driven-development | 원본: https://github.com/codersongpro/skill/tree/main/skills/sp-subagent-driven-development -->
+<!-- 스킬 번들: sp-subagent-driven-development | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-subagent-driven-development/guide.md -->
 ---
 name: "sp-subagent-driven-development"
 description: "에이전트협업개발: 큰 구현 계획을 독립 에이전트 작업과 두 단계 검토 흐름으로 운영합니다. 한국어 요청 “에이전트협업개발”, “에이전트협업개발 스킬”에 적용합니다. 이런 말에도 씁니다: 하위 에이전트로 개발, 작업별 에이전트 배정."
@@ -32,13 +32,13 @@ metadata:
 
 이 스킬의 영어 원문과 같은 커밋에서 보조 자료를 확인했습니다.
 
-- [`references/implementer-prompt.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-subagent-driven-development/references/implementer-prompt.md)
-- [`references/task-reviewer-prompt.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-subagent-driven-development/references/task-reviewer-prompt.md)
-- [`references/re-review-prompt.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-subagent-driven-development/references/re-review-prompt.md)
-- [`scripts/sdd-workspace`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-subagent-driven-development/scripts/sdd-workspace)
-- [`scripts/task-brief`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-subagent-driven-development/scripts/task-brief)
-- [`scripts/review-package`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-subagent-driven-development/scripts/review-package)
-- [`references/code-reviewer.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-subagent-driven-development/references/code-reviewer.md) · [원본](https://github.com/obra/superpowers/blob/b36e0829c6d0140e93cfef2ca599b1b07d4a7797/skills/requesting-code-review/code-reviewer.md)
+- [`references/implementer-prompt.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-subagent-driven-development/references/implementer-prompt.md)
+- [`references/task-reviewer-prompt.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-subagent-driven-development/references/task-reviewer-prompt.md)
+- [`references/re-review-prompt.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-subagent-driven-development/references/re-review-prompt.md)
+- [`scripts/sdd-workspace`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-subagent-driven-development/scripts/sdd-workspace)
+- [`scripts/task-brief`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-subagent-driven-development/scripts/task-brief)
+- [`scripts/review-package`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-subagent-driven-development/scripts/review-package)
+- [`references/code-reviewer.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-subagent-driven-development/references/code-reviewer.md) · [원본](https://github.com/obra/superpowers/blob/b36e0829c6d0140e93cfef2ca599b1b07d4a7797/skills/requesting-code-review/code-reviewer.md)
 
 최종 코드 리뷰 양식도 같은 상위 저장소 커밋에서 가져왔습니다. 하위 에이전트는 사용 권한과 도구가 있을 때만 이용합니다. 대화 환경에서는 직접 구현과 검증을 수행하고 실제 수행자를 밝힙니다.
 
@@ -723,7 +723,7 @@ and fix-round diffs need it.
   fix-loop rounds 1-3 resume this agent.
 - Never dispatch multiple implementation subagents in parallel (conflicts).
 
-Template: [implementer-prompt.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-subagent-driven-development/references/implementer-prompt.md)
+Template: [implementer-prompt.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-subagent-driven-development/references/implementer-prompt.md)
 
 ### 2. Handle the report
 
@@ -791,7 +791,7 @@ complete: you hold the plan and cross-task context the reviewer
 lacks. If you confirm an item is a real gap, treat it as a failed spec
 review — it enters the fix loop with the other findings.
 
-Template: [task-reviewer-prompt.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-subagent-driven-development/references/task-reviewer-prompt.md)
+Template: [task-reviewer-prompt.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-subagent-driven-development/references/task-reviewer-prompt.md)
 
 ### 4. The fix loop
 
@@ -837,7 +837,7 @@ whole suite.
 
 **The re-review is scoped.** Run `scripts/review-package PLAN_FILE FIX_BASE HEAD`
 where FIX_BASE is the head the previous review saw, and dispatch
-[re-review-prompt.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-subagent-driven-development/references/re-review-prompt.md) with the findings list, the
+[re-review-prompt.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-subagent-driven-development/references/re-review-prompt.md) with the findings list, the
 brief, the report file, and the printed diff path. The re-reviewer verdicts
 each finding ADDRESSED or NOT ADDRESSED and flags new breakage in the fix
 diff only. New Critical/Important breakage in the fix diff joins the open
@@ -903,7 +903,7 @@ Per-finding fixers each rebuild context and re-run suites; a real
 session's final-review fix wave cost more than all its tasks combined.
 Then run exactly one scoped re-review of the fix wave
 (`scripts/review-package PLAN_FILE FIX_BASE HEAD` over the fix range,
-[re-review-prompt.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-subagent-driven-development/references/re-review-prompt.md)).
+[re-review-prompt.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-subagent-driven-development/references/re-review-prompt.md)).
 Adjudicate any residual findings as in the task loop's breaker: park with
 rulings, or rule on the load-bearing ones and ledger what you decided. Only
 the four classes above stop you here. There is no second fix wave —
@@ -1352,9 +1352,9 @@ Subagent (general-purpose):
 
 이 스킬의 계산 코드와 예시 데이터는 번들에 넣지 않고 아래 원본 링크로만 둡니다.
 
-- `scripts/review-package`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-subagent-driven-development/scripts/review-package
-- `scripts/sdd-workspace`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-subagent-driven-development/scripts/sdd-workspace
-- `scripts/task-brief`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-subagent-driven-development/scripts/task-brief
+- `scripts/review-package`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-subagent-driven-development/scripts/review-package
+- `scripts/sdd-workspace`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-subagent-driven-development/scripts/sdd-workspace
+- `scripts/task-brief`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-subagent-driven-development/scripts/task-brief
 
 쓰는 법
 1. 코드를 실행할 수 있는 환경이면 위 링크에서 파일을 그대로 내려받아 실행합니다. 예: `curl -sLO <링크>` 또는 파이썬 `urllib.request.urlretrieve(<링크>, <파일이름>)`. 본문에 나오는 `scripts/…` 경로는 내려받은 파일 위치로 바꿔 씁니다.

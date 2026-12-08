@@ -1,4 +1,4 @@
-<!-- 스킬 번들: sp-dispatching-parallel-agents | 원본: https://github.com/codersongpro/skill/tree/main/skills/sp-dispatching-parallel-agents -->
+<!-- 스킬 번들: sp-dispatching-parallel-agents | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-dispatching-parallel-agents/guide.md -->
 ---
 name: "sp-dispatching-parallel-agents"
 description: "병렬작업배정: 서로 의존하지 않는 조사·검토·구현 작업을 나눠 동시에 진행할 수 있게 설계합니다. 한국어 요청 “병렬작업배정”, “병렬작업배정 스킬”에 적용합니다. 이런 말에도 씁니다: 여러 작업 동시에, 병렬로 나눠서 처리, 에이전트 여러 개."

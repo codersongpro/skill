@@ -1,4 +1,4 @@
-<!-- 스킬 번들: new-hwpx-master | 원본: https://github.com/codersongpro/skill/tree/main/skills/new-hwpx-master -->
+<!-- 스킬 번들: new-hwpx-master | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/new-hwpx-master/SKILL.md -->
 ---
 name: new-hwpx-master
 description: "사용자가 첨부한 한글(HWPX) 공문·기안문·계획서·안내문 양식에 주제에 맞는 내용을 채워 서식이 유지된 .hwpx 파일로 돌려준다. 'hwpx 양식 채워줘', '이 한글 파일에 공문 써줘', '기안문 작성해서 한글 파일로', '양식 그대로 내용만 바꿔줘'처럼 .hwpx 파일이 첨부되었거나 한글 문서 결과물을 요구하면 반드시 이 스킬을 쓴다. .hwp(구버전 바이너리)는 직접 수정할 수 없으므로 한글에서 HWPX로 다시 저장해 달라고 안내한다."

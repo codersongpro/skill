@@ -1,4 +1,4 @@
-<!-- 스킬 번들: dev-tdd | 원본: https://github.com/codersongpro/skill/tree/main/skills/dev-tdd -->
+<!-- 스킬 번들: dev-tdd | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/dev-tdd/guide.md -->
 ---
 name: "dev-tdd"
 description: "테스트주도개발: 행동을 먼저 검증하는 작은 테스트를 작성하고 구현을 단계적으로 진행합니다. 한국어 요청 “테스트주도개발”, “테스트주도개발 스킬”, “@테스트주도개발”에 적용합니다. 이런 말에도 씁니다: 테스트 먼저 작성, TDD로 개발, 레드 그린 리팩터."
@@ -32,8 +32,8 @@ metadata:
 
 이 스킬의 영어 원문과 같은 커밋에서 보조 자료를 확인했습니다.
 
-- [`references/tests.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-tdd/references/tests.md)
-- [`references/mocking.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-tdd/references/mocking.md)
+- [`references/tests.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/dev-tdd/references/tests.md)
+- [`references/mocking.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/dev-tdd/references/mocking.md)
 
 [같은 버전의 원본 디렉터리](https://github.com/mattpocock/skills/tree/321658273cb1d20b76026717d027d505790106d4/skills/engineering/tdd) · [라이선스](https://github.com/mattpocock/skills/blob/321658273cb1d20b76026717d027d505790106d4/LICENSE)
 
@@ -163,7 +163,7 @@ When exploring the codebase, read `CONTEXT.md` (if it exists) so test names and 
 
 Tests verify behavior through public interfaces, not implementation details. Code can change entirely; tests shouldn't. A good test reads like a specification: "user can checkout with valid cart" tells you exactly what capability exists, and it survives refactors because it doesn't care about internal structure.
 
-See [tests.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-tdd/references/tests.md) for examples and [mocking.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-tdd/references/mocking.md) for mocking guidelines.
+See [tests.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/dev-tdd/references/tests.md) for examples and [mocking.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/dev-tdd/references/mocking.md) for mocking guidelines.
 
 ## Seams: where tests go
 

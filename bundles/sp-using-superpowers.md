@@ -1,4 +1,4 @@
-<!-- 스킬 번들: sp-using-superpowers | 원본: https://github.com/codersongpro/skill/tree/main/skills/sp-using-superpowers -->
+<!-- 스킬 번들: sp-using-superpowers | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-flow/references/sp-using-superpowers/guide.md -->
 ---
 name: "sp-using-superpowers"
 description: "개발흐름시작: 작업의 성격에 따라 Superpowers의 설계·계획·테스트·검증 흐름을 시작합니다. 한국어 요청 “개발흐름시작”, “개발흐름시작 스킬”에 적용합니다. 이런 말에도 씁니다: 개발 시작, 어떤 개발 스킬 쓸지 골라줘."
@@ -32,11 +32,11 @@ metadata:
 
 이 스킬의 영어 원문과 같은 커밋에서 보조 자료를 확인했습니다.
 
-- [`references/antigravity-tools.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-using-superpowers/references/antigravity-tools.md)
-- [`references/codex-tools.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-using-superpowers/references/codex-tools.md)
-- [`references/gemini-tools.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-using-superpowers/references/gemini-tools.md)
-- [`references/hermes-tools.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-using-superpowers/references/hermes-tools.md)
-- [`references/pi-tools.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-using-superpowers/references/pi-tools.md)
+- [`references/antigravity-tools.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-flow/references/sp-using-superpowers/references/antigravity-tools.md)
+- [`references/codex-tools.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-flow/references/sp-using-superpowers/references/codex-tools.md)
+- [`references/gemini-tools.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-flow/references/sp-using-superpowers/references/gemini-tools.md)
+- [`references/hermes-tools.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-flow/references/sp-using-superpowers/references/hermes-tools.md)
+- [`references/pi-tools.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-flow/references/sp-using-superpowers/references/pi-tools.md)
 
 현재 사용하는 환경의 도구 대응표 하나를 고릅니다. 지원 여부는 현재 세션에 표시된 기능을 기준으로 판단합니다.
 

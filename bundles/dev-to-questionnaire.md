@@ -1,4 +1,4 @@
-<!-- 스킬 번들: dev-to-questionnaire | 원본: https://github.com/codersongpro/skill/tree/main/skills/dev-to-questionnaire -->
+<!-- 스킬 번들: dev-to-questionnaire | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/questionnaire/references/dev-to-questionnaire/guide.md -->
 ---
 name: "dev-to-questionnaire"
 description: "질문지제작: 결정에 필요한 답을 얻을 수 있도록 부담이 적고 분석 가능한 질문지를 작성합니다. 한국어 요청 “질문지제작”, “질문지제작 스킬”, “@질문지제작”에 적용합니다. 이런 말에도 씁니다: 질문지 만들어줘, 설문 문항 설계, 요구사항 질문 목록."

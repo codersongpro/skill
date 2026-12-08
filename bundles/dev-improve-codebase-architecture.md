@@ -1,4 +1,4 @@
-<!-- 스킬 번들: dev-improve-codebase-architecture | 원본: https://github.com/codersongpro/skill/tree/main/skills/dev-improve-codebase-architecture -->
+<!-- 스킬 번들: dev-improve-codebase-architecture | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-plan/references/dev-improve-codebase-architecture/guide.md -->
 ---
 name: "dev-improve-codebase-architecture"
 description: "코드구조개선: 현재 코드베이스의 구조 문제를 근거와 함께 찾고 단계적 개선안을 비교합니다. 한국어 요청 “코드구조개선”, “코드구조개선 스킬”, “@코드구조개선”에 적용합니다. 이런 말에도 씁니다: 코드 구조 개선, 리팩터링 계획, 아키텍처 점검."
@@ -32,7 +32,7 @@ metadata:
 
 이 스킬의 영어 원문과 같은 커밋에서 보조 자료를 확인했습니다.
 
-- [`references/HTML-REPORT.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-improve-codebase-architecture/references/HTML-REPORT.md)
+- [`references/HTML-REPORT.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-plan/references/dev-improve-codebase-architecture/references/HTML-REPORT.md)
 
 [같은 버전의 원본 디렉터리](https://github.com/mattpocock/skills/tree/321658273cb1d20b76026717d027d505790106d4/skills/engineering/improve-codebase-architecture) · [라이선스](https://github.com/mattpocock/skills/blob/321658273cb1d20b76026717d027d505790106d4/LICENSE)
 
@@ -268,7 +268,7 @@ End the report with a **Top recommendation** section: which candidate you'd tack
 
 **ADR conflicts**: if a candidate contradicts an existing ADR, only surface it when the friction is real enough to warrant revisiting the ADR. Mark it clearly in the card (e.g. a warning callout: _"contradicts ADR-0007, but worth reopening because…"_). Don't list every theoretical refactor an ADR forbids.
 
-See [HTML-REPORT.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-improve-codebase-architecture/references/HTML-REPORT.md) for the full HTML scaffold, diagram patterns, and styling guidance.
+See [HTML-REPORT.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-plan/references/dev-improve-codebase-architecture/references/HTML-REPORT.md) for the full HTML scaffold, diagram patterns, and styling guidance.
 
 Do NOT propose interfaces yet. After the file is written, ask the user: "Which of these would you like to explore?"
 

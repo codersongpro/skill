@@ -1,4 +1,4 @@
-<!-- 스킬 번들: dev-triage | 원본: https://github.com/codersongpro/skill/tree/main/skills/dev-triage -->
+<!-- 스킬 번들: dev-triage | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-flow/references/dev-triage/guide.md -->
 ---
 name: "dev-triage"
 description: "이슈우선순위분류: 여러 이슈·PR·요청을 영향도와 긴급도에 따라 분류하고 다음 행동을 정합니다. 한국어 요청 “이슈우선순위분류”, “이슈우선순위분류 스킬”, “@이슈우선순위분류”에 적용합니다. 이런 말에도 씁니다: 이슈 분류해줘, 우선순위 정해줘, 버그 리포트 정리."
@@ -32,8 +32,8 @@ metadata:
 
 이 스킬의 영어 원문과 같은 커밋에서 보조 자료를 확인했습니다.
 
-- [`references/AGENT-BRIEF.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-triage/references/AGENT-BRIEF.md)
-- [`references/OUT-OF-SCOPE.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-triage/references/OUT-OF-SCOPE.md)
+- [`references/AGENT-BRIEF.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-flow/references/dev-triage/references/AGENT-BRIEF.md)
+- [`references/OUT-OF-SCOPE.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-flow/references/dev-triage/references/OUT-OF-SCOPE.md)
 
 [같은 버전의 원본 디렉터리](https://github.com/mattpocock/skills/tree/321658273cb1d20b76026717d027d505790106d4/skills/engineering/triage) · [라이선스](https://github.com/mattpocock/skills/blob/321658273cb1d20b76026717d027d505790106d4/LICENSE)
 
@@ -428,8 +428,8 @@ Every comment or issue posted to the issue tracker during triage **must** start 
 
 ## Reference docs
 
-- [AGENT-BRIEF.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-triage/references/AGENT-BRIEF.md): how to write durable agent briefs
-- [OUT-OF-SCOPE.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-triage/references/OUT-OF-SCOPE.md): how the `.out-of-scope/` knowledge base works
+- [AGENT-BRIEF.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-flow/references/dev-triage/references/AGENT-BRIEF.md): how to write durable agent briefs
+- [OUT-OF-SCOPE.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-flow/references/dev-triage/references/OUT-OF-SCOPE.md): how the `.out-of-scope/` knowledge base works
 
 ## Roles
 
@@ -486,13 +486,13 @@ Show counts and a one-line summary per item. Let the maintainer pick.
 4. **Grill (if needed).** If the request needs fleshing out, call the Skill tool twice, for "grilling" and "domain-modeling", and grill it into shape a round of questions at a time, sharpening domain terms and updating `CONTEXT.md`/ADRs inline as decisions land.
 
 5. **Apply the outcome:**
-   - `ready-for-agent`: post an agent brief comment ([AGENT-BRIEF.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-triage/references/AGENT-BRIEF.md)).
+   - `ready-for-agent`: post an agent brief comment ([AGENT-BRIEF.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-flow/references/dev-triage/references/AGENT-BRIEF.md)).
    - `ready-for-human`: same structure as an agent brief, but note why it can't be delegated (judgment calls, external access, design decisions, manual testing).
    - `needs-info`: post triage notes (template below).
    - For `wontfix`, close the issue, with the comment depending on *why*:
      - **Already implemented**: the change already exists in the codebase. Point to where it lives; do **not** write to `.out-of-scope/` (that KB is for *rejected* requests, not built ones).
      - **Rejected (bug)**: give a polite explanation, then close.
-     - **Rejected (enhancement)**: write to `.out-of-scope/`, link to it from a comment, then close ([OUT-OF-SCOPE.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-triage/references/OUT-OF-SCOPE.md)).
+     - **Rejected (enhancement)**: write to `.out-of-scope/`, link to it from a comment, then close ([OUT-OF-SCOPE.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-flow/references/dev-triage/references/OUT-OF-SCOPE.md)).
    - `needs-triage`: apply the role. Optional comment if there's partial progress.
 
 ## Quick state override

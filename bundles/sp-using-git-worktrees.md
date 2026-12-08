@@ -1,4 +1,4 @@
-<!-- 스킬 번들: sp-using-git-worktrees | 원본: https://github.com/codersongpro/skill/tree/main/skills/sp-using-git-worktrees -->
+<!-- 스킬 번들: sp-using-git-worktrees | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-using-git-worktrees/guide.md -->
 ---
 name: "sp-using-git-worktrees"
 description: "작업공간분리: 기존 작업을 건드리지 않고 별도 Git 작업공간에서 기능 개발·검증을 시작합니다. 한국어 요청 “작업공간분리”, “작업공간분리 스킬”에 적용합니다. 이런 말에도 씁니다: 워크트리 만들어줘, 브랜치 따로 작업, 작업공간 분리."

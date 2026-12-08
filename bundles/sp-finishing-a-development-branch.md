@@ -1,4 +1,4 @@
-<!-- 스킬 번들: sp-finishing-a-development-branch | 원본: https://github.com/codersongpro/skill/tree/main/skills/sp-finishing-a-development-branch -->
+<!-- 스킬 번들: sp-finishing-a-development-branch | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-ship/references/sp-finishing-a-development-branch/guide.md -->
 ---
 name: "sp-finishing-a-development-branch"
 description: "개발마무리: 개발이 끝난 뒤 테스트·변경 상태를 확인하고 병합·PR·보관 중 다음 행동을 정합니다. 한국어 요청 “개발마무리”, “개발마무리 스킬”에 적용합니다. 이런 말에도 씁니다: 개발 끝났어 마무리, 브랜치 정리, 머지할까 PR 올릴까."

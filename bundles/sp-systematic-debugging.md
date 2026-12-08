@@ -1,4 +1,4 @@
-<!-- 스킬 번들: sp-systematic-debugging | 원본: https://github.com/codersongpro/skill/tree/main/skills/sp-systematic-debugging -->
+<!-- 스킬 번들: sp-systematic-debugging | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-debug/references/sp-systematic-debugging/guide.md -->
 ---
 name: "sp-systematic-debugging"
 description: "체계적디버깅: 추측으로 고치지 않고 재현·원인 추적·수정·재발 방지의 순서로 버그를 해결합니다. 한국어 요청 “체계적디버깅”, “체계적디버깅 스킬”에 적용합니다. 이런 말에도 씁니다: 버그 고쳐줘, 테스트가 실패해, 에러 나, 왜 안 되는지 모르겠어."
@@ -228,10 +228,10 @@ metadata:
 
 이 스킬의 영어 원문과 같은 커밋에서 보조 자료를 확인했습니다.
 
-- [`references/root-cause-tracing.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-systematic-debugging/references/root-cause-tracing.md)
-- [`references/defense-in-depth.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-systematic-debugging/references/defense-in-depth.md)
-- [`references/condition-based-waiting.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-systematic-debugging/references/condition-based-waiting.md)
-- [`references/condition-based-waiting-example.ts`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-systematic-debugging/references/condition-based-waiting-example.ts)
+- [`references/root-cause-tracing.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-debug/references/sp-systematic-debugging/references/root-cause-tracing.md)
+- [`references/defense-in-depth.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-debug/references/sp-systematic-debugging/references/defense-in-depth.md)
+- [`references/condition-based-waiting.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-debug/references/sp-systematic-debugging/references/condition-based-waiting.md)
+- [`references/condition-based-waiting-example.ts`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-debug/references/sp-systematic-debugging/references/condition-based-waiting-example.ts)
 
 대기 예제는 조건 대기 문서와 함께 읽습니다. 실제 수정 전에는 재현 및 검증 범위에 맞는 입력을 사용합니다.
 

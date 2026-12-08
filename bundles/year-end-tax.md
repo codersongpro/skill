@@ -1,4 +1,4 @@
-<!-- 스킬 번들: year-end-tax | 원본: https://github.com/codersongpro/skill/tree/main/skills/year-end-tax -->
+<!-- 스킬 번들: year-end-tax | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/year-end-tax/SKILL.md -->
 ---
 name: year-end-tax
 description: "연말정산 미리보기: 근로소득자의 2026년 귀속 연말정산 결정세액과 환급·추가납부액을 코드로 계산하고, 연금저축·IRP 추가 납입, 카드 사용 수단, 월세 공제처럼 남은 기간에 할 수 있는 행동의 효과를 원 단위로 보여 준다. '연말정산 얼마 돌려받아?', '13월의 월급 계산', 'IRP 더 넣으면 얼마 환급?', '체크카드 써야 해 신용카드 써야 해?', '세금 토해내야 해?'처럼 호출어가 없어도 근로소득 연말정산 계산이면 이 스킬을 쓴다. 호출어: 연말정산, /연말정산."

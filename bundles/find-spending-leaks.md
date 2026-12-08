@@ -1,4 +1,4 @@
-<!-- 스킬 번들: find-spending-leaks | 원본: https://github.com/codersongpro/skill/tree/main/skills/find-spending-leaks -->
+<!-- 스킬 번들: find-spending-leaks | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/find-spending-leaks/SKILL.md -->
 ---
 name: "find-spending-leaks"
 description: "생활비새는곳찾기: 카드·계좌 지출 내역에서 중복 집계·반복 비용·조정 가능한 생활비를 찾을 때 사용합니다. 간편 호출어: 생활비새는곳찾기."

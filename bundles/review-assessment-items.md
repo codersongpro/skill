@@ -1,4 +1,4 @@
-<!-- 스킬 번들: review-assessment-items | 원본: https://github.com/codersongpro/skill/tree/main/skills/review-assessment-items -->
+<!-- 스킬 번들: review-assessment-items | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/performance-assessment/references/review-assessment-items/guide.md -->
 ---
 name: "review-assessment-items"
 description: "평가문항검수: 이미 만든 평가문항의 정답·표현·조건·채점 기준을 검토할 때 사용합니다. 간편 호출어: 평가문항검수."
@@ -88,7 +88,7 @@ metadata:
 초등 5학년 분수 문항을 검수해 주세요. 문제: 1/2과 같은 분수를 하나 고르세요. ①2/4 ②3/6 ③2/3 ④3/4. 작성자 정답: ①. 배점 4점.
 ```
 
-다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/review-assessment-items/examples.md)를 참조합니다.
+다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/performance-assessment/references/review-assessment-items/examples.md)를 참조합니다.
 
 ## 참고 파일
 

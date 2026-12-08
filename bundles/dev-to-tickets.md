@@ -1,4 +1,4 @@
-<!-- 스킬 번들: dev-to-tickets | 원본: https://github.com/codersongpro/skill/tree/main/skills/dev-to-tickets -->
+<!-- 스킬 번들: dev-to-tickets | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-plan/references/dev-to-tickets/guide.md -->
 ---
 name: "dev-to-tickets"
 description: "개발티켓분할: 요구사항을 독립적으로 검증 가능한 작은 개발 티켓으로 나눕니다. 한국어 요청 “개발티켓분할”, “개발티켓분할 스킬”, “@개발티켓분할”에 적용합니다. 이런 말에도 씁니다: 이슈로 쪼개줘, 작업 티켓 나눠줘, 할 일 단위로 분할."

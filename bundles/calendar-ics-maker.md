@@ -1,4 +1,4 @@
-<!-- 스킬 번들: calendar-ics-maker | 원본: https://github.com/codersongpro/skill/tree/main/skills/calendar-ics-maker -->
+<!-- 스킬 번들: calendar-ics-maker | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/calendar-ics-maker/SKILL.md -->
 ---
 name: calendar-ics-maker
 description: "학사일정표·가정통신문 일정·학원/가족 일정·연수 일정을 캘린더 파일(.ics)로 바꿔 구글·애플·아웃룩·삼성 캘린더에 한 번에 등록하게 한다. '2026. 3. 2.(월)', '3/16~3/20', '오후 2시~4시'처럼 제각각인 날짜·시간을 코드로 해석하고, 알림(하루 전 등), 기간 일정, 대상별(엄마·아빠·첫째, 학년별) 파일 나누기를 지원한다. '이 일정 캘린더에 넣어줘', '학사일정 구글캘린더로', '가정통신문 일정 등록', '한꺼번에 캘린더 등록', 'ics 만들어줘'처럼 호출어가 없어도 일정을 캘린더로 옮기는 요청이면 이 스킬을 쓴다. 일정 충돌 조정은 coordinate-family-schedule을 쓴다. 호출어: 캘린더변환, /캘린더변환."

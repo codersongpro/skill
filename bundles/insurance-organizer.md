@@ -1,4 +1,4 @@
-<!-- 스킬 번들: insurance-organizer | 원본: https://github.com/codersongpro/skill/tree/main/skills/insurance-organizer -->
+<!-- 스킬 번들: insurance-organizer | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/insurance-organizer/SKILL.md -->
 ---
 name: insurance-organizer
 description: "보험정리: 가족이 든 보험증권(PDF·사진·표)을 보장 내역 표로 옮기고, 사람별 보장 지도, 겹치는 보장(실손·일상생활배상책임은 중복 보상 안 됨), 점검 항목에서 비어 있는 곳, 월 보험료·갱신형 비중·만기를 코드로 정리한다. 상품 추천·해지 권유는 하지 않는다. '보험 정리해줘', '보험 겹치는 거 있어?', '실비 두 개야', '보험료 너무 많이 내나?', '보장 분석'처럼 호출어가 없어도 가족 보험 정리면 이 스킬을 쓴다. 호출어: 보험정리."

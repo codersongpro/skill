@@ -1,4 +1,4 @@
-<!-- 스킬 번들: songpro-project | 원본: https://github.com/codersongpro/skill/tree/main/skills/songpro-project -->
+<!-- 스킬 번들: songpro-project | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-project/SKILL.md -->
 ---
 name: songpro-project
 description: "앱 개발, 보고서·공모전, 연수·워크숍, 교재 집필, 행사 준비 같은 프로젝트를 목표, 범위, 산출물, 마일스톤, 결정 사항, 리스크 중심으로 구조화하고 다음 행동을 정한다. '일이 너무 많아 정리해줘', '우선순위 잡아줘', '로드맵', '마감까지 뭐부터 해야 해', '진행 상황 정리'처럼 호출어가 없어도 여러 작업을 묶어 관리하는 요청이면 이 스킬을 쓴다. 결재·제출용 계획서 문서는 songpro-gyehoek, 개발 명세서는 prd 스킬을 쓴다. 호출어: 프로젝트, /프로젝트."

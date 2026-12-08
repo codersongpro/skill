@@ -1,4 +1,4 @@
-<!-- 스킬 번들: prepare-secondhand-sale | 원본: https://github.com/codersongpro/skill/tree/main/skills/prepare-secondhand-sale -->
+<!-- 스킬 번들: prepare-secondhand-sale | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/prepare-secondhand-sale/SKILL.md -->
 ---
 name: "prepare-secondhand-sale"
 description: "중고판매도우미: 중고 물품의 상태·시장 근거를 정리해 판매가격 범위와 게시글 초안을 만들 때 사용합니다. 간편 호출어: 중고판매도우미."
@@ -187,7 +187,7 @@ policy:
 - 구성: 본체, 충전기, 박스 (없는 것: ○○)
 - 상태: 작동 정상 / 생활 기스 ○곳(사진 3)
 - 하자: (있는 그대로, 없으면 "알려진 하자 없음")
-- 구매 시기·보증: 
+- 구매 시기·보증:
 - 거래: 직거래 ○○역 / 택배(비용 부담 ○○)
 - 가격: ○원 (네고 가능 범위 명시 여부)
 ```

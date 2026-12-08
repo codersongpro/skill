@@ -1,4 +1,4 @@
-<!-- 스킬 번들: karpathy-guidelines | 원본: https://github.com/codersongpro/skill/tree/main/skills/karpathy-guidelines -->
+<!-- 스킬 번들: karpathy-guidelines | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/karpathy-guidelines/guide.md -->
 ---
 name: karpathy-guidelines
 description: Behavioral guidelines to reduce common LLM coding mistakes. Use when writing, reviewing, or refactoring code to avoid overcomplication, make surgical changes, surface assumptions, and define verifiable success criteria.

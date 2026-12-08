@@ -1,4 +1,4 @@
-<!-- 스킬 번들: dev-diagnosing-bugs | 원본: https://github.com/codersongpro/skill/tree/main/skills/dev-diagnosing-bugs -->
+<!-- 스킬 번들: dev-diagnosing-bugs | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-debug/references/dev-diagnosing-bugs/guide.md -->
 ---
 name: "dev-diagnosing-bugs"
 description: "버그원인진단: 재현 가능한 증거를 바탕으로 버그의 원인을 좁히고 안전한 수정안을 만듭니다. 한국어 요청 “버그원인진단”, “버그원인진단 스킬”, “@버그원인진단”에 적용합니다. 이런 말에도 씁니다: 버그 원인 찾아줘, 왜 안 되지, 이상하게 동작해, 오류 분석."
@@ -32,7 +32,7 @@ metadata:
 
 이 스킬의 영어 원문과 같은 커밋에서 보조 자료를 확인했습니다.
 
-- [`scripts/hitl-loop.template.sh`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-diagnosing-bugs/scripts/hitl-loop.template.sh)
+- [`scripts/hitl-loop.template.sh`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-debug/references/dev-diagnosing-bugs/scripts/hitl-loop.template.sh)
 
 HITL 템플릿은 사용자가 직접 해야 하는 동작을 재현할 때 복사해 사용합니다. 캡처 입력에는 비밀값이나 개인 식별정보를 넣지 않습니다.
 
@@ -229,7 +229,7 @@ Required before declaring done:
 
 이 스킬의 계산 코드와 예시 데이터는 번들에 넣지 않고 아래 원본 링크로만 둡니다.
 
-- `scripts/hitl-loop.template.sh`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-diagnosing-bugs/scripts/hitl-loop.template.sh
+- `scripts/hitl-loop.template.sh`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-debug/references/dev-diagnosing-bugs/scripts/hitl-loop.template.sh
 
 쓰는 법
 1. 코드를 실행할 수 있는 환경이면 위 링크에서 파일을 그대로 내려받아 실행합니다. 예: `curl -sLO <링크>` 또는 파이썬 `urllib.request.urlretrieve(<링크>, <파일이름>)`. 본문에 나오는 `scripts/…` 경로는 내려받은 파일 위치로 바꿔 씁니다.

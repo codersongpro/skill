@@ -1,4 +1,4 @@
-<!-- 스킬 번들: ui-ux-design | 원본: https://github.com/codersongpro/skill/tree/main/skills/ui-ux-design -->
+<!-- 스킬 번들: ui-ux-design | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/ui-ux-design/SKILL.md -->
 ---
 name: ui-ux-design
 description: "디자인: 앱·웹앱·랜딩페이지의 UX 흐름과 UI 스타일을 설계하거나 적용한다. 슬라이드·문서에서는 시각 위계, 타이포그래피, 레이아웃을 보완한다. 벤토 그리드, 글래스모피즘, 에디토리얼 등 24개 테마와 최신에 확인한 디자인 사례를 대상에 맞게 단독 또는 조합으로 추천한다. 호출어는 디자인, /디자인, @디자인, UX/UI 디자인, 화면 디자인."
@@ -38,8 +38,8 @@ metadata:
 
 ## 함께 쓰는 스킬
 
-- 랜딩 제작은 [송프로 랜딩페이지 제작](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-landing.md)의 콘텐츠 흐름, 가독성, 제품 연속성, 화면 검증을 참고한다. 앱이나 문서는 기존 기술 스택과 형식을 유지한다.
-- 슬라이드는 [슬라이드 제작](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-slide.md)과 함께 쓸 수 있다. 문서는 해당 출력 도구나 서식 스킬과 함께 사용한다. 콘텐츠 제작 절차는 해당 스킬에서 따르고, 시각 체계는 이 스킬에서 정한다.
+- 랜딩 제작은 [송프로 랜딩페이지 제작](https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-landing/SKILL.md)의 콘텐츠 흐름, 가독성, 제품 연속성, 화면 검증을 참고한다. 앱이나 문서는 기존 기술 스택과 형식을 유지한다.
+- 슬라이드는 [슬라이드 제작](https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-slide/SKILL.md)과 함께 쓸 수 있다. 문서는 해당 출력 도구나 서식 스킬과 함께 사용한다. 콘텐츠 제작 절차는 해당 스킬에서 따르고, 시각 체계는 이 스킬에서 정한다.
 - 호출 예시로는 `디자인 이 앱의 모바일 가입 흐름을 정리하고 어울리는 UI를 적용해줘`, `슬라이드제작 + 디자인 이 연수자료를 스위스 스타일 중심으로 만들어줘`, `디자인 이 보고서의 표와 제목 스타일을 인쇄용으로 정리해줘`가 있다.
 
 

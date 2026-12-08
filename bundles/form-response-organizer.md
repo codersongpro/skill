@@ -1,4 +1,4 @@
-<!-- 스킬 번들: form-response-organizer | 원본: https://github.com/codersongpro/skill/tree/main/skills/form-response-organizer -->
+<!-- 스킬 번들: form-response-organizer | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/form-response-organizer/SKILL.md -->
 ---
 name: form-response-organizer
 description: "구글폼·네이버폼·학교 설문 응답 파일(CSV·XLSX)을 코드로 정리한다. 중복 제출 정리, 명단 대조로 미제출자·오타·번호 착오 찾기, 문항별 집계(복수 선택 포함), 서술형 응답 요약, 학급별 시트 분리까지 한 번에 한다. '구글폼 결과 정리해줘', '안 낸 사람 누구야', '미제출자 명단 뽑아줘', '설문 집계', '동의서 회수 확인', '체험학습 신청 결과 정리'처럼 호출어가 없어도 설문·신청·동의서 응답 처리 요청이면 이 스킬을 쓴다. 반복 업무 자체를 자동화하는 설계는 automation-advisor를 쓴다. 호출어: 설문정리, 폼정리, /설문정리."

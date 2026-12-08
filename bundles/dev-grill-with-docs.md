@@ -1,4 +1,4 @@
-<!-- 스킬 번들: dev-grill-with-docs | 원본: https://github.com/codersongpro/skill/tree/main/skills/dev-grill-with-docs -->
+<!-- 스킬 번들: dev-grill-with-docs | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-shape/references/dev-grill-with-docs/guide.md -->
 ---
 name: "dev-grill-with-docs"
 description: "문서기반기획검토: 기존 문서를 근거로 아이디어·명세·계획의 빈틈을 날카롭게 검토합니다. 한국어 요청 “문서기반기획검토”, “문서기반기획검토 스킬”, “@문서기반기획검토”에 적용합니다. 이런 말에도 씁니다: 문서 근거로 기획 검토해줘, 명세 빈틈 찾아줘."

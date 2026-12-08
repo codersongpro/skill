@@ -1,4 +1,4 @@
-<!-- 스킬 번들: dev-wizard | 원본: https://github.com/codersongpro/skill/tree/main/skills/dev-wizard -->
+<!-- 스킬 번들: dev-wizard | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/component-builder/references/dev-wizard/guide.md -->
 ---
 name: "dev-wizard"
 description: "절차안내: 복잡한 절차를 사용자가 한 단계씩 완료할 수 있는 질문형 안내로 설계합니다. 한국어 요청 “절차안내”, “절차안내 스킬”, “@절차안내”에 적용합니다. 이런 말에도 씁니다: 단계별 안내 마법사 만들어줘, 설정 절차 안내 스크립트."

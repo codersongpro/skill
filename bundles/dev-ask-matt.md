@@ -1,4 +1,4 @@
-<!-- 스킬 번들: dev-ask-matt | 원본: https://github.com/codersongpro/skill/tree/main/skills/dev-ask-matt -->
+<!-- 스킬 번들: dev-ask-matt | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-flow/references/dev-ask-matt/guide.md -->
 ---
 name: "dev-ask-matt"
 description: "개발작업길잡이: 아이디어·버그·기획·구현 요청을 현재 단계에 맞는 개발 흐름으로 안내합니다. 한국어 요청 “개발작업길잡이”, “개발작업길잡이 스킬”, “@개발작업길잡이”에 적용합니다. 이런 말에도 씁니다: 어디서부터 시작할지 모르겠어, 다음에 뭘 해야 해, 개발 흐름 잡아줘."
@@ -32,7 +32,7 @@ metadata:
 
 이 스킬의 영어 원문과 같은 커밋에서 보조 자료를 확인했습니다.
 
-- [`references/PHASE-BOUNDARIES.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-ask-matt/references/PHASE-BOUNDARIES.md)
+- [`references/PHASE-BOUNDARIES.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-flow/references/dev-ask-matt/references/PHASE-BOUNDARIES.md)
 
 [같은 버전의 원본 디렉터리](https://github.com/mattpocock/skills/tree/321658273cb1d20b76026717d027d505790106d4/skills/engineering/ask-matt) · [라이선스](https://github.com/mattpocock/skills/blob/321658273cb1d20b76026717d027d505790106d4/LICENSE)
 
@@ -213,7 +213,7 @@ A **phase** is a chunk of work inside a session: the grilling, the implementatio
 - **Subagent**: send a tightly-scoped task to its own window and get a report back.
 - **`/compact`** compresses this context and seeds a fresh session with it. The **default**, at the bottom of the tree rather than the first reach.
 
-Read [PHASE-BOUNDARIES.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-ask-matt/references/PHASE-BOUNDARIES.md) for the ordered tree: the five questions, the reasoning behind each branch, and why the primary-source cost makes **Continue** the one to rule out first. Make the decision **at** a boundary; mid-phase, continue or split the rest into subagents.
+Read [PHASE-BOUNDARIES.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-flow/references/dev-ask-matt/references/PHASE-BOUNDARIES.md) for the ordered tree: the five questions, the reasoning behind each branch, and why the primary-source cost makes **Continue** the one to rule out first. Make the decision **at** a boundary; mid-phase, continue or split the rest into subagents.
 
 ## Standalone
 

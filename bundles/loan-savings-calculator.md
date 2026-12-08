@@ -1,4 +1,4 @@
-<!-- 스킬 번들: loan-savings-calculator | 원본: https://github.com/codersongpro/skill/tree/main/skills/loan-savings-calculator -->
+<!-- 스킬 번들: loan-savings-calculator | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/loan-savings-calculator/SKILL.md -->
 ---
 name: loan-savings-calculator
 description: "대출 상환표(원리금균등·원금균등·만기일시, 거치), 중도상환 이득과 수수료, 상환 방식 비교, 예금·적금 세후 이자, 목표 금액 월 납입액, DSR 간이 계산을 코드로 정확히 계산한다. '주담대 월 얼마 내?', '대출 갚는 게 나아 예금이 나아?', '중도상환하면 얼마 아껴?', '적금 이자 계산', '3년에 3천만원 모으려면 한 달에 얼마', '원리금균등이랑 원금균등 비교', 'DSR 몇 %야'처럼 호출어가 없어도 대출·예적금 숫자 계산이면 이 스킬을 쓴다. 상품 추천·가입 권유는 하지 않는다. 호출어: 대출계산, 적금계산, /대출계산."

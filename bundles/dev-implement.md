@@ -1,4 +1,4 @@
-<!-- 스킬 번들: dev-implement | 원본: https://github.com/codersongpro/skill/tree/main/skills/dev-implement -->
+<!-- 스킬 번들: dev-implement | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/dev-implement/guide.md -->
 ---
 name: "dev-implement"
 description: "검증구현: 승인된 명세와 계획에 맞춰 최소 범위로 구현하고 관련 검증을 실행합니다. 한국어 요청 “검증구현”, “검증구현 스킬”, “@검증구현”에 적용합니다. 이런 말에도 씁니다: 이 계획대로 구현해줘, 명세대로 만들어줘."

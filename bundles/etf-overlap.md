@@ -1,4 +1,4 @@
-<!-- 스킬 번들: etf-overlap | 원본: https://github.com/codersongpro/skill/tree/main/skills/etf-overlap -->
+<!-- 스킬 번들: etf-overlap | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/portfolio-check/references/etf-overlap/guide.md -->
 ---
 name: etf-overlap
 description: "ETF·종목 겹침 분석: 보유한 ETF의 구성종목 파일을 펼쳐(look-through) 실제로 어떤 종목에 얼마가 들어가 있는지, ETF끼리 몇 % 겹치는지, 직접 산 종목과 ETF 속 종목이 중복되는지, 상위 종목·섹터 집중도를 코드로 계산한다. 'S&P500이랑 나스닥100 같이 들어도 돼?', '내 ETF들 겹치는 거 확인', '애플이 실제로 몇 %야?', 'ETF 너무 많이 산 것 같아', '분산 잘 됐는지 봐줘'처럼 호출어가 없어도 ETF 중복·실질 보유 비중 질문이면 이 스킬을 쓴다. 자산군·계좌별 비중과 리밸런싱은 portfolio-check를 쓴다. 호출어: 종목겹침, ETF겹침, /종목겹침."
@@ -60,9 +60,9 @@ ETF 겹침 표
 
 이 스킬의 계산 코드와 예시 데이터는 번들에 넣지 않고 아래 원본 링크로만 둡니다.
 
-- `examples/sample_constituents.csv`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/etf-overlap/examples/sample_constituents.csv
-- `examples/sample_holdings.csv`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/etf-overlap/examples/sample_holdings.csv
-- `scripts/overlap.py`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/etf-overlap/scripts/overlap.py
+- `examples/sample_constituents.csv`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/portfolio-check/references/etf-overlap/examples/sample_constituents.csv
+- `examples/sample_holdings.csv`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/portfolio-check/references/etf-overlap/examples/sample_holdings.csv
+- `scripts/overlap.py`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/portfolio-check/references/etf-overlap/scripts/overlap.py
 
 쓰는 법
 1. 코드를 실행할 수 있는 환경이면 위 링크에서 파일을 그대로 내려받아 실행합니다. 예: `curl -sLO <링크>` 또는 파이썬 `urllib.request.urlretrieve(<링크>, <파일이름>)`. 본문에 나오는 `scripts/…` 경로는 내려받은 파일 위치로 바꿔 씁니다.

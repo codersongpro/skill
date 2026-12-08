@@ -1,4 +1,4 @@
-<!-- 스킬 번들: songpro-boan | 원본: https://github.com/codersongpro/skill/tree/main/skills/songpro-boan -->
+<!-- 스킬 번들: songpro-boan | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-boan/SKILL.md -->
 ---
 name: songpro-boan
 description: "웹앱·바이브코딩 앱의 보안과 개인정보 위험을 점검한다. API 키 노출(Gemini, OpenAI, Claude 키), 환경변수, 로그인·권한, Firebase 보안 규칙, Supabase RLS, Vercel 배포, Google Apps Script 웹앱 공개 범위, 파일 업로드, 입력 검증, 학생 개인정보 저장·전송, LLM 프롬프트 인젝션·과금 폭탄을 다룬다. '배포 전에 봐줘', '키 노출 괜찮아?', 'GitHub에 올려도 돼?', '학생 데이터 저장해도 돼?'처럼 호출어가 없어도 앱 보안·개인정보 점검 요청이면 이 스킬을 쓴다. 호출어: 보안, /보안."

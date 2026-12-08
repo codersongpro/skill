@@ -1,4 +1,4 @@
-<!-- 스킬 번들: songpro-maengnak | 원본: https://github.com/codersongpro/skill/tree/main/skills/songpro-maengnak -->
+<!-- 스킬 번들: songpro-maengnak | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-maengnak/SKILL.md -->
 ---
 name: songpro-maengnak
 description: "긴 대화, 개발 작업, 회의, 문서 작업의 맥락을 다음 작업자(새 채팅의 Claude, Claude Code, Codex, Antigravity, 동료 교사)가 바로 이어받을 수 있는 인수인계 요약·작업 지시 프롬프트로 압축한다. '새 채팅으로 옮길 요약', '지금까지 정리해줘', 'Claude Code에 넘길 지시문', 'CLAUDE.md에 추가할 내용', '회의록 실행과제로'처럼 호출어가 없어도 맥락 압축·인수인계 요청이면 이 스킬을 쓴다. 호출어: 맥락, 맥락정리, 인수인계, /맥락."
@@ -138,14 +138,14 @@ description: "긴 대화, 개발 작업, 회의, 문서 작업의 맥락을 다�
 
 ---
 (CLAUDE.md / AGENTS.md 에 넣을 영구 규칙 — 이번 지시와 분리)
-- 
+-
 ```
 
 ## 3. 회의록 → 실행과제 템플릿
 
 ```text
 ## 결정 사항
-- 
+-
 ## 실행 과제
 | 과제 | 담당 | 기한 | 완료 기준 |
 |---|---|---|---|

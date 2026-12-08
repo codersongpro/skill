@@ -1,4 +1,4 @@
-<!-- 스킬 번들: dev-handoff | 원본: https://github.com/codersongpro/skill/tree/main/skills/dev-handoff -->
+<!-- 스킬 번들: dev-handoff | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-ship/references/dev-handoff/guide.md -->
 ---
 name: "dev-handoff"
 description: "작업인수인계: 다른 사람이나 다음 세션이 바로 이어서 일할 수 있는 인수인계 문서를 만듭니다. 한국어 요청 “작업인수인계”, “작업인수인계 스킬”, “@작업인수인계”에 적용합니다. 이런 말에도 씁니다: 인수인계 문서 써줘, 다음 세션용 정리, 작업 넘기기."

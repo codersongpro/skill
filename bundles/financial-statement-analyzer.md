@@ -1,4 +1,4 @@
-<!-- 스킬 번들: financial-statement-analyzer | 원본: https://github.com/codersongpro/skill/tree/main/skills/financial-statement-analyzer -->
+<!-- 스킬 번들: financial-statement-analyzer | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/financial-statement-analyzer/SKILL.md -->
 ---
 name: financial-statement-analyzer
 description: "상장사 재무제표를 OpenDART(전자공시)에서 연도별로 받아오거나 사용자가 준 표를 읽어, 매출 성장률·영업이익률·ROE·부채비율·유동비율·영업현금흐름·CAPEX·FCF·이자보상배율·CAGR과 PER·PBR·FCF 수익률을 코드로 계산하고 '이익의 질'·적자·유동성 경고 신호를 찾는다. '이 회사 재무제표 분석해줘', '최근 5년 실적 추이', 'FCF 계산', 'ROE 얼마야', '재무 건전성 괜찮아?', '돈 잘 버는 회사 맞아?'처럼 호출어가 없어도 기업 재무 숫자 분석이면 이 스킬을 쓴다. 산업 구조·해자·시나리오 판단은 songpro-tuja와 함께 쓴다. 매수·매도를 권하지 않는다. 호출어: 재무분석, 재무제표, /재무분석."

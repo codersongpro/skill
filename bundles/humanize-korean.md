@@ -1,4 +1,4 @@
-<!-- 스킬 번들: humanize-korean | 원본: https://github.com/codersongpro/skill/tree/main/skills/humanize-korean -->
+<!-- 스킬 번들: humanize-korean | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-munche/references/humanize-korean/guide.md -->
 ---
 name: "humanize-korean"
 description: "AI가 쓴 한글을 사람이 쓴 글처럼 윤문할 때 사용. 'AI 티 없애줘', '번역투 고쳐', 'AI문체 제거', '사람이 쓴 것처럼', '휴머나이저' 요청이면 호출어가 없어도 쓴다. 내용·수치는 건드리지 않는다."
