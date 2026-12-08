@@ -120,7 +120,9 @@ footer p{margin:6px 0}
 https://raw.githubusercontent.com/codersongpro/skill/main/bundles/[스킬이름].md 스킬을 적용해서 [요청] 해줘.</code></pre><button class="copy" type="button">복사</button></div>
 <p><code>[스킬이름]</code>은 아래 표의 영문 이름입니다. 스킬 이름을 모르면 <code>SKILLS.md에서 알맞은 스킬을 골라서</code>라고 쓰면 AI가 고릅니다.<br>링크를 못 읽는 앱이면 <code>bundles/[스킬이름].md</code> 파일 내용을 복사해 붙여넣습니다.</p>
 <h3 id="설치해-두고-쓰기-요약">설치해 두고 쓰기 (요약)</h3>
-<div class="tbl"><table><thead><tr><th>어디서</th><th>무엇을</th><th>어떻게</th></tr></thead><tbody><tr><td>Claude 웹·앱</td><td><code>dist/&lt;스킬&gt;.zip</code></td><td>설정 → 기능 → <b>코드 실행 및 파일 생성</b> 켜기 → 스킬 → 스킬 업로드</td></tr><tr><td>Claude Code</td><td><code>skills/&lt;스킬&gt;/</code> 폴더</td><td><code>~/.claude/skills/</code>(전체) 또는 프로젝트의 <code>.claude/skills/</code>에 복사</td></tr><tr><td>ChatGPT</td><td><code>bundles/&lt;스킬&gt;.md</code></td><td>GPT 만들기 → 지식, 또는 프로젝트 파일에 올리기</td></tr><tr><td>Gemini</td><td><code>bundles/&lt;스킬&gt;.md</code></td><td>Gem 만들기 → 지식에 올리기</td></tr></tbody></table></div>
+<p>스킬을 하나씩 받지 않아도 됩니다. <a href="https://skill.songpro.app/#install" target="_blank" rel="noopener">홈페이지 설치 섹션</a>에서 분야 묶음을 고르고 버튼 한 번으로 받으세요.<br>묶음은 교사 업무, 문서·발표, 생활, 투자·재무, 개발, 전체 6가지입니다.</p>
+<div class="tbl"><table><thead><tr><th>어디서</th><th>받을 것</th><th>어떻게</th></tr></thead><tbody><tr><td>Claude 웹·앱</td><td>묶음 zip 1개</td><td>설정 → 기능 → <b>코드 실행 및 파일 생성</b> 켜기 → 스킬 → 스킬 업로드</td></tr><tr><td>Claude Code</td><td>없음</td><td><code>/plugin marketplace add codersongpro/skill</code> → <code>/plugin install songpro-school@songpro</code></td></tr><tr><td>ChatGPT</td><td>묶음 파일(.md) 1개</td><td>GPT 만들기 → 지식, 또는 프로젝트 파일에 올리기</td></tr><tr><td>Gemini</td><td>묶음 파일(.md) 1개</td><td>Gem 만들기 → 지식에 올리기</td></tr></tbody></table></div>
+<p>한 스킬만 필요하면 <code>dist/&lt;스킬&gt;.zip</code>이나 <code>bundles/&lt;스킬&gt;.md</code>를 받습니다.</p>
 <p>코드가 들어 있는 스킬은 Claude에서 쓰는 것이 가장 정확합니다.<br>성적처리, 문항분석, 가계부, 대출계산 같은 스킬입니다.<br>자세한 명령과 준비물은 <a href="https://github.com/codersongpro/skill/blob/main/README.md#2-서비스별-설치-한-번-해두면-계속-사용" target="_blank" rel="noopener">README.md 2번</a>에 있습니다.</p>
 <hr>
 <h2 id="2-상황별로-찾기">2. 상황별로 찾기</h2>

@@ -6,7 +6,7 @@
 - GUIDE.md·LICENSE.md·THIRD_PARTY_NOTICES.md → site/guide.html·license.html·notices.html (site/doc-template.html)
 - build.py 가 마지막에 호출한다. 단독 실행도 된다: python3 scripts/build_site.py
 """
-import html as H, json, re, sys
+import html as H, json, re, shutil, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -194,6 +194,17 @@ def build_docs():
     print("문서 페이지: " + ", ".join(f"site/{n}.html" for _, n, *_ in DOCS))
 
 
+def copy_packs():
+    """묶음 zip·번들을 사이트에 같이 올린다 → 일반 사용자는 GitHub를 거치지 않고 버튼 한 번으로 받는다."""
+    dl = ROOT / "site/dl"
+    if dl.exists():
+        shutil.rmtree(dl)
+    dl.mkdir()
+    for f in sorted((ROOT / "dist/packs").glob("*.zip")) + sorted((ROOT / "bundles/packs").glob("*.md")):
+        shutil.copy2(f, dl / f.name)
+    print(f"site/dl: 묶음 파일 {len(list(dl.iterdir()))}개")
+
+
 def main():
     names = sorted(p.parent.name for p in (ROOT / "skills").glob("*/SKILL.md"))
     rows = parse_catalog()
@@ -215,6 +226,7 @@ def main():
     OUT.write_text(html, encoding="utf-8")
     print(f"site/index.html: 스킬 {len(rows)}개, 분류 {len(groups)}개")
     build_docs()
+    copy_packs()
 
 
 if __name__ == "__main__":

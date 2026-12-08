@@ -182,4 +182,5 @@ def main():
 if __name__ == "__main__":
     main()
     import subprocess, sys
+    subprocess.run([sys.executable, str(Path(__file__).with_name("build_packs.py"))], check=True)
     subprocess.run([sys.executable, str(Path(__file__).with_name("build_site.py"))], check=True)

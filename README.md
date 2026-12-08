@@ -33,6 +33,34 @@ https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-munche
 
 ## 2. 서비스별 설치 (한 번 해두면 계속 사용)
 
+### 한 번에 설치: 묶음 고르기 (추천)
+
+스킬을 하나씩 받을 필요가 없습니다. 분야 묶음 하나를 받아 한 번만 올리면 됩니다.
+가장 쉬운 방법은 [송프로 스킬 홈페이지](https://skill.songpro.app/#install)의 설치 버튼입니다.
+
+| 묶음 | 담긴 스킬 | Claude 웹·앱 (zip) | ChatGPT·Gemini (파일 1개) | Claude Code |
+|---|---|---|---|---|
+| 교사 업무 | 학생부·상담·학부모·수업·평가·공문 25개 | [받기](https://skill.songpro.app/dl/songpro-school.zip) | [받기](https://skill.songpro.app/dl/songpro-school.md) | `songpro-school` |
+| 문서·발표 | 보고서·슬라이드·문체 11개 | [받기](https://skill.songpro.app/dl/songpro-docs.zip) | [받기](https://skill.songpro.app/dl/songpro-docs.md) | `songpro-docs` |
+| 생활 | 여행·장보기·가계부·일정 15개 | [받기](https://skill.songpro.app/dl/songpro-life.zip) | [받기](https://skill.songpro.app/dl/songpro-life.md) | `songpro-life` |
+| 투자·재무 | 포트폴리오·세금·연말정산 8개 | [받기](https://skill.songpro.app/dl/songpro-invest.zip) | [받기](https://skill.songpro.app/dl/songpro-invest.md) | `songpro-invest` |
+| 개발 | 기획 검토·설계·TDD·디버깅 40개 | [받기](https://skill.songpro.app/dl/songpro-dev.zip) | [받기](https://skill.songpro.app/dl/songpro-dev.md) | `songpro-dev` |
+| 전체 | 위 묶음 모두 99개 | [받기](https://skill.songpro.app/dl/songpro-all.zip) | [받기](https://skill.songpro.app/dl/songpro-all.md) | `songpro-all` |
+
+- **Claude 웹·앱:** 설정 → 기능에서 **코드 실행 및 파일 생성**을 켜고, 스킬 → 스킬 업로드로 zip 하나를 올립니다. 묶음은 스킬 하나로 올라가고, 안의 스킬을 알아서 골라 씁니다.
+- **ChatGPT·Gemini:** 묶음 파일 하나를 GPT 지식·프로젝트 파일·Gem 지식에 올립니다. 지침에 `올린 송프로 스킬 묶음 파일에서 요청에 맞는 스킬을 골라 그 절차와 형식을 그대로 따른다`를 적습니다.
+- **Claude Code:** 대화창에 두 줄을 입력합니다. 업데이트는 `/plugin marketplace update songpro`.
+
+```text
+/plugin marketplace add codersongpro/skill
+/plugin install songpro-school@songpro
+```
+
+`songpro-school` 자리에 위 표의 묶음 이름을 넣습니다. 여러 묶음을 같이 설치해도 됩니다.
+GitHub에서 받으려면 [dist/packs](dist/packs)(zip)와 [bundles/packs](bundles/packs)(파일)에 있습니다.
+
+### 하나씩 설치
+
 | 서비스 | 방법 | 넣을 파일 |
 |---|---|---|
 | **Claude (claude.ai / 앱)** | 설정 → 기능(Capabilities) → 스킬 → 스킬 업로드 | `dist/<스킬>.zip` |
@@ -41,7 +69,7 @@ https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-munche
 | **Gemini** | Gem 만들기 → 지식에 업로드, 또는 대화에 파일 첨부 | `bundles/<스킬>.md` |
 | **Codex 등 에이전트 도구** | 저장소를 클론하면 `AGENTS.md` 를 자동으로 읽음 | 저장소 전체 |
 
-Claude Code에 전부 설치 (macOS·Linux):
+Claude Code에 폴더째 전부 복사 (macOS·Linux):
 
 ```bash
 git clone https://github.com/codersongpro/skill.git ~/songpro-skill && mkdir -p ~/.claude/skills && cp -r ~/songpro-skill/skills/* ~/.claude/skills/
@@ -149,11 +177,15 @@ skills/<이름>/references/ 템플릿·점검표·예시 (모든 스킬)
 skills/<이름>/scripts/    실행 도구 (성적·문항 분석, 학생부 점검, HWPX 채우기, 가계부, 대출 계산 등)
 bundles/<이름>.md        단일 파일 번들 – ChatGPT·Gemini용 (코드는 링크로)
 dist/<이름>.zip          Claude.ai 업로드용 zip
+dist/packs/<묶음>.zip     Claude.ai 묶음 설치용 zip (분야별·전체)
+bundles/packs/<묶음>.md   ChatGPT·Gemini 묶음 파일 (분야별·전체)
+.claude-plugin/          Claude Code 플러그인 마켓플레이스 (묶음 설치)
+site/                    홈페이지 (site/dl 에 묶음 파일 사본)
 SKILLS.md / skills.json  자동 생성 목록
 AGENTS.md                AI용 사용 규칙
 GUIDE.md                 상황별 스킬 안내문
 docs/guide-a4.html       배포용 A4 안내문 (편집·Word 저장)
-scripts/build.py         목록·번들·zip 재생성 스크립트
+scripts/build.py         목록·번들·zip·묶음·홈페이지 재생성 스크립트
 ```
 
 스킬을 고치거나 추가하면 `skills/` 만 수정하고 아래를 실행한 뒤 커밋합니다.

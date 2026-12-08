@@ -23,12 +23,18 @@ https://raw.githubusercontent.com/codersongpro/skill/main/bundles/[스킬이름]
 
 ### 설치해 두고 쓰기 (요약)
 
-| 어디서 | 무엇을 | 어떻게 |
+스킬을 하나씩 받지 않아도 됩니다. [홈페이지 설치 섹션](https://skill.songpro.app/#install)에서 분야 묶음을 고르고 버튼 한 번으로 받으세요.
+묶음은 교사 업무, 문서·발표, 생활, 투자·재무, 개발, 전체 6가지입니다.
+
+| 어디서 | 받을 것 | 어떻게 |
 |---|---|---|
-| Claude 웹·앱 | `dist/<스킬>.zip` | 설정 → 기능 → **코드 실행 및 파일 생성** 켜기 → 스킬 → 스킬 업로드 |
-| Claude Code | `skills/<스킬>/` 폴더 | `~/.claude/skills/`(전체) 또는 프로젝트의 `.claude/skills/`에 복사 |
-| ChatGPT | `bundles/<스킬>.md` | GPT 만들기 → 지식, 또는 프로젝트 파일에 올리기 |
-| Gemini | `bundles/<스킬>.md` | Gem 만들기 → 지식에 올리기 |
+| Claude 웹·앱 | 묶음 zip 1개 | 설정 → 기능 → **코드 실행 및 파일 생성** 켜기 → 스킬 → 스킬 업로드 |
+| Claude Code | 없음 | `/plugin marketplace add codersongpro/skill` → `/plugin install songpro-school@songpro` |
+| ChatGPT | 묶음 파일(.md) 1개 | GPT 만들기 → 지식, 또는 프로젝트 파일에 올리기 |
+| Gemini | 묶음 파일(.md) 1개 | Gem 만들기 → 지식에 올리기 |
+
+한 스킬만 필요하면 `dist/<스킬>.zip`이나 `bundles/<스킬>.md`를 받습니다.
+
 
 코드가 들어 있는 스킬은 Claude에서 쓰는 것이 가장 정확합니다.
 성적처리, 문항분석, 가계부, 대출계산 같은 스킬입니다.
