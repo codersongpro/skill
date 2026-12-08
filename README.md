@@ -2,6 +2,7 @@
 
 Claude·ChatGPT·Gemini 어디서든 **이 저장소 링크만 주면** 바로 쓸 수 있는 개인 스킬 84개입니다.
 
+- 🌐 소개 페이지 (스킬 검색·프롬프트 복사): https://skill.songpro.app
 - 🧭 상황별 스킬 안내문: [GUIDE.md](GUIDE.md)
 - 🖨 동료 교사 배포용 A4 안내문: [docs/guide-a4.html](docs/guide-a4.html) (내려받아 브라우저로 열기 → 화면에서 수정 → Word·PDF 저장)
 - 📋 전체 목록: [SKILLS.md](SKILLS.md)
