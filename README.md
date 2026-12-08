@@ -141,13 +141,15 @@ AI Product Builder · Educator · Data Analyst
 
 | 구분 | 내용 |
 |---|---|
-| ✅ 자유롭게 | 개인 업무·수업·학교 업무·교사 연수에서 사용, 수정·번역, 비영리 공유 (출처 표시) |
+| ✅ 자유롭게 | 개인 업무·수업·학교 업무·교사 연수에서 사용, 수정·번역, 비영리 공유 |
+| ✍️ 원제작자 표기 필수 | 다른 곳에 공유하거나 변형해서 쓰거나 변형본을 공유할 때는 **원제작자 `송동석 (Songpro)`** 이름을 반드시 넣고, 고쳤다면 고친 사람과 내용을 함께 적기 |
 | ⚠️ 사전 동의 | 스킬(또는 수정본)의 판매·유료 상품 포함, 영리 서비스 탑재, 제작자 표시 삭제 |
 | 📎 외부 저작물 | `sp-*`, `dev-*`, `humanize-korean`, `karpathy-guidelines` 등은 원 저작물의 MIT License 적용 → [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) |
 | ⚖️ 면책 | 결과물은 AI 초안입니다. 공문·평가·생활기록부 등 공식 문서는 사용자가 최종 검토하고 책임집니다. 결과물의 권리는 사용자에게 있습니다. |
 
-출처 표시 예시:
+표기 예시 (자세한 방법: [LICENSE.md 5항](LICENSE.md#5-원제작자-표기-필수)):
 
 ```text
-출처: 송동석(Songpro), 송프로 스킬 모음 https://github.com/codersongpro/skill (CC BY-NC 4.0)
+원제작자: 송동석 (Songpro) · 출처: 송프로 스킬 모음 https://github.com/codersongpro/skill (CC BY-NC 4.0)
+수정: ○○○ · 수정 내용: ○○○   ← 변형했을 때만
 ```

@@ -35,6 +35,47 @@ def parse_catalog():
     return rows
 
 
+# 참고 파일 표시 이름 (파일명 → 한국어 라벨). 없으면 파일명을 그대로 쓴다.
+REF_LABELS = {
+    "templates.md": "템플릿·점검표·예시",
+    "examples.md": "사용 예시",
+    "original-en.md": "영어 원문",
+    "design-examples.md": "디자인 방향 예시",
+    "frontend-design.md": "레이아웃·타이포 원칙",
+    "humanize-korean.md": "AI 문체 걷어내기 규칙",
+    "humanize-rules.md": "AI 문체 걷어내기 규칙",
+    "security-check.md": "보안·개인정보 점검",
+    "theme-factory.md": "색 조합 아이디어",
+    "doc-types.md": "문서 종류별 문체",
+    "count_neis_bytes.py": "NEIS 바이트 계산기",
+    "hwpx_tool.py": "HWPX 양식 채우기 도구",
+    "check_page.js": "랜딩페이지 자동 점검 도구",
+    "theme-showcase.pdf": "색 테마 견본 PDF",
+}
+DIR_LABELS = {"themes": "색 테마"}
+
+
+def refs(name):
+    """스킬 폴더의 참고 파일 → [라벨, 경로, 폴더여부]. 메타데이터·라이선스는 뺀다."""
+    d = ROOT / "skills" / name
+    out, dirs = [], set()
+    for f in sorted(d.rglob("*")):
+        rel = f.relative_to(d).as_posix()
+        if not f.is_file() or rel == "SKILL.md" or rel.startswith("agents/") \
+                or "/licenses/" in rel or f.name.startswith("LICENSE"):
+            continue
+        parts = rel.split("/")
+        if len(parts) > 2:  # references/themes/*.md 처럼 하위 폴더는 폴더 하나로 묶는다
+            folder = "/".join(parts[:-1])
+            if folder not in dirs:
+                dirs.add(folder)
+                n = sum(1 for x in (d / folder).glob("*") if x.is_file())
+                out.append([f"{DIR_LABELS.get(parts[-2], parts[-2])} 폴더 ({n}개)", folder, 1])
+            continue
+        out.append([REF_LABELS.get(f.name, f.stem), rel, 0])
+    return out
+
+
 def main():
     names = sorted(p.parent.name for p in (ROOT / "skills").glob("*/SKILL.md"))
     rows = parse_catalog()
@@ -46,6 +87,8 @@ def main():
     if missing:
         sys.exit(f"사이트에 빠진 스킬: {sorted(missing)} → EXTRA 또는 skill-catalog 표에 추가하세요")
     rows = [r for r in rows if r["id"] in names]
+    for r in rows:
+        r["refs"] = refs(r["id"])
     groups = list(dict.fromkeys(r["group"] for r in rows))
     data = json.dumps({"groups": groups, "skills": rows}, ensure_ascii=False, separators=(",", ":"))
     data = data.replace("</", "<\\/")  # <script> 안에 넣어도 안전하게

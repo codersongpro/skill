@@ -159,6 +159,15 @@ section{padding:88px 0}
 .mini.primary{background:var(--board);border-color:var(--board);color:var(--chalk)}
 .mini:hover{border-color:var(--green)}
 .btn-line[hidden]{display:none}
+.refs{margin-top:4px;border-top:1px dashed var(--line-2);padding-top:6px}
+.refs summary{cursor:pointer;list-style:none;font-size:14px;font-weight:700;color:var(--green);min-height:36px;display:flex;align-items:center;gap:6px}
+.refs summary::-webkit-details-marker{display:none}
+.refs summary::before{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg);transition:transform .15s}
+.refs[open] summary::before{transform:rotate(45deg)}
+.refs ul{list-style:none;margin:0 0 4px;padding:0;display:flex;flex-direction:column;gap:2px}
+.refs li{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;font-size:14px}
+.refs li a{font-weight:600;padding:3px 0}
+.refs li span{font-family:var(--mono);font-size:12px;color:var(--text-3)}
 .empty{padding:40px;text-align:center;color:var(--text-3);background:var(--surface);border:1px dashed var(--line-2);border-radius:var(--r)}
 
 /* 모바일 팁 */
@@ -171,12 +180,12 @@ kbd{font-family:var(--mono);font-size:13px;background:var(--bg);border:1px solid
 
 /* FAQ */
 .faq{max-width:780px}
-details{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);margin-bottom:10px}
-summary{cursor:pointer;list-style:none;padding:18px 52px 18px 20px;font-weight:700;position:relative;min-height:48px}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"";position:absolute;right:22px;top:50%;width:10px;height:10px;border-right:2.5px solid var(--text-3);border-bottom:2.5px solid var(--text-3);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
-details[open] summary::after{transform:translateY(-30%) rotate(225deg)}
-details .a{padding:0 20px 18px;color:var(--text-2);max-width:640px}
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);margin-bottom:10px}
+.faq summary{cursor:pointer;list-style:none;padding:18px 52px 18px 20px;font-weight:700;position:relative;min-height:48px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";position:absolute;right:22px;top:50%;width:10px;height:10px;border-right:2.5px solid var(--text-3);border-bottom:2.5px solid var(--text-3);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+.faq details[open] summary::after{transform:translateY(-30%) rotate(225deg)}
+.faq details .a{padding:0 20px 18px;color:var(--text-2);max-width:640px}
 
 /* 마지막 CTA + 푸터 */
 .end{background:var(--board);color:var(--chalk);text-align:center}
@@ -448,11 +457,11 @@ footer{background:#13281f;color:var(--chalk-2);padding:40px 0;font-size:14px}
       <h2>쓰기 전에 많이 묻는 것들</h2>
     </div>
     <div class="faq">
-      <details><summary>무료인가요? 학교에서 써도 되나요?</summary><div class="a">네. 수업·업무·연수 같은 비영리 목적이면 자유롭게 쓰고 고치고 나눌 수 있습니다(CC BY-NC 4.0). 나눌 때는 출처만 밝혀 주세요. 판매나 유료 강의 교재로 쓰려면 먼저 연락해 주세요.</div></details>
+      <details><summary>무료인가요? 학교에서 써도 되나요?</summary><div class="a">네. 수업·업무·연수 같은 비영리 목적이면 자유롭게 쓰고 고치고 나눌 수 있습니다(CC BY-NC 4.0). 다른 곳에 나눌 때는 원제작자 이름 <b>송동석 (Songpro)</b>을 꼭 넣어 주세요. 판매나 유료 강의 교재로 쓰려면 먼저 연락해 주세요.</div></details>
       <details><summary>학생 개인정보를 넣어도 되나요?</summary><div class="a">실명, 주민번호, 연락처는 넣지 마세요. "학생A"처럼 가명으로 바꿔 넣으면 결과는 똑같이 나옵니다. 스킬도 가명 처리를 안내하도록 만들어져 있습니다.</div></details>
       <details><summary>AI가 링크를 못 읽는다고 해요</summary><div class="a">ChatGPT는 웹 검색이 꺼져 있으면 링크를 못 읽습니다. 스킬 카드의 '내용 보기'에서 전체를 복사해 붙여넣거나, 파일을 내려받아 첨부하세요.</div></details>
       <details><summary>결과를 그대로 공문이나 생기부에 써도 되나요?</summary><div class="a">초안으로 쓰세요. 사실관계, 날짜, 학교 규정은 선생님이 마지막에 확인해야 합니다. 스킬에 들어 있는 점검표가 확인할 곳을 짚어 줍니다.</div></details>
-      <details><summary>제 업무에 맞게 고쳐 써도 되나요?</summary><div class="a">됩니다. GitHub에서 스킬 파일을 내려받아 학교 상황에 맞게 바꿔 쓰세요. 고친 것을 나눌 때는 원본 출처를 함께 적어 주세요.</div></details>
+      <details><summary>제 업무에 맞게 고쳐 써도 되나요?</summary><div class="a">됩니다. GitHub에서 스킬 파일을 내려받아 학교 상황에 맞게 바꿔 쓰세요. 고쳐서 쓰거나 나눌 때도 원제작자 이름은 지우지 말고, 고친 사람과 고친 내용을 함께 적어 주세요.<br><code style="display:block;margin-top:10px;font-family:var(--mono);font-size:13px;background:var(--bg);padding:10px 12px;border-radius:8px;word-break:break-all">원제작자: 송동석 (Songpro) · 출처: https://github.com/codersongpro/skill (CC BY-NC 4.0)<br>수정: ○○○ · 수정 내용: ○○○</code></div></details>
     </div>
   </div>
 </section>
@@ -483,7 +492,7 @@ footer{background:#13281f;color:var(--chalk-2);padding:40px 0;font-size:14px}
         <a href="https://github.com/codersongpro/skill/blob/main/THIRD_PARTY_NOTICES.md" target="_blank" rel="noopener">외부 저작물 고지</a>
       </nav>
     </div>
-    <p class="license">© 2026 송동석 (Songpro). <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.ko" target="_blank" rel="noopener license">CC BY-NC 4.0</a> · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요. 일부 개발 스킬은 MIT·Apache 2.0 원저작물을 바탕으로 하며 각 라이선스를 따릅니다.</p>
+    <p class="license">© 2026 송동석 (Songpro). <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.ko" target="_blank" rel="noopener license">CC BY-NC 4.0</a> · 비영리 사용·수정·공유 가능 · <b style="color:var(--chalk)">공유·변형 시 원제작자 이름 표기 필수</b> · 상업적 이용은 사전 동의 필요. 일부 개발 스킬은 MIT·Apache 2.0 원저작물을 바탕으로 하며 각 라이선스를 따릅니다.</p>
   </div>
 </footer>
 
@@ -493,6 +502,7 @@ footer{background:#13281f;color:var(--chalk-2);padding:40px 0;font-size:14px}
 /* 스킬 데이터: scripts/build_site.py 가 skills/skill-catalog/SKILL.md 에서 채운다 */
 const DATA = /*__SKILLS__*/null;
 const RAW = "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/";
+const GH = "https://github.com/codersongpro/skill/";
 const $ = (s, el = document) => el.querySelector(s);
 
 /* 복사: clipboard API → 실패 시 textarea 대체 */
@@ -575,6 +585,18 @@ function render() {
   (limited ? list.slice(0, LIMIT) : list).forEach(s => {
     const c = el("article", "card");
     c.append(el("p", "g", s.group), el("h3", null, s.call), el("p", null, s.what), el("p", "id", s.id));
+    if (s.refs && s.refs.length) {
+      const d = el("details", "refs"), sm = el("summary", null, "참고 자료");
+      const ul = el("ul");
+      s.refs.forEach(([label, path, dir]) => {
+        const li = el("li"), a = el("a", null, label);
+        a.href = GH + (dir ? "tree" : "blob") + "/main/skills/" + s.id + "/" + path;
+        a.target = "_blank"; a.rel = "noopener";
+        li.append(a, el("span", null, path.split("/").pop()));
+        ul.appendChild(li);
+      });
+      d.append(sm, ul); c.appendChild(d);
+    }
     const acts = el("div", "acts");
     const copy = el("button", "mini primary", "프롬프트 복사"); copy.type = "button";
     copy.setAttribute("aria-label", s.call + " 스킬 프롬프트 복사");

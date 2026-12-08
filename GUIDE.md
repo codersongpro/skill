@@ -151,4 +151,6 @@ AI Product Builder · Educator · Data Analyst
 © 2026 송동석 (Songpro). CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요
 ```
 
+공유하거나 변형해서 쓸 때는 원제작자 이름 `송동석 (Songpro)`을 반드시 표기합니다 ([LICENSE.md 5항](LICENSE.md#5-원제작자-표기-필수)).
+
 전문: [LICENSE.md](LICENSE.md) · 외부 저작물: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
