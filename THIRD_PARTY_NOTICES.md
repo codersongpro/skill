@@ -17,6 +17,7 @@
 | `karpathy-guidelines` | [forrestchang/andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills) | forrestchang (원 저장소 README에 MIT 표기) | [MIT-andrej-karpathy-skills.txt](licenses/MIT-andrej-karpathy-skills.txt) |
 
 - 영어 원문은 `dev-*`, `sp-*` 스킬의 `references/original-en.md`에 있습니다.
+- 복원한 보조 문서·예제는 각 스킬의 영어 원문과 일치하는 상위 저장소 커밋에서 가져왔습니다. 해당 스킬에 커밋별 원본과 MIT 라이선스 링크를 기록했습니다. 일부 문서의 내부 링크는 현재 폴더 구조에 맞췄고, `sp-subagent-driven-development`의 작업 추출 스크립트는 한국어 제목도 읽도록 보완했습니다.
 - 각 스킬의 단일 파일 번들(`bundles/`)과 zip(`dist/`)에도 해당 고지가 자동으로 포함됩니다.
 - 위 저작물을 다시 배포할 때는 이 고지와 해당 라이선스 원문을 함께 포함해야 합니다.
 - `songpro-landing`은 [codersongpro/landingpage](https://github.com/codersongpro/landingpage) 저장소에서 가져왔습니다.

@@ -11,7 +11,7 @@ skills/<이름>/SKILL.md 를 읽어 다음을 다시 만든다.
 """
 import json, re, zipfile
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, unquote, urlsplit, urlunsplit
 
 import yaml
 
@@ -141,6 +141,34 @@ def code_links(name, rels):
             "4. Claude에 스킬을 설치했다면(zip) 코드가 이미 들어 있으므로 링크를 쓸 필요가 없습니다.\n")
 
 
+def binary_reference_links(name, rels):
+    rows = "\n".join(f"- [`{rel}`]({RAW}/skills/{name}/{quote(rel)})" for rel in rels)
+    return f"\n\n---\n\n## 📎 다운로드용 참고 파일\n\n{rows}\n"
+
+
+def bundle_links(text, source, skill_dir):
+    """원본 파일 상대 링크를 이동 가능한 번들에서 열 수 있도록 변환한다."""
+    def resolve(match):
+        link = urlsplit(match[1])
+        if link.scheme or link.netloc or not link.path or link.path.startswith("/"):
+            return match[0]
+        target = (source.parent / unquote(link.path)).resolve()
+        if not target.is_relative_to(skill_dir) or not target.is_file():
+            return match[0]
+        rel = target.relative_to(ROOT).as_posix()
+        url = urlunsplit(("https", "raw.githubusercontent.com", f"/{REPO}/{BRANCH}/{quote(rel)}",
+                         link.query, link.fragment))
+        return f"]({url})"
+
+    # 코드 블록의 예시 링크는 원래 텍스트를 보존한다.
+    parts = re.split(r"(^ {0,3}`{3,}[^\n]*\n.*?^ {0,3}`{3,}[ \t]*(?:\n|$)|"
+                     r"^ {0,3}~{3,}[^\n]*\n.*?^ {0,3}~{3,}[ \t]*(?:\n|$))",
+                     text, flags=re.M | re.S)
+    for index in range(0, len(parts), 2):
+        parts[index] = re.sub(r"\]\(([^\s()]+)\)", resolve, parts[index])
+    return "".join(parts)
+
+
 def main():
     (ROOT / "bundles").mkdir(exist_ok=True)
     (ROOT / "dist").mkdir(exist_ok=True)
@@ -156,8 +184,8 @@ def main():
 
         # 단일 파일 번들: SKILL.md 먼저, 나머지 참고 파일 뒤에
         parts = [f"<!-- 스킬 번들: {name} | 원본: https://github.com/{REPO}/tree/{BRANCH}/skills/{name} -->\n",
-                 source]
-        linked = []
+                 bundle_links(source, d / "SKILL.md", d)]
+        linked, binary_refs = [], []
         for rel in files:
             if rel == "SKILL.md":
                 continue
@@ -167,11 +195,16 @@ def main():
             if rel.startswith(("references/licenses/", "references/LICENSE")) and not rel.endswith(".md"):
                 continue  # 라이선스 원문은 번들 끝 고지에 한 번만 (zip에는 그대로 포함)
             if Path(rel).suffix.lower() not in TEXT_EXT:
+                binary_refs.append(rel)
                 continue
             body = (d / rel).read_text(encoding="utf-8", errors="replace")
+            if rel.endswith(".md"):
+                body = bundle_links(body, d / rel, d)
             parts.append(f"\n\n---\n\n<!-- 참고 파일: {rel} -->\n## 📎 참고 파일: `{rel}`\n\n{body}")
         if linked:
             parts.append(code_links(name, linked))
+        if binary_refs:
+            parts.append(binary_reference_links(name, binary_refs))
         notice = license_notice(name)
         parts.append(f"\n\n---\n\n{notice}")
         (ROOT / "bundles" / f"{name}.md").write_text("".join(parts), encoding="utf-8")
@@ -199,7 +232,7 @@ def main():
 
     # 사람·AI 공용 목록
     lines = ["# 스킬 목록", "",
-             f"총 {len(index)}개. 각 스킬의 **번들** 링크 하나만 읽으면 해당 스킬 전체(본문+참고 파일)를 쓸 수 있습니다. 실행 코드와 예시 데이터는 번들 끝에 원본 링크로 들어 있습니다.",
+             f"총 {len(index)}개. 각 스킬의 **번들**에 본문과 텍스트 참고 자료가 있습니다. 실행 코드, 예시 데이터, PDF 등 다운로드가 필요한 자료는 원본 링크로 제공합니다.",
              "", "> 이 파일은 `python3 scripts/build.py` 로 자동 생성됩니다. 직접 고치지 마세요.", ""]
     for cat in dict.fromkeys(s["category"] for s in sorted(index, key=lambda s: s["category"])):
         lines += [f"## {cat}", "", "| 스킬 | 설명 | 번들(한 파일) |", "|---|---|---|"]

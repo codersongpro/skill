@@ -7,6 +7,7 @@ import sys
 import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from urllib.parse import quote
 from zipfile import ZipFile
 
 from openpyxl import load_workbook
@@ -17,6 +18,50 @@ import build
 
 
 class PublishedSkillsTests(unittest.TestCase):
+    def test_supporting_files_are_published_in_each_skill(self):
+        declared_path = re.compile(r"(?:`|\]\()((?:references|examples|scripts)/[^\s`<>)]*)(?:`|\))")
+        for source in sorted((ROOT / "skills").glob("*/SKILL.md")):
+            folder = source.parent
+            name = folder.name
+            with self.subTest(skill=name):
+                bundle = (ROOT / "bundles" / f"{name}.md").read_text()
+                for relative in declared_path.findall(source.read_text()):
+                    self.assertTrue((folder / relative).exists(), relative)
+                with ZipFile(ROOT / "dist" / f"{name}.zip") as archive:
+                    for subdir in ("references", "examples", "scripts"):
+                        for file in (folder / subdir).rglob("*"):
+                            if not file.is_file() or "__pycache__" in file.parts:
+                                continue
+                            relative = file.relative_to(folder).as_posix()
+                            self.assertEqual(archive.read(f"{name}/{relative}"), file.read_bytes())
+                            if file.name.startswith("LICENSE") or "licenses" in file.relative_to(folder).parts:
+                                continue
+                            self.assertTrue(
+                                f"참고 파일: `{relative}`" in bundle
+                                or f"{build.RAW}/skills/{name}/{quote(relative)}" in bundle,
+                                relative,
+                            )
+
+    def test_reference_links_survive_markdown_bundle_and_pack(self):
+        skill = "ui-ux-design"
+        handbook = (ROOT / "skills" / skill / "references/themes.md").read_bytes()
+        for file in (ROOT / "bundles" / f"{skill}.md", ROOT / "bundles/packs/songpro-dev.md"):
+            with self.subTest(file=file):
+                self.assertIn(f"]({build.RAW}/skills/{skill}/references/themes.md)", file.read_text())
+        with ZipFile(ROOT / "dist/packs/songpro-dev.zip") as archive:
+            self.assertEqual(archive.read(f"songpro-dev/skills/{skill}/references/themes.md"), handbook)
+        self.assertIn(
+            f"{build.RAW}/skills/songpro-landing/references/theme-showcase.pdf",
+            (ROOT / "bundles/songpro-landing.md").read_text(),
+        )
+
+    def test_each_design_theme_cites_an_external_source(self):
+        table = (ROOT / "skills/ui-ux-design/references/themes.md").read_text().split("## 조합 예시", 1)[0]
+        rows = re.findall(r"^\| .+ \([^)]+\) \|.*$", table, flags=re.M)
+        self.assertGreaterEqual(len(rows), 24)
+        for row in rows:
+            self.assertIn("](https://", row.split("|")[-2])
+
     def test_all_frontmatter_matches_index(self):
         skills = json.loads((ROOT / "skills.json").read_text())["skills"]
         sources = {path.parent.name: path for path in (ROOT / "skills").glob("*/SKILL.md")}
@@ -71,6 +116,19 @@ class PublishedSkillsTests(unittest.TestCase):
 
 
 class SkillScriptTests(unittest.TestCase):
+    def test_task_brief_accepts_english_and_korean_plan_headings(self):
+        script = ROOT / "skills/sp-subagent-driven-development/scripts/task-brief"
+        plan = self.temp / "plan.md"
+        output = self.temp / "brief.md"
+        for heading in ("Task", "작업"):
+            with self.subTest(heading=heading):
+                plan.write_text(f"### {heading} 1: First\nfirst task\n### {heading} 2: Second\nsecond task\n")
+                result = subprocess.run(["bash", script, plan, "1", output],
+                                        capture_output=True, text=True, timeout=10)
+                self.assertEqual(result.returncode, 0, result.stderr)
+                self.assertIn("first task", output.read_text())
+                self.assertNotIn("second task", output.read_text())
+
     def setUp(self):
         temporary = TemporaryDirectory()
         self.addCleanup(temporary.cleanup)

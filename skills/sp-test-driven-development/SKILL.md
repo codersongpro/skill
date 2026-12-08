@@ -323,9 +323,13 @@ PASS
 
 - 테스트를 실행할 수 없는 채팅 환경(ChatGPT·Gemini 웹 등)에서는 테스트 코드와 실행 명령, 예상 실패 메시지를 먼저 제시하고 사용자가 돌린 결과를 받은 뒤 다음 단계로 넘어간다. 실행하지 않은 테스트를 통과했다고 말하지 않는다.
 
-## 이 저장소에 없는 보조 파일
+## 보조 자료
 
-원문이 가리키는 보조 파일 `writing-good-tests.md`은 이 저장소에 들어 있지 않습니다. 원문에서 그 파일을 읽으라고 하면 건너뛰지 말고, 원문 본문에 있는 설명만으로 같은 목적을 이루고 필요하면 사용자에게 해당 파일이 있는지 묻습니다.
+이 스킬의 영어 원문과 같은 커밋에서 보조 자료를 확인했습니다.
+
+- [`references/writing-good-tests.md`](references/writing-good-tests.md)
+
+[같은 버전의 원본 디렉터리](https://github.com/obra/superpowers/tree/b9e75dddec7a384f42ce08532ec17bb1ef5d9459/skills/test-driven-development) · [라이선스](https://github.com/obra/superpowers/blob/b9e75dddec7a384f42ce08532ec17bb1ef5d9459/LICENSE)
 
 ## 원문
 
