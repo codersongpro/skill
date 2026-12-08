@@ -11,6 +11,9 @@ skills/<이름>/SKILL.md 를 읽어 다음을 다시 만든다.
 """
 import json, re, zipfile
 from pathlib import Path
+from urllib.parse import quote
+
+import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 SKILLS = ROOT / "skills"
@@ -54,16 +57,45 @@ def category(name):
     return "글쓰기·기획·도구"
 
 
-def frontmatter(text):
-    """SKILL.md 상단 YAML에서 name/description 만 단순 추출."""
-    m = re.match(r"^---\n(.*?)\n---", text, re.S)
-    meta = {}
-    if m:
-        for key in ("name", "description"):
-            km = re.search(rf'^{key}:\s*"?(.*?)"?\s*$', m.group(1), re.M)
-            if km:
-                meta[key] = km.group(1)
+def frontmatter(text, expected_name=None):
+    """Agent Skills 명세의 필수 필드와 폴더 이름을 검증한다."""
+    match = re.match(r"\A---[ \t]*\n(.*?)\n---[ \t]*(?:\n|$)", text, re.S)
+    label = expected_name or "SKILL.md"
+    if not match:
+        raise ValueError(f"{label}: YAML 프런트매터가 필요합니다.")
+    try:
+        meta = yaml.safe_load(match[1])
+    except yaml.YAMLError as error:
+        raise ValueError(f"{label}: YAML 프런트매터 오류: {error}") from error
+    if not isinstance(meta, dict):
+        raise ValueError(f"{label}: YAML 프런트매터는 매핑이어야 합니다.")
+    name, description = meta.get("name"), meta.get("description")
+    if not isinstance(name, str) or len(name) > 64 or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", name):
+        raise ValueError(f"{label}: name은 1~64자의 영문 소문자·숫자·하이픈이어야 합니다.")
+    if expected_name is not None and name != expected_name:
+        raise ValueError(f"{label}: name '{name}'이 스킬 폴더 이름과 다릅니다.")
+    if not isinstance(description, str) or not description.strip() or len(description) > 1024:
+        raise ValueError(f"{label}: description은 비어 있지 않은 1~1024자의 문자열이어야 합니다.")
     return meta
+
+
+def aliases(meta):
+    """호출 별칭은 metadata.aliases의 쉼표 구분 문자열로 관리한다."""
+    raw = meta.get("metadata", {}).get("aliases", "")
+    return [alias.strip() for alias in raw.split(",") if alias.strip()]
+
+
+def write_zip_entry(archive, name, data, executable=False):
+    info = zipfile.ZipInfo(name)
+    info.compress_type = zipfile.ZIP_DEFLATED
+    info.create_system = 3
+    info.external_attr = (0o100755 if executable else 0o100644) << 16
+    archive.writestr(info, data)
+
+
+def skill_files(directory):
+    return sorted(path for path in directory.rglob("*")
+                  if path.is_file() and "__pycache__" not in path.parts)
 
 
 # 외부 MIT 저작물 기반 스킬 → licenses/ 의 원문 파일
@@ -94,7 +126,7 @@ def license_notice(name):
 def code_links(name, rels):
     """번들 끝에 붙이는 '실행 코드 링크' 절. 코드 본문은 넣지 않아 번들이 가벼워진다."""
     base = f"{RAW}/skills/{name}"
-    rows = "\n".join(f"- `{r}`: {base}/{r}" for r in rels)
+    rows = "\n".join(f"- `{r}`: {base}/{quote(r)}" for r in rels)
     return ("\n\n---\n\n## 🧰 실행 코드·예시 파일 (링크)\n\n"
             "이 스킬의 계산 코드와 예시 데이터는 번들에 넣지 않고 아래 원본 링크로만 둡니다.\n\n"
             f"{rows}\n\n"
@@ -108,25 +140,22 @@ def code_links(name, rels):
             "4. Claude에 스킬을 설치했다면(zip) 코드가 이미 들어 있으므로 링크를 쓸 필요가 없습니다.\n")
 
 
-def text_files(d):
-    for p in sorted(d.rglob("*")):
-        if p.is_file() and p.suffix.lower() in TEXT_EXT:
-            yield p
-
-
 def main():
     (ROOT / "bundles").mkdir(exist_ok=True)
     (ROOT / "dist").mkdir(exist_ok=True)
     index = []
     for d in sorted(p for p in SKILLS.iterdir() if (p / "SKILL.md").is_file()):
         name = d.name
-        meta = frontmatter((d / "SKILL.md").read_text(encoding="utf-8"))
-        desc = meta.get("description", "")
-        files = [p.relative_to(d).as_posix() for p in text_files(d)]
+        source = (d / "SKILL.md").read_text(encoding="utf-8")
+        meta = frontmatter(source, name)
+        desc = meta["description"]
+        matched_aliases = aliases(meta)
+        assets = skill_files(d)
+        files = [p.relative_to(d).as_posix() for p in assets]
 
         # 단일 파일 번들: SKILL.md 먼저, 나머지 참고 파일 뒤에
         parts = [f"<!-- 스킬 번들: {name} | 원본: https://github.com/{REPO}/tree/{BRANCH}/skills/{name} -->\n",
-                 (d / "SKILL.md").read_text(encoding="utf-8")]
+                 source]
         linked = []
         for rel in files:
             if rel == "SKILL.md":
@@ -136,6 +165,8 @@ def main():
                 continue
             if rel.startswith(("references/licenses/", "references/LICENSE")) and not rel.endswith(".md"):
                 continue  # 라이선스 원문은 번들 끝 고지에 한 번만 (zip에는 그대로 포함)
+            if Path(rel).suffix.lower() not in TEXT_EXT:
+                continue
             body = (d / rel).read_text(encoding="utf-8", errors="replace")
             parts.append(f"\n\n---\n\n<!-- 참고 파일: {rel} -->\n## 📎 참고 파일: `{rel}`\n\n{body}")
         if linked:
@@ -146,15 +177,16 @@ def main():
 
         # Claude.ai 업로드용 zip (폴더째 압축 + 저작권 고지)
         with zipfile.ZipFile(ROOT / "dist" / f"{name}.zip", "w", zipfile.ZIP_DEFLATED) as z:
-            for p in sorted(d.rglob("*")):
-                if p.is_file() and "__pycache__" not in p.parts:
-                    z.write(p, f"{name}/{p.relative_to(d).as_posix()}")
-            z.writestr(f"{name}/LICENSE.md", notice)
+            for p in assets:
+                write_zip_entry(z, f"{name}/{p.relative_to(d).as_posix()}", p.read_bytes(),
+                                executable=bool(p.stat().st_mode & 0o111))
+            write_zip_entry(z, f"{name}/LICENSE.md", notice)
 
         index.append({
             "name": name,
             "category": category(name),
             "description": desc,
+            **({"aliases": matched_aliases} if matched_aliases else {}),
             "skill_md": f"{RAW}/skills/{name}/SKILL.md",
             "bundle": f"{RAW}/bundles/{name}.md",
             "zip": f"https://github.com/{REPO}/raw/{BRANCH}/dist/{name}.zip",

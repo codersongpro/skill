@@ -72,13 +72,13 @@ def mask(name):
     return name[0] + "○" * (len(name) - 1) if len(name) >= 2 else name
 
 
-def school_days(a, b, off):
-    d, n = a, 0
+def school_dates(a, b, off):
+    d, days = a, set()
     while d <= b:
         if d.weekday() < 5 and d not in off:
-            n += 1
+            days.add(d)
         d += timedelta(days=1)
-    return n
+    return days
 
 
 def add_school_days(d, n, off, back=False):
@@ -101,11 +101,16 @@ def main():
     ap.add_argument("--holidays", help="수업 없는 날 목록 파일 (날짜 열)")
     ap.add_argument("--today")
     ap.add_argument("--year", type=int, help="연도 없는 날짜에 붙일 연도 (기본: 기준일 연도)")
+    ap.add_argument("--rules-confirmed", action="store_true", help="한도·기한·학사일정을 실제 학교 규정과 대조했을 때 표시")
     ap.add_argument("--show-names", action="store_true")
     ap.add_argument("--out")
     a = ap.parse_args()
 
     today = pdate(a.today) if a.today else date.today()
+    if today is None:
+        ap.error("--today는 유효한 날짜여야 합니다.")
+    if min(a.limit, a.apply_before, a.report_within) < 0 or (a.max_once is not None and a.max_once < 0):
+        ap.error("한도와 기한은 0 이상의 일수를 넣어 주세요.")
     year = a.year or today.year
     off = set(HOLIDAYS)
     if a.holidays:
@@ -132,7 +137,7 @@ def main():
         rep_done = bool(rep_date) or rep_raw in ("예", "제출", "O", "o", "✓")
         name = r.get("이름", "").strip()
         trips.append({"no": no, "name": name, "s": s, "e": e, "type": r.get("유형", "").strip(),
-                      "days": school_days(s, e, off), "applied": applied, "rep": rep_date, "rep_done": rep_done})
+                      "dates": school_dates(s, e, off), "applied": applied, "rep": rep_date, "rep_done": rep_done})
 
     by = defaultdict(list)
     for t in trips:
@@ -140,13 +145,16 @@ def main():
     summary = []
     for no, ts in sorted(by.items(), key=lambda x: int(x[0]) if x[0].isdigit() else 999):
         ts.sort(key=lambda t: t["s"])
-        used = sum(t["days"] for t in ts if t["s"] <= today)
-        planned = sum(t["days"] for t in ts if t["s"] > today)
+        days = set().union(*(t["dates"] for t in ts))
+        used = sum(day <= today for day in days)
+        planned = len(days) - used
+        furthest = ts[0]
         for t in ts:
-            if t["days"] == 0:
+            count = len(t["dates"])
+            if count == 0:
                 issues[no].append(f"{t['s']}~{t['e']}: 수업일이 없는 기간 (주말·휴일만) → 신청 불필요인지 확인")
-            if a.max_once and t["days"] > a.max_once:
-                issues[no].append(f"{t['s']}~{t['e']}: {t['days']}일로 1회 한도 {a.max_once}일 초과")
+            if a.max_once is not None and count > a.max_once:
+                issues[no].append(f"{t['s']}~{t['e']}: {count}일로 1회 한도 {a.max_once}일 초과")
             if t["applied"]:
                 due = add_school_days(t["s"], a.apply_before, off, back=True)
                 if t["applied"] > due:
@@ -161,9 +169,10 @@ def main():
                 due = add_school_days(t["e"], a.report_within, off)
                 if t["rep"] > due:
                     issues[no].append(f"{t['s']}~{t['e']} 보고서 늦게 제출 ({t['rep']}, 기한 {due})")
-        for x, y in zip(ts, ts[1:]):
-            if y["s"] <= x["e"]:
-                issues[no].append(f"기간 겹침: {x['s']}~{x['e']} / {y['s']}~{y['e']} → 중복 신청 확인")
+            if t is not furthest and t["s"] <= furthest["e"]:
+                issues[no].append(f"기간 겹침: {furthest['s']}~{furthest['e']} / {t['s']}~{t['e']} → 중복 신청 확인")
+            if t["e"] > furthest["e"]:
+                furthest = t
         total = used + planned
         if total > a.limit:
             issues[no].append(f"연간 {total}일로 한도 {a.limit}일을 {total - a.limit}일 넘음 (예정 포함)")
@@ -173,7 +182,9 @@ def main():
         summary.append({"no": no, "label": (nm if a.show_names else mask(nm)) if nm else f"{no}번",
                         "count": len(ts), "used": used, "planned": planned, "left": a.limit - total})
 
+    rule_status = "학교 규정 확인 입력됨" if a.rules_confirmed else "잠정 집계 · 학교 규정과 학사일정 확인 필요"
     print(f"# 교외체험학습 점검 ({today} 기준 · 연간 한도 {a.limit}일)\n")
+    print(f"- {rule_status}\n")
     need = [s for s in summary if issues.get(s["no"])]
     print(f"신청 학생 {len(summary)}명 · 신청 {len(trips)}건 · **확인할 학생 {len(need)}명**\n")
     if need:
@@ -197,11 +208,15 @@ def main():
         ws.append(["번호", "학생", "건수", "사용", "예정", "남은 일수", "확인할 것"])
         for s in summary:
             ws.append([s["no"], s["label"], s["count"], s["used"], s["planned"], s["left"], " / ".join(issues.get(s["no"], []))])
+        settings = wb.create_sheet("집계 기준")
+        settings.append(["기준일", str(today)])
+        settings.append(["연간 한도", a.limit])
+        settings.append(["학교 규정", rule_status])
         w2 = wb.create_sheet("신청 건별")
         w2.append(["번호", "학생", "유형", "시작일", "종료일", "수업일수", "신청일", "보고서"])
         for t in sorted(trips, key=lambda t: t["s"]):
             w2.append([t["no"], t["name"] if a.show_names else mask(t["name"]) if t["name"] else "", t["type"], str(t["s"]), str(t["e"]),
-                       t["days"], str(t["applied"] or ""), str(t["rep"] or ("제출" if t["rep_done"] else ""))])
+                       len(t["dates"]), str(t["applied"] or ""), str(t["rep"] or ("제출" if t["rep_done"] else ""))])
         for sh in (ws, w2):
             for c in sh[1]:
                 c.font = Font(bold=True)

@@ -216,8 +216,11 @@ def main():
     if missing:
         sys.exit(f"사이트에 빠진 스킬: {sorted(missing)} → EXTRA 또는 skill-catalog 표에 추가하세요")
     rows = [r for r in rows if r["id"] in names]
+    import build
     for r in rows:
         r["refs"] = refs(r["id"])
+        source = ROOT / "skills" / r["id"] / "SKILL.md"
+        r["aliases"] = build.aliases(build.frontmatter(source.read_text(encoding="utf-8"), r["id"]))
     groups = list(dict.fromkeys(r["group"] for r in rows))
     data = json.dumps({"groups": groups, "skills": rows}, ensure_ascii=False, separators=(",", ":"))
     data = data.replace("</", "<\\/")  # <script> 안에 넣어도 안전하게

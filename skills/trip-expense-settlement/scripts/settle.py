@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""여행·모임 경비 정산기: 누가 얼마를 냈고 누가 함께 썼는지로 1인 부담액과 최소 송금 목록을 계산한다.
+"""여행·모임 경비 정산기: 누가 얼마를 냈고 누가 함께 썼는지로 1인 부담액과 추천 송금 목록을 계산한다.
 
 사용 예:
   python settle.py 경비.csv
@@ -126,7 +126,7 @@ def main():
         items.append((r[c_item] if c_item else f"{i}행", payer, v, cur or "KRW", krw, ", ".join(f"{p}{'' if w == 1 else f'×{w:g}'}" for p, w in weights.items()) if len(weights) < len(people) or any(w != 1 for w in weights.values()) else "전체"))
 
     bal = {p: paid[p] - owe[p] for p in people}  # +: 받을 돈, -: 낼 돈
-    # 최소 송금: 가장 많이 받을 사람 ↔ 가장 많이 낼 사람 매칭
+    # 남은 잔액이 가장 큰 채권자와 채무자부터 연결한다.
     cred = sorted([[p, b] for p, b in bal.items() if b > 0.5], key=lambda x: -x[1])
     debt = sorted([[p, -b] for p, b in bal.items() if b < -0.5], key=lambda x: -x[1])
     transfers = []
@@ -154,7 +154,7 @@ def main():
     print("\n## 사람별\n\n| 이름 | 낸 돈 | 부담할 돈 | 차액 |\n|---|---|---|---|")
     for p in people:
         print(f"| {p} | {paid[p]:,.0f} | {owe[p]:,.0f} | {'+' if bal[p] >= 0 else ''}{bal[p]:,.0f} |")
-    print(f"\n## 송금 목록 ({len(transfers)}번이면 끝, {R}원 단위 반올림)\n")
+    print(f"\n## 추천 송금 목록 ({len(transfers)}건, {R}원 단위 반올림)\n")
     for f, t, x in transfers:
         print(f"- **{f} → {t}: {rnd(x):,}원**")
     diff = sum(rnd(x) for *_, x in transfers) - sum(x for *_, x in transfers)

@@ -9,6 +9,7 @@
 2. 이 파일에서 `# 스킬: <이름>` 절을 찾아 그 절의 절차·형식·점검 기준을 그대로 따릅니다.
 3. 실행 코드는 각 절 끝 "🧰 실행 코드·예시 파일" 링크에 있습니다.
 4. 답의 첫 줄에 어떤 스킬을 썼는지 짧게 밝힙니다.
+5. 전문가 모드를 명시하면 요청에 맞는 분야 스킬로 작업하고, `expert-mode`의 원자료·방법·독립 검증 기준을 함께 적용합니다. 이 묶음에 전문가 모드가 없으면 [전문가 번들](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/expert-mode.md)을 읽습니다. 분야 스킬이 없으면 전문가 모드만 적용합니다.
 
 | 부르는 말 | 하는 일 | 읽을 파일 |
 |---|---|---|
@@ -4858,6 +4859,7 @@ python scripts/timetable_check.py 시간표.csv --ignore-teacher "담임,협력�
 이 스킬의 계산 코드와 예시 데이터는 번들에 넣지 않고 아래 원본 링크로만 둡니다.
 
 - `examples/sample_hours.csv`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/timetable-checker/examples/sample_hours.csv
+- `examples/sample_timetable.xlsx`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/timetable-checker/examples/sample_timetable.xlsx
 - `scripts/timetable_check.py`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/timetable-checker/scripts/timetable_check.py
 
 쓰는 법
@@ -5008,10 +5010,11 @@ python scripts/fieldtrip.py 신청현황.xlsx --limit 20 --apply-before 3 --repo
 | `--max-once` | 1회 최대 수업일수 | 없음 |
 | `--apply-before` | 시작 며칠(수업일) 전까지 신청 | 3 |
 | `--report-within` | 끝난 뒤 며칠(수업일) 안에 보고서 | 7 |
+| `--rules-confirmed` | 한도·기한·학사일정을 실제 학교 규정과 대조했을 때 지정 | 잠정 집계 |
 
 ## 절차
 
-1. **학교 규정 확인**: 연간 한도, 1회 한도, 신청·보고서 기한을 묻는다. 모르면 기본값으로 돌리고 결과에 "학교 규정으로 확인"을 적는다.
+1. **학교 규정 확인**: 연간 한도, 1회 한도, 신청·보고서 기한을 묻는다. 규정·학사일정이 확인되면 그 값을 옵션에 넣고 `--rules-confirmed`를 지정한다. 미확인 상태의 결과는 잠정으로 안내한다.
 2. **실행**: 이름은 기본으로 가려진다(김○○). 교사 확인용일 때만 `--show-names`.
 3. **결과 정리**: 확인할 학생 → 학생별 일수 표 순서.
 4. **후속 문안** (요청 시):
@@ -5022,7 +5025,7 @@ python scripts/fieldtrip.py 신청현황.xlsx --limit 20 --apply-before 3 --repo
 ## 판단 포인트
 
 - 수업일만 센다. 주말·공휴일·휴업일에 걸친 날은 일수에 넣지 않는다.
-- 미래 신청은 "예정"으로 따로 세고, 한도 판단에는 포함한다.
+- 기준일까지 지난 수업일은 ‘사용’, 이후는 ‘예정’으로 집계한다. 진행 중인 신청도 기준일로 나눈다. 한도는 고유 수업일의 합계로 판단하되, 기간이 겹치는 신청은 교사에게 따로 표시한다.
 - 보고서 미제출이면 해당 기간 출결(인정 결석) 처리가 맞는지 NEIS에서 확인하라고 안내한다.
 - 기간이 겹치면 중복 신청일 가능성이 높다. 일수가 두 번 세어졌을 수 있다.
 - 공휴일 목록은 정부 발표·학교 학사일정과 다를 수 있다 (확인 필요).
