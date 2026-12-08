@@ -202,6 +202,8 @@ description: "문서 종류에 맞는 문체로 글을 새로 쓰거나 기존 �
 
 원문이 있고 문서 종류만 바꾸라는 요청(예: 계획서를 가정통신문으로)도 다듬기로 본다.
 
+문체와 `디자인`을 함께 요청하면 [디자인 스킬](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/ui-ux-design.md)의 문서 절차로 제목·본문·표의 스타일과 인쇄 가독성을 정한다.
+
 ## 먼저 파악할 것 (없으면 가정)
 | 항목 | 없을 때 기본 가정 |
 |---|---|
@@ -775,6 +777,8 @@ description: "슬라이드제작: 원고·메모, 주제와 연수 조건, 기�
 - 승인 뒤에는 같은 내용을 다시 묻지 않습니다.
 
 ## 3. 디자인
+
+사용자가 `디자인`을 함께 지정하면 [디자인 스킬](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/ui-ux-design.md)의 슬라이드 절차로 테마, 마스터와 시각 위계를 정한다.
 
 주제에 맞춰 매번 고릅니다. 6장 이상이면 목차와 함께 한 줄로 제안하고, 5장 이하면 고른 방향을 결과 안내에 한 줄로 밝힙니다.
 
@@ -1642,6 +1646,8 @@ description: "랜딩페이지 제작: 직접 만든 앱·도구, 연수·행사�
 앱 URL을 받으면 브라우저로 열어 기능, 화면, 단축키, 사용 순서를 직접 확인한다. 기능을 추측으로 지어내지 않는다.
 
 ## 2. 디자인 고르기
+
+사용자가 `디자인`을 함께 지정하면 [디자인 스킬](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/ui-ux-design.md)에서 테마를 고르고 아래 랜딩 제작 절차에 적용한다.
 
 테마를 미리 정해 두지 않는다. 아래 순서로 이 프로젝트에 가장 어울리는 디자인을 에이전트가 직접 정한다.
 
@@ -3473,6 +3479,7 @@ description: "스킬: '/스킬', '스킬', '스킬 목록', '무슨 스킬 있�
 | 병렬작업배정 | 독립 작업을 나눠 동시에 진행 | sp-dispatching-parallel-agents |
 | 작업공간분리 | 별도 Git 작업공간에서 개발 | sp-using-git-worktrees |
 | 컴포넌트제작 | 재사용 UI 컴포넌트 제작·통일 | component-builder |
+| 디자인 | 앱·랜딩 UX/UI와 슬라이드·문서 테마 추천·적용 | ui-ux-design |
 | 코딩원칙 | 과한 설계 막고 필요한 곳만 수정 | karpathy-guidelines |
 | 버그원인진단 | 증거로 버그 원인 좁히기 | dev-diagnosing-bugs |
 | 체계적디버깅 | 재현→원인→수정→재발 방지 | sp-systematic-debugging |

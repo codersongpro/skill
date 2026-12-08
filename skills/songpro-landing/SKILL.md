@@ -73,6 +73,8 @@ description: "랜딩페이지 제작: 직접 만든 앱·도구, 연수·행사�
 
 ## 2. 디자인 고르기
 
+사용자가 `디자인`을 함께 지정하면 [디자인 스킬](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/ui-ux-design.md)에서 테마를 고르고 아래 랜딩 제작 절차에 적용한다.
+
 테마를 미리 정해 두지 않는다. 아래 순서로 이 프로젝트에 가장 어울리는 디자인을 에이전트가 직접 정한다.
 
 1. 재료 모으기

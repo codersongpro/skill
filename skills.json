@@ -1,6 +1,6 @@
 {
   "repo": "codersongpro/skill",
-  "count": 105,
+  "count": 106,
   "skills": [
     {
       "name": "automation-advisor",
@@ -1384,6 +1384,27 @@
         "SKILL.md",
         "examples/sample_trip.csv",
         "scripts/settle.py"
+      ]
+    },
+    {
+      "name": "ui-ux-design",
+      "category": "개발 워크플로",
+      "description": "디자인: 앱·웹앱·랜딩페이지의 UX 흐름과 UI 스타일을 설계하거나 적용한다. 슬라이드·문서에서는 시각 위계, 타이포그래피, 레이아웃을 보완한다. 벤토 그리드, 글래스모피즘, 에디토리얼 등 24개 테마와 최신에 확인한 디자인 사례를 대상에 맞게 단독 또는 조합으로 추천한다. 호출어는 디자인, /디자인, @디자인, UX/UI 디자인, 화면 디자인.",
+      "aliases": [
+        "/디자인",
+        "@디자인",
+        "UX/UI 디자인",
+        "UI/UX 디자인",
+        "화면 디자인",
+        "슬라이드 디자인",
+        "문서 디자인"
+      ],
+      "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/ui-ux-design/SKILL.md",
+      "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/ui-ux-design.md",
+      "zip": "https://github.com/codersongpro/skill/raw/main/dist/ui-ux-design.zip",
+      "files": [
+        "SKILL.md",
+        "references/themes.md"
       ]
     },
     {
