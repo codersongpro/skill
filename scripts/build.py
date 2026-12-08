@@ -17,6 +17,8 @@ SKILLS = ROOT / "skills"
 REPO = "codersongpro/skill"
 BRANCH = "main"
 RAW = f"https://raw.githubusercontent.com/{REPO}/{BRANCH}"
+# 번들에 본문을 넣지 않고 원본 링크로만 안내하는 폴더 (실행 코드·예시 데이터)
+LINK_DIRS = ("scripts/", "examples/")
 TEXT_EXT = {".md", ".txt", ".yaml", ".yml", ".json", ".py", ".js", ".ts", ".html", ".css", ".sh", ".csv", ""}
 
 # 이름 접두어 → 분류
@@ -87,6 +89,23 @@ def license_notice(name):
     return text
 
 
+def code_links(name, rels):
+    """번들 끝에 붙이는 '실행 코드 링크' 절. 코드 본문은 넣지 않아 번들이 가벼워진다."""
+    base = f"{RAW}/skills/{name}"
+    rows = "\n".join(f"- `{r}`: {base}/{r}" for r in rels)
+    return ("\n\n---\n\n## 🧰 실행 코드·예시 파일 (링크)\n\n"
+            "이 스킬의 계산 코드와 예시 데이터는 번들에 넣지 않고 아래 원본 링크로만 둡니다.\n\n"
+            f"{rows}\n\n"
+            "쓰는 법\n"
+            "1. 코드를 실행할 수 있는 환경이면 위 링크에서 파일을 그대로 내려받아 실행합니다. "
+            "예: `curl -sLO <링크>` 또는 파이썬 `urllib.request.urlretrieve(<링크>, <파일이름>)`. "
+            "본문에 나오는 `scripts/…` 경로는 내려받은 파일 위치로 바꿔 씁니다.\n"
+            "2. 내려받을 수 없으면 사용자에게 링크를 열어 파일을 첨부해 달라고 요청합니다.\n"
+            "3. 코드를 쓸 수 없으면 본문의 계산 규칙대로 계산하되, 결과에 '코드로 검증하지 않음'이라고 밝힙니다. "
+            "기억에 의존해 코드를 새로 짜서 결과를 확정하지 않습니다.\n"
+            "4. Claude에 스킬을 설치했다면(zip) 코드가 이미 들어 있으므로 링크를 쓸 필요가 없습니다.\n")
+
+
 def text_files(d):
     for p in sorted(d.rglob("*")):
         if p.is_file() and p.suffix.lower() in TEXT_EXT:
@@ -106,13 +125,19 @@ def main():
         # 단일 파일 번들: SKILL.md 먼저, 나머지 참고 파일 뒤에
         parts = [f"<!-- 스킬 번들: {name} | 원본: https://github.com/{REPO}/tree/{BRANCH}/skills/{name} -->\n",
                  (d / "SKILL.md").read_text(encoding="utf-8")]
+        linked = []
         for rel in files:
             if rel == "SKILL.md":
+                continue
+            if rel.startswith(LINK_DIRS):
+                linked.append(rel)  # 코드는 본문 대신 링크로
                 continue
             if rel.startswith(("references/licenses/", "references/LICENSE")) and not rel.endswith(".md"):
                 continue  # 라이선스 원문은 번들 끝 고지에 한 번만 (zip에는 그대로 포함)
             body = (d / rel).read_text(encoding="utf-8", errors="replace")
             parts.append(f"\n\n---\n\n<!-- 참고 파일: {rel} -->\n## 📎 참고 파일: `{rel}`\n\n{body}")
+        if linked:
+            parts.append(code_links(name, linked))
         notice = license_notice(name)
         parts.append(f"\n\n---\n\n{notice}")
         (ROOT / "bundles" / f"{name}.md").write_text("".join(parts), encoding="utf-8")
@@ -139,7 +164,7 @@ def main():
 
     # 사람·AI 공용 목록
     lines = ["# 스킬 목록", "",
-             f"총 {len(index)}개. 각 스킬의 **번들** 링크 하나만 읽으면 해당 스킬 전체(본문+참고 파일)를 쓸 수 있습니다.",
+             f"총 {len(index)}개. 각 스킬의 **번들** 링크 하나만 읽으면 해당 스킬 전체(본문+참고 파일)를 쓸 수 있습니다. 실행 코드와 예시 데이터는 번들 끝에 원본 링크로 들어 있습니다.",
              "", "> 이 파일은 `python3 scripts/build.py` 로 자동 생성됩니다. 직접 고치지 마세요.", ""]
     for cat in dict.fromkeys(s["category"] for s in sorted(index, key=lambda s: s["category"])):
         lines += [f"## {cat}", "", "| 스킬 | 설명 | 번들(한 파일) |", "|---|---|---|"]

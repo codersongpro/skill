@@ -104,7 +104,7 @@ mkdir -p ~/.claude/skills && cp -r ~/songpro-skill/skills/songpro-seongjeok ~/.c
 2. **Raw** 버튼 → 전체 복사 → 채팅창에 붙여넣고 "이 스킬대로 해줘"라고 요청합니다.
    (또는 파일을 내려받아 첨부)
 
-`bundles/*.md` 는 스킬 본문과 참고 파일이 **한 파일에** 합쳐져 있어 이것 하나만 넣으면 됩니다.
+`bundles/*.md` 는 스킬 본문과 참고 파일이 **한 파일에** 합쳐져 있어 이것 하나만 넣으면 됩니다. 계산 코드와 예시 데이터는 번들을 가볍게 하려고 본문 대신 원본 링크로 들어 있습니다. 코드를 실행할 수 있는 AI는 그 링크에서 내려받아 실행합니다.
 
 ---
 
@@ -147,7 +147,7 @@ https://raw.githubusercontent.com/codersongpro/skill/main/AGENTS.md 규칙대로
 skills/<이름>/SKILL.md   원본 스킬 (Claude 스킬 표준 형식)
 skills/<이름>/references/ 템플릿·점검표·예시 (모든 스킬)
 skills/<이름>/scripts/    실행 도구 (성적·문항 분석, 학생부 점검, HWPX 채우기, 가계부, 대출 계산 등)
-bundles/<이름>.md        단일 파일 번들 – ChatGPT·Gemini용
+bundles/<이름>.md        단일 파일 번들 – ChatGPT·Gemini용 (코드는 링크로)
 dist/<이름>.zip          Claude.ai 업로드용 zip
 SKILLS.md / skills.json  자동 생성 목록
 AGENTS.md                AI용 사용 규칙
