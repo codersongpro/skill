@@ -75,6 +75,7 @@ description: "스킬: '/스킬', '스킬', '스킬 목록', '무슨 스킬 있�
 | 강의원고제작 | 연수 강의원고와 Canva 슬라이드 | canva-create |
 | 프로젝트 | 목표·범위·마일스톤·다음 행동 정리 | songpro-project |
 | 아이디어 | 아이디어 냉정 평가와 MVP 제안 | songpro-idea |
+| 랜딩페이지 제작 | 앱·연수·행사 소개 랜딩페이지 제작 | songpro-landing |
 | PRD | 앱 아이디어를 인터뷰해 PRD 작성 | prd |
 | 맥락 | 긴 대화를 인수인계·지시 프롬프트로 압축 | songpro-maengnak |
 

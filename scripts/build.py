@@ -61,7 +61,8 @@ def frontmatter(text):
 THIRD_PARTY = [
     (lambda n: n.startswith("sp-"), "MIT-superpowers.txt", "obra/superpowers"),
     (lambda n: n.startswith("dev-"), "MIT-mattpocock-skills.txt", "mattpocock/skills"),
-    (lambda n: n in {"humanize-korean", "songpro-munche"}, "MIT-im-not-ai.txt", "epoko77-ai/im-not-ai"),
+    (lambda n: n in {"humanize-korean", "songpro-munche", "songpro-landing"}, "MIT-im-not-ai.txt", "epoko77-ai/im-not-ai"),
+    (lambda n: n == "songpro-landing", "Apache-2.0-anthropic-skills.txt", "Anthropic 예제 스킬(frontend-design, theme-factory)"),
     (lambda n: n == "karpathy-guidelines", "MIT-andrej-karpathy-skills.txt", "forrestchang/andrej-karpathy-skills"),
 ]
 OWN_NOTICE = ("© 2026 송동석 (Songpro / Dustin) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시), "
@@ -74,7 +75,7 @@ def license_notice(name):
     for match, fname, src in THIRD_PARTY:
         if match(name):
             mit = (ROOT / "licenses" / fname).read_text(encoding="utf-8")
-            text += (f"\n이 스킬은 {src} 의 MIT 저작물을 번역·재구성했으며, 해당 부분에는 아래 MIT License가 적용됩니다.\n\n"
+            text += (f"\n이 스킬은 {src} 의 저작물을 포함·재구성했으며, 해당 부분에는 아래 라이선스가 적용됩니다.\n\n"
                      f"```text\n{mit.strip()}\n```\n")
     return text
 
@@ -101,6 +102,8 @@ def main():
         for rel in files:
             if rel == "SKILL.md":
                 continue
+            if rel.startswith(("references/licenses/", "references/LICENSE")) and not rel.endswith(".md"):
+                continue  # 라이선스 원문은 번들 끝 고지에 한 번만 (zip에는 그대로 포함)
             body = (d / rel).read_text(encoding="utf-8", errors="replace")
             parts.append(f"\n\n---\n\n<!-- 참고 파일: {rel} -->\n## 📎 참고 파일: `{rel}`\n\n{body}")
         notice = license_notice(name)

@@ -1,6 +1,6 @@
 # 스킬 목록
 
-총 83개. 각 스킬의 **번들** 링크 하나만 읽으면 해당 스킬 전체(본문+참고 파일)를 쓸 수 있습니다.
+총 84개. 각 스킬의 **번들** 링크 하나만 읽으면 해당 스킬 전체(본문+참고 파일)를 쓸 수 있습니다.
 
 > 이 파일은 `python3 scripts/build.py` 로 자동 생성됩니다. 직접 고치지 마세요.
 
@@ -91,6 +91,7 @@
 | [`songpro-idea`](skills/songpro-idea/SKILL.md) | 앱·웹서비스, 수업, 연수, 행사, 부업·사업 아이디어를 사용자 문제, 기존 대안, 차별성, 실행 가능성, 위험 기준으로 냉정하게 평가하고 MVP와 가장 싼 검증 방법을 제안한다. '이 아이디어 어때', '만들 가치가 있을까', '기능 뭐부터', '사업성 봐줘', '브레인스토밍한 … | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-idea.md) |
 | [`songpro-ipsi`](skills/songpro-ipsi/SKILL.md) | 학생의 성적·학생부·진로 희망을 바탕으로 고입·대입 지원 전략과 상담 자료를 만든다. 전형별 준비도, 강점·약점·위험 요소, 기간별 보완 전략, 대안 경로, 학부모 상담 문장을 정리한다. '어느 전형이 유리해', '이 성적으로 지원 전략', '특목고·자사고·일반고 고민', '학종 … | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-ipsi.md) |
 | [`songpro-jinro`](skills/songpro-jinro/SKILL.md) | 학생의 흥미, 강점, 좋아하는 과목, 활동 경험을 연결해 학교급에 맞는 진로 탐색 방향과 활동을 설계한다. 진로군 추천, 진로 탐색 수업·활동지, 탐구 주제, 독서·체험 연결, 과목 선택(고교학점제) 연계, 진로 발표 문장을 만든다. '꿈이 없는 아이', '진로 활동 뭐 하지', … | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-jinro.md) |
+| [`songpro-landing`](skills/songpro-landing/SKILL.md) | 랜딩페이지 제작: 직접 만든 앱·도구, 연수·행사·공모전 소개 페이지를 그 프로젝트에 맞춰 만든다. 정해진 테마 없이 대상·분위기·앱 화면을 보고 가장 어울리는 디자인을 에이전트가 직접 고르고, 폰트도 그에 맞게 고른다. 호출어: 랜딩페이지 제작, /랜딩페이지 제작. | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-landing.md) |
 | [`songpro-maengnak`](skills/songpro-maengnak/SKILL.md) | 긴 대화, 개발 작업, 회의, 문서 작업의 맥락을 다음 작업자(새 채팅의 Claude, Claude Code, Codex, Antigravity, 동료 교사)가 바로 이어받을 수 있는 인수인계 요약·작업 지시 프롬프트로 압축한다. '새 채팅으로 옮길 요약', '지금까지 정리해줘',… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-maengnak.md) |
 | [`songpro-munche`](skills/songpro-munche/SKILL.md) | 문서 종류에 맞는 문체로 글을 새로 쓰거나 기존 글을 다듬고, 마지막에 humanize-korean 규칙으로 AI 문체를 걷어낸다. 공문, 계획서, 결과보고서, 연구보고서, 가정통신문, 알림장·문자, 학생 활동지, 강의 원고, 발표 대본, 슬라이드 문안, 칼럼, 블로그, SNS 홍… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-munche.md) |
 | [`songpro-project`](skills/songpro-project/SKILL.md) | 앱 개발, 보고서·공모전, 연수·워크숍, 교재 집필, 행사 준비 같은 프로젝트를 목표, 범위, 산출물, 마일스톤, 결정 사항, 리스크 중심으로 구조화하고 다음 행동을 정한다. '일이 너무 많아 정리해줘', '우선순위 잡아줘', '로드맵', '마감까지 뭐부터 해야 해', '진행 상황… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-project.md) |

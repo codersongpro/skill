@@ -1,6 +1,6 @@
 ---
 name: component-builder
-description: "Use when creating, refactoring, extracting, or standardizing frontend components such as buttons, cards, modals, forms, tables, tabs, sidebars, headers, or reusable UI blocks. 프론트엔드 컴포넌트를 만들거나 중복 UI를 공통 컴포넌트로 분리·정리할 때 사용한다. '버튼 통일해줘', '모달 만들어줘', '카드 컴포넌트로 빼줘', '입력 폼 만들어줘', '화면마다 디자인이 달라'처럼 호출어가 없어도 재사용 UI 작업이면 이 스킬을 쓴다. 전체 화면의 시각 방향은 frontend-design, 코드 수정 범위 원칙은 karpathy-guidelines를 함께 참고한다."
+description: "Use when creating, refactoring, extracting, or standardizing frontend components such as buttons, cards, modals, forms, tables, tabs, sidebars, headers, or reusable UI blocks. 프론트엔드 컴포넌트를 만들거나 중복 UI를 공통 컴포넌트로 분리·정리할 때 사용한다. '버튼 통일해줘', '모달 만들어줘', '카드 컴포넌트로 빼줘', '입력 폼 만들어줘', '화면마다 디자인이 달라'처럼 호출어가 없어도 재사용 UI 작업이면 이 스킬을 쓴다. 페이지 전체의 디자인 방향과 랜딩페이지는 songpro-landing(랜딩페이지 제작), 코드 수정 범위 원칙은 karpathy-guidelines를 함께 참고한다."
 ---
 
 # 컴포넌트 빌더 스킬
