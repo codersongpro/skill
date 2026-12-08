@@ -31,11 +31,12 @@ SCHOOL = {"convert-school-notice", "draft-school-plan", "extract-official-tasks"
           "redesign-lesson", "review-assessment-items", "transform-learning-material",
           "write-student-observations", "canva-create", "new-hwpx-master", "summarize-meeting-decisions",
           "build-work-checklist", "automation-advisor", "item-analysis", "form-response-organizer",
-          "timetable-checker", "performance-assessment"}
+          "timetable-checker", "performance-assessment",
+          "seat-planner", "field-trip-manager", "school-budget"}
 LIFE = {"build-packing-list", "choose", "coach-message-reply", "compare-total-prices", "cook-from-fridge",
         "coordinate-family-schedule", "decide-purchase", "find-spending-leaks", "plan-booking", "plan-trip",
         "prepare-secondhand-sale", "loan-savings-calculator", "file-organizer", "trip-expense-settlement",
-        "calendar-ics-maker"}
+        "calendar-ics-maker", "insurance-organizer"}
 INVEST = {"portfolio-check", "financial-statement-analyzer", "dca-backtest", "dividend-calendar", "etf-overlap",
           "overseas-stock-tax", "year-end-tax"}
 
@@ -146,7 +147,7 @@ def main():
         # Claude.ai 업로드용 zip (폴더째 압축 + 저작권 고지)
         with zipfile.ZipFile(ROOT / "dist" / f"{name}.zip", "w", zipfile.ZIP_DEFLATED) as z:
             for p in sorted(d.rglob("*")):
-                if p.is_file():
+                if p.is_file() and "__pycache__" not in p.parts:
                     z.write(p, f"{name}/{p.relative_to(d).as_posix()}")
             z.writestr(f"{name}/LICENSE.md", notice)
 
@@ -183,4 +184,5 @@ if __name__ == "__main__":
     main()
     import subprocess, sys
     subprocess.run([sys.executable, str(Path(__file__).with_name("build_packs.py"))], check=True)
+    subprocess.run([sys.executable, str(Path(__file__).with_name("make_demo_svg.py"))], check=True)
     subprocess.run([sys.executable, str(Path(__file__).with_name("build_site.py"))], check=True)

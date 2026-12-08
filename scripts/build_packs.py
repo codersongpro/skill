@@ -94,7 +94,7 @@ def write_zip(pack, label, summary, items):
         for r in items:
             d = ROOT / "skills" / r["id"]
             for p in sorted(d.rglob("*")):
-                if p.is_file():
+                if p.is_file() and "__pycache__" not in p.parts:
                     rel = p.relative_to(d).as_posix()
                     z.write(p, f"{pack}/skills/{r['id']}/{INSTR if rel == 'SKILL.md' else rel}")
             z.writestr(f"{pack}/skills/{r['id']}/LICENSE.md", build.license_notice(r["id"]))

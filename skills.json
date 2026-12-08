@@ -1,6 +1,6 @@
 {
   "repo": "codersongpro/skill",
-  "count": 99,
+  "count": 103,
   "skills": [
     {
       "name": "automation-advisor",
@@ -573,6 +573,20 @@
       ]
     },
     {
+      "name": "field-trip-manager",
+      "category": "학교·업무",
+      "description": "체험학습관리: 교외체험학습 신청 현황으로 학생별 사용 수업일수(주말·공휴일·휴업일 제외)와 남은 일수를 계산하고, 연간 한도 초과, 신청 기한 지남, 보고서 미제출·지연, 기간 겹침을 찾아 담임이 확인할 목록을 만든다. 학부모 안내 문자와 보고서 독촉 문구도 쓴다. '체험학습 며칠 남았어?', '보고서 안 낸 학생', '가족여행 신청서 점검', '교외체험학습 일수 계산'처럼 호출어가 없어도 교외체험학습 관리면 이 스킬을 쓴다. 호출어: 체험학습관리.",
+      "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/field-trip-manager/SKILL.md",
+      "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/field-trip-manager.md",
+      "zip": "https://github.com/codersongpro/skill/raw/main/dist/field-trip-manager.zip",
+      "files": [
+        "SKILL.md",
+        "examples/sample_holidays.csv",
+        "examples/sample_trips.csv",
+        "scripts/fieldtrip.py"
+      ]
+    },
+    {
       "name": "file-organizer",
       "category": "생활·의사결정",
       "description": "내 컴퓨터의 폴더를 코드로 안전하게 정리한다. 사진·영상을 촬영일(EXIF) 기준 연/월 폴더로 나누고 날짜 이름으로 바꾸기, 다운로드 폴더를 문서·이미지·영상·압축·설치파일로 분류, 내용이 같은 중복 파일 찾기, 규칙대로 이름 일괄 변경, 정리 되돌리기. 기본은 미리보기이고 삭제는 하지 않는다. '사진 날짜별로 정리해줘', '다운로드 폴더 정리', '중복 사진 찾아줘', '파일 이름 한꺼번에 바꿔줘', '폰 백업 사진 정리'처럼 호출어가 없어도 로컬 파일 정리 요청이면 이 스킬을 쓴다. 호출어: 파일정리, /파일정리.",
@@ -637,6 +651,19 @@
       "files": [
         "SKILL.md",
         "references/templates.md"
+      ]
+    },
+    {
+      "name": "insurance-organizer",
+      "category": "생활·의사결정",
+      "description": "보험정리: 가족이 든 보험증권(PDF·사진·표)을 보장 내역 표로 옮기고, 사람별 보장 지도, 겹치는 보장(실손·일상생활배상책임은 중복 보상 안 됨), 점검 항목에서 비어 있는 곳, 월 보험료·갱신형 비중·만기를 코드로 정리한다. 상품 추천·해지 권유는 하지 않는다. '보험 정리해줘', '보험 겹치는 거 있어?', '실비 두 개야', '보험료 너무 많이 내나?', '보장 분석'처럼 호출어가 없어도 가족 보험 정리면 이 스킬을 쓴다. 호출어: 보험정리.",
+      "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/insurance-organizer/SKILL.md",
+      "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/insurance-organizer.md",
+      "zip": "https://github.com/codersongpro/skill/raw/main/dist/insurance-organizer.zip",
+      "files": [
+        "SKILL.md",
+        "examples/sample_policies.csv",
+        "scripts/insurance.py"
       ]
     },
     {
@@ -742,8 +769,10 @@
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
+        "examples/sample_itinerary.csv",
         "examples.md",
-        "references/templates.md"
+        "references/templates.md",
+        "scripts/trip_check.py"
       ]
     },
     {
@@ -825,6 +854,35 @@
         "agents/openai.yaml",
         "examples.md",
         "references/templates.md"
+      ]
+    },
+    {
+      "name": "school-budget",
+      "category": "학교·업무",
+      "description": "학교예산: 세부사업별 예산과 에듀파인 집행 내역으로 집행률·잔액·품의 중 금액을 계산하고, 회계연도 경과율보다 늦은 사업, 초과 사업, 마감까지 매달 써야 할 금액, 남은 구입 계획이 잔액에 맞는지 점검한다. '예산 얼마 남았어?', '집행률 맞춰야 해', '연말 예산 소진', '이 돈으로 뭐 살 수 있어?', '불용액 줄이기'처럼 호출어가 없어도 학교 예산 집행 점검이면 이 스킬을 쓴다. 호출어: 학교예산, 예산점검.",
+      "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/school-budget/SKILL.md",
+      "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/school-budget.md",
+      "zip": "https://github.com/codersongpro/skill/raw/main/dist/school-budget.zip",
+      "files": [
+        "SKILL.md",
+        "examples/sample_budget.csv",
+        "examples/sample_plan.csv",
+        "examples/sample_spend.csv",
+        "scripts/budget.py"
+      ]
+    },
+    {
+      "name": "seat-planner",
+      "category": "학교·업무",
+      "description": "자리배치: 학급 명렬표와 조건(떨어뜨릴 학생, 앞자리 필요, 성별 섞기, 지난번 짝·모둠 피하기, 수준 고르게)으로 짝 자리표나 모둠 편성표를 코드로 만들고, 조건을 지켰는지 근거까지 보여 준다. '자리 바꿔야 해', '짝 정해줘', '모둠 짜줘', '싸우는 애들 떨어뜨려서', '지난번이랑 안 겹치게'처럼 호출어가 없어도 자리·모둠 편성이면 이 스킬을 쓴다. 호출어: 자리배치, 모둠편성.",
+      "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/seat-planner/SKILL.md",
+      "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/seat-planner.md",
+      "zip": "https://github.com/codersongpro/skill/raw/main/dist/seat-planner.zip",
+      "files": [
+        "SKILL.md",
+        "examples/last_seats.csv",
+        "examples/sample_roster.csv",
+        "scripts/seats.py"
       ]
     },
     {

@@ -1,6 +1,6 @@
 # 스킬 목록
 
-총 99개. 각 스킬의 **번들** 링크 하나만 읽으면 해당 스킬 전체(본문+참고 파일)를 쓸 수 있습니다. 실행 코드와 예시 데이터는 번들 끝에 원본 링크로 들어 있습니다.
+총 103개. 각 스킬의 **번들** 링크 하나만 읽으면 해당 스킬 전체(본문+참고 파일)를 쓸 수 있습니다. 실행 코드와 예시 데이터는 번들 끝에 원본 링크로 들어 있습니다.
 
 > 이 파일은 `python3 scripts/build.py` 로 자동 생성됩니다. 직접 고치지 마세요.
 
@@ -77,6 +77,7 @@
 | [`decide-purchase`](skills/decide-purchase/SKILL.md) | 구매결정: 제품을 살지·미룰지·대여할지 사용 빈도와 총비용을 기준으로 판단할 때 사용합니다. 간편 호출어: 구매결정. | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/decide-purchase.md) |
 | [`file-organizer`](skills/file-organizer/SKILL.md) | 내 컴퓨터의 폴더를 코드로 안전하게 정리한다. 사진·영상을 촬영일(EXIF) 기준 연/월 폴더로 나누고 날짜 이름으로 바꾸기, 다운로드 폴더를 문서·이미지·영상·압축·설치파일로 분류, 내용이 같은 중복 파일 찾기, 규칙대로 이름 일괄 변경, 정리 되돌리기. 기본은 미리보기이고 삭제… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/file-organizer.md) |
 | [`find-spending-leaks`](skills/find-spending-leaks/SKILL.md) | 생활비새는곳찾기: 카드·계좌 지출 내역에서 중복 집계·반복 비용·조정 가능한 생활비를 찾을 때 사용합니다. 간편 호출어: 생활비새는곳찾기. | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/find-spending-leaks.md) |
+| [`insurance-organizer`](skills/insurance-organizer/SKILL.md) | 보험정리: 가족이 든 보험증권(PDF·사진·표)을 보장 내역 표로 옮기고, 사람별 보장 지도, 겹치는 보장(실손·일상생활배상책임은 중복 보상 안 됨), 점검 항목에서 비어 있는 곳, 월 보험료·갱신형 비중·만기를 코드로 정리한다. 상품 추천·해지 권유는 하지 않는다. '보험 정리해… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/insurance-organizer.md) |
 | [`loan-savings-calculator`](skills/loan-savings-calculator/SKILL.md) | 대출 상환표(원리금균등·원금균등·만기일시, 거치), 중도상환 이득과 수수료, 상환 방식 비교, 예금·적금 세후 이자, 목표 금액 월 납입액, DSR 간이 계산을 코드로 정확히 계산한다. '주담대 월 얼마 내?', '대출 갚는 게 나아 예금이 나아?', '중도상환하면 얼마 아껴?',… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/loan-savings-calculator.md) |
 | [`plan-booking`](skills/plan-booking/SKILL.md) | 예약전략: 여행·식당·공연·진료 등의 예약 오픈 시점·자격·준비·대안을 정리할 때 사용합니다. 간편 호출어: 예약전략. | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/plan-booking.md) |
 | [`plan-trip`](skills/plan-trip/SKILL.md) | 여행계획: 여행 예산 안에서 청결하고 평이 좋은 숙소·맛집·관광지를 비교하고 일정과 이동 동선을 함께 설계할 때 사용합니다. 간편 호출어: 여행계획. | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/plan-trip.md) |
@@ -126,6 +127,7 @@
 | [`convert-school-notice`](skills/convert-school-notice/SKILL.md) | 가정통신문변환: 학교 계획서·확정 메모를 가정통신문·문자·학교앱 공지·학생 안내로 바꿀 때 사용합니다. 간편 호출어: 가정통신문변환. | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/convert-school-notice.md) |
 | [`draft-school-plan`](skills/draft-school-plan/SKILL.md) | 학교계획서: 학교 행사·교육활동의 운영계획서와 예산 초안이 필요할 때 사용합니다. 간편 호출어: 학교계획서. | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/draft-school-plan.md) |
 | [`extract-official-tasks`](skills/extract-official-tasks/SKILL.md) | 공문업무추출: 공문·안내문에서 적용 대상별 의무, 제출물, 기한을 추출할 때 사용합니다. 간편 호출어: 공문업무추출. | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/extract-official-tasks.md) |
+| [`field-trip-manager`](skills/field-trip-manager/SKILL.md) | 체험학습관리: 교외체험학습 신청 현황으로 학생별 사용 수업일수(주말·공휴일·휴업일 제외)와 남은 일수를 계산하고, 연간 한도 초과, 신청 기한 지남, 보고서 미제출·지연, 기간 겹침을 찾아 담임이 확인할 목록을 만든다. 학부모 안내 문자와 보고서 독촉 문구도 쓴다. '체험학습 며칠… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/field-trip-manager.md) |
 | [`form-response-organizer`](skills/form-response-organizer/SKILL.md) | 구글폼·네이버폼·학교 설문 응답 파일(CSV·XLSX)을 코드로 정리한다. 중복 제출 정리, 명단 대조로 미제출자·오타·번호 착오 찾기, 문항별 집계(복수 선택 포함), 서술형 응답 요약, 학급별 시트 분리까지 한 번에 한다. '구글폼 결과 정리해줘', '안 낸 사람 누구야', '… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/form-response-organizer.md) |
 | [`item-analysis`](skills/item-analysis/SKILL.md) | 학생 응답표(엑셀·CSV·구글폼 퀴즈 결과)로 문항별 정답률·변별도·선택지 분포·매력 오답·정답 키 오류 의심 문항을 코드로 계산하고, 재지도 문항과 보충 지도 계획으로 바꾼다. 단원평가·지필평가·형성평가 채점 후 '문항 분석해줘', '어느 문제를 많이 틀렸어?', '정답률 뽑아줘… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/item-analysis.md) |
 | [`new-hwpx-master`](skills/new-hwpx-master/SKILL.md) | 사용자가 첨부한 한글(HWPX) 공문·기안문·계획서·안내문 양식에 주제에 맞는 내용을 채워 서식이 유지된 .hwpx 파일로 돌려준다. 'hwpx 양식 채워줘', '이 한글 파일에 공문 써줘', '기안문 작성해서 한글 파일로', '양식 그대로 내용만 바꿔줘'처럼 .hwpx 파일이 첨… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/new-hwpx-master.md) |
@@ -133,6 +135,8 @@
 | [`prepare-parent-meeting`](skills/prepare-parent-meeting/SKILL.md) | 학부모상담코치: 학생 상황을 바탕으로 학부모 상담의 질문·전달 순서·합의안을 준비할 때 사용합니다. 간편 호출어: 학부모상담코치. | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/prepare-parent-meeting.md) |
 | [`redesign-lesson`](skills/redesign-lesson/SKILL.md) | 수업재설계: 기존 수업의 참여 부족·시간 부족·도구 제약을 개선할 때 사용합니다. 간편 호출어: 수업재설계. | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/redesign-lesson.md) |
 | [`review-assessment-items`](skills/review-assessment-items/SKILL.md) | 평가문항검수: 이미 만든 평가문항의 정답·표현·조건·채점 기준을 검토할 때 사용합니다. 간편 호출어: 평가문항검수. | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/review-assessment-items.md) |
+| [`school-budget`](skills/school-budget/SKILL.md) | 학교예산: 세부사업별 예산과 에듀파인 집행 내역으로 집행률·잔액·품의 중 금액을 계산하고, 회계연도 경과율보다 늦은 사업, 초과 사업, 마감까지 매달 써야 할 금액, 남은 구입 계획이 잔액에 맞는지 점검한다. '예산 얼마 남았어?', '집행률 맞춰야 해', '연말 예산 소진', '… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/school-budget.md) |
+| [`seat-planner`](skills/seat-planner/SKILL.md) | 자리배치: 학급 명렬표와 조건(떨어뜨릴 학생, 앞자리 필요, 성별 섞기, 지난번 짝·모둠 피하기, 수준 고르게)으로 짝 자리표나 모둠 편성표를 코드로 만들고, 조건을 지켰는지 근거까지 보여 준다. '자리 바꿔야 해', '짝 정해줘', '모둠 짜줘', '싸우는 애들 떨어뜨려서', '… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/seat-planner.md) |
 | [`summarize-meeting-decisions`](skills/summarize-meeting-decisions/SKILL.md) | 회의결정정리: 회의 메모·녹취에서 실제 결정과 미결 안건·담당 업무를 구분할 때 사용합니다. 간편 호출어: 회의결정정리. | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/summarize-meeting-decisions.md) |
 | [`timetable-checker`](skills/timetable-checker/SKILL.md) | 학교 시간표(엑셀·CSV)를 코드로 검사해 교사 중복 배정, 특별실·강당 중복, 학급 칸 충돌, 기준 시수 과부족, 교사 연속·하루 수업 과다, 같은 날 같은 과목 몰림을 찾고 교사별 주간표를 만든다. 시간표 편성·변경, 강사·전담 시간 조정, 특별실 배정 확인 때 '시간표 겹치는… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/timetable-checker.md) |
 | [`transform-learning-material`](skills/transform-learning-material/SKILL.md) | 수업자료변환: 제공된 학습 자료를 활동지·퀴즈·토론 질문·수준별 과제로 변환할 때 사용합니다. 간편 호출어: 수업자료변환. | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/transform-learning-material.md) |

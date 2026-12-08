@@ -1,7 +1,7 @@
 <!-- 묶음 번들: songpro-school | 원본: https://github.com/codersongpro/skill -->
-# 송프로 교사 업무 스킬 묶음 (25개)
+# 송프로 교사 업무 스킬 묶음 (28개)
 
-학생부·상담·학부모·수업·평가·공문 등 교사 업무. 이 파일 하나에 스킬 25개가 모두 들어 있습니다.
+학생부·상담·학부모·수업·평가·공문 등 교사 업무. 이 파일 하나에 스킬 28개가 모두 들어 있습니다.
 
 ## 쓰는 법 (AI에게)
 
@@ -37,6 +37,9 @@
 | hwpx 양식 채워줘 | 한글(HWPX) 양식에 내용 채워 서식 유지 | `# 스킬: new-hwpx-master` |
 | 설문정리 | 구글폼 응답 중복 정리·미제출자·문항별 집계(코드) | `# 스킬: form-response-organizer` |
 | 시간표검사 | 교사·특별실 중복, 기준 시수 과부족 검사(코드) | `# 스킬: timetable-checker` |
+| 자리배치 | 조건 지키는 짝 자리표·모둠 편성, 지난번과 안 겹치게(코드) | `# 스킬: seat-planner` |
+| 체험학습관리 | 교외체험학습 사용 일수·남은 일수, 보고서 미제출·기한 점검(코드) | `# 스킬: field-trip-manager` |
+| 학교예산 | 사업별 집행률·잔액, 늦은·초과 사업, 마감까지 월 집행액(코드) | `# 스킬: school-budget` |
 
 
 <!-- ============================================================ -->
@@ -4867,6 +4870,277 @@ python scripts/timetable_check.py 시간표.csv --ignore-teacher "담임,협력�
 ---
 
 # 저작권 및 이용 약관: timetable-checker
+
+송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
+© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
+다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+
+<!-- ============================================================ -->
+
+# 스킬: seat-planner
+
+<!-- 스킬 번들: seat-planner | 원본: https://github.com/codersongpro/skill/tree/main/skills/seat-planner -->
+---
+name: seat-planner
+description: "자리배치: 학급 명렬표와 조건(떨어뜨릴 학생, 앞자리 필요, 성별 섞기, 지난번 짝·모둠 피하기, 수준 고르게)으로 짝 자리표나 모둠 편성표를 코드로 만들고, 조건을 지켰는지 근거까지 보여 준다. '자리 바꿔야 해', '짝 정해줘', '모둠 짜줘', '싸우는 애들 떨어뜨려서', '지난번이랑 안 겹치게'처럼 호출어가 없어도 자리·모둠 편성이면 이 스킬을 쓴다. 호출어: 자리배치, 모둠편성."
+---
+
+# 자리배치·모둠 편성
+
+조건이 많을수록 손으로 하면 하나씩 놓친다. 배치는 반드시 스크립트로 만들고, 결과마다 "조건 확인"을 함께 보여 준다.
+
+## 준비물
+
+명렬표(csv·xlsx) 한 장. `examples/sample_roster.csv` 형식을 따른다.
+
+| 열 | 필수 | 내용 |
+|---|---|---|
+| 번호 | ✅ | 학급 번호 |
+| 이름 | | 없어도 됨. 있어도 기본 출력은 번호만 |
+| 성별 | | 남/여. 짝·모둠 성별 섞기에 씀 |
+| 앞자리 | | 시력·청력·집중 등으로 앞에 앉을 학생은 `예` |
+| 키 | | cm. 큰 학생이 바로 앞에 앉아 가리지 않게 |
+| 수준 | | 상/중/하 등. 모둠마다 고르게 나눌 때 (`--balance 수준`) |
+| 결석·전출 | | `예`면 이번 배치에서 뺌 |
+
+**떨어뜨릴 학생 이유는 파일에 쓰지 않는다.** 번호 쌍만 `--apart 3-7` 로 넣는다.
+
+## 명령
+
+```bash
+# 짝 책상 5줄×6칸, 성별 섞기, 두 쌍 떨어뜨리기, 지난번 짝 피하기, 이번 결과 저장
+python scripts/seats.py 명렬.csv --rows 5 --cols 6 --pair --mix --apart 3-7 --apart 5-12 \
+  --history 지난자리.csv --save-history 이번자리.csv --out 자리표.xlsx
+
+# 모둠 6개, 성별·수준 고르게
+python scripts/seats.py 명렬.csv --groups 6 --mix --balance 수준 --apart 3-7 --out 모둠표.xlsx
+```
+
+- `--front-rows 2`: 앞자리 학생을 둘 앞쪽 줄 수
+- `--by-height`: 키 작은 학생부터 앞에서 채우기
+- `--seed 숫자`: 같은 결과 다시 만들기. 결과마다 재현 번호가 찍힌다
+- `--show-names`: 교사 화면 확인용. 게시용 출력에는 쓰지 않는다
+
+## 절차
+
+1. **조건 묻기 (한 번에)**: 교실 줄·칸 수, 짝 책상인지 모둠인지, 떨어뜨릴 쌍, 앞자리 학생, 지난 배치 파일 유무.
+2. **실행**: 스크립트를 돌린다. "조건 확인"에 지키지 못한 조건이 있으면 자리 수·모둠 수를 바꾸거나 조건을 줄이자고 제안한다.
+3. **결과 전달**: 자리표(칠판이 위), 조건 확인, 재현 번호. 엑셀이 필요하면 `--out`.
+4. **다음 배치 대비**: `--save-history` 로 저장한 파일을 다음 달에 `--history` 로 넣으라고 알려 준다.
+
+## 판단 포인트
+
+- 떨어뜨리기는 짝·앞뒤·옆자리 모두 피한다. 모둠은 같은 모둠만 피한다.
+- 꼭 지킬 조건(떨어뜨리기·앞자리)이 먼저고, 성별 섞기·키·수준 균형은 가능한 범위에서 맞춘다.
+- 학생 수가 홀수면 한 자리는 혼자 앉는다. 누구를 혼자 둘지 정해 달라고 하면 그 학생을 짝 없는 자리에 수동으로 옮긴다.
+- 학부모 문의가 오면 "조건 확인"과 재현 번호로 무작위·공정하게 정했음을 설명할 수 있다.
+
+## 하지 말 것
+
+- 학생의 갈등·건강·학습 정보 같은 이유를 파일·결과에 적지 않는다.
+- 성적 순위로 자리를 정하지 않는다. 수준 열은 모둠 균형용으로만 쓴다.
+- 실명이 든 자리표를 게시용으로 만들지 않는다. 게시용은 번호만, 이름은 교사가 직접 적는다.
+
+
+---
+
+## 🧰 실행 코드·예시 파일 (링크)
+
+이 스킬의 계산 코드와 예시 데이터는 번들에 넣지 않고 아래 원본 링크로만 둡니다.
+
+- `examples/last_seats.csv`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/seat-planner/examples/last_seats.csv
+- `examples/sample_roster.csv`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/seat-planner/examples/sample_roster.csv
+- `scripts/seats.py`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/seat-planner/scripts/seats.py
+
+쓰는 법
+1. 코드를 실행할 수 있는 환경이면 위 링크에서 파일을 그대로 내려받아 실행합니다. 예: `curl -sLO <링크>` 또는 파이썬 `urllib.request.urlretrieve(<링크>, <파일이름>)`. 본문에 나오는 `scripts/…` 경로는 내려받은 파일 위치로 바꿔 씁니다.
+2. 내려받을 수 없으면 사용자에게 링크를 열어 파일을 첨부해 달라고 요청합니다.
+3. 코드를 쓸 수 없으면 본문의 계산 규칙대로 계산하되, 결과에 '코드로 검증하지 않음'이라고 밝힙니다. 기억에 의존해 코드를 새로 짜서 결과를 확정하지 않습니다.
+4. Claude에 스킬을 설치했다면(zip) 코드가 이미 들어 있으므로 링크를 쓸 필요가 없습니다.
+
+
+---
+
+# 저작권 및 이용 약관: seat-planner
+
+송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
+© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
+다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+
+<!-- ============================================================ -->
+
+# 스킬: field-trip-manager
+
+<!-- 스킬 번들: field-trip-manager | 원본: https://github.com/codersongpro/skill/tree/main/skills/field-trip-manager -->
+---
+name: field-trip-manager
+description: "체험학습관리: 교외체험학습 신청 현황으로 학생별 사용 수업일수(주말·공휴일·휴업일 제외)와 남은 일수를 계산하고, 연간 한도 초과, 신청 기한 지남, 보고서 미제출·지연, 기간 겹침을 찾아 담임이 확인할 목록을 만든다. 학부모 안내 문자와 보고서 독촉 문구도 쓴다. '체험학습 며칠 남았어?', '보고서 안 낸 학생', '가족여행 신청서 점검', '교외체험학습 일수 계산'처럼 호출어가 없어도 교외체험학습 관리면 이 스킬을 쓴다. 호출어: 체험학습관리."
+---
+
+# 교외체험학습 관리
+
+담임이 학기 말·학년 말에 손으로 세던 체험학습 일수와 보고서 제출을 한 번에 점검한다.
+일수 계산은 반드시 스크립트로 한다. 주말과 공휴일을 빼먹기 쉽기 때문이다.
+
+## 준비물
+
+| 파일 | 필요한 열 | 비고 |
+|---|---|---|
+| 신청 현황 | 번호, 시작일, 종료일 | 선택: 이름, 유형, 신청일, 보고서제출일(또는 보고서 예/아니오) |
+| 휴업일 (선택) | 날짜 | 재량휴업일·방학처럼 수업이 없는 날. 2026년 공휴일은 내장 |
+
+예시: `examples/sample_trips.csv`, `examples/sample_holidays.csv`
+날짜는 `2026-11-03`, `2026.11.3`, `11/3`(연도는 기준일 연도) 모두 읽는다.
+
+## 명령
+
+```bash
+python scripts/fieldtrip.py 신청현황.csv --today 2026-11-20
+python scripts/fieldtrip.py 신청현황.xlsx --limit 20 --apply-before 3 --report-within 7 --max-once 10 \
+  --holidays 휴업일.csv --out 체험학습점검.xlsx
+```
+
+| 옵션 | 뜻 | 기본 |
+|---|---|---|
+| `--limit` | 연간 허용 수업일수 | 20 (**학교 규정 확인 필요**) |
+| `--max-once` | 1회 최대 수업일수 | 없음 |
+| `--apply-before` | 시작 며칠(수업일) 전까지 신청 | 3 |
+| `--report-within` | 끝난 뒤 며칠(수업일) 안에 보고서 | 7 |
+
+## 절차
+
+1. **학교 규정 확인**: 연간 한도, 1회 한도, 신청·보고서 기한을 묻는다. 모르면 기본값으로 돌리고 결과에 "학교 규정으로 확인"을 적는다.
+2. **실행**: 이름은 기본으로 가려진다(김○○). 교사 확인용일 때만 `--show-names`.
+3. **결과 정리**: 확인할 학생 → 학생별 일수 표 순서.
+4. **후속 문안** (요청 시):
+   - 보고서 독촉 문자: 기한, 제출 방법, 미제출 시 출결 처리가 바뀔 수 있다는 점을 짧게.
+   - 남은 일수 안내: "올해 남은 교외체험학습 가능 일수는 ○일입니다."
+   - 학생 이름 대신 `○○ 학부모님`을 쓴다.
+
+## 판단 포인트
+
+- 수업일만 센다. 주말·공휴일·휴업일에 걸친 날은 일수에 넣지 않는다.
+- 미래 신청은 "예정"으로 따로 세고, 한도 판단에는 포함한다.
+- 보고서 미제출이면 해당 기간 출결(인정 결석) 처리가 맞는지 NEIS에서 확인하라고 안내한다.
+- 기간이 겹치면 중복 신청일 가능성이 높다. 일수가 두 번 세어졌을 수 있다.
+- 공휴일 목록은 정부 발표·학교 학사일정과 다를 수 있다 (확인 필요).
+
+## 하지 말 것
+
+- 실명이 든 결과를 학급 단체방·게시판용으로 만들지 않는다.
+- 신청 승인·불승인을 대신 결정하지 않는다. 규정 위반 가능성만 알린다.
+- 가정 사정(여행지·사유)을 결과에 옮겨 적지 않는다.
+
+
+---
+
+## 🧰 실행 코드·예시 파일 (링크)
+
+이 스킬의 계산 코드와 예시 데이터는 번들에 넣지 않고 아래 원본 링크로만 둡니다.
+
+- `examples/sample_holidays.csv`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/field-trip-manager/examples/sample_holidays.csv
+- `examples/sample_trips.csv`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/field-trip-manager/examples/sample_trips.csv
+- `scripts/fieldtrip.py`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/field-trip-manager/scripts/fieldtrip.py
+
+쓰는 법
+1. 코드를 실행할 수 있는 환경이면 위 링크에서 파일을 그대로 내려받아 실행합니다. 예: `curl -sLO <링크>` 또는 파이썬 `urllib.request.urlretrieve(<링크>, <파일이름>)`. 본문에 나오는 `scripts/…` 경로는 내려받은 파일 위치로 바꿔 씁니다.
+2. 내려받을 수 없으면 사용자에게 링크를 열어 파일을 첨부해 달라고 요청합니다.
+3. 코드를 쓸 수 없으면 본문의 계산 규칙대로 계산하되, 결과에 '코드로 검증하지 않음'이라고 밝힙니다. 기억에 의존해 코드를 새로 짜서 결과를 확정하지 않습니다.
+4. Claude에 스킬을 설치했다면(zip) 코드가 이미 들어 있으므로 링크를 쓸 필요가 없습니다.
+
+
+---
+
+# 저작권 및 이용 약관: field-trip-manager
+
+송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
+© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
+다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+
+<!-- ============================================================ -->
+
+# 스킬: school-budget
+
+<!-- 스킬 번들: school-budget | 원본: https://github.com/codersongpro/skill/tree/main/skills/school-budget -->
+---
+name: school-budget
+description: "학교예산: 세부사업별 예산과 에듀파인 집행 내역으로 집행률·잔액·품의 중 금액을 계산하고, 회계연도 경과율보다 늦은 사업, 초과 사업, 마감까지 매달 써야 할 금액, 남은 구입 계획이 잔액에 맞는지 점검한다. '예산 얼마 남았어?', '집행률 맞춰야 해', '연말 예산 소진', '이 돈으로 뭐 살 수 있어?', '불용액 줄이기'처럼 호출어가 없어도 학교 예산 집행 점검이면 이 스킬을 쓴다. 호출어: 학교예산, 예산점검."
+---
+
+# 학교예산 집행 점검
+
+부서·학년 예산을 맡은 교사가 "얼마 남았고, 언제까지 무엇을 사야 하는지"를 바로 알게 한다.
+숫자는 스크립트로 계산하고, 공식 수치는 에듀파인·행정실 장부로 확인하라고 안내한다.
+
+## 준비물
+
+| 파일 | 필요한 열 | 비고 |
+|---|---|---|
+| 예산 | 사업명(세부사업), 예산액 | 선택: 담당 |
+| 집행 내역 | 일자, 사업명, 금액 | 선택: 적요, 상태(집행/품의/예정). 에듀파인 내려받기 파일의 열 이름만 맞춘다 |
+| 구입 계획 (선택) | 사업명, 품목, 예상금액 | 남은 돈으로 살 것 |
+
+예시: `examples/sample_budget.csv`, `sample_spend.csv`, `sample_plan.csv`
+
+## 명령
+
+```bash
+python scripts/budget.py 예산.csv 집행.csv
+python scripts/budget.py 예산.xlsx 집행.xlsx --today 2026-11-20 --deadline 2027-01-31 --plan 구입계획.csv --out 예산점검.xlsx
+```
+
+- 학교회계연도는 3월 1일 ~ 다음 해 2월 말일로 계산한다.
+- `--deadline`: 학교가 정한 집행 마감일. 기본은 회계연도 말일 1개월 전(1월 31일).
+- `--slow 20`: 집행률이 경과율보다 20%p 넘게 낮으면 "늦음".
+- 금액은 `1,200,000`, `120만`, `1.2천만` 모두 읽는다.
+
+## 절차
+
+1. 파일을 받고 열 이름을 확인한다. 거래처·개인 계좌 같은 열은 쓰지 않는다.
+2. 마감일을 묻는다. 모르면 기본값으로 계산하고 "학교 마감일로 바꾸면 더 정확하다"고 적는다.
+3. 실행하고 결과를 이 순서로 정리한다.
+   - 전체 집행률·잔액, 매달 써야 할 평균
+   - 🔴 초과 → 🟠 늦음 → 구입 계획 과부족
+   - 예산 파일에 없는 사업명 (이름 불일치)
+4. 필요하면 남은 금액으로 살 수 있는 품목 후보를 제안한다. 단가는 "확인 필요"로 표시한다.
+5. 품의서 적요 문안이 필요하면 짧게 써 준다 (예: `2학기 학습준비물(미술 재료) 구입`).
+
+## 판단 포인트
+
+- 품의 중 금액은 이미 쓴 돈으로 보고 잔액에서 뺀다.
+- 초과 사업은 품의 조정이 먼저다. 예산 전용·추경은 학교 규정과 학교운영위원회 심의가 필요할 수 있으니 행정실과 확인하라고 안내한다.
+- 연말 몰아 쓰기를 권하지 않는다. 교육 목적에 맞는 품목만 제안한다.
+
+## 하지 말 것
+
+- 특정 업체·쇼핑몰을 추천하지 않는다.
+- 예산 규정·계약 방법(수의계약 한도 등)을 단정하지 않는다. 금액 기준은 "확인 필요"로 둔다.
+
+
+---
+
+## 🧰 실행 코드·예시 파일 (링크)
+
+이 스킬의 계산 코드와 예시 데이터는 번들에 넣지 않고 아래 원본 링크로만 둡니다.
+
+- `examples/sample_budget.csv`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/school-budget/examples/sample_budget.csv
+- `examples/sample_plan.csv`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/school-budget/examples/sample_plan.csv
+- `examples/sample_spend.csv`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/school-budget/examples/sample_spend.csv
+- `scripts/budget.py`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/school-budget/scripts/budget.py
+
+쓰는 법
+1. 코드를 실행할 수 있는 환경이면 위 링크에서 파일을 그대로 내려받아 실행합니다. 예: `curl -sLO <링크>` 또는 파이썬 `urllib.request.urlretrieve(<링크>, <파일이름>)`. 본문에 나오는 `scripts/…` 경로는 내려받은 파일 위치로 바꿔 씁니다.
+2. 내려받을 수 없으면 사용자에게 링크를 열어 파일을 첨부해 달라고 요청합니다.
+3. 코드를 쓸 수 없으면 본문의 계산 규칙대로 계산하되, 결과에 '코드로 검증하지 않음'이라고 밝힙니다. 기억에 의존해 코드를 새로 짜서 결과를 확정하지 않습니다.
+4. Claude에 스킬을 설치했다면(zip) 코드가 이미 들어 있으므로 링크를 쓸 필요가 없습니다.
+
+
+---
+
+# 저작권 및 이용 약관: school-budget
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
 © 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
