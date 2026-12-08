@@ -1,7 +1,7 @@
 <!-- 스킬 번들: sp-finishing-a-development-branch | 원본: https://github.com/codersongpro/skill/tree/main/skills/sp-finishing-a-development-branch -->
 ---
 name: "sp-finishing-a-development-branch"
-description: "개발마무리: 개발이 끝난 뒤 테스트·변경 상태를 확인하고 병합·PR·보관 중 다음 행동을 정합니다. 한국어 요청 “개발마무리”, “개발마무리 스킬”에 적용합니다."
+description: "개발마무리: 개발이 끝난 뒤 테스트·변경 상태를 확인하고 병합·PR·보관 중 다음 행동을 정합니다. 한국어 요청 “개발마무리”, “개발마무리 스킬”에 적용합니다. 이런 말에도 씁니다: 개발 끝났어 마무리, 브랜치 정리, 머지할까 PR 올릴까."
 metadata:
   display-name: "개발마무리"
   category: "development"
@@ -24,7 +24,11 @@ metadata:
 - 간편 호출: `개발마무리`만 입력합니다.
 - 자연어: “개발마무리 스킬을 적용해 주세요.”
 - 선택형 화면: **개발마무리**를 선택합니다.
-- 기술 식별자: `$$sp-finishing-a-development-branch`(Codex), `/sp-finishing-a-development-branch`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
+- 기술 식별자: `$sp-finishing-a-development-branch`(Codex), `/sp-finishing-a-development-branch`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
+
+## 원문 절차 따르기
+
+이 스킬의 실제 절차는 `references/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
 
 ## 최소 인터뷰와 입력 검증
 

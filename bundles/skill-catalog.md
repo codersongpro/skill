@@ -90,7 +90,7 @@ description: "스킬: '/스킬', '스킬', '스킬 목록', '무슨 스킬 있�
 | 아이디어구체화 | 코딩 전 목표·사용자·제약 질문 정리 | sp-brainstorming |
 | 아이디어검토 | 계획을 가정·위험 중심으로 검토 | dev-grill-me |
 | 문서기반기획검토 | 기존 문서 근거로 명세 빈틈 검토 | dev-grill-with-docs |
-| 결정인터뷰 | 중요한 결정을 한 질문씩 깊게 인터뷰 | dev-grilling |
+| 결정인터뷰 | 지금 답할 수 있는 질문을 라운드로 묶어 결정을 확정 | dev-grilling |
 | 구현명세작성 | 모호한 요청을 개발 명세로 | dev-to-spec |
 | 도메인모델링 | 핵심 개념·관계·규칙 정의 | dev-domain-modeling |
 | 코드베이스설계 | 모듈 경계와 데이터 흐름 설계 | dev-codebase-design |

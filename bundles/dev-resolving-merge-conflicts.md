@@ -1,7 +1,7 @@
 <!-- 스킬 번들: dev-resolving-merge-conflicts | 원본: https://github.com/codersongpro/skill/tree/main/skills/dev-resolving-merge-conflicts -->
 ---
 name: "dev-resolving-merge-conflicts"
-description: "병합충돌해결: 양쪽 변경의 의도를 비교해 충돌을 안전하게 해결하고 결과를 검증합니다. 한국어 요청 “병합충돌해결”, “병합충돌해결 스킬”, “@병합충돌해결”에 적용합니다."
+description: "병합충돌해결: 양쪽 변경의 의도를 비교해 충돌을 안전하게 해결하고 결과를 검증합니다. 한국어 요청 “병합충돌해결”, “병합충돌해결 스킬”, “@병합충돌해결”에 적용합니다. 이런 말에도 씁니다: 머지 충돌 해결해줘, conflict 났어, 병합 오류."
 metadata:
   display-name: "병합충돌해결"
   category: "development"
@@ -23,8 +23,12 @@ metadata:
 - 간편 호출: `병합충돌해결`만 입력합니다.
 - 자연어: “병합충돌해결 스킬을 적용해 주세요.”
 - 선택형 화면: **병합충돌해결**를 선택합니다.
-- 기술 식별자: `$$dev-resolving-merge-conflicts`(Codex), `/dev-resolving-merge-conflicts`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
+- 기술 식별자: `$dev-resolving-merge-conflicts`(Codex), `/dev-resolving-merge-conflicts`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
 - 한국어 간편 호출어 `병합충돌해결`는 공백과 특수문자가 없습니다. 해당 단어만 입력하거나 문장 안에 넣어 요청합니다.
+
+## 원문 절차 따르기
+
+이 스킬의 실제 절차는 `references/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
 
 ## 최소 인터뷰와 입력 검증
 

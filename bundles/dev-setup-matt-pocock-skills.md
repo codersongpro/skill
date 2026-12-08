@@ -1,7 +1,7 @@
 <!-- 스킬 번들: dev-setup-matt-pocock-skills | 원본: https://github.com/codersongpro/skill/tree/main/skills/dev-setup-matt-pocock-skills -->
 ---
 name: "dev-setup-matt-pocock-skills"
-description: "개발스킬설정안내: 프로젝트에 개발 스킬을 안전하게 설치·연결하기 위한 현재 상태 점검과 설정 절차를 안내합니다. 한국어 요청 “개발스킬설정안내”, “개발스킬설정안내 스킬”, “@개발스킬설정안내”에 적용합니다."
+description: "개발스킬설정안내: 프로젝트에 개발 스킬을 안전하게 설치·연결하기 위한 현재 상태 점검과 설정 절차를 안내합니다. 한국어 요청 “개발스킬설정안내”, “개발스킬설정안내 스킬”, “@개발스킬설정안내”에 적용합니다. 이런 말에도 씁니다: 개발 스킬 설정, 이슈 트래커 연결, 스킬 초기 세팅."
 metadata:
   display-name: "개발스킬설정안내"
   category: "development"
@@ -23,8 +23,14 @@ metadata:
 - 간편 호출: `개발스킬설정안내`만 입력합니다.
 - 자연어: “개발스킬설정안내 스킬을 적용해 주세요.”
 - 선택형 화면: **개발스킬설정안내**를 선택합니다.
-- 기술 식별자: `$$dev-setup-matt-pocock-skills`(Codex), `/dev-setup-matt-pocock-skills`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
+- 기술 식별자: `$dev-setup-matt-pocock-skills`(Codex), `/dev-setup-matt-pocock-skills`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
 - 한국어 간편 호출어 `개발스킬설정안내`는 공백과 특수문자가 없습니다. 해당 단어만 입력하거나 문장 안에 넣어 요청합니다.
+
+## 원문 절차 따르기
+
+이 스킬의 실제 절차는 `references/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
+
+원문이 가리키는 보조 파일 `domain.md`, `issue-tracker-github.md`, `issue-tracker-gitlab.md`, `issue-tracker-local.md`, `triage-labels.md`은 이 저장소에 들어 있지 않습니다. 원문에서 그 파일을 읽으라고 하면 건너뛰지 말고, 원문 본문에 있는 설명만으로 같은 목적을 이루고 필요하면 사용자에게 해당 파일이 있는지 묻습니다.
 
 ## 최소 인터뷰와 입력 검증
 

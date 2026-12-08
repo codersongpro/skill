@@ -1,7 +1,7 @@
 <!-- 스킬 번들: dev-improve-codebase-architecture | 원본: https://github.com/codersongpro/skill/tree/main/skills/dev-improve-codebase-architecture -->
 ---
 name: "dev-improve-codebase-architecture"
-description: "코드구조개선: 현재 코드베이스의 구조 문제를 근거와 함께 찾고 단계적 개선안을 비교합니다. 한국어 요청 “코드구조개선”, “코드구조개선 스킬”, “@코드구조개선”에 적용합니다."
+description: "코드구조개선: 현재 코드베이스의 구조 문제를 근거와 함께 찾고 단계적 개선안을 비교합니다. 한국어 요청 “코드구조개선”, “코드구조개선 스킬”, “@코드구조개선”에 적용합니다. 이런 말에도 씁니다: 코드 구조 개선, 리팩터링 계획, 아키텍처 점검."
 metadata:
   display-name: "코드구조개선"
   category: "development"
@@ -23,8 +23,14 @@ metadata:
 - 간편 호출: `코드구조개선`만 입력합니다.
 - 자연어: “코드구조개선 스킬을 적용해 주세요.”
 - 선택형 화면: **코드구조개선**를 선택합니다.
-- 기술 식별자: `$$dev-improve-codebase-architecture`(Codex), `/dev-improve-codebase-architecture`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
+- 기술 식별자: `$dev-improve-codebase-architecture`(Codex), `/dev-improve-codebase-architecture`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
 - 한국어 간편 호출어 `코드구조개선`는 공백과 특수문자가 없습니다. 해당 단어만 입력하거나 문장 안에 넣어 요청합니다.
+
+## 원문 절차 따르기
+
+이 스킬의 실제 절차는 `references/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
+
+원문이 가리키는 보조 파일 `HTML-REPORT.md`은 이 저장소에 들어 있지 않습니다. 원문에서 그 파일을 읽으라고 하면 건너뛰지 말고, 원문 본문에 있는 설명만으로 같은 목적을 이루고 필요하면 사용자에게 해당 파일이 있는지 묻습니다.
 
 ## 최소 인터뷰와 입력 검증
 

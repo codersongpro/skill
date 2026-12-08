@@ -195,7 +195,7 @@
     {
       "name": "dev-ask-matt",
       "category": "개발 워크플로",
-      "description": "개발작업길잡이: 아이디어·버그·기획·구현 요청을 현재 단계에 맞는 개발 흐름으로 안내합니다. 한국어 요청 “개발작업길잡이”, “개발작업길잡이 스킬”, “@개발작업길잡이”에 적용합니다.",
+      "description": "개발작업길잡이: 아이디어·버그·기획·구현 요청을 현재 단계에 맞는 개발 흐름으로 안내합니다. 한국어 요청 “개발작업길잡이”, “개발작업길잡이 스킬”, “@개발작업길잡이”에 적용합니다. 이런 말에도 씁니다: 어디서부터 시작할지 모르겠어, 다음에 뭘 해야 해, 개발 흐름 잡아줘.",
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-ask-matt/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-ask-matt.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/dev-ask-matt.zip",
@@ -208,7 +208,7 @@
     {
       "name": "dev-code-review",
       "category": "개발 워크플로",
-      "description": "코드검토: 명세와 품질 기준 두 축으로 변경 코드를 검토하고 근거 있는 수정 의견을 만듭니다. 한국어 요청 “코드검토”, “코드검토 스킬”, “@코드검토”에 적용합니다.",
+      "description": "코드검토: 명세와 품질 기준 두 축으로 변경 코드를 검토하고 근거 있는 수정 의견을 만듭니다. 한국어 요청 “코드검토”, “코드검토 스킬”, “@코드검토”에 적용합니다. 이런 말에도 씁니다: 코드 리뷰해줘, 이 변경 검토해줘, PR 봐줘, diff 확인해줘.",
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-code-review/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-code-review.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/dev-code-review.zip",
@@ -221,7 +221,7 @@
     {
       "name": "dev-codebase-design",
       "category": "개발 워크플로",
-      "description": "코드베이스설계: 새 기능 또는 시스템의 경계·모듈·데이터 흐름을 유지보수와 테스트 관점에서 설계합니다. 한국어 요청 “코드베이스설계”, “코드베이스설계 스킬”, “@코드베이스설계”에 적용합니다.",
+      "description": "코드베이스설계: 새 기능 또는 시스템의 경계·모듈·데이터 흐름을 유지보수와 테스트 관점에서 설계합니다. 한국어 요청 “코드베이스설계”, “코드베이스설계 스킬”, “@코드베이스설계”에 적용합니다. 이런 말에도 씁니다: 구조 설계해줘, 모듈을 어떻게 나눌까, 인터페이스 설계.",
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-codebase-design/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-codebase-design.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/dev-codebase-design.zip",
@@ -234,7 +234,7 @@
     {
       "name": "dev-diagnosing-bugs",
       "category": "개발 워크플로",
-      "description": "버그원인진단: 재현 가능한 증거를 바탕으로 버그의 원인을 좁히고 안전한 수정안을 만듭니다. 한국어 요청 “버그원인진단”, “버그원인진단 스킬”, “@버그원인진단”에 적용합니다.",
+      "description": "버그원인진단: 재현 가능한 증거를 바탕으로 버그의 원인을 좁히고 안전한 수정안을 만듭니다. 한국어 요청 “버그원인진단”, “버그원인진단 스킬”, “@버그원인진단”에 적용합니다. 이런 말에도 씁니다: 버그 원인 찾아줘, 왜 안 되지, 이상하게 동작해, 오류 분석.",
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-diagnosing-bugs/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-diagnosing-bugs.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/dev-diagnosing-bugs.zip",
@@ -247,7 +247,7 @@
     {
       "name": "dev-domain-modeling",
       "category": "개발 워크플로",
-      "description": "도메인모델링: 업무 언어와 실제 상황을 바탕으로 핵심 개념·관계·규칙을 명확히 정의합니다. 한국어 요청 “도메인모델링”, “도메인모델링 스킬”, “@도메인모델링”에 적용합니다.",
+      "description": "도메인모델링: 업무 언어와 실제 상황을 바탕으로 핵심 개념·관계·규칙을 명확히 정의합니다. 한국어 요청 “도메인모델링”, “도메인모델링 스킬”, “@도메인모델링”에 적용합니다. 이런 말에도 씁니다: 용어 정리해줘, 개념 모델 만들어줘, 데이터 구조 정의, ADR 작성.",
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-domain-modeling/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-domain-modeling.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/dev-domain-modeling.zip",
@@ -260,7 +260,7 @@
     {
       "name": "dev-grill-me",
       "category": "개발 워크플로",
-      "description": "아이디어검토: 아이디어·계획·문서를 가정과 위험 중심으로 검토해 더 단단하게 만듭니다. 한국어 요청 “아이디어검토”, “아이디어검토 스킬”, “@아이디어검토”에 적용합니다.",
+      "description": "아이디어검토: 아이디어·계획·문서를 라운드별 질문으로 집요하게 파고들어 결정을 하나씩 확정합니다. 한국어 요청 “아이디어검토”, “아이디어검토 스킬”, “@아이디어검토”에 적용합니다. 이런 말에도 씁니다: 내 아이디어 검증해줘, 계획 허점 찾아줘, 날카롭게 따져줘.",
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-grill-me/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-grill-me.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/dev-grill-me.zip",
@@ -273,7 +273,7 @@
     {
       "name": "dev-grill-with-docs",
       "category": "개발 워크플로",
-      "description": "문서기반기획검토: 기존 문서를 근거로 아이디어·명세·계획의 빈틈을 날카롭게 검토합니다. 한국어 요청 “문서기반기획검토”, “문서기반기획검토 스킬”, “@문서기반기획검토”에 적용합니다.",
+      "description": "문서기반기획검토: 기존 문서를 근거로 아이디어·명세·계획의 빈틈을 날카롭게 검토합니다. 한국어 요청 “문서기반기획검토”, “문서기반기획검토 스킬”, “@문서기반기획검토”에 적용합니다. 이런 말에도 씁니다: 문서 근거로 기획 검토해줘, 명세 빈틈 찾아줘.",
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-grill-with-docs/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-grill-with-docs.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/dev-grill-with-docs.zip",
@@ -286,7 +286,7 @@
     {
       "name": "dev-grilling",
       "category": "개발 워크플로",
-      "description": "결정인터뷰: 중요한 결정을 성급히 확정하지 않도록 한 번에 한 질문씩 깊게 인터뷰합니다. 한국어 요청 “결정인터뷰”, “결정인터뷰 스킬”, “@결정인터뷰”에 적용합니다.",
+      "description": "결정인터뷰: 중요한 결정을 성급히 확정하지 않도록 지금 답할 수 있는 질문을 한 라운드에 모아 묻고, 답을 받아 다음 라운드로 넘어가며 인터뷰합니다. 한국어 요청 “결정인터뷰”, “결정인터뷰 스킬”, “@결정인터뷰”에 적용합니다. 이런 말에도 씁니다: 질문으로 결정 정리해줘, 인터뷰해서 계획 다듬어줘, 꼬치꼬치 물어봐줘.",
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-grilling/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-grilling.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/dev-grilling.zip",
@@ -299,7 +299,7 @@
     {
       "name": "dev-handoff",
       "category": "개발 워크플로",
-      "description": "작업인수인계: 다른 사람이나 다음 세션이 바로 이어서 일할 수 있는 인수인계 문서를 만듭니다. 한국어 요청 “작업인수인계”, “작업인수인계 스킬”, “@작업인수인계”에 적용합니다.",
+      "description": "작업인수인계: 다른 사람이나 다음 세션이 바로 이어서 일할 수 있는 인수인계 문서를 만듭니다. 한국어 요청 “작업인수인계”, “작업인수인계 스킬”, “@작업인수인계”에 적용합니다. 이런 말에도 씁니다: 인수인계 문서 써줘, 다음 세션용 정리, 작업 넘기기.",
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-handoff/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-handoff.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/dev-handoff.zip",
@@ -312,7 +312,7 @@
     {
       "name": "dev-implement",
       "category": "개발 워크플로",
-      "description": "검증구현: 승인된 명세와 계획에 맞춰 최소 범위로 구현하고 관련 검증을 실행합니다. 한국어 요청 “검증구현”, “검증구현 스킬”, “@검증구현”에 적용합니다.",
+      "description": "검증구현: 승인된 명세와 계획에 맞춰 최소 범위로 구현하고 관련 검증을 실행합니다. 한국어 요청 “검증구현”, “검증구현 스킬”, “@검증구현”에 적용합니다. 이런 말에도 씁니다: 이 계획대로 구현해줘, 명세대로 만들어줘.",
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-implement/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-implement.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/dev-implement.zip",
@@ -325,7 +325,7 @@
     {
       "name": "dev-improve-codebase-architecture",
       "category": "개발 워크플로",
-      "description": "코드구조개선: 현재 코드베이스의 구조 문제를 근거와 함께 찾고 단계적 개선안을 비교합니다. 한국어 요청 “코드구조개선”, “코드구조개선 스킬”, “@코드구조개선”에 적용합니다.",
+      "description": "코드구조개선: 현재 코드베이스의 구조 문제를 근거와 함께 찾고 단계적 개선안을 비교합니다. 한국어 요청 “코드구조개선”, “코드구조개선 스킬”, “@코드구조개선”에 적용합니다. 이런 말에도 씁니다: 코드 구조 개선, 리팩터링 계획, 아키텍처 점검.",
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-improve-codebase-architecture/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-improve-codebase-architecture.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/dev-improve-codebase-architecture.zip",
@@ -338,7 +338,7 @@
     {
       "name": "dev-prototype",
       "category": "개발 워크플로",
-      "description": "프로토타입설계: 불확실한 아이디어를 빠르게 검증할 수 있는 프로토타입의 질문·범위·측정 방법을 설계합니다. 한국어 요청 “프로토타입설계”, “프로토타입설계 스킬”, “@프로토타입설계”에 적용합니다.",
+      "description": "프로토타입설계: 불확실한 아이디어를 빠르게 검증할 수 있는 프로토타입의 질문·범위·측정 방법을 설계합니다. 한국어 요청 “프로토타입설계”, “프로토타입설계 스킬”, “@프로토타입설계”에 적용합니다. 이런 말에도 씁니다: 빠르게 시제품 만들어 보자, 될지 먼저 확인, 프로토타입.",
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-prototype/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-prototype.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/dev-prototype.zip",
@@ -351,7 +351,7 @@
     {
       "name": "dev-research",
       "category": "개발 워크플로",
-      "description": "기술조사: 결정에 필요한 최신 근거를 신뢰할 수 있는 출처로 조사하고 선택지를 비교합니다. 한국어 요청 “기술조사”, “기술조사 스킬”, “@기술조사”에 적용합니다.",
+      "description": "기술조사: 결정에 필요한 최신 근거를 신뢰할 수 있는 출처로 조사하고 선택지를 비교합니다. 한국어 요청 “기술조사”, “기술조사 스킬”, “@기술조사”에 적용합니다. 이런 말에도 씁니다: 기술 조사해줘, 라이브러리 비교, 어떤 도구 쓸지 알아봐줘.",
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-research/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-research.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/dev-research.zip",
@@ -364,7 +364,7 @@
     {
       "name": "dev-resolving-merge-conflicts",
       "category": "개발 워크플로",
-      "description": "병합충돌해결: 양쪽 변경의 의도를 비교해 충돌을 안전하게 해결하고 결과를 검증합니다. 한국어 요청 “병합충돌해결”, “병합충돌해결 스킬”, “@병합충돌해결”에 적용합니다.",
+      "description": "병합충돌해결: 양쪽 변경의 의도를 비교해 충돌을 안전하게 해결하고 결과를 검증합니다. 한국어 요청 “병합충돌해결”, “병합충돌해결 스킬”, “@병합충돌해결”에 적용합니다. 이런 말에도 씁니다: 머지 충돌 해결해줘, conflict 났어, 병합 오류.",
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-resolving-merge-conflicts/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-resolving-merge-conflicts.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/dev-resolving-merge-conflicts.zip",
@@ -377,7 +377,7 @@
     {
       "name": "dev-setup-matt-pocock-skills",
       "category": "개발 워크플로",
-      "description": "개발스킬설정안내: 프로젝트에 개발 스킬을 안전하게 설치·연결하기 위한 현재 상태 점검과 설정 절차를 안내합니다. 한국어 요청 “개발스킬설정안내”, “개발스킬설정안내 스킬”, “@개발스킬설정안내”에 적용합니다.",
+      "description": "개발스킬설정안내: 프로젝트에 개발 스킬을 안전하게 설치·연결하기 위한 현재 상태 점검과 설정 절차를 안내합니다. 한국어 요청 “개발스킬설정안내”, “개발스킬설정안내 스킬”, “@개발스킬설정안내”에 적용합니다. 이런 말에도 씁니다: 개발 스킬 설정, 이슈 트래커 연결, 스킬 초기 세팅.",
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-setup-matt-pocock-skills/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-setup-matt-pocock-skills.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/dev-setup-matt-pocock-skills.zip",
@@ -390,7 +390,7 @@
     {
       "name": "dev-tdd",
       "category": "개발 워크플로",
-      "description": "테스트주도개발: 행동을 먼저 검증하는 작은 테스트를 작성하고 구현을 단계적으로 진행합니다. 한국어 요청 “테스트주도개발”, “테스트주도개발 스킬”, “@테스트주도개발”에 적용합니다.",
+      "description": "테스트주도개발: 행동을 먼저 검증하는 작은 테스트를 작성하고 구현을 단계적으로 진행합니다. 한국어 요청 “테스트주도개발”, “테스트주도개발 스킬”, “@테스트주도개발”에 적용합니다. 이런 말에도 씁니다: 테스트 먼저 작성, TDD로 개발, 레드 그린 리팩터.",
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-tdd/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-tdd.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/dev-tdd.zip",
@@ -403,7 +403,7 @@
     {
       "name": "dev-teach",
       "category": "개발 워크플로",
-      "description": "수업학습설계: 학습자의 현재 수준에서 실제 수행까지 연결되는 수업·실습·피드백 구조를 설계합니다. 한국어 요청 “수업학습설계”, “수업학습설계 스킬”, “@수업학습설계”에 적용합니다.",
+      "description": "수업학습설계: 학습자의 현재 수준에서 실제 수행까지 연결되는 수업·실습·피드백 구조를 설계합니다. 한국어 요청 “수업학습설계”, “수업학습설계 스킬”, “@수업학습설계”에 적용합니다. 이런 말에도 씁니다: 이 개념 가르쳐줘, 학습 계획 세워줘, 단계별로 배우고 싶어.",
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-teach/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-teach.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/dev-teach.zip",
@@ -416,7 +416,7 @@
     {
       "name": "dev-to-questionnaire",
       "category": "개발 워크플로",
-      "description": "질문지제작: 결정에 필요한 답을 얻을 수 있도록 부담이 적고 분석 가능한 질문지를 작성합니다. 한국어 요청 “질문지제작”, “질문지제작 스킬”, “@질문지제작”에 적용합니다.",
+      "description": "질문지제작: 결정에 필요한 답을 얻을 수 있도록 부담이 적고 분석 가능한 질문지를 작성합니다. 한국어 요청 “질문지제작”, “질문지제작 스킬”, “@질문지제작”에 적용합니다. 이런 말에도 씁니다: 질문지 만들어줘, 설문 문항 설계, 요구사항 질문 목록.",
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-to-questionnaire/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-to-questionnaire.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/dev-to-questionnaire.zip",
@@ -429,7 +429,7 @@
     {
       "name": "dev-to-spec",
       "category": "개발 워크플로",
-      "description": "구현명세작성: 모호한 요청을 개발 가능한 문제 정의·해결안·사용자 이야기·검증 기준으로 정리합니다. 한국어 요청 “구현명세작성”, “구현명세작성 스킬”, “@구현명세작성”에 적용합니다.",
+      "description": "구현명세작성: 모호한 요청을 개발 가능한 문제 정의·해결안·사용자 이야기·검증 기준으로 정리합니다. 한국어 요청 “구현명세작성”, “구현명세작성 스킬”, “@구현명세작성”에 적용합니다. 이런 말에도 씁니다: 명세서 써줘, PRD로 정리, 요구사항 문서화, 기획을 스펙으로.",
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-to-spec/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-to-spec.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/dev-to-spec.zip",
@@ -442,7 +442,7 @@
     {
       "name": "dev-to-tickets",
       "category": "개발 워크플로",
-      "description": "개발티켓분할: 요구사항을 독립적으로 검증 가능한 작은 개발 티켓으로 나눕니다. 한국어 요청 “개발티켓분할”, “개발티켓분할 스킬”, “@개발티켓분할”에 적용합니다.",
+      "description": "개발티켓분할: 요구사항을 독립적으로 검증 가능한 작은 개발 티켓으로 나눕니다. 한국어 요청 “개발티켓분할”, “개발티켓분할 스킬”, “@개발티켓분할”에 적용합니다. 이런 말에도 씁니다: 이슈로 쪼개줘, 작업 티켓 나눠줘, 할 일 단위로 분할.",
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-to-tickets/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-to-tickets.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/dev-to-tickets.zip",
@@ -455,7 +455,7 @@
     {
       "name": "dev-triage",
       "category": "개발 워크플로",
-      "description": "이슈우선순위분류: 여러 이슈·PR·요청을 영향도와 긴급도에 따라 분류하고 다음 행동을 정합니다. 한국어 요청 “이슈우선순위분류”, “이슈우선순위분류 스킬”, “@이슈우선순위분류”에 적용합니다.",
+      "description": "이슈우선순위분류: 여러 이슈·PR·요청을 영향도와 긴급도에 따라 분류하고 다음 행동을 정합니다. 한국어 요청 “이슈우선순위분류”, “이슈우선순위분류 스킬”, “@이슈우선순위분류”에 적용합니다. 이런 말에도 씁니다: 이슈 분류해줘, 우선순위 정해줘, 버그 리포트 정리.",
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-triage/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-triage.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/dev-triage.zip",
@@ -468,7 +468,7 @@
     {
       "name": "dev-wait-what",
       "category": "개발 워크플로",
-      "description": "맥락점검: 복잡하거나 어긋난 대화·작업에서 현재 목표와 결정 상태를 짧게 재정렬합니다. 한국어 요청 “맥락점검”, “맥락점검 스킬”, “@맥락점검”에 적용합니다.",
+      "description": "맥락점검: 복잡하거나 어긋난 대화·작업에서 현재 목표와 결정 상태를 짧게 재정렬합니다. 한국어 요청 “맥락점검”, “맥락점검 스킬”, “@맥락점검”에 적용합니다. 이런 말에도 씁니다: 잠깐 지금 뭐 하는 거지, 맥락 다시 정리, 방향 확인.",
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-wait-what/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-wait-what.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/dev-wait-what.zip",
@@ -481,7 +481,7 @@
     {
       "name": "dev-wayfinder",
       "category": "개발 워크플로",
-      "description": "구현계획지도: 코드를 바꾸기 전에 현재 구조·목적지·결정·검증 방법을 한 장의 구현 계획으로 만듭니다. 한국어 요청 “구현계획지도”, “구현계획지도 스킬”, “@구현계획지도”에 적용합니다.",
+      "description": "구현계획지도: 코드를 바꾸기 전에 현재 구조·목적지·결정·검증 방법을 한 장의 구현 계획으로 만듭니다. 한국어 요청 “구현계획지도”, “구현계획지도 스킬”, “@구현계획지도”에 적용합니다. 이런 말에도 씁니다: 구현 계획 지도, 어디를 고쳐야 할지 정리, 작업 경로 설계.",
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-wayfinder/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-wayfinder.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/dev-wayfinder.zip",
@@ -494,7 +494,7 @@
     {
       "name": "dev-wizard",
       "category": "개발 워크플로",
-      "description": "절차안내: 복잡한 절차를 사용자가 한 단계씩 완료할 수 있는 질문형 안내로 설계합니다. 한국어 요청 “절차안내”, “절차안내 스킬”, “@절차안내”에 적용합니다.",
+      "description": "절차안내: 복잡한 절차를 사용자가 한 단계씩 완료할 수 있는 질문형 안내로 설계합니다. 한국어 요청 “절차안내”, “절차안내 스킬”, “@절차안내”에 적용합니다. 이런 말에도 씁니다: 단계별 안내 마법사 만들어줘, 설정 절차 안내 스크립트.",
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-wizard/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-wizard.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/dev-wizard.zip",
@@ -507,7 +507,7 @@
     {
       "name": "dev-writing-for-agents",
       "category": "개발 워크플로",
-      "description": "에이전트문서작성: 사람과 AI 에이전트가 같은 방식으로 실행할 수 있는 명확한 작업 문서를 작성합니다. 한국어 요청 “에이전트문서작성”, “에이전트문서작성 스킬”, “@에이전트문서작성”에 적용합니다.",
+      "description": "에이전트문서작성: 사람과 AI 에이전트가 같은 방식으로 실행할 수 있는 명확한 작업 문서를 작성합니다. 한국어 요청 “에이전트문서작성”, “에이전트문서작성 스킬”, “@에이전트문서작성”에 적용합니다. 이런 말에도 씁니다: AGENTS.md 써줘, 에이전트용 지침 작성, CLAUDE.md 정리.",
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-writing-for-agents/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-writing-for-agents.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/dev-writing-for-agents.zip",
@@ -1016,7 +1016,7 @@
     {
       "name": "sp-brainstorming",
       "category": "개발 워크플로 (Superpowers)",
-      "description": "아이디어구체화: 코드를 작성하기 전에 목표·사용자·제약을 질문으로 정리하고 설계안을 합의합니다. 한국어 요청 “아이디어구체화”, “아이디어구체화 스킬”에 적용합니다.",
+      "description": "아이디어구체화: 코드를 작성하기 전에 목표·사용자·제약을 질문으로 정리하고 설계안을 합의합니다. 한국어 요청 “아이디어구체화”, “아이디어구체화 스킬”에 적용합니다. 이런 말에도 씁니다: 만들기 전에 아이디어 정리, 기능 설계 같이 하자, 브레인스토밍.",
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-brainstorming/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/sp-brainstorming.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/sp-brainstorming.zip",
@@ -1029,7 +1029,7 @@
     {
       "name": "sp-dispatching-parallel-agents",
       "category": "개발 워크플로 (Superpowers)",
-      "description": "병렬작업배정: 서로 의존하지 않는 조사·검토·구현 작업을 나눠 동시에 진행할 수 있게 설계합니다. 한국어 요청 “병렬작업배정”, “병렬작업배정 스킬”에 적용합니다.",
+      "description": "병렬작업배정: 서로 의존하지 않는 조사·검토·구현 작업을 나눠 동시에 진행할 수 있게 설계합니다. 한국어 요청 “병렬작업배정”, “병렬작업배정 스킬”에 적용합니다. 이런 말에도 씁니다: 여러 작업 동시에, 병렬로 나눠서 처리, 에이전트 여러 개.",
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-dispatching-parallel-agents/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/sp-dispatching-parallel-agents.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/sp-dispatching-parallel-agents.zip",
@@ -1042,7 +1042,7 @@
     {
       "name": "sp-executing-plans",
       "category": "개발 워크플로 (Superpowers)",
-      "description": "계획실행: 승인된 구현 계획을 작은 작업 단위로 실행하고 단계별 확인을 남깁니다. 한국어 요청 “계획실행”, “계획실행 스킬”에 적용합니다.",
+      "description": "계획실행: 승인된 구현 계획을 작은 작업 단위로 실행하고 단계별 확인을 남깁니다. 한국어 요청 “계획실행”, “계획실행 스킬”에 적용합니다. 이런 말에도 씁니다: 계획대로 실행해줘, 작성한 플랜 진행.",
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-executing-plans/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/sp-executing-plans.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/sp-executing-plans.zip",
@@ -1055,7 +1055,7 @@
     {
       "name": "sp-finishing-a-development-branch",
       "category": "개발 워크플로 (Superpowers)",
-      "description": "개발마무리: 개발이 끝난 뒤 테스트·변경 상태를 확인하고 병합·PR·보관 중 다음 행동을 정합니다. 한국어 요청 “개발마무리”, “개발마무리 스킬”에 적용합니다.",
+      "description": "개발마무리: 개발이 끝난 뒤 테스트·변경 상태를 확인하고 병합·PR·보관 중 다음 행동을 정합니다. 한국어 요청 “개발마무리”, “개발마무리 스킬”에 적용합니다. 이런 말에도 씁니다: 개발 끝났어 마무리, 브랜치 정리, 머지할까 PR 올릴까.",
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-finishing-a-development-branch/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/sp-finishing-a-development-branch.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/sp-finishing-a-development-branch.zip",
@@ -1068,7 +1068,7 @@
     {
       "name": "sp-receiving-code-review",
       "category": "개발 워크플로 (Superpowers)",
-      "description": "리뷰반영: 코드 리뷰 의견을 근거로 검토하고 타당한 항목을 안전하게 반영합니다. 한국어 요청 “리뷰반영”, “리뷰반영 스킬”에 적용합니다.",
+      "description": "리뷰반영: 코드 리뷰 의견을 근거로 검토하고 타당한 항목을 안전하게 반영합니다. 한국어 요청 “리뷰반영”, “리뷰반영 스킬”에 적용합니다. 이런 말에도 씁니다: 리뷰 의견 반영해줘, 코멘트 처리, 피드백 대응.",
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-receiving-code-review/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/sp-receiving-code-review.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/sp-receiving-code-review.zip",
@@ -1081,7 +1081,7 @@
     {
       "name": "sp-requesting-code-review",
       "category": "개발 워크플로 (Superpowers)",
-      "description": "코드리뷰요청: 완료 전 코드 변경을 명세·테스트·위험 중심으로 검토받기 좋게 정리합니다. 한국어 요청 “코드리뷰요청”, “코드리뷰요청 스킬”에 적용합니다.",
+      "description": "코드리뷰요청: 완료 전 코드 변경을 명세·테스트·위험 중심으로 검토받기 좋게 정리합니다. 한국어 요청 “코드리뷰요청”, “코드리뷰요청 스킬”에 적용합니다. 이런 말에도 씁니다: 리뷰 요청 준비, 검토받기 전 점검.",
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-requesting-code-review/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/sp-requesting-code-review.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/sp-requesting-code-review.zip",
@@ -1094,7 +1094,7 @@
     {
       "name": "sp-subagent-driven-development",
       "category": "개발 워크플로 (Superpowers)",
-      "description": "에이전트협업개발: 큰 구현 계획을 독립 에이전트 작업과 두 단계 검토 흐름으로 운영합니다. 한국어 요청 “에이전트협업개발”, “에이전트협업개발 스킬”에 적용합니다.",
+      "description": "에이전트협업개발: 큰 구현 계획을 독립 에이전트 작업과 두 단계 검토 흐름으로 운영합니다. 한국어 요청 “에이전트협업개발”, “에이전트협업개발 스킬”에 적용합니다. 이런 말에도 씁니다: 하위 에이전트로 개발, 작업별 에이전트 배정.",
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-subagent-driven-development/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/sp-subagent-driven-development.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/sp-subagent-driven-development.zip",
@@ -1107,7 +1107,7 @@
     {
       "name": "sp-systematic-debugging",
       "category": "개발 워크플로 (Superpowers)",
-      "description": "체계적디버깅: 추측으로 고치지 않고 재현·원인 추적·수정·재발 방지의 순서로 버그를 해결합니다. 한국어 요청 “체계적디버깅”, “체계적디버깅 스킬”에 적용합니다.",
+      "description": "체계적디버깅: 추측으로 고치지 않고 재현·원인 추적·수정·재발 방지의 순서로 버그를 해결합니다. 한국어 요청 “체계적디버깅”, “체계적디버깅 스킬”에 적용합니다. 이런 말에도 씁니다: 버그 고쳐줘, 테스트가 실패해, 에러 나, 왜 안 되는지 모르겠어.",
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-systematic-debugging/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/sp-systematic-debugging.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/sp-systematic-debugging.zip",
@@ -1120,7 +1120,7 @@
     {
       "name": "sp-test-driven-development",
       "category": "개발 워크플로 (Superpowers)",
-      "description": "검증우선개발: 실패하는 테스트를 먼저 만든 뒤 최소 구현과 정리를 반복하는 개발 방식을 적용합니다. 한국어 요청 “검증우선개발”, “검증우선개발 스킬”에 적용합니다.",
+      "description": "검증우선개발: 실패하는 테스트를 먼저 만든 뒤 최소 구현과 정리를 반복하는 개발 방식을 적용합니다. 한국어 요청 “검증우선개발”, “검증우선개발 스킬”에 적용합니다. 이런 말에도 씁니다: 테스트 먼저, 기능 추가 전에 테스트, TDD.",
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-test-driven-development/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/sp-test-driven-development.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/sp-test-driven-development.zip",
@@ -1133,7 +1133,7 @@
     {
       "name": "sp-using-git-worktrees",
       "category": "개발 워크플로 (Superpowers)",
-      "description": "작업공간분리: 기존 작업을 건드리지 않고 별도 Git 작업공간에서 기능 개발·검증을 시작합니다. 한국어 요청 “작업공간분리”, “작업공간분리 스킬”에 적용합니다.",
+      "description": "작업공간분리: 기존 작업을 건드리지 않고 별도 Git 작업공간에서 기능 개발·검증을 시작합니다. 한국어 요청 “작업공간분리”, “작업공간분리 스킬”에 적용합니다. 이런 말에도 씁니다: 워크트리 만들어줘, 브랜치 따로 작업, 작업공간 분리.",
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-using-git-worktrees/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/sp-using-git-worktrees.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/sp-using-git-worktrees.zip",
@@ -1146,7 +1146,7 @@
     {
       "name": "sp-using-superpowers",
       "category": "개발 워크플로 (Superpowers)",
-      "description": "개발흐름시작: 작업의 성격에 따라 Superpowers의 설계·계획·테스트·검증 흐름을 시작합니다. 한국어 요청 “개발흐름시작”, “개발흐름시작 스킬”에 적용합니다.",
+      "description": "개발흐름시작: 작업의 성격에 따라 Superpowers의 설계·계획·테스트·검증 흐름을 시작합니다. 한국어 요청 “개발흐름시작”, “개발흐름시작 스킬”에 적용합니다. 이런 말에도 씁니다: 개발 시작, 어떤 개발 스킬 쓸지 골라줘.",
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-using-superpowers/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/sp-using-superpowers.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/sp-using-superpowers.zip",
@@ -1159,7 +1159,7 @@
     {
       "name": "sp-verification-before-completion",
       "category": "개발 워크플로 (Superpowers)",
-      "description": "완료전검증: 완료 선언 전에 실제 명령·결과·변경 내용을 확인해 근거 있는 마무리를 합니다. 한국어 요청 “완료전검증”, “완료전검증 스킬”에 적용합니다.",
+      "description": "완료전검증: 완료 선언 전에 실제 명령·결과·변경 내용을 확인해 근거 있는 마무리를 합니다. 한국어 요청 “완료전검증”, “완료전검증 스킬”에 적용합니다. 이런 말에도 씁니다: 다 됐어? 확인해줘, 완료 전에 검증, 진짜 되는지 테스트.",
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-verification-before-completion/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/sp-verification-before-completion.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/sp-verification-before-completion.zip",
@@ -1172,7 +1172,7 @@
     {
       "name": "sp-writing-plans",
       "category": "개발 워크플로 (Superpowers)",
-      "description": "구현계획작성: 승인된 설계를 실제 파일·작업·검증 단위로 나눈 실행 계획으로 만듭니다. 한국어 요청 “구현계획작성”, “구현계획작성 스킬”에 적용합니다.",
+      "description": "구현계획작성: 승인된 설계를 실제 파일·작업·검증 단위로 나눈 실행 계획으로 만듭니다. 한국어 요청 “구현계획작성”, “구현계획작성 스킬”에 적용합니다. 이런 말에도 씁니다: 구현 계획 써줘, 작업 순서 계획, 플랜 문서 작성.",
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-writing-plans/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/sp-writing-plans.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/sp-writing-plans.zip",
@@ -1185,7 +1185,7 @@
     {
       "name": "sp-writing-skills",
       "category": "개발 워크플로 (Superpowers)",
-      "description": "스킬작성: 반복 업무를 안정적으로 처리하는 새 Agent Skill을 설계·작성·검증합니다. 한국어 요청 “스킬작성”, “스킬작성 스킬”에 적용합니다.",
+      "description": "스킬작성: 반복 업무를 안정적으로 처리하는 새 Agent Skill을 설계·작성·검증합니다. 한국어 요청 “스킬작성”, “스킬작성 스킬”에 적용합니다. 이런 말에도 씁니다: 스킬 만들어줘, SKILL.md 작성, 새 스킬 설계.",
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/sp-writing-skills/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/sp-writing-skills.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/sp-writing-skills.zip",
