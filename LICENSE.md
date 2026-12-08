@@ -1,10 +1,11 @@
 # 저작권 및 이용 약관
 
-© 2026 송동석 (Songpro / Dustin). All rights reserved except as granted below.
-
-**송동석 (Songpro / Dustin)**
+```text
+송동석 (Songpro / Dustin)
 AI Product Builder · Educator · Data Analyst
 즐거움은 더하고, 불편함은 덜고.
+© 2026 송동석 (Songpro). CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요
+```
 
 ---
 
@@ -51,3 +52,25 @@ AI Product Builder · Educator · Data Analyst
 - 스킬로 만든 결과물은 AI가 생성한 **초안**입니다. 공문·평가·생활기록부·상담 기록 등 공식 문서는 사용자가 최종 검토하고 책임집니다.
 - 학생·학부모 개인정보는 가명 처리 후 입력하고, 소속 기관의 생성형 AI 활용 지침을 따르세요.
 - 스킬을 사용해 만든 결과물(문서·수업자료 등)의 권리는 그 결과물을 만든 사용자에게 있습니다.
+
+## 7. 표준 제작자 표기
+
+제작자 표기가 필요한 모든 곳(저장소 문서, 안내문, 스킬로 만든 페이지·자료의 푸터)에는 아래 문구를 그대로 쓴다. 이 파일이 원본이며, 문구를 바꿀 때는 여기부터 고친다.
+
+여러 줄 (문서 끝, 페이지 푸터, '만든 사람' 섹션):
+
+```text
+송동석 (Songpro / Dustin)
+AI Product Builder · Educator · Data Analyst
+즐거움은 더하고, 불편함은 덜고.
+© 2026 송동석 (Songpro). CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요
+```
+
+한 줄 (좁은 푸터, 슬라이드 하단, 파일 머리말):
+
+```text
+© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요
+```
+
+- 제작자 표기는 사용자가 넣어 달라고 할 때 넣는다. 넣을 때는 저작권·이용 약관 줄을 빼지 않는다.
+- 외부 저작물이 포함된 결과물이면 해당 라이선스 고지를 함께 둔다 ([THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)).

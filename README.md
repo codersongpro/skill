@@ -130,11 +130,14 @@ python3 scripts/build.py
 
 ## 7. 제작자 · 저작권 · 이용 약관
 
-**송동석 (Songpro / Dustin)**
+```text
+송동석 (Songpro / Dustin)
 AI Product Builder · Educator · Data Analyst
 즐거움은 더하고, 불편함은 덜고.
+© 2026 송동석 (Songpro). CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요
+```
 
-© 2026 송동석. 제작자 스킬은 **CC BY-NC 4.0**(저작자표시-비영리)으로 공개합니다. 전문: [LICENSE.md](LICENSE.md)
+제작자 스킬은 **CC BY-NC 4.0**(저작자표시-비영리)으로 공개합니다. 전문과 표준 제작자 표기: [LICENSE.md](LICENSE.md)
 
 | 구분 | 내용 |
 |---|---|

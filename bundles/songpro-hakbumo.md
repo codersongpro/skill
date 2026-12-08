@@ -165,4 +165,5 @@ description: "학부모에게 보낼 글(문자, 알림장, 학급 앱 공지, e
 
 # 저작권 및 이용 약관: songpro-hakbumo
 
-© 2026 송동석 (Songpro / Dustin) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시), 상업적 배포는 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
+송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
+© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md

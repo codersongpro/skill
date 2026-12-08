@@ -65,8 +65,9 @@ THIRD_PARTY = [
     (lambda n: n == "songpro-landing", "Apache-2.0-anthropic-skills.txt", "Anthropic 예제 스킬(frontend-design, theme-factory)"),
     (lambda n: n == "karpathy-guidelines", "MIT-andrej-karpathy-skills.txt", "forrestchang/andrej-karpathy-skills"),
 ]
-OWN_NOTICE = ("© 2026 송동석 (Songpro / Dustin) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시), "
-              f"상업적 배포는 사전 동의 필요 · 전문: https://github.com/{REPO}/blob/{BRANCH}/LICENSE.md")
+OWN_NOTICE = ("송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.\n"
+              "© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요"
+              f" · 전문: https://github.com/{REPO}/blob/{BRANCH}/LICENSE.md")
 
 
 def license_notice(name):
