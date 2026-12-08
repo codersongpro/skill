@@ -83,7 +83,7 @@
 | [`plan-booking`](skills/plan-booking/SKILL.md) | 예약전략: 여행·식당·공연·진료 등의 예약 오픈 시점·자격·준비·대안을 정리할 때 사용합니다. 간편 호출어: 예약전략. | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/plan-booking.md) |
 | [`plan-trip`](skills/plan-trip/SKILL.md) | 여행계획: 여행 예산 안에서 청결하고 평이 좋은 숙소·맛집·관광지를 비교하고 일정과 이동 동선을 함께 설계할 때 사용합니다. 간편 호출어: 여행계획. | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/plan-trip.md) |
 | [`prepare-secondhand-sale`](skills/prepare-secondhand-sale/SKILL.md) | 중고판매도우미: 중고 물품의 상태·시장 근거를 정리해 판매가격 범위와 게시글 초안을 만들 때 사용합니다. 간편 호출어: 중고판매도우미. | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/prepare-secondhand-sale.md) |
-| [`trip-expense-settlement`](skills/trip-expense-settlement/SKILL.md) | 여행·모임·동호회·학년 협의회 경비를 코드로 정산한다. 누가 얼마를 냈는지와 항목별로 누가 함께 썼는지(일부만 참여, 어른·아이 가중치, 특정인 제외, 환불), 외화 환율을 반영해 1인 부담액과 송금 횟수가 가장 적은 송금 목록, 단톡방 공유 문구, 정산표 엑셀을 만든다. '여행 … | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/trip-expense-settlement.md) |
+| [`trip-expense-settlement`](skills/trip-expense-settlement/SKILL.md) | 여행·모임·동호회·학년 협의회 경비를 코드로 정산한다. 누가 얼마를 냈는지와 항목별로 누가 함께 썼는지(일부만 참여, 어른·아이 가중치, 특정인 제외, 환불), 외화 환율을 반영해 1인 부담액과 잔액을 정리하는 추천 송금 목록, 단톡방 공유 문구, 정산표 엑셀을 만든다. '여행 경… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/trip-expense-settlement.md) |
 
 ## 송프로 업무 스킬 (교사·교육)
 

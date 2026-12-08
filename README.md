@@ -193,7 +193,9 @@ scripts/build.py         목록·번들·zip·묶음·홈페이지 재생성 스
 스킬을 고치거나 추가하면 `skills/` 만 수정하고 아래를 실행한 뒤 커밋합니다.
 
 ```bash
+python3 -m pip install -r scripts/requirements.txt
 python3 scripts/build.py
+python3 -m unittest discover -s tests
 ```
 
 ---

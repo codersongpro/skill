@@ -147,7 +147,7 @@ description: "스킬: '/스킬', '스킬', '스킬 목록', '무슨 스킬 있�
 | 문자답장코치 | 애매한 메시지에 답장 쓰기 | coach-message-reply |
 | 대출계산 | 대출 상환표·중도상환·예적금 세후 이자(코드) | loan-savings-calculator |
 | 파일정리 | 사진 날짜별·종류별 정리, 중복 찾기, 되돌리기(코드) | file-organizer |
-| 경비정산 | 여행·모임 경비 1인 부담과 최소 송금 목록(코드) | trip-expense-settlement |
+| 경비정산 | 여행·모임 경비 1인 부담과 추천 송금 목록(코드) | trip-expense-settlement |
 | 캘린더변환 | 일정표를 구글·애플 캘린더 .ics 파일로(코드) | calendar-ics-maker |
 | 보험정리 | 가족 보험 보장 지도, 겹치는 보장·빈 곳·보험료 정리(코드) | insurance-organizer |
 

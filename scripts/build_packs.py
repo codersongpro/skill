@@ -15,6 +15,11 @@ import build_site
 
 ROOT = Path(__file__).resolve().parent.parent
 REPO = build.REPO
+EXPERT_RULE = ("전문가 모드를 명시하면 요청에 맞는 분야 스킬로 작업하고, "
+               "`expert-mode`의 원자료·방법·독립 검증 기준을 함께 적용합니다. "
+               "이 묶음에 전문가 모드가 없으면 "
+               f"[전문가 번들]({build.RAW}/bundles/expert-mode.md)을 읽습니다. "
+               "분야 스킬이 없으면 전문가 모드만 적용합니다.")
 
 # (팩 이름, 표시 이름, 카탈로그 분류들 / None=전체, 한 줄 설명)
 PACKS = [
@@ -77,6 +82,7 @@ description: "{desc.replace('"', "'")}"
    예: `python scripts/x.py` → `python skills/<이름>/scripts/x.py`
 4. 답의 첫 줄에 어떤 스킬을 썼는지 짧게 밝힙니다.
 5. 여러 스킬이 맞으면 가장 구체적인 하나를 고르고, 필요할 때만 둘을 이어서 씁니다.
+6. {EXPERT_RULE}
 
 {table(items, lambda n: f"skills/{n}/{INSTR}")}
 
@@ -90,14 +96,15 @@ description: "{desc.replace('"', "'")}"
 def write_zip(pack, label, summary, items):
     out = ROOT / "dist" / "packs" / f"{pack}.zip"
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
-        z.writestr(f"{pack}/SKILL.md", router(pack, label, summary, items))
+        build.write_zip_entry(z, f"{pack}/SKILL.md", router(pack, label, summary, items))
         for r in items:
             d = ROOT / "skills" / r["id"]
-            for p in sorted(d.rglob("*")):
-                if p.is_file() and "__pycache__" not in p.parts:
-                    rel = p.relative_to(d).as_posix()
-                    z.write(p, f"{pack}/skills/{r['id']}/{INSTR if rel == 'SKILL.md' else rel}")
-            z.writestr(f"{pack}/skills/{r['id']}/LICENSE.md", build.license_notice(r["id"]))
+            for p in build.skill_files(d):
+                rel = p.relative_to(d).as_posix()
+                target = INSTR if rel == "SKILL.md" else rel
+                build.write_zip_entry(z, f"{pack}/skills/{r['id']}/{target}", p.read_bytes(),
+                                      executable=bool(p.stat().st_mode & 0o111))
+            build.write_zip_entry(z, f"{pack}/skills/{r['id']}/LICENSE.md", build.license_notice(r["id"]))
     return out
 
 
@@ -114,6 +121,7 @@ def write_bundle(pack, label, summary, items):
 2. 이 파일에서 `# 스킬: <이름>` 절을 찾아 그 절의 절차·형식·점검 기준을 그대로 따릅니다.
 3. 실행 코드는 각 절 끝 "🧰 실행 코드·예시 파일" 링크에 있습니다.
 4. 답의 첫 줄에 어떤 스킬을 썼는지 짧게 밝힙니다.
+5. {EXPERT_RULE}
 
 {table(items, lambda n: f"# 스킬: {n}")}
 """]

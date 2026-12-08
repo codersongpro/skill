@@ -7,6 +7,7 @@
 1. **스킬 고르기**: `SKILLS.md`(또는 `skills.json`)의 설명과 호출어를 보고 요청에 맞는 스킬을 고른다.
    - 사용자가 스킬 이름·한국어 호출어(예: "문체", "개조식", "/문체", "아이디어검토")를 말하면 그 스킬을 쓴다.
    - 여러 개가 맞으면 가장 구체적인 하나를 고르고, 필요한 경우에만 둘을 이어서 쓴다.
+   - `전문가`, `/전문가`, `@전문가`, `전문가 모드`를 명시하면 분야 스킬로 작업하고 `expert-mode`의 원자료·방법·독립 검증 기준을 함께 적용한다. 해당 분야 스킬이 없으면 `expert-mode`만 적용한다.
 2. **스킬 읽기**: 고른 스킬의 번들을 읽는다.
    `https://raw.githubusercontent.com/codersongpro/skill/main/bundles/<스킬이름>.md`
    번들에는 `SKILL.md` 본문과 참고 파일(references 등)이 모두 들어 있다. 본문이 참고 파일을 가리키면 번들 아래쪽 "📎 참고 파일" 절을 본다.
@@ -35,5 +36,5 @@
 
 ## 저장소 관리 (코딩 에이전트용)
 
-- 스킬 수정·추가는 `skills/<이름>/` 에서만 한다. `SKILLS.md`, `skills.json`, `bundles/`, `dist/` 는 `python3 scripts/build.py` 로 다시 만든다.
+- 스킬 수정·추가는 `skills/<이름>/` 에서만 한다. `scripts/requirements.txt`를 설치한 뒤 `python3 scripts/build.py`로 목록·번들·배포 파일을 다시 만든다.
 - 새 스킬 폴더 이름은 영문 소문자·하이픈, `SKILL.md` 상단에 `name`, `description` 프런트매터를 둔다.
