@@ -1,6 +1,6 @@
 # 스킬 목록
 
-총 62개. 각 스킬의 **번들** 링크 하나만 읽으면 해당 스킬 전체(본문+참고 파일)를 쓸 수 있습니다. 실행 코드와 예시 데이터는 번들 끝에 원본 링크로 들어 있습니다.
+총 63개. 각 스킬의 **번들** 링크 하나만 읽으면 해당 스킬 전체(본문+참고 파일)를 쓸 수 있습니다. 실행 코드와 예시 데이터는 번들 끝에 원본 링크로 들어 있습니다.
 
 > 이 파일은 `python3 scripts/build.py` 로 자동 생성됩니다. 직접 고치지 마세요.
 
@@ -23,6 +23,7 @@
 | 스킬 | 설명 | 번들(한 파일) |
 |---|---|---|
 | [`component-builder`](skills/component-builder/SKILL.md) | 프론트엔드 컴포넌트(버튼·카드·모달·폼·표·탭·사이드바·단계형 마법사)를 만들거나 중복 UI를 공통 컴포넌트로 분리·정리한다. '버튼 통일해줘', '모달 만들어줘', '카드 컴포넌트로 빼줘', '입력 폼 만들어줘', '화면마다 디자인이 달라', '단계별 안내 화면(마법사) 설계' … | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/component-builder.md) |
+| [`expert-mode`](skills/expert-mode/SKILL.md) | 전문가, /전문가, @전문가, 전문가 모드, 최고 전문가처럼, 원자료 기반 심층 분석, 더 크게 말고 더 깊게, 철저하게 검증해 달라는 요청에 사용한다. 분야를 가리지 않고 조사·분석·기획·제작·검토·의사결정의 전문성과 검증 가능성을 높이고 싶을 때 적용한다. Use when th… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/expert-mode.md) |
 | [`prd`](skills/prd/SKILL.md) | 명세(PRD): 앱·웹서비스 아이디어나 막연한 요청을 한 번에 한 질문씩 인터뷰해 문제·사용자·MVP 범위·사용자 이야기·완료 기준이 있는 명세(PRD.md)로 만든다. Cursor·Claude Code·Codex에 넘길 명세, '제품 요구사항 문서', '기획서를 개발 명세로', … | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/prd.md) |
 | [`skill-catalog`](skills/skill-catalog/SKILL.md) | 스킬: '/스킬', '스킬', '스킬 목록', '무슨 스킬 있어?'라고 하면 내 스킬을 분류별로 부르는 말과 한 줄 요약으로 보여줍니다. '/스킬 개발'처럼 분류나 키워드를 붙이면 해당 스킬만 보여줍니다. | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/skill-catalog.md) |
 

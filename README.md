@@ -1,6 +1,6 @@
 # 송프로 스킬 모음 (Songpro Skills)
 
-Claude·ChatGPT·Gemini 어디서든 **이 저장소 링크만 주면** 바로 쓸 수 있는 개인 스킬 62개입니다.
+Claude·ChatGPT·Gemini 어디서든 **이 저장소 링크만 주면** 바로 쓸 수 있는 개인 스킬 63개입니다.
 
 <p align="center"><img src="docs/demo.svg" alt="Claude·ChatGPT·Gemini에서 학부모 문자, 여행계획, 자리배치, 보험정리, 학교예산, 냉장고털기 스킬을 적용하는 장면" width="760"></p>
 
@@ -43,11 +43,11 @@ https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-munche
 | 묶음 | 담긴 스킬 | Claude 웹·앱 (zip) | ChatGPT·Gemini (파일 1개) | Claude Code |
 |---|---|---|---|---|
 | 교사 업무 | 학생부·상담·자리배치·체험학습·학교예산·평가·공문 21개 | [받기](https://skill.songpro.app/dl/songpro-school.zip) | [받기](https://skill.songpro.app/dl/songpro-school.md) | `songpro-school` |
-| 문서·발표 | 보고서·슬라이드·문체 9개 | [받기](https://skill.songpro.app/dl/songpro-docs.zip) | [받기](https://skill.songpro.app/dl/songpro-docs.md) | `songpro-docs` |
+| 문서·발표 | 보고서·슬라이드·문체·전문가 분석 10개 | [받기](https://skill.songpro.app/dl/songpro-docs.zip) | [받기](https://skill.songpro.app/dl/songpro-docs.md) | `songpro-docs` |
 | 생활 | 여행·보험·장보기·가계부·일정 13개 | [받기](https://skill.songpro.app/dl/songpro-life.zip) | [받기](https://skill.songpro.app/dl/songpro-life.md) | `songpro-life` |
 | 투자·재무 | 포트폴리오·세금·연말정산 7개 | [받기](https://skill.songpro.app/dl/songpro-invest.zip) | [받기](https://skill.songpro.app/dl/songpro-invest.md) | `songpro-invest` |
 | 개발 | 아이디어→명세→계획→구현→검토→마무리 12개 | [받기](https://skill.songpro.app/dl/songpro-dev.zip) | [받기](https://skill.songpro.app/dl/songpro-dev.md) | `songpro-dev` |
-| 전체 | 위 묶음 모두 62개 | [받기](https://skill.songpro.app/dl/songpro-all.zip) | [받기](https://skill.songpro.app/dl/songpro-all.md) | `songpro-all` |
+| 전체 | 위 묶음 모두 63개 | [받기](https://skill.songpro.app/dl/songpro-all.zip) | [받기](https://skill.songpro.app/dl/songpro-all.md) | `songpro-all` |
 
 - **Claude 웹·앱:** 설정 → 기능에서 **코드 실행 및 파일 생성**을 켜고, 스킬 → 스킬 업로드로 zip 하나를 올립니다. 묶음은 스킬 하나로 올라가고, 안의 스킬을 알아서 골라 씁니다.
 - **ChatGPT·Gemini:** 묶음 파일 하나를 GPT 지식·프로젝트 파일·Gem 지식에 올립니다. 지침에 `올린 송프로 스킬 묶음 파일에서 요청에 맞는 스킬을 골라 그 절차와 형식을 그대로 따른다`를 적습니다.

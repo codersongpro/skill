@@ -87,6 +87,7 @@ https://raw.githubusercontent.com/codersongpro/skill/main/bundles/[스킬이름]
 
 | 이럴 때 | 부르는 말 | 스킬 | 요청 예시 |
 |---|---|---|---|
+| 원자료와 독립 검증을 바탕으로 깊이 분석할 때 | 전문가 | `expert-mode` | 전문가 이 교육 정책의 효과를 공식 자료와 독립 연구로 검토해줘 |
 | 공문체·개조식·AI 티 빼기 | 문체 | `songpro-munche` | 문체 이 메모를 보고서 개조식으로 |
 | AI 문체만 걷어내기 | (휴머나이즈) | `songpro-munche` | 이 칼럼 AI 티 안 나게 가볍게 다듬어줘 |
 | 제출 전 사실·논리 점검 | 검토 | `songpro-geomto` | 검토 배포할 진로 설명회 안내문 최종 점검 |
