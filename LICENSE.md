@@ -19,7 +19,8 @@ AI Product Builder · Educator · Data Analyst
 
 ## 2. 라이선스
 
-제작자 스킬은 [크리에이티브 커먼즈 저작자표시-비영리 4.0 국제 라이선스(CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/deed.ko)에 따라 이용할 수 있습니다.
+제작자 스킬의 라이선스는 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.ko)입니다.
+크리에이티브 커먼즈 저작자표시-비영리 4.0 국제 라이선스를 말합니다.
 이 문서의 요약과 라이선스 원문이 다를 경우 원문이 우선합니다.
 
 ## 3. 이렇게 쓰셔도 됩니다 ✅
@@ -40,7 +41,8 @@ AI Product Builder · Educator · Data Analyst
 
 ## 5. 원제작자 표기 (필수)
 
-이 저장소의 스킬을 **다른 곳에 공유하거나, 변형해서 쓰거나, 변형본을 공유할 때는 반드시 원제작자 이름 `송동석 (Songpro)`을 표기**합니다.
+이 저장소의 스킬을 **공유·변형·변형본 공유할 때는 원제작자 이름을 반드시 표기**합니다.
+표기할 이름은 `송동석 (Songpro)`입니다.
 블로그·카페·SNS·메신저·연수 자료·다른 저장소·GPT/Gem 지식 파일 등 어디에 올리든 같습니다.
 
 - 그대로 공유할 때: 원제작자 이름과 출처 링크를 넣습니다.
@@ -71,7 +73,9 @@ AI Product Builder · Educator · Data Analyst
 
 ## 7. 표준 제작자 표기
 
-제작자 표기가 필요한 모든 곳(저장소 문서, 안내문, 스킬로 만든 페이지·자료의 푸터)에는 아래 문구를 그대로 쓴다. 이 파일이 원본이며, 문구를 바꿀 때는 여기부터 고친다.
+제작자 표기가 필요한 곳에는 아래 문구를 그대로 쓴다.
+저장소 문서, 안내문, 스킬로 만든 페이지·자료의 푸터가 해당한다.
+이 파일이 원본이며, 문구를 바꿀 때는 여기부터 고친다.
 
 여러 줄 (문서 끝, 페이지 푸터, '만든 사람' 섹션):
 
@@ -89,4 +93,4 @@ AI Product Builder · Educator · Data Analyst
 ```
 
 - 제작자 표기는 사용자가 넣어 달라고 할 때 넣는다. 넣을 때는 저작권·이용 약관 줄을 빼지 않는다.
-- 외부 저작물이 포함된 결과물이면 해당 라이선스 고지를 함께 둔다 ([THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)).
+- 외부 저작물이 든 결과물이면 그 라이선스 고지를 함께 둔다. ([THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md))

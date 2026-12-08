@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>상황별 안내 · 송프로 스킬</title>
+<meta name="description" content="어떤 상황에 어떤 스킬을 부르면 되는지 한 장으로 정리했습니다.">
+<meta name="theme-color" content="#14161a">
+<meta property="og:type" content="article">
+<meta property="og:title" content="상황별 안내 · 송프로 스킬">
+<meta property="og:description" content="어떤 상황에 어떤 스킬을 부르면 되는지 한 장으로 정리했습니다.">
+<meta property="og:image" content="https://skill.songpro.app/og.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2314161a'/%3E%3Cpath d='M8 20h16' stroke='%23d4f24a' stroke-width='6' stroke-linecap='round' opacity='.9'/%3E%3Cpath d='M10 12h12M10 20h8' stroke='%23f1f2ee' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E">
+<!-- 폰트: Pretendard Variable (orioncactus/pretendard, SIL OFL 1.1) -->
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+/* 랜딩(index.html)과 같은 토큰: 잉크 + 형광펜. 문서 페이지는 읽기 폭을 좁게 둔다. */
+:root{
+  --bg:#f3f4f1; --surface:#fff; --line:#dfe2dc; --line-2:#c6cbc2;
+  --ink:#15171b; --text-2:#3b4048; --text-3:#535962;
+  --night:#14161a; --night-line:#2e323a; --on-night:#f1f2ee; --on-night-2:#bcc1b9;
+  --hl:#d4f24a; --hl-ink:#15171b; --hl-soft:#eef7c9; --link:#3d5c00;
+  --font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --mono:"SFMono-Regular",Menlo,Consolas,"D2Coding",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.75;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--link)}
+button{font-family:inherit}
+:focus-visible{outline:3px solid #6b8f00;outline-offset:2px;border-radius:6px}
+.skip{position:absolute;left:12px;top:-60px;background:var(--hl);color:var(--hl-ink);padding:10px 14px;border-radius:8px;z-index:100;font-weight:700}
+.skip:focus{top:12px}
+
+header{position:sticky;top:0;z-index:50;background:rgba(20,22,26,.96);border-bottom:1px solid var(--night-line)}
+.nav{max-width:1120px;margin:0 auto;padding:0 20px;display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.logo{color:var(--on-night);text-decoration:none;font-weight:800;font-size:18px;white-space:nowrap}
+.docs{display:flex;gap:2px;list-style:none;margin:0;padding:0;overflow-x:auto}
+.docs a{display:block;padding:10px 12px;color:var(--on-night);text-decoration:none;font-size:16px;font-weight:600;border-radius:8px;white-space:nowrap;min-height:44px}
+.docs a:hover{background:rgba(255,255,255,.08)}
+.docs a[aria-current]{background:var(--hl);color:var(--hl-ink)}
+
+.top{background:var(--night);color:var(--on-night);padding:48px 0 40px}
+.top .in,.page{max-width:860px;margin:0 auto;padding:0 20px}
+.eyebrow{display:inline-block;font-size:15px;font-weight:800;color:var(--hl-ink);background:var(--hl);padding:2px 10px;border-radius:6px;margin-bottom:14px}
+.top h1{margin:0;font-size:clamp(30px,4.6vw,44px);line-height:1.25;letter-spacing:-.03em}
+.top p:not(.eyebrow){margin:12px 0 0;color:var(--on-night-2);font-size:18px}
+
+.page{padding-top:32px;padding-bottom:72px}
+.toc{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:32px}
+.toc b{display:block;font-size:15px;color:var(--text-3);margin-bottom:6px}
+.toc ol{margin:0;padding-left:20px;columns:2;column-gap:28px}
+.toc li{break-inside:avoid;font-size:16px;padding:2px 0}
+.toc a{text-decoration:none}
+.toc a:hover{text-decoration:underline}
+
+article h2{font-size:clamp(24px,3vw,30px);line-height:1.3;margin:48px 0 14px;padding-top:8px;letter-spacing:-.02em;scroll-margin-top:80px}
+article h2:first-child{margin-top:0}
+article h3{font-size:21px;margin:32px 0 10px;scroll-margin-top:80px}
+article h4{font-size:18px;margin:24px 0 8px}
+article p{margin:12px 0}
+article ul,article ol{margin:12px 0;padding-left:24px}
+article li{margin:6px 0}
+article hr{border:0;border-top:1px solid var(--line);margin:36px 0}
+article code{font-family:var(--mono);font-size:.9em;background:#e9ebe5;padding:1px 6px;border-radius:5px}
+article blockquote{margin:16px 0;padding:12px 18px;background:var(--hl-soft);border-left:4px solid #9fbf1a;border-radius:0 10px 10px 0;color:var(--text-2)}
+article blockquote p{margin:4px 0}
+.tbl{overflow-x:auto;margin:16px 0;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:16px;min-width:520px}
+th,td{padding:10px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:#f7f8f5;font-weight:700;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+.pre{position:relative;margin:16px 0}
+pre{margin:0;background:var(--night);color:var(--on-night);padding:16px 18px;padding-right:96px;border-radius:12px;overflow-x:auto;font-family:var(--mono);font-size:15px;line-height:1.6;white-space:pre-wrap}
+pre code{background:none;padding:0;font-size:inherit;color:inherit}
+.copy{position:absolute;top:8px;right:8px;min-height:44px;padding:0 14px;border:0;border-radius:9px;background:var(--hl);color:var(--hl-ink);font-weight:700;font-size:16px;cursor:pointer}
+
+footer{background:#0e0f12;color:#b3b8b0;padding:32px 0;font-size:16px}
+footer .in{max-width:860px;margin:0 auto;padding:0 20px}
+footer strong{color:var(--on-night)}
+footer a{color:var(--on-night)}
+footer p{margin:6px 0}
+
+@media (max-width:640px){
+  .nav{height:auto;flex-wrap:wrap;padding-top:10px;padding-bottom:6px}
+  .docs{width:100%}
+  .toc ol{columns:1}
+  .top{padding:36px 0 32px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header>
+  <div class="nav">
+    <a class="logo" href="/">송프로 스킬</a>
+    <ul class="docs" aria-label="문서">
+      <li><a href="/guide" aria-current="page">상황별 안내</a></li>
+      <li><a href="/license">이용 약관</a></li>
+      <li><a href="/notices">외부 저작물 고지</a></li>
+    </ul>
+  </div>
+</header>
+<div class="top">
+  <div class="in">
+    <p class="eyebrow">안내</p>
+    <h1>상황별 안내</h1>
+    <p>어떤 상황에 어떤 스킬을 부르면 되는지 한 장으로 정리했습니다.</p>
+  </div>
+</div>
+<main id="main" class="page">
+<nav class="toc" aria-label="목차"><b>목차</b><ol><li><a href="#1-30초-사용법">30초 사용법</a></li><li><a href="#2-상황별로-찾기">상황별로 찾기</a></li><li><a href="#3-이어서-쓰면-좋은-조합">이어서 쓰면 좋은 조합</a></li><li><a href="#4-결과를-더-좋게-받는-요령">결과를 더 좋게 받는 요령</a></li><li><a href="#5-스킬-고치기추가하기">스킬 고치기·추가하기</a></li></ol></nav>
+<article>
+<p>이 문서는 "어떤 상황에 어떤 스킬을 부르면 되는지"를 정리한 안내서입니다.<br>전체 목록은 <a href="/#skills">SKILLS.md</a>, 설치 방법은 <a href="https://github.com/codersongpro/skill/blob/main/README.md" target="_blank" rel="noopener">README.md</a>에 있습니다.<br>동료 교사에게 배포할 A4 안내문은 <a href="https://github.com/codersongpro/skill/blob/main/docs/guide-a4.html" target="_blank" rel="noopener">docs/guide-a4.html</a>입니다. 화면에서 고친 뒤 Word 파일로 내려받을 수 있습니다.</p>
+<hr>
+<h2 id="1-30초-사용법">1. 30초 사용법</h2>
+<div class="tbl"><table><thead><tr><th>환경</th><th>이렇게 부르세요</th></tr></thead><tbody><tr><td>Claude (스킬 설치됨)</td><td>부르는 말만 쓰면 됩니다. 예: <code>학생부 이 메모를 행발 문장으로</code></td></tr><tr><td>Claude·ChatGPT·Gemini (설치 안 함)</td><td>아래 문장 + 요청</td></tr></tbody></table></div>
+<div class="pre"><pre><code>https://raw.githubusercontent.com/codersongpro/skill/main/AGENTS.md 규칙대로,
+https://raw.githubusercontent.com/codersongpro/skill/main/bundles/[스킬이름].md 스킬을 적용해서 [요청] 해줘.</code></pre><button class="copy" type="button">복사</button></div>
+<p><code>[스킬이름]</code>은 아래 표의 영문 이름입니다. 스킬 이름을 모르면 <code>SKILLS.md에서 알맞은 스킬을 골라서</code>라고 쓰면 AI가 고릅니다.<br>링크를 못 읽는 앱이면 <code>bundles/[스킬이름].md</code> 파일 내용을 복사해 붙여넣습니다.</p>
+<h3 id="설치해-두고-쓰기-요약">설치해 두고 쓰기 (요약)</h3>
+<div class="tbl"><table><thead><tr><th>어디서</th><th>무엇을</th><th>어떻게</th></tr></thead><tbody><tr><td>Claude 웹·앱</td><td><code>dist/&lt;스킬&gt;.zip</code></td><td>설정 → 기능 → <b>코드 실행 및 파일 생성</b> 켜기 → 스킬 → 스킬 업로드</td></tr><tr><td>Claude Code</td><td><code>skills/&lt;스킬&gt;/</code> 폴더</td><td><code>~/.claude/skills/</code>(전체) 또는 프로젝트의 <code>.claude/skills/</code>에 복사</td></tr><tr><td>ChatGPT</td><td><code>bundles/&lt;스킬&gt;.md</code></td><td>GPT 만들기 → 지식, 또는 프로젝트 파일에 올리기</td></tr><tr><td>Gemini</td><td><code>bundles/&lt;스킬&gt;.md</code></td><td>Gem 만들기 → 지식에 올리기</td></tr></tbody></table></div>
+<p>코드가 들어 있는 스킬은 Claude에서 쓰는 것이 가장 정확합니다.<br>성적처리, 문항분석, 가계부, 대출계산 같은 스킬입니다.<br>자세한 명령과 준비물은 <a href="https://github.com/codersongpro/skill/blob/main/README.md#2-서비스별-설치-한-번-해두면-계속-사용" target="_blank" rel="noopener">README.md 2번</a>에 있습니다.</p>
+<hr>
+<h2 id="2-상황별로-찾기">2. 상황별로 찾기</h2>
+<h3 id="학생-기록상담">학생 기록·상담</h3>
+<div class="tbl"><table><thead><tr><th>이럴 때</th><th>부르는 말</th><th>스킬</th><th>요청 예시</th></tr></thead><tbody><tr><td>관찰 메모를 세특·행발 문장으로</td><td>학생부</td><td><code>songpro-haksaengbu</code></td><td>학생부 이 과학 탐구 메모를 교과 세특으로, 500자 이내</td></tr><tr><td>메모 근거가 분명한 기록 초안</td><td>생활기록부문장</td><td><code>write-student-observations</code></td><td>생활기록부문장 A학생 관찰 메모 3개로 행발 초안</td></tr><tr><td>학부모 상담 대본·상담일지</td><td>상담</td><td><code>songpro-sangdam</code></td><td>상담 자리 이탈이 잦은 3학년 학생 대면 상담 대본</td></tr><tr><td>상담 질문·예상 반응 준비</td><td>학부모상담코치</td><td><code>prepare-parent-meeting</code></td><td>학부모상담코치 숙제 미제출 학생 상담 준비</td></tr><tr><td>학부모 문자·민원 답변</td><td>학부모</td><td><code>songpro-hakbumo</code></td><td>학부모 준비물 미제출 반복 학생 학부모 문자</td></tr><tr><td>성적 해석·학습 처방</td><td>성적</td><td><code>songpro-seongjeok</code></td><td>성적 우리 반 4단원 평가 CSV 분석</td></tr><tr><td>진로 탐색 활동</td><td>진로</td><td><code>songpro-jinro</code></td><td>진로 6학년 진로 수업 4차시</td></tr><tr><td>고입·대입 전략</td><td>입시</td><td><code>songpro-ipsi</code></td><td>입시 중3 과학고·일반고 선택 상담자료</td></tr></tbody></table></div>
+<h3 id="수업평가">수업·평가</h3>
+<div class="tbl"><table><thead><tr><th>이럴 때</th><th>부르는 말</th><th>스킬</th><th>요청 예시</th></tr></thead><tbody><tr><td>자료를 활동지·퀴즈로</td><td>수업자료변환</td><td><code>transform-learning-material</code></td><td>수업자료변환 이 지문으로 5학년 활동지와 퀴즈 5문항</td></tr><tr><td>참여가 저조한 수업 고치기</td><td>수업재설계</td><td><code>redesign-lesson</code></td><td>수업재설계 모둠 활동에서 무임승차가 많아요</td></tr><tr><td>만든 문항 오류 점검</td><td>평가문항검수</td><td><code>review-assessment-items</code></td><td>평가문항검수 단원평가 10문항 정답·복수정답 확인</td></tr><tr><td>연수·수업 흐름 설계</td><td>수업학습설계</td><td><code>dev-teach</code></td><td>수업학습설계 교사 대상 AI 실습 90분</td></tr></tbody></table></div>
+<h3 id="학교-업무">학교 업무</h3>
+<div class="tbl"><table><thead><tr><th>이럴 때</th><th>부르는 말</th><th>스킬</th><th>요청 예시</th></tr></thead><tbody><tr><td>결재용 계획서</td><td>계획</td><td><code>songpro-gyehoek</code></td><td>계획 독서골든벨 계획안, 예산 50만원</td></tr><tr><td>행사 운영계획 + 예산 초안</td><td>학교계획서</td><td><code>draft-school-plan</code></td><td>학교계획서 5학년 과학의 날 행사</td></tr><tr><td>공문에서 할 일 뽑기</td><td>공문업무추출</td><td><code>extract-official-tasks</code></td><td>공문업무추출 (공문 붙여넣기)</td></tr><tr><td>할 일을 날짜별 실행표로</td><td>업무체크리스트</td><td><code>build-work-checklist</code></td><td>업무체크리스트 11/20 공개수업 준비</td></tr><tr><td>회의 메모 정리</td><td>회의결정정리</td><td><code>summarize-meeting-decisions</code></td><td>회의결정정리 (회의 메모)</td></tr><tr><td>계획을 가정통신문·문자로</td><td>가정통신문변환</td><td><code>convert-school-notice</code></td><td>가정통신문변환 이 계획을 네 가지 채널로</td></tr><tr><td>한글(HWPX) 양식 채우기</td><td>"hwpx 양식 채워줘"</td><td><code>new-hwpx-master</code></td><td>(양식 첨부) 이 공문 양식에 연수 안내 내용 채워줘</td></tr><tr><td>반복 업무 자동화</td><td>"이거 자동으로 못 해?"</td><td><code>automation-advisor</code></td><td>구글폼 신청 결과를 매주 집계하는 걸 자동으로</td></tr><tr><td>설문지 만들기</td><td>질문지제작</td><td><code>dev-to-questionnaire</code></td><td>질문지제작 학부모 만족도 조사 10문항</td></tr></tbody></table></div>
+<h3 id="문서발표기획">문서·발표·기획</h3>
+<div class="tbl"><table><thead><tr><th>이럴 때</th><th>부르는 말</th><th>스킬</th><th>요청 예시</th></tr></thead><tbody><tr><td>공문체·개조식·AI 티 빼기</td><td>문체</td><td><code>songpro-munche</code></td><td>문체 이 메모를 보고서 개조식으로</td></tr><tr><td>AI 문체만 걷어내기</td><td>(휴머나이즈)</td><td><code>humanize-korean</code></td><td>이 칼럼 AI 티 안 나게 가볍게 다듬어줘</td></tr><tr><td>제출 전 사실·논리 점검</td><td>검토</td><td><code>songpro-geomto</code></td><td>검토 배포할 진로 설명회 안내문 최종 점검</td></tr><tr><td>연수 슬라이드</td><td>슬라이드제작</td><td><code>songpro-slide</code></td><td>슬라이드제작 이 원고로 12장</td></tr><tr><td>연수 원고 + Canva</td><td>강의원고제작</td><td><code>canva-create</code></td><td>강의원고제작 초등교사 30명 AI 연수 120분</td></tr><tr><td>여러 일 일정·우선순위</td><td>프로젝트</td><td><code>songpro-project</code></td><td>프로젝트 공모전·교재·연수가 겹쳤어</td></tr><tr><td>아이디어 냉정 평가</td><td>아이디어</td><td><code>songpro-idea</code></td><td>아이디어 학부모 상담 예약 앱</td></tr><tr><td>앱 기획서(PRD)</td><td>PRD</td><td><code>prd</code></td><td>PRD 학급 알림장 앱</td></tr><tr><td>앱·연수·행사 소개 페이지</td><td>랜딩페이지 제작</td><td><code>songpro-landing</code></td><td>랜딩페이지 제작 GEG 충북 AI 연수 신청 페이지, 구글폼 링크 연결</td></tr><tr><td>긴 대화 인수인계</td><td>맥락</td><td><code>songpro-maengnak</code></td><td>맥락 이 대화 새 채팅으로 옮기게 정리</td></tr><tr><td>투자 분석</td><td>투자</td><td><code>songpro-tuja</code></td><td>투자 TSMC 분석해줘, 자세히</td></tr></tbody></table></div>
+<h3 id="생활">생활</h3>
+<div class="tbl"><table><thead><tr><th>이럴 때</th><th>부르는 말</th><th>스킬</th></tr></thead><tbody><tr><td>여러 대안 중 고르기</td><td>선택</td><td><code>choose</code></td></tr><tr><td>여행 숙소·맛집·동선</td><td>여행계획</td><td><code>plan-trip</code></td></tr><tr><td>예약 오픈 준비</td><td>예약전략</td><td><code>plan-booking</code></td></tr><tr><td>짐 목록</td><td>짐싸기자동화</td><td><code>build-packing-list</code></td></tr><tr><td>냉장고 재료로 식사</td><td>냉장고털기</td><td><code>cook-from-fridge</code></td></tr><tr><td>가족 일정 충돌</td><td>가족일정조정</td><td><code>coordinate-family-schedule</code></td></tr><tr><td>살지 말지</td><td>구매결정</td><td><code>decide-purchase</code></td></tr><tr><td>어디서 사는 게 쌀지</td><td>최저가판단</td><td><code>compare-total-prices</code></td></tr><tr><td>지출 줄이기</td><td>생활비새는곳찾기</td><td><code>find-spending-leaks</code></td></tr><tr><td>중고 판매글</td><td>중고판매도우미</td><td><code>prepare-secondhand-sale</code></td></tr><tr><td>답장하기 애매한 문자</td><td>문자답장코치</td><td><code>coach-message-reply</code></td></tr></tbody></table></div>
+<h3 id="개발-바이브코딩">개발 (바이브코딩)</h3>
+<p>자주 쓰는 것만 적었습니다. 전체는 <a href="/#skills">SKILLS.md</a>의 개발 워크플로 절을 보세요.</p>
+<div class="tbl"><table><thead><tr><th>이럴 때</th><th>부르는 말</th><th>스킬</th></tr></thead><tbody><tr><td>어디서부터 해야 할지 모를 때</td><td>개발작업길잡이</td><td><code>dev-ask-matt</code></td></tr><tr><td>코딩 전 아이디어 구체화</td><td>아이디어구체화</td><td><code>sp-brainstorming</code></td></tr><tr><td>명세 쓰기</td><td>구현명세작성</td><td><code>dev-to-spec</code></td></tr><tr><td>계획을 작업 단위로</td><td>구현계획작성</td><td><code>sp-writing-plans</code></td></tr><tr><td>버그 원인 찾기</td><td>체계적디버깅</td><td><code>sp-systematic-debugging</code></td></tr><tr><td>UI 컴포넌트</td><td>컴포넌트제작</td><td><code>component-builder</code></td></tr><tr><td>과한 수정 막기</td><td>코딩원칙</td><td><code>karpathy-guidelines</code></td></tr><tr><td>배포 전 보안 점검</td><td>보안</td><td><code>songpro-boan</code></td></tr><tr><td>끝났다고 하기 전 확인</td><td>완료전검증</td><td><code>sp-verification-before-completion</code></td></tr></tbody></table></div>
+<hr>
+<h2 id="3-이어서-쓰면-좋은-조합">3. 이어서 쓰면 좋은 조합</h2>
+<div class="tbl"><table><thead><tr><th>작업</th><th>순서</th></tr></thead><tbody><tr><td>학교 행사 준비</td><td>학교계획서 → 검토 → 가정통신문변환 → 업무체크리스트</td></tr><tr><td>공문 처리</td><td>공문업무추출 → 업무체크리스트 → (양식이 HWPX면) hwpx 채우기</td></tr><tr><td>학생부 시즌</td><td>생활기록부문장(근거 정리) → 학생부(문장·바이트) → 검토</td></tr><tr><td>학부모 상담 주간</td><td>성적 또는 진로(자료) → 학부모상담코치(준비) → 상담(대본·상담일지)</td></tr><tr><td>교사 연수 준비</td><td>프로젝트(일정) → 랜딩페이지 제작(신청 페이지) → 강의원고제작 또는 슬라이드제작 → 검토</td></tr><tr><td>앱 만들기</td><td>아이디어 → PRD → 아이디어구체화 → 구현계획작성 → (개발) → 보안 → 완료전검증 → 랜딩페이지 제작</td></tr><tr><td>긴 작업 이어가기</td><td>맥락(인수인계) → 새 채팅에 붙여넣기</td></tr></tbody></table></div>
+<hr>
+<h2 id="4-결과를-더-좋게-받는-요령">4. 결과를 더 좋게 받는 요령</h2>
+<ul><li><b>자료를 먼저 붙이세요.</b> 메모·공문·성적표가 있으면 AI가 지어내지 않습니다.</li><li><b>대상·분량·기한을 한 줄로.</b> 예: <code>학부모용, 문자 180자 이내, 11/20까지 회신</code>.</li><li><b>빠른 모드/전체 모드.</b> 짧게 받고 싶으면 그냥 요청하고, 분석이 필요하면 <code>자세히</code> 또는 <code>전체 모드로</code>를 붙입니다.</li><li><b>확인 필요 표시를 확인하세요.</b> 날짜·규정·가격처럼 바뀌는 정보는 <code>확인 필요</code>로 표시됩니다.</li><li><b>개인정보는 가명으로.</b> 학생 이름 대신 <code>A학생</code>, 번호 대신 <code>○○</code>.</li></ul>
+<hr>
+<h2 id="5-스킬-고치기추가하기">5. 스킬 고치기·추가하기</h2>
+<ol><li><code>skills/&lt;이름&gt;/SKILL.md</code> 또는 <code>references/</code> 파일을 고칩니다. (GitHub 웹에서 연필 아이콘으로 바로 수정 가능)</li><li>목록·번들·zip은 <code>python3 scripts/build.py</code>를 실행해 다시 만듭니다.<br>Claude Code에게 "스킬 저장소 빌드하고 main에 올려줘"라고 해도 됩니다.</li><li>Claude에 설치한 스킬은 새 zip(<code>dist/&lt;이름&gt;.zip</code>)을 다시 업로드해야 반영됩니다.</li></ol>
+<hr>
+<div class="pre"><pre><code>송동석 (Songpro / Dustin)
+AI Product Builder · Educator · Data Analyst
+즐거움은 더하고, 불편함은 덜고.
+© 2026 송동석 (Songpro). CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요</code></pre><button class="copy" type="button">복사</button></div>
+<p>공유하거나 고쳐 쓸 때는 원제작자 <code>송동석 (Songpro)</code>을 꼭 적습니다.<br>자세한 방법은 <a href="/license#5-원제작자-표기-필수">LICENSE.md 5항</a>에 있습니다.</p>
+<p>전문: <a href="/license">LICENSE.md</a> · 외부 저작물: <a href="/notices">THIRD_PARTY_NOTICES.md</a></p>
+</article>
+</main>
+<footer>
+  <div class="in">
+    <p><strong>송동석 (Songpro / Dustin)</strong></p>
+    <p>AI Product Builder · Educator · Data Analyst</p>
+    <p>© 2026 송동석 (Songpro). <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.ko" target="_blank" rel="noopener license">CC BY-NC 4.0</a>. 비영리 사용·수정·공유 가능(출처 표시). 상업적 이용은 사전 동의 필요.</p>
+    <p>원본 문서: <a href="https://github.com/codersongpro/skill/blob/main/GUIDE.md" target="_blank" rel="noopener">GitHub GUIDE.md</a> · <a href="/">처음으로</a></p>
+  </div>
+</footer>
+<script>
+// 코드 블록 복사 버튼 (제작자 표기·사용 문장을 그대로 복사)
+document.querySelectorAll('.pre').forEach(box => {
+  const b = box.querySelector('.copy');
+  b.addEventListener('click', async () => {
+    const t = box.querySelector('code').innerText;
+    try { await navigator.clipboard.writeText(t); }
+    catch { const r = document.createRange(); r.selectNodeContents(box.querySelector('code')); getSelection().removeAllRanges(); getSelection().addRange(r); document.execCommand('copy'); }
+    b.textContent = '복사됨'; setTimeout(() => (b.textContent = '복사'), 1500);
+  });
+});
+</script>
+</body>
+</html>

@@ -3,9 +3,10 @@
 
 - 부르는 말·하는 일·분류는 skills/skill-catalog/SKILL.md 표에서 가져온다.
 - 표에 없는 스킬은 EXTRA 에서 채운다. 그래도 빠지면 에러로 멈춘다.
+- GUIDE.md·LICENSE.md·THIRD_PARTY_NOTICES.md → site/guide.html·license.html·notices.html (site/doc-template.html)
 - build.py 가 마지막에 호출한다. 단독 실행도 된다: python3 scripts/build_site.py
 """
-import json, re, sys
+import html as H, json, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -76,6 +77,123 @@ def refs(name):
     return out
 
 
+# ── 문서 페이지: 외부 라이브러리 없이 쓰는 작은 마크다운 변환기 ──
+DOCS = [  # (원본, 출력, 제목, 머리 꼬리표, 설명)
+    ("GUIDE.md", "guide", "상황별 안내", "안내", "어떤 상황에 어떤 스킬을 부르면 되는지 한 장으로 정리했습니다."),
+    ("LICENSE.md", "license", "저작권 및 이용 약관", "이용 약관", "비영리라면 자유롭게 쓰고 고칠 수 있습니다. 공유할 때는 원제작자 이름을 적어 주세요."),
+    ("THIRD_PARTY_NOTICES.md", "notices", "외부 저작물 고지", "고지", "일부 개발 스킬은 MIT·Apache 2.0 오픈소스를 바탕으로 합니다."),
+]
+GH = "https://github.com/codersongpro/skill/blob/main/"
+PAGE_OF = {src: "/" + out for src, out, *_ in DOCS}
+
+
+def slug(t):
+    t = re.sub(r"<[^>]+>", "", t).strip().lower()
+    t = re.sub(r"[^\w\s가-힣-]", "", t)
+    return re.sub(r"\s", "-", t)
+
+
+def href(u):
+    if re.match(r"^(https?:|mailto:|#)", u):
+        return u
+    path, _, frag = u.partition("#")
+    if path in PAGE_OF:
+        return PAGE_OF[path] + ("#" + frag if frag else "")
+    if path in ("SKILLS.md",):
+        return "/#skills"
+    return GH + u  # README.md, licenses/, docs/… 는 GitHub 원본으로
+
+
+def inline(t):
+    t = H.escape(t, quote=False)
+    codes = []
+    t = re.sub(r"`([^`]+)`", lambda m: codes.append(m.group(1)) or f"\0{len(codes) - 1}\0", t)
+    t = re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", lambda m: f'<a href="{H.escape(href(m.group(2)))}"'
+               + (' target="_blank" rel="noopener"' if href(m.group(2)).startswith("http") else "") + f">{m.group(1)}</a>", t)
+    t = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", t)
+    return re.sub(r"\0(\d+)\0", lambda m: f"<code>{codes[int(m.group(1))]}</code>", t)
+
+
+def md_to_html(md):
+    out, toc, lines, i = [], [], md.splitlines(), 0
+    cells = lambda l: [c.strip() for c in l.strip().strip("|").split("|")]
+    while i < len(lines):
+        l = lines[i]
+        if not l.strip():
+            i += 1
+        elif l.startswith("```"):
+            j = i + 1
+            while j < len(lines) and not lines[j].startswith("```"):
+                j += 1
+            code = H.escape("\n".join(lines[i + 1:j]), quote=False)
+            out.append(f'<div class="pre"><pre><code>{code}</code></pre><button class="copy" type="button">복사</button></div>')
+            i = j + 1
+        elif m := re.match(r"^(#{1,4})\s+(.*)", l):
+            lv = max(len(m.group(1)), 2)  # 페이지 제목이 h1 이므로 문서의 # 도 h2 이하로
+            text = inline(m.group(2))
+            if len(m.group(1)) == 1:  # 문서 제목은 페이지 머리에 이미 있다
+                i += 1
+                continue
+            sid = slug(text)
+            if lv == 2:
+                toc.append((sid, text))
+            out.append(f'<h{lv} id="{sid}">{text}</h{lv}>')
+            i += 1
+        elif re.match(r"^-{3,}\s*$", l):
+            out.append("<hr>")
+            i += 1
+        elif l.startswith("|") and i + 1 < len(lines) and re.match(r"^\|[\s:|-]+\|?\s*$", lines[i + 1]):
+            head = "".join(f"<th>{inline(c)}</th>" for c in cells(l))
+            i += 2
+            body = []
+            while i < len(lines) and lines[i].startswith("|"):
+                body.append("<tr>" + "".join(f"<td>{inline(c)}</td>" for c in cells(lines[i])) + "</tr>")
+                i += 1
+            out.append(f'<div class="tbl"><table><thead><tr>{head}</tr></thead><tbody>{"".join(body)}</tbody></table></div>')
+        elif l.startswith(">"):
+            q = []
+            while i < len(lines) and lines[i].startswith(">"):
+                q.append(f"<p>{inline(lines[i].lstrip('>').strip())}</p>")
+                i += 1
+            out.append("<blockquote>" + "".join(q) + "</blockquote>")
+        elif re.match(r"^\s*([-*]|\d+\.)\s+", l):
+            tag = "ol" if re.match(r"^\s*\d+\.", l) else "ul"
+            items = []
+            while i < len(lines):
+                if m := re.match(r"^\s*(?:[-*]|\d+\.)\s+(.*)", lines[i]):
+                    items.append(inline(m.group(1)))
+                elif lines[i].startswith("  ") and lines[i].strip() and items:  # 들여 쓴 줄은 앞 항목에 이어 붙인다
+                    items[-1] += "<br>" + inline(lines[i].strip())
+                else:
+                    break
+                i += 1
+            out.append(f"<{tag}>" + "".join(f"<li>{x}</li>" for x in items) + f"</{tag}>")
+        else:
+            para = []
+            while i < len(lines) and lines[i].strip() and not re.match(r"^(#|```|\||>|\s*([-*]|\d+\.)\s|-{3,}\s*$)", lines[i]):
+                para.append(inline(lines[i].strip()))
+                i += 1
+            out.append("<p>" + "<br>".join(para) + "</p>")
+    return "\n".join(out), toc
+
+
+def build_docs():
+    tpl = (ROOT / "site/doc-template.html").read_text(encoding="utf-8")
+    for src, name, title, eyebrow, desc in DOCS:
+        body, toc = md_to_html((ROOT / src).read_text(encoding="utf-8"))
+        toc_html = ""
+        if len(toc) >= 3:
+            toc_html = '<nav class="toc" aria-label="목차"><b>목차</b><ol>' + "".join(
+                f'<li><a href="#{sid}">{re.sub(r"^\d+\.\s*", "", t)}</a></li>' for sid, t in toc) + "</ol></nav>"
+        page = tpl
+        for _, n, *_ in DOCS:
+            page = page.replace(f"__CUR_{n}__", ' aria-current="page"' if n == name else "")
+        page = (page.replace("__TITLE__", title).replace("__EYEBROW__", eyebrow).replace("__DESC__", desc)
+                .replace("__SRC__", src).replace("__TOC__", toc_html).replace("__BODY__", body))
+        (ROOT / f"site/{name}.html").write_text(page, encoding="utf-8")
+    print("문서 페이지: " + ", ".join(f"site/{n}.html" for _, n, *_ in DOCS))
+
+
 def main():
     names = sorted(p.parent.name for p in (ROOT / "skills").glob("*/SKILL.md"))
     rows = parse_catalog()
@@ -96,6 +214,7 @@ def main():
     html = html.replace("/*__SKILLS__*/null", data).replace("__COUNT__", str(len(rows))).replace("__GROUPS__", str(len(groups)))
     OUT.write_text(html, encoding="utf-8")
     print(f"site/index.html: 스킬 {len(rows)}개, 분류 {len(groups)}개")
+    build_docs()
 
 
 if __name__ == "__main__":

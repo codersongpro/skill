@@ -31,12 +31,13 @@ SCHOOL = {"convert-school-notice", "draft-school-plan", "extract-official-tasks"
           "redesign-lesson", "review-assessment-items", "transform-learning-material",
           "write-student-observations", "canva-create", "new-hwpx-master", "summarize-meeting-decisions",
           "build-work-checklist", "automation-advisor", "item-analysis", "form-response-organizer",
-          "timetable-checker"}
+          "timetable-checker", "performance-assessment"}
 LIFE = {"build-packing-list", "choose", "coach-message-reply", "compare-total-prices", "cook-from-fridge",
         "coordinate-family-schedule", "decide-purchase", "find-spending-leaks", "plan-booking", "plan-trip",
         "prepare-secondhand-sale", "loan-savings-calculator", "file-organizer", "trip-expense-settlement",
         "calendar-ics-maker"}
-INVEST = {"portfolio-check", "financial-statement-analyzer", "dca-backtest", "dividend-calendar"}
+INVEST = {"portfolio-check", "financial-statement-analyzer", "dca-backtest", "dividend-calendar", "etf-overlap",
+          "overseas-stock-tax", "year-end-tax"}
 
 
 def category(name):

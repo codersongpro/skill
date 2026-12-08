@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>외부 저작물 고지 · 송프로 스킬</title>
+<meta name="description" content="일부 개발 스킬은 MIT·Apache 2.0 오픈소스를 바탕으로 합니다.">
+<meta name="theme-color" content="#14161a">
+<meta property="og:type" content="article">
+<meta property="og:title" content="외부 저작물 고지 · 송프로 스킬">
+<meta property="og:description" content="일부 개발 스킬은 MIT·Apache 2.0 오픈소스를 바탕으로 합니다.">
+<meta property="og:image" content="https://skill.songpro.app/og.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2314161a'/%3E%3Cpath d='M8 20h16' stroke='%23d4f24a' stroke-width='6' stroke-linecap='round' opacity='.9'/%3E%3Cpath d='M10 12h12M10 20h8' stroke='%23f1f2ee' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E">
+<!-- 폰트: Pretendard Variable (orioncactus/pretendard, SIL OFL 1.1) -->
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+/* 랜딩(index.html)과 같은 토큰: 잉크 + 형광펜. 문서 페이지는 읽기 폭을 좁게 둔다. */
+:root{
+  --bg:#f3f4f1; --surface:#fff; --line:#dfe2dc; --line-2:#c6cbc2;
+  --ink:#15171b; --text-2:#3b4048; --text-3:#535962;
+  --night:#14161a; --night-line:#2e323a; --on-night:#f1f2ee; --on-night-2:#bcc1b9;
+  --hl:#d4f24a; --hl-ink:#15171b; --hl-soft:#eef7c9; --link:#3d5c00;
+  --font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --mono:"SFMono-Regular",Menlo,Consolas,"D2Coding",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.75;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--link)}
+button{font-family:inherit}
+:focus-visible{outline:3px solid #6b8f00;outline-offset:2px;border-radius:6px}
+.skip{position:absolute;left:12px;top:-60px;background:var(--hl);color:var(--hl-ink);padding:10px 14px;border-radius:8px;z-index:100;font-weight:700}
+.skip:focus{top:12px}
+
+header{position:sticky;top:0;z-index:50;background:rgba(20,22,26,.96);border-bottom:1px solid var(--night-line)}
+.nav{max-width:1120px;margin:0 auto;padding:0 20px;display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.logo{color:var(--on-night);text-decoration:none;font-weight:800;font-size:18px;white-space:nowrap}
+.docs{display:flex;gap:2px;list-style:none;margin:0;padding:0;overflow-x:auto}
+.docs a{display:block;padding:10px 12px;color:var(--on-night);text-decoration:none;font-size:16px;font-weight:600;border-radius:8px;white-space:nowrap;min-height:44px}
+.docs a:hover{background:rgba(255,255,255,.08)}
+.docs a[aria-current]{background:var(--hl);color:var(--hl-ink)}
+
+.top{background:var(--night);color:var(--on-night);padding:48px 0 40px}
+.top .in,.page{max-width:860px;margin:0 auto;padding:0 20px}
+.eyebrow{display:inline-block;font-size:15px;font-weight:800;color:var(--hl-ink);background:var(--hl);padding:2px 10px;border-radius:6px;margin-bottom:14px}
+.top h1{margin:0;font-size:clamp(30px,4.6vw,44px);line-height:1.25;letter-spacing:-.03em}
+.top p:not(.eyebrow){margin:12px 0 0;color:var(--on-night-2);font-size:18px}
+
+.page{padding-top:32px;padding-bottom:72px}
+.toc{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:32px}
+.toc b{display:block;font-size:15px;color:var(--text-3);margin-bottom:6px}
+.toc ol{margin:0;padding-left:20px;columns:2;column-gap:28px}
+.toc li{break-inside:avoid;font-size:16px;padding:2px 0}
+.toc a{text-decoration:none}
+.toc a:hover{text-decoration:underline}
+
+article h2{font-size:clamp(24px,3vw,30px);line-height:1.3;margin:48px 0 14px;padding-top:8px;letter-spacing:-.02em;scroll-margin-top:80px}
+article h2:first-child{margin-top:0}
+article h3{font-size:21px;margin:32px 0 10px;scroll-margin-top:80px}
+article h4{font-size:18px;margin:24px 0 8px}
+article p{margin:12px 0}
+article ul,article ol{margin:12px 0;padding-left:24px}
+article li{margin:6px 0}
+article hr{border:0;border-top:1px solid var(--line);margin:36px 0}
+article code{font-family:var(--mono);font-size:.9em;background:#e9ebe5;padding:1px 6px;border-radius:5px}
+article blockquote{margin:16px 0;padding:12px 18px;background:var(--hl-soft);border-left:4px solid #9fbf1a;border-radius:0 10px 10px 0;color:var(--text-2)}
+article blockquote p{margin:4px 0}
+.tbl{overflow-x:auto;margin:16px 0;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:16px;min-width:520px}
+th,td{padding:10px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:#f7f8f5;font-weight:700;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+.pre{position:relative;margin:16px 0}
+pre{margin:0;background:var(--night);color:var(--on-night);padding:16px 18px;padding-right:96px;border-radius:12px;overflow-x:auto;font-family:var(--mono);font-size:15px;line-height:1.6;white-space:pre-wrap}
+pre code{background:none;padding:0;font-size:inherit;color:inherit}
+.copy{position:absolute;top:8px;right:8px;min-height:44px;padding:0 14px;border:0;border-radius:9px;background:var(--hl);color:var(--hl-ink);font-weight:700;font-size:16px;cursor:pointer}
+
+footer{background:#0e0f12;color:#b3b8b0;padding:32px 0;font-size:16px}
+footer .in{max-width:860px;margin:0 auto;padding:0 20px}
+footer strong{color:var(--on-night)}
+footer a{color:var(--on-night)}
+footer p{margin:6px 0}
+
+@media (max-width:640px){
+  .nav{height:auto;flex-wrap:wrap;padding-top:10px;padding-bottom:6px}
+  .docs{width:100%}
+  .toc ol{columns:1}
+  .top{padding:36px 0 32px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header>
+  <div class="nav">
+    <a class="logo" href="/">송프로 스킬</a>
+    <ul class="docs" aria-label="문서">
+      <li><a href="/guide">상황별 안내</a></li>
+      <li><a href="/license">이용 약관</a></li>
+      <li><a href="/notices" aria-current="page">외부 저작물 고지</a></li>
+    </ul>
+  </div>
+</header>
+<div class="top">
+  <div class="in">
+    <p class="eyebrow">고지</p>
+    <h1>외부 저작물 고지</h1>
+    <p>일부 개발 스킬은 MIT·Apache 2.0 오픈소스를 바탕으로 합니다.</p>
+  </div>
+</div>
+<main id="main" class="page">
+
+<article>
+<p>아래 스킬은 외부 오픈소스를 포함하거나 한국어로 번역·재구성했습니다.<br>원 저작물은 MIT License 또는 Apache License 2.0으로 공개되어 있습니다.<br>해당 부분에는 CC BY-NC 4.0이 아니라 <b>원 저작물의 라이선스</b>가 적용됩니다.<br>원 저작권자의 표시와 허가 문구도 그대로 유지합니다.</p>
+<p>라이선스 원문은 <a href="https://github.com/codersongpro/skill/blob/main/licenses" target="_blank" rel="noopener">licenses/</a> 폴더에 있습니다.</p>
+<div class="tbl"><table><thead><tr><th>스킬</th><th>원 저작물</th><th>저작권자</th><th>라이선스 원문</th></tr></thead><tbody><tr><td><code>sp-*</code> (14개)</td><td><a href="https://github.com/obra/superpowers" target="_blank" rel="noopener">obra/superpowers</a></td><td>Copyright (c) 2025 Jesse Vincent</td><td><a href="https://github.com/codersongpro/skill/blob/main/licenses/MIT-superpowers.txt" target="_blank" rel="noopener">MIT-superpowers.txt</a></td></tr><tr><td><code>dev-*</code> (25개)</td><td><a href="https://github.com/mattpocock/skills" target="_blank" rel="noopener">mattpocock/skills</a></td><td>Copyright (c) 2026 Matt Pocock</td><td><a href="https://github.com/codersongpro/skill/blob/main/licenses/MIT-mattpocock-skills.txt" target="_blank" rel="noopener">MIT-mattpocock-skills.txt</a></td></tr><tr><td><code>humanize-korean</code>, <code>songpro-munche</code>의 <code>references/humanize-rules.md</code></td><td><a href="https://github.com/epoko77-ai/im-not-ai" target="_blank" rel="noopener">epoko77-ai/im-not-ai</a> v2.3.2</td><td>Copyright (c) 2026 epoko77-ai</td><td><a href="https://github.com/codersongpro/skill/blob/main/licenses/MIT-im-not-ai.txt" target="_blank" rel="noopener">MIT-im-not-ai.txt</a></td></tr><tr><td><code>songpro-landing</code>의 <code>references/humanize-korean.md</code></td><td><a href="https://github.com/epoko77-ai/im-not-ai" target="_blank" rel="noopener">epoko77-ai/im-not-ai</a> v2.3.2</td><td>Copyright (c) 2026 epoko77-ai</td><td><a href="https://github.com/codersongpro/skill/blob/main/licenses/MIT-im-not-ai.txt" target="_blank" rel="noopener">MIT-im-not-ai.txt</a></td></tr><tr><td><code>songpro-landing</code>의 <code>references/frontend-design.md</code>, <code>theme-factory.md</code>, <code>themes/</code></td><td>Anthropic 예제 스킬 (frontend-design, theme-factory)</td><td>Anthropic, PBC</td><td><a href="https://github.com/codersongpro/skill/blob/main/licenses/Apache-2.0-anthropic-skills.txt" target="_blank" rel="noopener">Apache-2.0-anthropic-skills.txt</a></td></tr><tr><td><code>karpathy-guidelines</code></td><td><a href="https://github.com/forrestchang/andrej-karpathy-skills" target="_blank" rel="noopener">forrestchang/andrej-karpathy-skills</a></td><td>forrestchang (원 저장소 README에 MIT 표기)</td><td><a href="https://github.com/codersongpro/skill/blob/main/licenses/MIT-andrej-karpathy-skills.txt" target="_blank" rel="noopener">MIT-andrej-karpathy-skills.txt</a></td></tr></tbody></table></div>
+<ul><li>영어 원문은 <code>dev-*</code>, <code>sp-*</code> 스킬의 <code>references/original-en.md</code>에 있습니다.</li><li>각 스킬의 단일 파일 번들(<code>bundles/</code>)과 zip(<code>dist/</code>)에도 해당 고지가 자동으로 포함됩니다.</li><li>위 저작물을 다시 배포할 때는 이 고지와 해당 라이선스 원문을 함께 포함해야 합니다.</li><li><code>songpro-landing</code>은 <a href="https://github.com/codersongpro/landingpage" target="_blank" rel="noopener">codersongpro/landingpage</a> 저장소에서 가져왔습니다.<br>스킬 폴더 안 <code>references/licenses/</code>에도 고지가 들어 있습니다.</li></ul>
+</article>
+</main>
+<footer>
+  <div class="in">
+    <p><strong>송동석 (Songpro / Dustin)</strong></p>
+    <p>AI Product Builder · Educator · Data Analyst</p>
+    <p>© 2026 송동석 (Songpro). <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.ko" target="_blank" rel="noopener license">CC BY-NC 4.0</a>. 비영리 사용·수정·공유 가능(출처 표시). 상업적 이용은 사전 동의 필요.</p>
+    <p>원본 문서: <a href="https://github.com/codersongpro/skill/blob/main/THIRD_PARTY_NOTICES.md" target="_blank" rel="noopener">GitHub THIRD_PARTY_NOTICES.md</a> · <a href="/">처음으로</a></p>
+  </div>
+</footer>
+<script>
+// 코드 블록 복사 버튼 (제작자 표기·사용 문장을 그대로 복사)
+document.querySelectorAll('.pre').forEach(box => {
+  const b = box.querySelector('.copy');
+  b.addEventListener('click', async () => {
+    const t = box.querySelector('code').innerText;
+    try { await navigator.clipboard.writeText(t); }
+    catch { const r = document.createRange(); r.selectNodeContents(box.querySelector('code')); getSelection().removeAllRanges(); getSelection().addRange(r); document.execCommand('copy'); }
+    b.textContent = '복사됨'; setTimeout(() => (b.textContent = '복사'), 1500);
+  });
+});
+</script>
+</body>
+</html>

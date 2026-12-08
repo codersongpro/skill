@@ -1,6 +1,6 @@
 # 스킬 목록
 
-총 95개. 각 스킬의 **번들** 링크 하나만 읽으면 해당 스킬 전체(본문+참고 파일)를 쓸 수 있습니다. 실행 코드와 예시 데이터는 번들 끝에 원본 링크로 들어 있습니다.
+총 99개. 각 스킬의 **번들** 링크 하나만 읽으면 해당 스킬 전체(본문+참고 파일)를 쓸 수 있습니다. 실행 코드와 예시 데이터는 번들 끝에 원본 링크로 들어 있습니다.
 
 > 이 파일은 `python3 scripts/build.py` 로 자동 생성됩니다. 직접 고치지 마세요.
 
@@ -110,8 +110,11 @@
 |---|---|---|
 | [`dca-backtest`](skills/dca-backtest/SKILL.md) | 과거 가격 데이터(야후 파이낸스·인베스팅닷컴·증권사 CSV)로 '매달 일정 금액을 적립식으로 샀다면' 결과를 코드로 계산한다. 투자 원금·평가액·연환산 수익률(XIRR)·최대 낙폭·원금 손실 기간·일시 투자 비교·두 자산 비교·시작 시점별 결과 분포(최악·중앙·최고)를 보여 준다.… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dca-backtest.md) |
 | [`dividend-calendar`](skills/dividend-calendar/SKILL.md) | 보유 배당주·배당 ETF의 월별 배당 현금흐름(세전·세후), 연 배당, 배당수익률, 배당이 비는 달, 계좌(일반·ISA·연금)·국가(국내·미국)별 세금, 금융소득 2천만원 기준 점검, 목표 월배당까지 필요한 투자금을 코드로 계산하고 월별 캘린더 엑셀을 만든다. '배당금 월별로 얼마… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dividend-calendar.md) |
+| [`etf-overlap`](skills/etf-overlap/SKILL.md) | ETF·종목 겹침 분석: 보유한 ETF의 구성종목 파일을 펼쳐(look-through) 실제로 어떤 종목에 얼마가 들어가 있는지, ETF끼리 몇 % 겹치는지, 직접 산 종목과 ETF 속 종목이 중복되는지, 상위 종목·섹터 집중도를 코드로 계산한다. 'S&P500이랑 나스닥100 같… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/etf-overlap.md) |
 | [`financial-statement-analyzer`](skills/financial-statement-analyzer/SKILL.md) | 상장사 재무제표를 OpenDART(전자공시)에서 연도별로 받아오거나 사용자가 준 표를 읽어, 매출 성장률·영업이익률·ROE·부채비율·유동비율·영업현금흐름·CAPEX·FCF·이자보상배율·CAGR과 PER·PBR·FCF 수익률을 코드로 계산하고 '이익의 질'·적자·유동성 경고 신호를 … | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/financial-statement-analyzer.md) |
+| [`overseas-stock-tax`](skills/overseas-stock-tax/SKILL.md) | 해외주식세금 — 해외주식 거래내역과 환율로 양도소득세를 계산한다. 결제일 기준환율로 원화 환산, 선입선출·이동평균 취득가, 주가 차익과 환차손익 분리, 연간 손익 통산, 기본공제 250만원, 세율 22%, 국내시장 복귀계좌(RIA) 감면 시나리오, 연말 전 공제 활용·손실 실현 효… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/overseas-stock-tax.md) |
 | [`portfolio-check`](skills/portfolio-check/SKILL.md) | 보유 종목표(증권사 엑셀·직접 작성 CSV)로 평가액·손익·비중, 자산군·섹터·국가·통화·계좌별 쏠림, 집중도(HHI), 목표 비중 대비 리밸런싱 주문 수량(정수 주, 매수만 옵션)을 코드로 정확히 계산한다. '내 포트폴리오 점검해줘', '비중 계산', '리밸런싱 얼마나 사고팔아야… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/portfolio-check.md) |
+| [`year-end-tax`](skills/year-end-tax/SKILL.md) | 연말정산 미리보기: 근로소득자의 2026년 귀속 연말정산 결정세액과 환급·추가납부액을 코드로 계산하고, 연금저축·IRP 추가 납입, 카드 사용 수단, 월세 공제처럼 남은 기간에 할 수 있는 행동의 효과를 원 단위로 보여 준다. '연말정산 얼마 돌려받아?', '13월의 월급 계산',… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/year-end-tax.md) |
 
 ## 학교·업무
 
@@ -126,6 +129,7 @@
 | [`form-response-organizer`](skills/form-response-organizer/SKILL.md) | 구글폼·네이버폼·학교 설문 응답 파일(CSV·XLSX)을 코드로 정리한다. 중복 제출 정리, 명단 대조로 미제출자·오타·번호 착오 찾기, 문항별 집계(복수 선택 포함), 서술형 응답 요약, 학급별 시트 분리까지 한 번에 한다. '구글폼 결과 정리해줘', '안 낸 사람 누구야', '… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/form-response-organizer.md) |
 | [`item-analysis`](skills/item-analysis/SKILL.md) | 학생 응답표(엑셀·CSV·구글폼 퀴즈 결과)로 문항별 정답률·변별도·선택지 분포·매력 오답·정답 키 오류 의심 문항을 코드로 계산하고, 재지도 문항과 보충 지도 계획으로 바꾼다. 단원평가·지필평가·형성평가 채점 후 '문항 분석해줘', '어느 문제를 많이 틀렸어?', '정답률 뽑아줘… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/item-analysis.md) |
 | [`new-hwpx-master`](skills/new-hwpx-master/SKILL.md) | 사용자가 첨부한 한글(HWPX) 공문·기안문·계획서·안내문 양식에 주제에 맞는 내용을 채워 서식이 유지된 .hwpx 파일로 돌려준다. 'hwpx 양식 채워줘', '이 한글 파일에 공문 써줘', '기안문 작성해서 한글 파일로', '양식 그대로 내용만 바꿔줘'처럼 .hwpx 파일이 첨… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/new-hwpx-master.md) |
+| [`performance-assessment`](skills/performance-assessment/SKILL.md) | 수행평가 생성·점검: 성취기준으로 수행평가 과제·평가요소·채점기준표를 설계하고, 채점기준표의 모호한 기준·점수 오류를 코드로 점검하고, 채점 결과의 분포·미제출·채점자 간 일치도를 분석해 학생별 피드백 초안까지 만든다. '수행평가 계획 짜줘', '채점기준표 만들어줘', '루브릭 점… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/performance-assessment.md) |
 | [`prepare-parent-meeting`](skills/prepare-parent-meeting/SKILL.md) | 학부모상담코치: 학생 상황을 바탕으로 학부모 상담의 질문·전달 순서·합의안을 준비할 때 사용합니다. 간편 호출어: 학부모상담코치. | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/prepare-parent-meeting.md) |
 | [`redesign-lesson`](skills/redesign-lesson/SKILL.md) | 수업재설계: 기존 수업의 참여 부족·시간 부족·도구 제약을 개선할 때 사용합니다. 간편 호출어: 수업재설계. | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/redesign-lesson.md) |
 | [`review-assessment-items`](skills/review-assessment-items/SKILL.md) | 평가문항검수: 이미 만든 평가문항의 정답·표현·조건·채점 기준을 검토할 때 사용합니다. 간편 호출어: 평가문항검수. | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/review-assessment-items.md) |

@@ -30,7 +30,9 @@ https://raw.githubusercontent.com/codersongpro/skill/main/bundles/[스킬이름]
 | ChatGPT | `bundles/<스킬>.md` | GPT 만들기 → 지식, 또는 프로젝트 파일에 올리기 |
 | Gemini | `bundles/<스킬>.md` | Gem 만들기 → 지식에 올리기 |
 
-코드가 들어 있는 스킬(성적처리, 문항분석, 가계부, 대출계산 등)은 Claude에서 쓰는 것이 가장 정확합니다. 자세한 명령과 준비물은 [README.md 2번](README.md#2-서비스별-설치-한-번-해두면-계속-사용)에 있습니다.
+코드가 들어 있는 스킬은 Claude에서 쓰는 것이 가장 정확합니다.
+성적처리, 문항분석, 가계부, 대출계산 같은 스킬입니다.
+자세한 명령과 준비물은 [README.md 2번](README.md#2-서비스별-설치-한-번-해두면-계속-사용)에 있습니다.
 
 ---
 
@@ -162,6 +164,7 @@ AI Product Builder · Educator · Data Analyst
 © 2026 송동석 (Songpro). CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요
 ```
 
-공유하거나 변형해서 쓸 때는 원제작자 이름 `송동석 (Songpro)`을 반드시 표기합니다 ([LICENSE.md 5항](LICENSE.md#5-원제작자-표기-필수)).
+공유하거나 고쳐 쓸 때는 원제작자 `송동석 (Songpro)`을 꼭 적습니다.
+자세한 방법은 [LICENSE.md 5항](LICENSE.md#5-원제작자-표기-필수)에 있습니다.
 
 전문: [LICENSE.md](LICENSE.md) · 외부 저작물: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
