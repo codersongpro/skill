@@ -28,6 +28,7 @@ TEXT_EXT = {".md", ".txt", ".yaml", ".yml", ".json", ".py", ".js", ".ts", ".html
 CATEGORIES = [
     ("songpro-", "송프로 업무 스킬 (교사·교육)"),
     ("dev-", "개발 워크플로"),
+    ("ui-ux-", "개발 워크플로"),
     ("sp-", "개발 워크플로 (Superpowers)"),
 ]
 SCHOOL = {"convert-school-notice", "draft-school-plan", "extract-official-tasks", "prepare-parent-meeting",

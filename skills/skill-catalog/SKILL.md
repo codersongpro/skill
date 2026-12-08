@@ -113,6 +113,7 @@ description: "스킬: '/스킬', '스킬', '스킬 목록', '무슨 스킬 있�
 | 병렬작업배정 | 독립 작업을 나눠 동시에 진행 | sp-dispatching-parallel-agents |
 | 작업공간분리 | 별도 Git 작업공간에서 개발 | sp-using-git-worktrees |
 | 컴포넌트제작 | 재사용 UI 컴포넌트 제작·통일 | component-builder |
+| 디자인 | 앱·랜딩 UX/UI와 슬라이드·문서 테마 추천·적용 | ui-ux-design |
 | 코딩원칙 | 과한 설계 막고 필요한 곳만 수정 | karpathy-guidelines |
 | 버그원인진단 | 증거로 버그 원인 좁히기 | dev-diagnosing-bugs |
 | 체계적디버깅 | 재현→원인→수정→재발 방지 | sp-systematic-debugging |

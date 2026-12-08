@@ -1,6 +1,6 @@
 # 스킬 목록
 
-총 105개. 각 스킬의 **번들** 링크 하나만 읽으면 해당 스킬 전체(본문+참고 파일)를 쓸 수 있습니다. 실행 코드와 예시 데이터는 번들 끝에 원본 링크로 들어 있습니다.
+총 106개. 각 스킬의 **번들** 링크 하나만 읽으면 해당 스킬 전체(본문+참고 파일)를 쓸 수 있습니다. 실행 코드와 예시 데이터는 번들 끝에 원본 링크로 들어 있습니다.
 
 > 이 파일은 `python3 scripts/build.py` 로 자동 생성됩니다. 직접 고치지 마세요.
 
@@ -33,6 +33,7 @@
 | [`dev-wayfinder`](skills/dev-wayfinder/SKILL.md) | 구현계획지도: 코드를 바꾸기 전에 현재 구조·목적지·결정·검증 방법을 한 장의 구현 계획으로 만듭니다. 한국어 요청 “구현계획지도”, “구현계획지도 스킬”, “@구현계획지도”에 적용합니다. 이런 말에도 씁니다: 구현 계획 지도, 어디를 고쳐야 할지 정리, 작업 경로 설계. | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-wayfinder.md) |
 | [`dev-wizard`](skills/dev-wizard/SKILL.md) | 절차안내: 복잡한 절차를 사용자가 한 단계씩 완료할 수 있는 질문형 안내로 설계합니다. 한국어 요청 “절차안내”, “절차안내 스킬”, “@절차안내”에 적용합니다. 이런 말에도 씁니다: 단계별 안내 마법사 만들어줘, 설정 절차 안내 스크립트. | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-wizard.md) |
 | [`dev-writing-for-agents`](skills/dev-writing-for-agents/SKILL.md) | 에이전트문서작성: 사람과 AI 에이전트가 같은 방식으로 실행할 수 있는 명확한 작업 문서를 작성합니다. 한국어 요청 “에이전트문서작성”, “에이전트문서작성 스킬”, “@에이전트문서작성”에 적용합니다. 이런 말에도 씁니다: AGENTS.md 써줘, 에이전트용 지침 작성, CLAUDE… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-writing-for-agents.md) |
+| [`ui-ux-design`](skills/ui-ux-design/SKILL.md) | 디자인: 앱·웹앱·랜딩페이지의 UX 흐름과 UI 스타일을 설계하거나 적용한다. 슬라이드·문서에서는 시각 위계, 타이포그래피, 레이아웃을 보완한다. 벤토 그리드, 글래스모피즘, 에디토리얼 등 24개 테마와 최신에 확인한 디자인 사례를 대상에 맞게 단독 또는 조합으로 추천한다. 호출어… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/ui-ux-design.md) |
 
 ## 개발 워크플로 (Superpowers)
 

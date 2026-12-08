@@ -1,6 +1,6 @@
 # 송프로 스킬 모음 (Songpro Skills)
 
-Claude·ChatGPT·Gemini 어디서든 **이 저장소 링크만 주면** 바로 쓸 수 있는 개인 스킬 105개입니다.
+Claude·ChatGPT·Gemini 어디서든 **이 저장소 링크만 주면** 바로 쓸 수 있는 개인 스킬 106개입니다.
 
 <p align="center"><img src="docs/demo.svg" alt="Claude·ChatGPT·Gemini에서 학부모 문자, 여행계획, 자리배치, 보험정리, 학교예산, 냉장고털기 스킬을 적용하는 장면" width="760"></p>
 
@@ -46,8 +46,8 @@ https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-munche
 | 문서·발표 | 보고서·슬라이드·문체·전문가 분석·비판 13개 | [받기](https://skill.songpro.app/dl/songpro-docs.zip) | [받기](https://skill.songpro.app/dl/songpro-docs.md) | `songpro-docs` |
 | 생활 | 여행·보험·장보기·가계부·일정 16개 | [받기](https://skill.songpro.app/dl/songpro-life.zip) | [받기](https://skill.songpro.app/dl/songpro-life.md) | `songpro-life` |
 | 투자·재무 | 포트폴리오·세금·연말정산 8개 | [받기](https://skill.songpro.app/dl/songpro-invest.zip) | [받기](https://skill.songpro.app/dl/songpro-invest.md) | `songpro-invest` |
-| 개발 | 기획 검토·설계·TDD·디버깅 40개 | [받기](https://skill.songpro.app/dl/songpro-dev.zip) | [받기](https://skill.songpro.app/dl/songpro-dev.md) | `songpro-dev` |
-| 전체 | 위 묶음 모두 105개 | [받기](https://skill.songpro.app/dl/songpro-all.zip) | [받기](https://skill.songpro.app/dl/songpro-all.md) | `songpro-all` |
+| 개발 | 기획 검토·설계·UX/UI 디자인·TDD·디버깅 41개 | [받기](https://skill.songpro.app/dl/songpro-dev.zip) | [받기](https://skill.songpro.app/dl/songpro-dev.md) | `songpro-dev` |
+| 전체 | 위 묶음 모두 106개 | [받기](https://skill.songpro.app/dl/songpro-all.zip) | [받기](https://skill.songpro.app/dl/songpro-all.md) | `songpro-all` |
 
 - **Claude 웹·앱:** 설정 → 기능에서 **코드 실행 및 파일 생성**을 켜고, 스킬 → 스킬 업로드로 zip 하나를 올립니다. 묶음은 스킬 하나로 올라가고, 안의 스킬을 알아서 골라 씁니다.
 - **ChatGPT·Gemini:** 묶음 파일 하나를 GPT 지식·프로젝트 파일·Gem 지식에 올립니다. 지침에 `올린 송프로 스킬 묶음 파일에서 요청에 맞는 스킬을 골라 그 절차와 형식을 그대로 따른다`를 적습니다.

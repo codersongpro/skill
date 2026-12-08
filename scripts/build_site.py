@@ -38,6 +38,7 @@ def parse_catalog():
 
 # 참고 파일 표시 이름 (파일명 → 한국어 라벨). 없으면 파일명을 그대로 쓴다.
 REF_LABELS = {
+    "themes.md": "UI/UX 디자인 테마 24가지",
     "templates.md": "템플릿·점검표·예시",
     "examples.md": "사용 예시",
     "original-en.md": "영어 원문",

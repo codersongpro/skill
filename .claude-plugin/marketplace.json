@@ -10,7 +10,7 @@
     {
       "name": "songpro-all",
       "source": "./",
-      "description": "학교·문서·생활·투자·개발 스킬 모두 스킬 105개",
+      "description": "학교·문서·생활·투자·개발 스킬 모두 스킬 106개",
       "version": "1.0.0",
       "author": {
         "name": "송동석 (Songpro)"
@@ -143,7 +143,7 @@
     {
       "name": "songpro-dev",
       "source": "./",
-      "description": "기획 검토·설계·TDD·디버깅 등 개발 워크플로 스킬 40개",
+      "description": "기획 검토·설계·TDD·디버깅 등 개발 워크플로 스킬 41개",
       "version": "1.0.0",
       "author": {
         "name": "송동석 (Songpro)"
@@ -175,6 +175,7 @@
         "./skills/sp-dispatching-parallel-agents",
         "./skills/sp-using-git-worktrees",
         "./skills/component-builder",
+        "./skills/ui-ux-design",
         "./skills/karpathy-guidelines",
         "./skills/dev-diagnosing-bugs",
         "./skills/sp-systematic-debugging",

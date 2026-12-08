@@ -16,6 +16,8 @@ description: "문서 종류에 맞는 문체로 글을 새로 쓰거나 기존 �
 
 원문이 있고 문서 종류만 바꾸라는 요청(예: 계획서를 가정통신문으로)도 다듬기로 본다.
 
+문체와 `디자인`을 함께 요청하면 [디자인 스킬](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/ui-ux-design.md)의 문서 절차로 제목·본문·표의 스타일과 인쇄 가독성을 정한다.
+
 ## 먼저 파악할 것 (없으면 가정)
 | 항목 | 없을 때 기본 가정 |
 |---|---|

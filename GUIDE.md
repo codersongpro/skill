@@ -130,6 +130,7 @@ https://raw.githubusercontent.com/codersongpro/skill/main/bundles/[스킬이름]
 | 계획을 작업 단위로 | 구현계획작성 | `sp-writing-plans` |
 | 버그 원인 찾기 | 체계적디버깅 | `sp-systematic-debugging` |
 | UI 컴포넌트 | 컴포넌트제작 | `component-builder` |
+| 앱·랜딩페이지 UX/UI 또는 슬라이드·문서 시각 디자인 | 디자인 | `ui-ux-design` |
 | 과한 수정 막기 | 코딩원칙 | `karpathy-guidelines` |
 | 배포 전 보안 점검 | 보안 | `songpro-boan` |
 | 끝났다고 하기 전 확인 | 완료전검증 | `sp-verification-before-completion` |
