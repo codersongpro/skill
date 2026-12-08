@@ -1,6 +1,6 @@
 ---
 name: portfolio-check
-description: "보유 종목표(증권사 엑셀·직접 작성 CSV)로 평가액·손익·비중, 자산군·섹터·국가·통화·계좌별 쏠림, 집중도(HHI), 목표 비중 대비 리밸런싱 주문 수량(정수 주, 매수만 옵션)을 코드로 정확히 계산한다. '내 포트폴리오 점검해줘', '비중 계산', '리밸런싱 얼마나 사고팔아야 해?', '반도체에 너무 쏠렸나?', '추가 500만원 어디에 넣어야 비중이 맞아?', '주식 채권 6:4로 맞추려면'처럼 호출어가 없어도 보유 자산 숫자 점검이면 이 스킬을 쓴다. 개별 종목·산업 분석은 songpro-tuja를 쓴다. 매수·매도를 권하지 않고 계산과 판단 근거만 준다. 호출어: 포트폴리오점검, /포트폴리오."
+description: "포트폴리오: 보유 종목표(증권사 엑셀·CSV)로 평가액·손익·비중, 자산군·섹터·국가·통화·계좌별 쏠림, 집중도, 목표 비중 리밸런싱 주문 수량을 코드로 계산하고, ETF 구성종목을 펼쳐 ETF끼리 겹침과 종목별 실질 보유액까지 본다. '내 포트폴리오 점검', '리밸런싱 몇 주', '기술주에 쏠렸나', 'QQQ랑 SPY 겹치는 거', '애플에 실제로 얼마' 요청이면 호출어가 없어도 이 스킬을 쓴다. 투자 추천은 하지 않는다. 호출어: 포트폴리오, ETF겹침."
 ---
 
 # 포트폴리오점검
@@ -53,3 +53,11 @@ python scripts/portfolio.py 보유.csv --target 목표비중.csv --limit-one 15 
 - 계좌번호·잔고 캡처의 개인정보는 결과에 옮기지 않는다.
 
 예시: `examples/sample_holdings.csv`
+
+## 함께 들어온 기능
+
+- **ETF·종목 겹침 분석 (etf-overlap):** `scripts/overlap.py`로 ETF 구성종목을 펼쳐 실질 보유 상위 종목, ETF 쌍별 겹침률, 직접 보유와 ETF 속 중복을 계산한다.
+  ```bash
+  python3 scripts/overlap.py examples/sample_etf_holdings.csv --constituents examples/sample_constituents.csv --fx "USD=1400"
+  ```
+  자세히: `references/etf-overlap/guide.md`

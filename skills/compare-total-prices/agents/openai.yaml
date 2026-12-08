@@ -1,7 +1,0 @@
-interface:
-  display_name: "최저가판단"
-  short_description: "최저가판단: 동일 제품 후보의 배송비·할인 조건·용량을 반영해 결제액과 단가를 비교할 때 사용합니다. 간편 호출어: 최저가판단."
-  default_prompt: "최저가판단 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
-
-policy:
-  allow_implicit_invocation: true

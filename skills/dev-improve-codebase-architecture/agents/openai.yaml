@@ -1,7 +1,0 @@
-interface:
-  display_name: "코드구조개선"
-  short_description: "현재 코드베이스의 구조 문제를 근거와 함께 찾고 단계적 개선안을 비교합니다."
-  default_prompt: "코드구조개선 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
-
-policy:
-  allow_implicit_invocation: true

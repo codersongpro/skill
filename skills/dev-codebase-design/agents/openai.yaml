@@ -1,7 +1,0 @@
-interface:
-  display_name: "코드베이스설계"
-  short_description: "새 기능 또는 시스템의 경계·모듈·데이터 흐름을 유지보수와 테스트 관점에서 설계합니다."
-  default_prompt: "코드베이스설계 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
-
-policy:
-  allow_implicit_invocation: true

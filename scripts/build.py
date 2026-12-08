@@ -25,19 +25,15 @@ TEXT_EXT = {".md", ".txt", ".yaml", ".yml", ".json", ".py", ".js", ".ts", ".html
 CATEGORIES = [
     ("songpro-", "송프로 업무 스킬 (교사·교육)"),
     ("dev-", "개발 워크플로"),
-    ("sp-", "개발 워크플로 (Superpowers)"),
 ]
-SCHOOL = {"convert-school-notice", "draft-school-plan", "extract-official-tasks", "prepare-parent-meeting",
-          "redesign-lesson", "review-assessment-items", "transform-learning-material",
-          "write-student-observations", "canva-create", "new-hwpx-master", "summarize-meeting-decisions",
-          "build-work-checklist", "automation-advisor", "item-analysis", "form-response-organizer",
-          "timetable-checker", "performance-assessment",
+SCHOOL = {"lesson-design", "transform-learning-material", "canva-create", "new-hwpx-master",
+          "summarize-meeting-decisions", "build-work-checklist", "automation-advisor", "item-analysis",
+          "form-response-organizer", "timetable-checker", "performance-assessment", "questionnaire",
           "seat-planner", "field-trip-manager", "school-budget"}
-LIFE = {"build-packing-list", "choose", "coach-message-reply", "compare-total-prices", "cook-from-fridge",
-        "coordinate-family-schedule", "decide-purchase", "find-spending-leaks", "plan-booking", "plan-trip",
-        "prepare-secondhand-sale", "loan-savings-calculator", "file-organizer", "trip-expense-settlement",
-        "calendar-ics-maker", "insurance-organizer"}
-INVEST = {"portfolio-check", "financial-statement-analyzer", "dca-backtest", "dividend-calendar", "etf-overlap",
+LIFE = {"choose", "coach-message-reply", "cook-from-fridge", "coordinate-family-schedule", "decide-purchase",
+        "find-spending-leaks", "plan-trip", "prepare-secondhand-sale", "loan-savings-calculator", "file-organizer",
+        "trip-expense-settlement", "calendar-ics-maker", "insurance-organizer"}
+INVEST = {"portfolio-check", "financial-statement-analyzer", "dca-backtest", "dividend-calendar",
           "overseas-stock-tax", "year-end-tax"}
 
 
@@ -67,12 +63,19 @@ def frontmatter(text):
 
 
 # 외부 MIT 저작물 기반 스킬 → licenses/ 의 원문 파일
+def merged_from(name):
+    """병합으로 들어온 옛 스킬 이름들 (references/<옛이름>/ 폴더)."""
+    d = ROOT / "skills" / name / "references"
+    return {x.name for x in d.iterdir() if x.is_dir()} if d.exists() else set()
+
+
 THIRD_PARTY = [
-    (lambda n: n.startswith("sp-"), "MIT-superpowers.txt", "obra/superpowers"),
-    (lambda n: n.startswith("dev-"), "MIT-mattpocock-skills.txt", "mattpocock/skills"),
-    (lambda n: n in {"humanize-korean", "songpro-munche", "songpro-landing"}, "MIT-im-not-ai.txt", "epoko77-ai/im-not-ai"),
+    (lambda n: any(m.startswith("sp-") for m in merged_from(n)), "MIT-superpowers.txt", "obra/superpowers"),
+    (lambda n: n == "dev-research" or any(m.startswith("dev-") for m in merged_from(n)),
+     "MIT-mattpocock-skills.txt", "mattpocock/skills"),
+    (lambda n: n in {"songpro-munche", "songpro-landing"}, "MIT-im-not-ai.txt", "epoko77-ai/im-not-ai"),
     (lambda n: n == "songpro-landing", "Apache-2.0-anthropic-skills.txt", "Anthropic 예제 스킬(frontend-design, theme-factory)"),
-    (lambda n: n == "karpathy-guidelines", "MIT-andrej-karpathy-skills.txt", "forrestchang/andrej-karpathy-skills"),
+    (lambda n: "karpathy-guidelines" in merged_from(n), "MIT-andrej-karpathy-skills.txt", "forrestchang/andrej-karpathy-skills"),
 ]
 OWN_NOTICE = ("송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.\n"
               "© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요"
@@ -117,6 +120,11 @@ def text_files(d):
 def main():
     (ROOT / "bundles").mkdir(exist_ok=True)
     (ROOT / "dist").mkdir(exist_ok=True)
+    # 없어진(병합된) 스킬의 옛 번들·zip 정리
+    live = {p.name for p in SKILLS.iterdir() if (p / "SKILL.md").is_file()}
+    for old in list((ROOT / "bundles").glob("*.md")) + list((ROOT / "dist").glob("*.zip")):
+        if old.stem not in live:
+            old.unlink()
     index = []
     for d in sorted(p for p in SKILLS.iterdir() if (p / "SKILL.md").is_file()):
         name = d.name

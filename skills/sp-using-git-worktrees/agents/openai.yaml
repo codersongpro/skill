@@ -1,7 +1,0 @@
-interface:
-  display_name: "작업공간분리"
-  short_description: "기존 작업을 건드리지 않고 별도 Git 작업공간에서 기능 개발·검증을 시작합니다. 간편 호출어: 작업공간분리."
-  default_prompt: "작업공간분리 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
-
-policy:
-  allow_implicit_invocation: true

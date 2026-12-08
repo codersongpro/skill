@@ -1,7 +1,0 @@
-interface:
-  display_name: "구현계획작성"
-  short_description: "승인된 설계를 실제 파일·작업·검증 단위로 나눈 실행 계획으로 만듭니다. 간편 호출어: 구현계획작성."
-  default_prompt: "구현계획작성 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
-
-policy:
-  allow_implicit_invocation: true

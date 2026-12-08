@@ -1,7 +1,0 @@
-interface:
-  display_name: "병렬작업배정"
-  short_description: "서로 의존하지 않는 조사·검토·구현 작업을 나눠 동시에 진행할 수 있게 설계합니다. 간편 호출어: 병렬작업배정."
-  default_prompt: "병렬작업배정 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
-
-policy:
-  allow_implicit_invocation: true

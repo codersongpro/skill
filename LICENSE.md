@@ -14,7 +14,7 @@ AI Product Builder · Educator · Data Analyst
 | 대상 | 적용 조건 |
 |---|---|
 | 제작자가 직접 만든 스킬 (`songpro-*`, 학교·업무·생활·글쓰기 스킬 등) 및 저장소 문서·스크립트 | 아래 2~5항 (**CC BY-NC 4.0** 기반) |
-| 외부 오픈소스를 번역·재구성한 스킬 (`sp-*`, `dev-*`, `humanize-korean`, `karpathy-guidelines`, `songpro-munche`·`songpro-landing`의 AI 문체 규칙) | 원 저작물의 **MIT License**가 우선 적용 ([THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)) |
+| 외부 오픈소스를 번역·재구성한 부분 (`dev-*` 개발 스킬, 여러 스킬의 `references/<원래 이름>/`, `songpro-munche`·`songpro-landing`의 AI 문체 규칙) | 원 저작물의 **MIT License**가 우선 적용 ([THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)) |
 | `songpro-landing`의 디자인·테마 참고 자료 (`frontend-design.md`, `theme-factory.md`, `themes/`) | 원 저작물(Anthropic)의 **Apache License 2.0**이 우선 적용 ([THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)) |
 
 ## 2. 라이선스

@@ -1,7 +1,0 @@
-interface:
-  display_name: "버그원인진단"
-  short_description: "재현 가능한 증거를 바탕으로 버그의 원인을 좁히고 안전한 수정안을 만듭니다."
-  default_prompt: "버그원인진단 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
-
-policy:
-  allow_implicit_invocation: true

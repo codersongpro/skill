@@ -1,7 +1,0 @@
-interface:
-  display_name: "리뷰반영"
-  short_description: "코드 리뷰 의견을 근거로 검토하고 타당한 항목을 안전하게 반영합니다. 간편 호출어: 리뷰반영."
-  default_prompt: "리뷰반영 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
-
-policy:
-  allow_implicit_invocation: true

@@ -1,6 +1,6 @@
 # 송프로 스킬 모음 (Songpro Skills)
 
-Claude·ChatGPT·Gemini 어디서든 **이 저장소 링크만 주면** 바로 쓸 수 있는 개인 스킬 103개입니다.
+Claude·ChatGPT·Gemini 어디서든 **이 저장소 링크만 주면** 바로 쓸 수 있는 개인 스킬 62개입니다.
 
 <p align="center"><img src="docs/demo.svg" alt="Claude·ChatGPT·Gemini에서 학부모 문자, 여행계획, 자리배치, 보험정리, 학교예산, 냉장고털기 스킬을 적용하는 장면" width="760"></p>
 
@@ -42,12 +42,12 @@ https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-munche
 
 | 묶음 | 담긴 스킬 | Claude 웹·앱 (zip) | ChatGPT·Gemini (파일 1개) | Claude Code |
 |---|---|---|---|---|
-| 교사 업무 | 학생부·상담·자리배치·체험학습·학교예산·평가·공문 28개 | [받기](https://skill.songpro.app/dl/songpro-school.zip) | [받기](https://skill.songpro.app/dl/songpro-school.md) | `songpro-school` |
-| 문서·발표 | 보고서·슬라이드·문체 11개 | [받기](https://skill.songpro.app/dl/songpro-docs.zip) | [받기](https://skill.songpro.app/dl/songpro-docs.md) | `songpro-docs` |
-| 생활 | 여행·보험·장보기·가계부·일정 16개 | [받기](https://skill.songpro.app/dl/songpro-life.zip) | [받기](https://skill.songpro.app/dl/songpro-life.md) | `songpro-life` |
-| 투자·재무 | 포트폴리오·세금·연말정산 8개 | [받기](https://skill.songpro.app/dl/songpro-invest.zip) | [받기](https://skill.songpro.app/dl/songpro-invest.md) | `songpro-invest` |
-| 개발 | 기획 검토·설계·TDD·디버깅 40개 | [받기](https://skill.songpro.app/dl/songpro-dev.zip) | [받기](https://skill.songpro.app/dl/songpro-dev.md) | `songpro-dev` |
-| 전체 | 위 묶음 모두 103개 | [받기](https://skill.songpro.app/dl/songpro-all.zip) | [받기](https://skill.songpro.app/dl/songpro-all.md) | `songpro-all` |
+| 교사 업무 | 학생부·상담·자리배치·체험학습·학교예산·평가·공문 21개 | [받기](https://skill.songpro.app/dl/songpro-school.zip) | [받기](https://skill.songpro.app/dl/songpro-school.md) | `songpro-school` |
+| 문서·발표 | 보고서·슬라이드·문체 9개 | [받기](https://skill.songpro.app/dl/songpro-docs.zip) | [받기](https://skill.songpro.app/dl/songpro-docs.md) | `songpro-docs` |
+| 생활 | 여행·보험·장보기·가계부·일정 13개 | [받기](https://skill.songpro.app/dl/songpro-life.zip) | [받기](https://skill.songpro.app/dl/songpro-life.md) | `songpro-life` |
+| 투자·재무 | 포트폴리오·세금·연말정산 7개 | [받기](https://skill.songpro.app/dl/songpro-invest.zip) | [받기](https://skill.songpro.app/dl/songpro-invest.md) | `songpro-invest` |
+| 개발 | 아이디어→명세→계획→구현→검토→마무리 12개 | [받기](https://skill.songpro.app/dl/songpro-dev.zip) | [받기](https://skill.songpro.app/dl/songpro-dev.md) | `songpro-dev` |
+| 전체 | 위 묶음 모두 62개 | [받기](https://skill.songpro.app/dl/songpro-all.zip) | [받기](https://skill.songpro.app/dl/songpro-all.md) | `songpro-all` |
 
 - **Claude 웹·앱:** 설정 → 기능에서 **코드 실행 및 파일 생성**을 켜고, 스킬 → 스킬 업로드로 zip 하나를 올립니다. 묶음은 스킬 하나로 올라가고, 안의 스킬을 알아서 골라 씁니다.
 - **ChatGPT·Gemini:** 묶음 파일 하나를 GPT 지식·프로젝트 파일·Gem 지식에 올립니다. 지침에 `올린 송프로 스킬 묶음 파일에서 요청에 맞는 스킬을 골라 그 절차와 형식을 그대로 따른다`를 적습니다.
@@ -220,7 +220,7 @@ AI Product Builder · Educator · Data Analyst
 | ✅ 자유롭게 | 개인 업무·수업·학교 업무·교사 연수에서 사용, 수정·번역, 비영리 공유 |
 | ✍️ 원제작자 표기 필수 | 다른 곳에 공유하거나 변형해서 쓰거나 변형본을 공유할 때는 **원제작자 `송동석 (Songpro)`** 이름을 반드시 넣고, 고쳤다면 고친 사람과 내용을 함께 적기 |
 | ⚠️ 사전 동의 | 스킬(또는 수정본)의 판매·유료 상품 포함, 영리 서비스 탑재, 제작자 표시 삭제 |
-| 📎 외부 저작물 | `sp-*`, `dev-*`, `humanize-korean`, `karpathy-guidelines` 등은 원 저작물의 MIT License 적용 → [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) |
+| 📎 외부 저작물 | `dev-*` 개발 스킬, `songpro-munche`의 AI 문체 규칙 등 외부 저작물을 포함한 부분은 원 저작물의 MIT License 적용 → [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) |
 | ⚖️ 면책 | 결과물은 AI 초안입니다. 공문·평가·생활기록부 등 공식 문서는 사용자가 최종 검토하고 책임집니다. 결과물의 권리는 사용자에게 있습니다. |
 
 표기 예시 (자세한 방법: [LICENSE.md 5항](LICENSE.md#5-원제작자-표기-필수)):

@@ -114,7 +114,7 @@ ETF는 위 항목 대신 추종 지수, 상위 보유 종목과 비중, 총보�
 | 기업 재무제표 지표(OpenDART): 성장·마진·ROE·FCF·부채비율·경고 신호 | `financial-statement-analyzer` |
 | 적립식으로 샀다면? 시작 시점별 결과·최대 낙폭 | `dca-backtest` |
 | 월별 배당 현금흐름·세후 배당·금융소득 기준 | `dividend-calendar` |
-| ETF·종목 간 실제 겹침과 한 종목 쏠림 | `etf-overlap` |
+| ETF·종목 간 실제 겹침과 한 종목 쏠림 | `portfolio-check` |
 | 해외주식 양도세·환차익·연말 매도 효과 | `overseas-stock-tax` |
 | 연말정산 환급 예상·연금저축·카드 공제 시나리오 | `year-end-tax` |
 

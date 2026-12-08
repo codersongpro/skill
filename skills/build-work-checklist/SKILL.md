@@ -1,6 +1,6 @@
 ---
 name: "build-work-checklist"
-description: "업무체크리스트: 확정된 행사·공문 업무·프로젝트를 준비 순서와 완료 기준이 있는 실행표로 바꿀 때 사용합니다. 간편 호출어: 업무체크리스트."
+description: "업무정리: 공문·안내문에서 대상별 할 일·제출물·기한을 뽑고, 확정된 행사·업무·프로젝트를 준비 순서와 완료 기준이 있는 체크리스트(실행표)로 만든다. '이 공문에서 할 일만 뽑아줘', '제출 기한 정리', '운동회 준비할 일 순서대로', '체크리스트 만들어줘' 요청이면 호출어가 없어도 이 스킬을 쓴다. 호출어: 업무체크리스트, 공문업무추출."
 metadata:
   display-name: "업무체크리스트"
   category: "school"
@@ -92,3 +92,7 @@ metadata:
 ## 참고 파일
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+
+## 함께 들어온 기능
+
+- **공문 업무 추출 (extract-official-tasks):** 공문을 받으면 먼저 '누가(대상) / 무엇을(제출물·행동) / 언제까지 / 어디로' 표를 만들고, 그 표를 바로 체크리스트로 이어 쓴다. 자세히: `references/extract-official-tasks/guide.md`, 양식 `references/extract-official-tasks/templates.md`

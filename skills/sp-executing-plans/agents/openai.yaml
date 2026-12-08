@@ -1,7 +1,0 @@
-interface:
-  display_name: "계획실행"
-  short_description: "승인된 구현 계획을 작은 작업 단위로 실행하고 단계별 확인을 남깁니다. 간편 호출어: 계획실행."
-  default_prompt: "계획실행 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
-
-policy:
-  allow_implicit_invocation: true

@@ -49,9 +49,9 @@ https://raw.githubusercontent.com/codersongpro/skill/main/bundles/[스킬이름]
 | 이럴 때 | 부르는 말 | 스킬 | 요청 예시 |
 |---|---|---|---|
 | 관찰 메모를 세특·행발 문장으로 | 학생부 | `songpro-haksaengbu` | 학생부 이 과학 탐구 메모를 교과 세특으로, 500자 이내 |
-| 메모 근거가 분명한 기록 초안 | 생활기록부문장 | `write-student-observations` | 생활기록부문장 A학생 관찰 메모 3개로 행발 초안 |
+| 메모 근거가 분명한 기록 초안 | 생활기록부문장 | `songpro-haksaengbu` | 생활기록부문장 A학생 관찰 메모 3개로 행발 초안 |
 | 학부모 상담 대본·상담일지 | 상담 | `songpro-sangdam` | 상담 자리 이탈이 잦은 3학년 학생 대면 상담 대본 |
-| 상담 질문·예상 반응 준비 | 학부모상담코치 | `prepare-parent-meeting` | 학부모상담코치 숙제 미제출 학생 상담 준비 |
+| 상담 질문·예상 반응 준비 | 학부모상담코치 | `songpro-sangdam` | 학부모상담코치 숙제 미제출 학생 상담 준비 |
 | 학부모 문자·민원 답변 | 학부모 | `songpro-hakbumo` | 학부모 준비물 미제출 반복 학생 학부모 문자 |
 | 성적 해석·학습 처방 | 성적 | `songpro-seongjeok` | 성적 우리 반 4단원 평가 CSV 분석 |
 | 진로 탐색 활동 | 진로 | `songpro-jinro` | 진로 6학년 진로 수업 4차시 |
@@ -62,23 +62,23 @@ https://raw.githubusercontent.com/codersongpro/skill/main/bundles/[스킬이름]
 | 이럴 때 | 부르는 말 | 스킬 | 요청 예시 |
 |---|---|---|---|
 | 자료를 활동지·퀴즈로 | 수업자료변환 | `transform-learning-material` | 수업자료변환 이 지문으로 5학년 활동지와 퀴즈 5문항 |
-| 참여가 저조한 수업 고치기 | 수업재설계 | `redesign-lesson` | 수업재설계 모둠 활동에서 무임승차가 많아요 |
-| 만든 문항 오류 점검 | 평가문항검수 | `review-assessment-items` | 평가문항검수 단원평가 10문항 정답·복수정답 확인 |
-| 연수·수업 흐름 설계 | 수업학습설계 | `dev-teach` | 수업학습설계 교사 대상 AI 실습 90분 |
+| 참여가 저조한 수업 고치기 | 수업재설계 | `lesson-design` | 수업재설계 모둠 활동에서 무임승차가 많아요 |
+| 만든 문항 오류 점검 | 평가문항검수 | `performance-assessment` | 평가문항검수 단원평가 10문항 정답·복수정답 확인 |
+| 연수·수업 흐름 설계 | 수업학습설계 | `lesson-design` | 수업학습설계 교사 대상 AI 실습 90분 |
 
 ### 학교 업무
 
 | 이럴 때 | 부르는 말 | 스킬 | 요청 예시 |
 |---|---|---|---|
 | 결재용 계획서 | 계획 | `songpro-gyehoek` | 계획 독서골든벨 계획안, 예산 50만원 |
-| 행사 운영계획 + 예산 초안 | 학교계획서 | `draft-school-plan` | 학교계획서 5학년 과학의 날 행사 |
-| 공문에서 할 일 뽑기 | 공문업무추출 | `extract-official-tasks` | 공문업무추출 (공문 붙여넣기) |
+| 행사 운영계획 + 예산 초안 | 학교계획서 | `songpro-gyehoek` | 학교계획서 5학년 과학의 날 행사 |
+| 공문에서 할 일 뽑기 | 공문업무추출 | `build-work-checklist` | 공문업무추출 (공문 붙여넣기) |
 | 할 일을 날짜별 실행표로 | 업무체크리스트 | `build-work-checklist` | 업무체크리스트 11/20 공개수업 준비 |
 | 회의 메모 정리 | 회의결정정리 | `summarize-meeting-decisions` | 회의결정정리 (회의 메모) |
-| 계획을 가정통신문·문자로 | 가정통신문변환 | `convert-school-notice` | 가정통신문변환 이 계획을 네 가지 채널로 |
+| 계획을 가정통신문·문자로 | 가정통신문변환 | `songpro-hakbumo` | 가정통신문변환 이 계획을 네 가지 채널로 |
 | 한글(HWPX) 양식 채우기 | "hwpx 양식 채워줘" | `new-hwpx-master` | (양식 첨부) 이 공문 양식에 연수 안내 내용 채워줘 |
 | 반복 업무 자동화 | "이거 자동으로 못 해?" | `automation-advisor` | 구글폼 신청 결과를 매주 집계하는 걸 자동으로 |
-| 설문지 만들기 | 질문지제작 | `dev-to-questionnaire` | 질문지제작 학부모 만족도 조사 10문항 |
+| 설문지 만들기 | 질문지제작 | `questionnaire` | 질문지제작 학부모 만족도 조사 10문항 |
 | 짝·모둠 정하기 | 자리배치 | `seat-planner` | 자리배치 24명, 3번·7번 떨어뜨리고 지난달 짝 피해서 |
 | 교외체험학습 일수·보고서 점검 | 체험학습관리 | `field-trip-manager` | 체험학습관리 (신청 현황 엑셀) 한도 20일 기준 |
 | 부서 예산 집행률·잔액 | 학교예산 | `school-budget` | 학교예산 (예산·집행 내역 엑셀) 1월 말 마감 기준 |
@@ -88,7 +88,7 @@ https://raw.githubusercontent.com/codersongpro/skill/main/bundles/[스킬이름]
 | 이럴 때 | 부르는 말 | 스킬 | 요청 예시 |
 |---|---|---|---|
 | 공문체·개조식·AI 티 빼기 | 문체 | `songpro-munche` | 문체 이 메모를 보고서 개조식으로 |
-| AI 문체만 걷어내기 | (휴머나이즈) | `humanize-korean` | 이 칼럼 AI 티 안 나게 가볍게 다듬어줘 |
+| AI 문체만 걷어내기 | (휴머나이즈) | `songpro-munche` | 이 칼럼 AI 티 안 나게 가볍게 다듬어줘 |
 | 제출 전 사실·논리 점검 | 검토 | `songpro-geomto` | 검토 배포할 진로 설명회 안내문 최종 점검 |
 | 연수 슬라이드 | 슬라이드제작 | `songpro-slide` | 슬라이드제작 이 원고로 12장 |
 | 연수 원고 + Canva | 강의원고제작 | `canva-create` | 강의원고제작 초등교사 30명 AI 연수 120분 |
@@ -106,31 +106,39 @@ https://raw.githubusercontent.com/codersongpro/skill/main/bundles/[스킬이름]
 | 여러 대안 중 고르기 | 선택 | `choose` |
 | 여행 숙소·맛집·동선, 일정 시간·예산 검산 | 여행계획 | `plan-trip` |
 | 가족 보험 겹침·빈 곳 정리 | 보험정리 | `insurance-organizer` |
-| 예약 오픈 준비 | 예약전략 | `plan-booking` |
-| 짐 목록 | 짐싸기자동화 | `build-packing-list` |
+| 예약 오픈 준비 | 예약전략 | `plan-trip` |
+| 짐 목록 | 짐싸기자동화 | `plan-trip` |
 | 냉장고 재료로 식사 | 냉장고털기 | `cook-from-fridge` |
 | 가족 일정 충돌 | 가족일정조정 | `coordinate-family-schedule` |
 | 살지 말지 | 구매결정 | `decide-purchase` |
-| 어디서 사는 게 쌀지 | 최저가판단 | `compare-total-prices` |
+| 어디서 사는 게 쌀지 | 최저가판단 | `decide-purchase` |
 | 지출 줄이기 | 생활비새는곳찾기 | `find-spending-leaks` |
 | 중고 판매글 | 중고판매도우미 | `prepare-secondhand-sale` |
 | 답장하기 애매한 문자 | 문자답장코치 | `coach-message-reply` |
 
 ### 개발 (바이브코딩)
 
-자주 쓰는 것만 적었습니다. 전체는 [SKILLS.md](SKILLS.md)의 개발 워크플로 절을 보세요.
+개발 스킬은 단계 순서대로 이어지는 8개와 보조 4개입니다. 단계마다 앞 단계가 남긴 파일을 읽고 자기 결과를 파일로 남깁니다. 어디서 시작할지 모르면 `개발길잡이`부터 부르세요.
 
-| 이럴 때 | 부르는 말 | 스킬 |
-|---|---|---|
-| 어디서부터 해야 할지 모를 때 | 개발작업길잡이 | `dev-ask-matt` |
-| 코딩 전 아이디어 구체화 | 아이디어구체화 | `sp-brainstorming` |
-| 명세 쓰기 | 구현명세작성 | `dev-to-spec` |
-| 계획을 작업 단위로 | 구현계획작성 | `sp-writing-plans` |
-| 버그 원인 찾기 | 체계적디버깅 | `sp-systematic-debugging` |
-| UI 컴포넌트 | 컴포넌트제작 | `component-builder` |
-| 과한 수정 막기 | 코딩원칙 | `karpathy-guidelines` |
-| 배포 전 보안 점검 | 보안 | `songpro-boan` |
-| 끝났다고 하기 전 확인 | 완료전검증 | `sp-verification-before-completion` |
+| 단계 | 부르는 말 | 스킬 | 남기는 것 |
+|---|---|---|---|
+| 0 입구 | 개발길잡이 | `dev-flow` | 지금 단계와 다음 스킬 |
+| 1 아이디어 | 아이디어검토 | `dev-shape` | `docs/decisions.md` |
+| 2 명세 | PRD | `prd` | `docs/spec.md` |
+| 3 계획 | 구현계획 | `dev-plan` | `docs/plan.md` |
+| 4 구현 | 구현 | `dev-build` | 코드·테스트 |
+| ↺ 버그 | 디버깅 | `dev-debug` | 원인·고정 테스트 |
+| 5 검토 | 코드검토 | `dev-review` | 리뷰·완료 근거 |
+| 6 마무리 | 개발마무리 | `dev-ship` | PR·`HANDOFF.md` |
+
+필요할 때 쓰는 보조 스킬은 넷입니다.
+
+- 기술조사 `dev-research`
+- 컴포넌트제작 `component-builder`
+- 보안 `songpro-boan`
+- 에이전트문서·스킬작성 `dev-agent-docs`
+
+작은 수정은 구현 → 코드검토 → 마무리만 하면 됩니다. 예전 호출어(테스트주도개발, 체계적디버깅, 완료전검증 등)도 합쳐진 스킬에서 그대로 통합니다.
 
 ---
 
@@ -138,12 +146,12 @@ https://raw.githubusercontent.com/codersongpro/skill/main/bundles/[스킬이름]
 
 | 작업 | 순서 |
 |---|---|
-| 학교 행사 준비 | 학교계획서 → 검토 → 가정통신문변환 → 업무체크리스트 |
-| 공문 처리 | 공문업무추출 → 업무체크리스트 → (양식이 HWPX면) hwpx 채우기 |
-| 학생부 시즌 | 생활기록부문장(근거 정리) → 학생부(문장·바이트) → 검토 |
-| 학부모 상담 주간 | 성적 또는 진로(자료) → 학부모상담코치(준비) → 상담(대본·상담일지) |
+| 학교 행사 준비 | 계획서 → 검토 → 학부모(안내문 변환) → 업무체크리스트 |
+| 공문 처리 | 업무체크리스트(공문에서 할 일 추출까지) → (양식이 HWPX면) hwpx 채우기 |
+| 학생부 시즌 | 학생부(관찰 메모 근거 정리 → 문장·바이트) → 검토 |
+| 학부모 상담 주간 | 성적 또는 진로(자료) → 상담(준비·대본·상담일지) |
 | 교사 연수 준비 | 프로젝트(일정) → 랜딩페이지 제작(신청 페이지) → 강의원고제작 또는 슬라이드제작 → 검토 |
-| 앱 만들기 | 아이디어 → PRD → 아이디어구체화 → 구현계획작성 → (개발) → 보안 → 완료전검증 → 랜딩페이지 제작 |
+| 앱 만들기 | 아이디어(할 가치) → 아이디어검토 → PRD → 구현계획 → 구현 ⇄ 디버깅 → 보안 → 코드검토 → 개발마무리 → 랜딩페이지 제작 |
 | 긴 작업 이어가기 | 맥락(인수인계) → 새 채팅에 붙여넣기 |
 
 ---

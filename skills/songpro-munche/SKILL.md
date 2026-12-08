@@ -1,6 +1,6 @@
 ---
 name: songpro-munche
-description: "문서 종류에 맞는 문체로 글을 새로 쓰거나 기존 글을 다듬고, 마지막에 humanize-korean 규칙으로 AI 문체를 걷어낸다. 공문, 계획서, 결과보고서, 연구보고서, 가정통신문, 알림장·문자, 학생 활동지, 강의 원고, 발표 대본, 슬라이드 문안, 칼럼, 블로그, SNS 홍보, 보도자료, 공모전 소개글, 업무 이메일을 다룬다. '보고서답게', '개조식으로', '공문체로', '가정통신문 말투로', '발표 대본으로', '칼럼처럼', 'AI 티 안 나게 써줘'처럼 호출어가 없어도 문체를 정해 쓰거나 바꾸는 요청이면 이 스킬을 쓴다. 사실·논리 검토는 songpro-geomto, 생기부 문장은 songpro-haksaengbu를 쓴다. 호출어: 문체, 보고서체, 개조식, /문체."
+description: "문체: 문서 종류(공문·계획서·보고서·가정통신문·문자·강의 원고·발표 대본·블로그·보도자료 등)에 맞는 문체로 글을 새로 쓰거나 다듬고, AI가 쓴 티와 번역투를 걷어낸다. '이 글 다듬어줘', '공문 문체로 바꿔줘', '보고서체로', 'AI 티 없애줘', '번역투 고쳐', '사람이 쓴 것처럼' 요청이면 호출어가 없어도 이 스킬을 쓴다. 내용·수치는 바꾸지 않는다. 호출어: 문체, 개조식, AI문체제거, 휴머나이저."
 ---
 
 # 문체 스킬
@@ -56,7 +56,7 @@ description: "문서 종류에 맞는 문체로 글을 새로 쓰거나 기존 �
 ## 다른 스킬과의 관계
 - 계획서의 내용 설계(예산 산출, 일정)가 중심이면 songpro-gyehoek으로 내용을 잡고, 문체는 이 스킬로 마무리한다.
 - 학부모 민원 답변처럼 관계 판단이 중요한 글은 songpro-hakbumo가 내용을 맡고, 이 스킬의 2번 가이드를 문체 기준으로 쓴다.
-- 이 스킬 하나만 있어도 humanize 규칙이 동작한다. humanize-korean 스킬이 따로 설치돼 있어도 이 스킬 안에서는 내장 규칙을 쓴다.
+- 이 스킬 하나만 있어도 humanize 규칙이 동작한다. songpro-munche 스킬이 따로 설치돼 있어도 이 스킬 안에서는 내장 규칙을 쓴다.
 
 ## 예시 호출문
 ```text
@@ -75,4 +75,8 @@ description: "문서 종류에 맞는 문체로 글을 새로 쓰거나 기존 �
 - 학생·학부모 실명, 연락처 등 식별 정보는 결과물에 넣지 않고 `○○`으로 가린다.
 
 ## 출처
-humanize-rules.md는 epoko77-ai/im-not-ai v2.3.2(MIT License, Copyright (c) 2026 epoko77-ai)를 옮긴 humanize-korean 스킬의 규칙이다. 라이선스 전문은 `references/LICENSE-humanize-korean`에 있다. 이 스킬을 공유할 때 이 파일을 함께 둔다.
+humanize-rules.md는 epoko77-ai/im-not-ai v2.3.2(MIT License, Copyright (c) 2026 epoko77-ai)를 옮긴 songpro-munche 스킬의 규칙이다. 라이선스 전문은 `references/LICENSE-humanize-korean`에 있다. 이 스킬을 공유할 때 이 파일을 함께 둔다.
+
+## 함께 들어온 기능
+
+- **AI 문체 제거만 (humanize-korean):** 문체 변환 없이 AI 티·번역투만 걷어 달라고 하면 이 모드만 쓴다. 내용·수치·고유명사는 그대로 두고, 고친 곳 목록을 짧게 붙인다. 자세히: `references/humanize-korean/guide.md`, 점검 표: `references/humanize-korean/templates.md` (원 저작물 MIT, THIRD_PARTY_NOTICES.md)

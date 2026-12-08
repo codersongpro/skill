@@ -1,7 +1,0 @@
-interface:
-  display_name: "절차안내"
-  short_description: "복잡한 절차를 사용자가 한 단계씩 완료할 수 있는 질문형 안내로 설계합니다."
-  default_prompt: "절차안내 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
-
-policy:
-  allow_implicit_invocation: true

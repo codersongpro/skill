@@ -9,14 +9,15 @@
 
 | 스킬 | 원 저작물 | 저작권자 | 라이선스 원문 |
 |---|---|---|---|
-| `sp-*` (14개) | [obra/superpowers](https://github.com/obra/superpowers) | Copyright (c) 2025 Jesse Vincent | [MIT-superpowers.txt](licenses/MIT-superpowers.txt) |
-| `dev-*` (25개) | [mattpocock/skills](https://github.com/mattpocock/skills) | Copyright (c) 2026 Matt Pocock | [MIT-mattpocock-skills.txt](licenses/MIT-mattpocock-skills.txt) |
-| `humanize-korean`, `songpro-munche`의 `references/humanize-rules.md` | [epoko77-ai/im-not-ai](https://github.com/epoko77-ai/im-not-ai) v2.3.2 | Copyright (c) 2026 epoko77-ai | [MIT-im-not-ai.txt](licenses/MIT-im-not-ai.txt) |
+| 개발 스킬 `dev-flow`·`dev-shape`·`dev-plan`·`dev-build`·`dev-debug`·`dev-review`·`dev-ship`·`dev-agent-docs`에 합쳐진 `references/sp-*/` | [obra/superpowers](https://github.com/obra/superpowers) | Copyright (c) 2025 Jesse Vincent | [MIT-superpowers.txt](licenses/MIT-superpowers.txt) |
+| 개발 스킬과 `prd`·`component-builder`·`questionnaire`·`lesson-design`에 합쳐진 `references/dev-*/`, `dev-research` | [mattpocock/skills](https://github.com/mattpocock/skills) | Copyright (c) 2026 Matt Pocock | [MIT-mattpocock-skills.txt](licenses/MIT-mattpocock-skills.txt) |
+| `songpro-munche`의 `references/humanize-rules.md`, `references/humanize-korean/` | [epoko77-ai/im-not-ai](https://github.com/epoko77-ai/im-not-ai) v2.3.2 | Copyright (c) 2026 epoko77-ai | [MIT-im-not-ai.txt](licenses/MIT-im-not-ai.txt) |
 | `songpro-landing`의 `references/humanize-korean.md` | [epoko77-ai/im-not-ai](https://github.com/epoko77-ai/im-not-ai) v2.3.2 | Copyright (c) 2026 epoko77-ai | [MIT-im-not-ai.txt](licenses/MIT-im-not-ai.txt) |
 | `songpro-landing`의 `references/frontend-design.md`, `theme-factory.md`, `themes/` | Anthropic 예제 스킬 (frontend-design, theme-factory) | Anthropic, PBC | [Apache-2.0-anthropic-skills.txt](licenses/Apache-2.0-anthropic-skills.txt) |
-| `karpathy-guidelines` | [forrestchang/andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills) | forrestchang (원 저장소 README에 MIT 표기) | [MIT-andrej-karpathy-skills.txt](licenses/MIT-andrej-karpathy-skills.txt) |
+| `dev-build`의 코딩 원칙과 `references/karpathy-guidelines/` | [forrestchang/andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills) | forrestchang (원 저장소 README에 MIT 표기) | [MIT-andrej-karpathy-skills.txt](licenses/MIT-andrej-karpathy-skills.txt) |
 
-- 영어 원문은 `dev-*`, `sp-*` 스킬의 `references/original-en.md`에 있습니다.
+- 영어 원문은 합쳐진 스킬의 `references/<원래 스킬 이름>/original-en.md`에 있습니다.
+- 2026-12에 비슷한 스킬을 단계형 워크플로로 합쳤습니다. 원래 스킬의 본문은 `references/<원래 스킬 이름>/guide.md`로 보존했습니다.
 - 각 스킬의 단일 파일 번들(`bundles/`)과 zip(`dist/`)에도 해당 고지가 자동으로 포함됩니다.
 - 위 저작물을 다시 배포할 때는 이 고지와 해당 라이선스 원문을 함께 포함해야 합니다.
 - `songpro-landing`은 [codersongpro/landingpage](https://github.com/codersongpro/landingpage) 저장소에서 가져왔습니다.

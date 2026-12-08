@@ -1,7 +1,0 @@
-interface:
-  display_name: "학교계획서"
-  short_description: "학교계획서: 학교 행사·교육활동의 운영계획서와 예산 초안이 필요할 때 사용합니다. 간편 호출어: 학교계획서."
-  default_prompt: "학교계획서 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
-
-policy:
-  allow_implicit_invocation: true

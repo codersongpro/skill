@@ -1,0 +1,53 @@
+---
+name: "dev-flow"
+description: "개발길잡이: 개발 일을 시작하거나 막혔을 때 지금 어느 단계인지 판단하고 다음 단계 스킬로 안내한다. '뭐부터 해야 해?', '앱 만들고 싶어', '이슈가 쌓였어 뭐부터?', '잠깐 지금 어디까지 했지?', '개발 스킬 설정' 같은 요청이면 호출어가 없어도 먼저 이 스킬을 쓴다. 단계: 아이디어검토→명세→구현계획→구현→디버깅→코드검토→마무리. 호출어: 개발길잡이, 개발시작, 이슈우선순위, 맥락점검."
+metadata:
+  display-name: "개발길잡이"
+  category: "development"
+  language: "ko"
+  source-skills: "dev-ask-matt, sp-using-superpowers, dev-setup-matt-pocock-skills, dev-triage, dev-wait-what"
+  source-license: "MIT (THIRD_PARTY_NOTICES.md)"
+---
+
+# 개발길잡이 (개발 워크플로 입구)
+
+개발 작업을 8단계 중 하나에 놓고, 그 단계 스킬로 넘긴다. 작은 일은 단계를 건너뛰게 해서 절차가 일을 늘리지 않게 한다.
+
+## 전체 흐름
+
+| 단계 | 스킬 (부르는 말) | 남기는 파일 | 건너뛰는 경우 |
+|---|---|---|---|
+| 1 | `dev-shape` 아이디어검토 | `docs/decisions.md` | 무엇을 만들지 이미 확정 |
+| 2 | `prd` 명세 | `docs/spec.md` | 한 파일·한 시간 안의 수정 |
+| 3 | `dev-plan` 구현계획 | `docs/plan.md` (체크박스 작업) | 수정 지점이 1~2곳 |
+| 4 | `dev-build` 구현 | 코드 + 테스트, plan 체크 | — |
+| ↺ | `dev-debug` 디버깅 | 원인·재현 기록 | 버그가 없을 때 |
+| 5 | `dev-review` 코드검토 | 검토 의견·완료 근거 | — (생략 금지) |
+| 6 | `dev-ship` 마무리 | PR 설명, `HANDOFF.md` | — |
+| 옆 | `dev-research` 기술조사 · `component-builder` UI · `songpro-boan` 보안 · `dev-agent-docs` 에이전트 문서 | | 필요할 때만 |
+
+## 절차
+
+1. **상태 읽기:** 저장소가 있으면 `git status`, 최근 커밋, `docs/` 의 decisions·spec·plan 파일, 열린 이슈를 먼저 본다. 대화만 있으면 대화에서 찾는다.
+2. **단계 판정:** 아래 질문 순서로 첫 번째 "아니오"가 지금 단계다.
+   - 무엇을 왜 만드는지 한 문장으로 말할 수 있는가? → 아니면 1단계
+   - 완료 기준이 적혀 있는가? → 아니면 2단계 (작은 일은 완료 기준 한 줄로 대신)
+   - 바꿀 파일과 순서가 정해졌는가? → 아니면 3단계
+   - 구현이 끝났는가? → 아니면 4단계 (실패·버그면 ↺)
+   - 테스트·검토 근거가 있는가? → 아니면 5단계
+   - 아니면 6단계
+3. **크기 판정:** 작음(한 시간 이내·파일 1~2개) / 보통 / 큼(여러 날·여러 모듈). 작음은 4→5→6만 한다.
+4. **안내:** "지금은 N단계, 다음은 ○○ 스킬, 준비물은 △△" 세 줄로 말하고 바로 그 스킬을 적용한다.
+
+## 함께 들어 있는 기능
+
+- **이슈 우선순위 (dev-triage):** 이슈·PR·요청이 여러 개면 영향(사용자 수·데이터 손실·보안)과 긴급도(기한·막힘)로 4칸 분류하고, 각 항목에 다음 단계 스킬을 붙인다. 자세히: `references/dev-triage/guide.md`
+- **맥락점검 (dev-wait-what):** 대화가 길어져 길을 잃었으면 목표·확정된 결정·열린 질문·다음 한 걸음만 5줄 이내로 다시 적는다. 자세히: `references/dev-wait-what/guide.md`
+- **개발 스킬 설정 (dev-setup):** 이 스킬 묶음을 Claude Code·Codex 프로젝트에 연결하는 방법과 현재 상태 점검. 자세히: `references/dev-setup-matt-pocock-skills/guide.md`
+- 원래 길잡이 두 개의 절차: `references/dev-ask-matt/guide.md`, `references/sp-using-superpowers/guide.md` (영어 원문은 각 폴더의 `original-en.md`)
+
+## 규칙
+
+- 단계는 순서가 아니라 판단 도구다. 사용자가 단계를 지정하면 그대로 따른다.
+- 코드검토(5단계)와 완료 근거는 크기와 상관없이 생략하지 않는다.
+- 비밀키·개인정보가 보이면 단계와 상관없이 먼저 `songpro-boan`으로 넘긴다.

@@ -16,7 +16,6 @@ OUT = ROOT / "site/index.html"
 
 # 카탈로그 표에 없는 스킬: 이름 → (부르는 말, 하는 일, 분류)
 EXTRA = {
-    "humanize-korean": ("AI문체제거", "AI가 쓴 한글을 사람이 쓴 글처럼 윤문", "문서·발표·기획"),
     "skill-catalog": ("스킬", "내 스킬을 분류별 목록으로 보기", "문서·발표·기획"),
     "songpro-tuja": ("투자", "산업 구조·해자·현금흐름으로 종목 분석", "투자·재무"),
 }
@@ -40,6 +39,7 @@ def parse_catalog():
 REF_LABELS = {
     "templates.md": "템플릿·점검표·예시",
     "examples.md": "사용 예시",
+    "guide.md": "합쳐진 기능의 상세 절차",
     "original-en.md": "영어 원문",
     "design-examples.md": "디자인 방향 예시",
     "frontend-design.md": "레이아웃·타이포 원칙",
@@ -71,7 +71,13 @@ def refs(name):
             if folder not in dirs:
                 dirs.add(folder)
                 files = sorted(x.relative_to(d).as_posix() for x in (d / folder).glob("*") if x.is_file())
-                out.append([f"{DIR_LABELS.get(parts[-2], parts[-2])} 폴더 ({len(files)}개)", folder, 1, files])
+                g = d / folder / "guide.md"
+                if g.exists():  # 병합으로 들어온 옛 스킬: 그 스킬의 한국어 제목으로 보여 준다
+                    title = next((l[2:].strip() for l in g.read_text(encoding="utf-8").splitlines() if l.startswith("# ")), parts[-2])
+                    label = f"합쳐진 기능: {title} ({len(files)}개)"
+                else:
+                    label = f"{DIR_LABELS.get(parts[-2], parts[-2])} 폴더 ({len(files)}개)"
+                out.append([label, folder, 1, files])
             continue
         out.append([REF_LABELS.get(f.name, f.stem), rel, 0])
     return out
@@ -171,6 +177,9 @@ def md_to_html(md):
         else:
             para = []
             while i < len(lines) and lines[i].strip() and not re.match(r"^(#|```|\||>|\s*([-*]|\d+\.)\s|-{3,}\s*$)", lines[i]):
+                para.append(inline(lines[i].strip()))
+                i += 1
+            if not para:  # 어느 형식에도 안 맞는 줄(머리 없는 표 줄 등): 문단으로 넘겨 무한 반복을 막는다
                 para.append(inline(lines[i].strip()))
                 i += 1
             out.append("<p>" + "<br>".join(para) + "</p>")

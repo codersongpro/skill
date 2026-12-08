@@ -1,7 +1,0 @@
-interface:
-  display_name: "아이디어구체화"
-  short_description: "코드를 작성하기 전에 목표·사용자·제약을 질문으로 정리하고 설계안을 합의합니다. 간편 호출어: 아이디어구체화."
-  default_prompt: "아이디어구체화 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
-
-policy:
-  allow_implicit_invocation: true

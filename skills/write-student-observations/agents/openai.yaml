@@ -1,7 +1,0 @@
-interface:
-  display_name: "생활기록부문장"
-  short_description: "생활기록부문장: 교사의 실제 관찰 메모를 근거에 충실한 학생 기록 초안으로 정리할 때 사용합니다. 간편 호출어: 생활기록부문장."
-  default_prompt: "생활기록부문장 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
-
-policy:
-  allow_implicit_invocation: true

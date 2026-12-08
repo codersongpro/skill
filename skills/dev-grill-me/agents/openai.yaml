@@ -1,7 +1,0 @@
-interface:
-  display_name: "아이디어검토"
-  short_description: "아이디어·계획·문서를 가정과 위험 중심으로 검토해 더 단단하게 만듭니다."
-  default_prompt: "아이디어검토 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
-
-policy:
-  allow_implicit_invocation: true

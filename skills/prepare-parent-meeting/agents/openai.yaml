@@ -1,7 +1,0 @@
-interface:
-  display_name: "학부모상담코치"
-  short_description: "학부모상담코치: 학생 상황을 바탕으로 학부모 상담의 질문·전달 순서·합의안을 준비할 때 사용합니다. 간편 호출어: 학부모상담코치."
-  default_prompt: "학부모상담코치 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
-
-policy:
-  allow_implicit_invocation: true
