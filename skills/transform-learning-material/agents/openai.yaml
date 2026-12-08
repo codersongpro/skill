@@ -1,0 +1,7 @@
+interface:
+  display_name: "수업자료변환"
+  short_description: "수업자료변환: 제공된 학습 자료를 활동지·퀴즈·토론 질문·수준별 과제로 변환할 때 사용합니다. 간편 호출어: 수업자료변환."
+  default_prompt: "수업자료변환 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true

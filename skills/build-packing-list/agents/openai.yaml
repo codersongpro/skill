@@ -1,0 +1,7 @@
+interface:
+  display_name: "짐싸기자동화"
+  short_description: "짐싸기자동화: 여행 조건에 맞춰 개인별·공용 준비물과 수량·분담을 정리할 때 사용합니다. 간편 호출어: 짐싸기자동화."
+  default_prompt: "짐싸기자동화 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true

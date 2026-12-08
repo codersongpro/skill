@@ -1,0 +1,7 @@
+interface:
+  display_name: "검증구현"
+  short_description: "승인된 명세와 계획에 맞춰 최소 범위로 구현하고 관련 검증을 실행합니다."
+  default_prompt: "검증구현 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true

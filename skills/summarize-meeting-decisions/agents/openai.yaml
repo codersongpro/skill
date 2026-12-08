@@ -1,0 +1,7 @@
+interface:
+  display_name: "회의결정정리"
+  short_description: "회의결정정리: 회의 메모·녹취에서 실제 결정과 미결 안건·담당 업무를 구분할 때 사용합니다. 간편 호출어: 회의결정정리."
+  default_prompt: "회의결정정리 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true

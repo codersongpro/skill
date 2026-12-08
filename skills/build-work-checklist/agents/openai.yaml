@@ -1,0 +1,7 @@
+interface:
+  display_name: "업무체크리스트"
+  short_description: "업무체크리스트: 확정된 행사·공문 업무·프로젝트를 준비 순서와 완료 기준이 있는 실행표로 바꿀 때 사용합니다. 간편 호출어: 업무체크리스트."
+  default_prompt: "업무체크리스트 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true

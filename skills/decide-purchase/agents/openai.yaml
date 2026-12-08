@@ -1,0 +1,7 @@
+interface:
+  display_name: "구매결정"
+  short_description: "구매결정: 제품을 살지·미룰지·대여할지 사용 빈도와 총비용을 기준으로 판단할 때 사용합니다. 간편 호출어: 구매결정."
+  default_prompt: "구매결정 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true

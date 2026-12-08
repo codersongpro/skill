@@ -1,0 +1,7 @@
+interface:
+  display_name: "개발티켓분할"
+  short_description: "요구사항을 독립적으로 검증 가능한 작은 개발 티켓으로 나눕니다."
+  default_prompt: "개발티켓분할 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true

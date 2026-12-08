@@ -1,0 +1,7 @@
+interface:
+  display_name: "검증우선개발"
+  short_description: "실패하는 테스트를 먼저 만든 뒤 최소 구현과 정리를 반복하는 개발 방식을 적용합니다. 간편 호출어: 검증우선개발."
+  default_prompt: "검증우선개발 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true

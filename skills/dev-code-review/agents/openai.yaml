@@ -1,0 +1,7 @@
+interface:
+  display_name: "코드검토"
+  short_description: "명세와 품질 기준 두 축으로 변경 코드를 검토하고 근거 있는 수정 의견을 만듭니다."
+  default_prompt: "코드검토 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true

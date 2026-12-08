@@ -1,0 +1,7 @@
+interface:
+  display_name: "스킬작성"
+  short_description: "반복 업무를 안정적으로 처리하는 새 Agent Skill을 설계·작성·검증합니다. 간편 호출어: 스킬작성."
+  default_prompt: "스킬작성 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "여행계획"
+  short_description: "여행계획: 여행 예산 안에서 청결하고 평이 좋은 숙소·맛집·관광지를 비교하고 일정과 이동 동선을 함께 설계할 때 사용합니다. 간편 호출어: 여행계획."
+  default_prompt: "여행계획 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true

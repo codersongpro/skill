@@ -1,0 +1,7 @@
+interface:
+  display_name: "에이전트문서작성"
+  short_description: "사람과 AI 에이전트가 같은 방식으로 실행할 수 있는 명확한 작업 문서를 작성합니다."
+  default_prompt: "에이전트문서작성 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true

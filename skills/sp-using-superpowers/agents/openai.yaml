@@ -1,0 +1,7 @@
+interface:
+  display_name: "개발흐름시작"
+  short_description: "작업의 성격에 따라 Superpowers의 설계·계획·테스트·검증 흐름을 시작합니다. 간편 호출어: 개발흐름시작."
+  default_prompt: "개발흐름시작 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true

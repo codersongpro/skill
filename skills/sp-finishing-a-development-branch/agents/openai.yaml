@@ -1,0 +1,7 @@
+interface:
+  display_name: "개발마무리"
+  short_description: "개발이 끝난 뒤 테스트·변경 상태를 확인하고 병합·PR·보관 중 다음 행동을 정합니다. 간편 호출어: 개발마무리."
+  default_prompt: "개발마무리 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true

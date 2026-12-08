@@ -1,0 +1,7 @@
+interface:
+  display_name: "수업학습설계"
+  short_description: "학습자의 현재 수준에서 실제 수행까지 연결되는 수업·실습·피드백 구조를 설계합니다."
+  default_prompt: "수업학습설계 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true

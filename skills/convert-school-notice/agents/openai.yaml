@@ -1,0 +1,7 @@
+interface:
+  display_name: "가정통신문변환"
+  short_description: "가정통신문변환: 학교 계획서·확정 메모를 가정통신문·문자·학교앱 공지·학생 안내로 바꿀 때 사용합니다. 간편 호출어: 가정통신문변환."
+  default_prompt: "가정통신문변환 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true

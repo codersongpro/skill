@@ -1,0 +1,7 @@
+interface:
+  display_name: "선택"
+  short_description: "선택: 여러 대안 중 무엇을 고를지 고민될 때 정보 제공과 질문을 통해 사용자가 스스로 결정할 때까지 돕습니다. 간편 호출어: 선택, /선택."
+  default_prompt: "선택 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "수업재설계"
+  short_description: "수업재설계: 기존 수업의 참여 부족·시간 부족·도구 제약을 개선할 때 사용합니다. 간편 호출어: 수업재설계."
+  default_prompt: "수업재설계 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true

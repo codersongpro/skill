@@ -1,0 +1,7 @@
+interface:
+  display_name: "문서기반기획검토"
+  short_description: "기존 문서를 근거로 아이디어·명세·계획의 빈틈을 날카롭게 검토합니다."
+  default_prompt: "문서기반기획검토 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true

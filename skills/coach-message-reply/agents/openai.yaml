@@ -1,0 +1,7 @@
+interface:
+  display_name: "문자답장코치"
+  short_description: "문자답장코치: 부담스럽거나 애매한 메시지에 관계·목적·경계를 반영한 답장을 쓸 때 사용합니다. 간편 호출어: 문자답장코치."
+  default_prompt: "문자답장코치 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true
