@@ -74,3 +74,7 @@ The user is a non-developer teacher who builds apps with AI and prefers fast pro
 - **Explain changes plainly**: After editing, list changed files and what each change does in plain Korean. Avoid unexplained jargon.
 - **Verification the user can do**: When automated tests don't exist, give 2–3 concrete manual checks ("버튼을 눌렀을 때 ○○가 보이면 성공").
 - **Never silently break working features**: If a requested change risks an existing feature, say so before doing it.
+
+## 참고 파일
+
+- `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.

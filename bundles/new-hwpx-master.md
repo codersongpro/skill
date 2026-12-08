@@ -69,6 +69,254 @@ python .../hwpx_tool.py text /mnt/user-data/outputs/결과.hwpx
 - `present_files`로 결과 파일을 전달하고, 채우지 못한 빈칸 목록을 짧게 적는다.
 - 서버에서는 한글로 열어 볼 수 없으므로 "한글에서 열어 줄 간격·표 넘침을 확인해 달라"는 한 줄을 붙인다.
 
+## 참고 파일
+
+- `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+
+
+---
+
+<!-- 참고 파일: references/templates.md -->
+## 📎 참고 파일: `references/templates.md`
+
+# HWPX 공문 채우기 참고 자료: 템플릿 · 점검표 · 예시
+
+## 1. 필드 매핑표 템플릿
+
+```text
+| 필드 | 문단 id | 현재 텍스트 | 채울 내용 | 비고 |
+|---|---|---|---|---|
+| 수신 | s0:○ | ○○○ | 수신자 참조 | |
+| 제목 | s0:○ | OOO 안내 | | |
+| 본문 | s0:○ | (예시 문구) | 리스트로 여러 문단 | |
+| 붙임 | s0:○ | | | 마지막 "끝." |
+| 발신 명의 | — | — | 변경 안 함 | 학교 고유 정보 |
+```
+
+## 2. 공문 본문 뼈대 (edits.json 리스트 값으로 사용)
+
+```json
+[
+  "1. 관련: ○○교육청 ○○과-○○○○(2026. ○. ○.)",
+  "2. 위 호와 관련하여 ○○을 아래와 같이 운영하고자 합니다.",
+  "  가. 일시: 2026. ○. ○.(○) 14:00~16:00",
+  "  나. 장소: ○○",
+  "  다. 대상: ○○",
+  "  라. 내용: ○○",
+  "3. 각급학교에서는 ○○하여 주시기 바랍니다.",
+  "붙임  1. ○○ 운영 계획 1부.",
+  "      2. 참가 신청서 1부.  끝."
+]
+```
+들여쓰기·띄어쓰기 칸 수는 기관 양식 원문을 우선한다.
+
+## 3. 항목 기호 순서
+
+`1.` → `가.` → `1)` → `가)` → `(1)` → `(가)` → `①` → `㉮`
+
+## 4. 날짜·시간 표기
+
+| 구분 | 표기 |
+|---|---|
+| 날짜 | 2026. 9. 15.(화) |
+| 기간 | 2026. 9. 15.(화) ~ 9. 18.(금) |
+| 시간 | 14:00~16:00 |
+| 금액 | 금500,000원(금오십만원) — 기관 양식에 따름 |
+
+## 5. 전달 전 점검표
+
+```text
+- [ ] text 출력에 OOO·○○·양식 예시 문구가 의도치 않게 남지 않음
+- [ ] 날짜와 요일 직접 계산
+- [ ] 발신 명의·결재란·시행 번호·로고 변경 없음
+- [ ] 모르는 값은 지어내지 않고 빈칸 표시
+- [ ] 본문 끝 또는 붙임 끝에 "끝."
+- [ ] 채우지 못한 빈칸 목록 전달
+- [ ] "한글에서 열어 줄 간격·표 넘침 확인" 안내
+```
+
+## 6. 스크립트
+
+`scripts/hwpx_tool.py` (dump / fill / text). 사용법은 파일 상단 설명 참고.
+Claude 이외 환경(ChatGPT 코드 실행 등)에서도 Python 3 + lxml이 있으면 같은 명령으로 쓸 수 있다.
+
+
+---
+
+<!-- 참고 파일: scripts/hwpx_tool.py -->
+## 📎 참고 파일: `scripts/hwpx_tool.py`
+
+#!/usr/bin/env python3
+"""HWPX 양식 채우기 도구 (dump / fill / text).
+
+사용:
+  python hwpx_tool.py dump 양식.hwpx                     # 문단 id 목록
+  python hwpx_tool.py fill 양식.hwpx edits.json 결과.hwpx  # 문단 텍스트 교체
+  python hwpx_tool.py text 결과.hwpx                     # 결과 본문 텍스트 확인
+
+문단 id: "s<구역번호>:<문단번호>" — 구역(Contents/section*.xml) 안 모든 <hp:p>를 문서 순서대로 센 번호.
+표시: [표] = 표 셀 안 문단, [개체포함] = 표·그림 등 개체를 품은 문단 (리스트로 나눌 수 없음).
+
+edits.json: {"s0:5": "새 텍스트", "s0:9": ["첫 문단", "둘째 문단"]}
+  - 문자열: 해당 문단 텍스트 교체
+  - 리스트: 문단을 복제해 여러 문단으로 나눔
+
+지키는 규칙: 수정 문단의 <hp:linesegarray> 삭제, 첫 hp:t만 채우고 나머지 hp:t 비우기,
+mimetype 첫 항목·비압축, XML은 lxml로만 처리, header.xml·BinData·META-INF 미수정.
+"""
+import copy, json, re, sys, zipfile
+from lxml import etree
+
+HP = "http://www.hancom.co.kr/hwpml/2011/paragraph"
+OBJECT_TAGS = {"tbl", "pic", "container", "ole", "equation", "rect", "ellipse", "arc",
+               "polygon", "curve", "line", "connectLine", "textart", "video", "chart"}
+SECTION_RE = re.compile(r"^Contents/section(\d+)\.xml$")
+
+
+def local(el):
+    return etree.QName(el).localname if isinstance(el.tag, str) else ""
+
+
+def q(name):
+    return f"{{{HP}}}{name}"
+
+
+def own_runs(p):
+    return [c for c in p if local(c) == "run"]
+
+
+def own_ts(p):
+    return [t for r in own_runs(p) for t in r if local(t) == "t"]
+
+
+def has_object(p):
+    return any(local(c) in OBJECT_TAGS for r in own_runs(p) for c in r)
+
+
+def in_table(p):
+    return any(local(a) == "tc" for a in p.iterancestors())
+
+
+def p_text(p):
+    return "".join("".join(t.itertext()) for t in own_ts(p))
+
+
+def load_sections(path):
+    """{구역번호: (zip 이름, lxml tree)}"""
+    out = {}
+    with zipfile.ZipFile(path) as z:
+        for name in z.namelist():
+            m = SECTION_RE.match(name)
+            if m:
+                out[int(m.group(1))] = (name, etree.fromstring(z.read(name)).getroottree())
+    return dict(sorted(out.items()))
+
+
+def paragraphs(tree):
+    return [p for p in tree.iter(q("p"))]
+
+
+def set_text(p, text):
+    """첫 hp:t에 텍스트, 나머지 hp:t 비우기, linesegarray 삭제."""
+    ts = own_ts(p)
+    if not ts:
+        runs = own_runs(p)
+        run = runs[0] if runs else etree.SubElement(p, q("run"), charPrIDRef="0")
+        t = etree.SubElement(run, q("t"))
+        ts = [t]
+    for i, t in enumerate(ts):
+        for child in list(t):
+            t.remove(child)          # hp:tab, hp:lineBreak 등 하위 요소 정리
+        t.text = text if i == 0 else ""
+    for lsa in [c for c in p if local(c) == "linesegarray"]:
+        p.remove(lsa)
+
+
+def strip_for_copy(p):
+    """복제 문단에서 텍스트 외 요소(구역 설정·컨트롤 등) 제거."""
+    for r in own_runs(p):
+        for c in list(r):
+            if local(c) != "t":
+                r.remove(c)
+    for k in ("pageBreak", "columnBreak"):
+        if k in p.attrib:
+            p.set(k, "0")
+
+
+def cmd_dump(path):
+    for si, (_, tree) in load_sections(path).items():
+        for pi, p in enumerate(paragraphs(tree)):
+            tags = ("[표]" if in_table(p) else "") + ("[개체포함]" if has_object(p) else "")
+            print(f"s{si}:{pi}\t{tags}\t{p_text(p)}")
+
+
+def cmd_text(path):
+    for _, (_, tree) in load_sections(path).items():
+        for p in paragraphs(tree):
+            if not has_object(p):
+                print(p_text(p))
+
+
+def cmd_fill(src, edits_path, dst):
+    edits = json.load(open(edits_path, encoding="utf-8"))
+    sections = load_sections(src)
+    # 먼저 대상 문단을 모두 찾아 둔다 (리스트 복제로 번호가 밀리지 않게)
+    targets = []
+    for key, value in edits.items():
+        m = re.fullmatch(r"s(\d+):(\d+)", key)
+        if not m or int(m.group(1)) not in sections:
+            sys.exit(f"오류: 잘못된 문단 id {key}")
+        ps = paragraphs(sections[int(m.group(1))][1])
+        if int(m.group(2)) >= len(ps):
+            sys.exit(f"오류: 없는 문단 {key}")
+        targets.append((key, ps[int(m.group(2))], value))
+
+    for key, p, value in targets:
+        if isinstance(value, str):
+            set_text(p, value)
+        elif isinstance(value, list) and value and all(isinstance(v, str) for v in value):
+            if has_object(p):
+                sys.exit(f"오류: {key}는 [개체포함] 문단이라 리스트로 나눌 수 없습니다. 셀 안 문단 id를 쓰세요.")
+            template = copy.deepcopy(p)
+            strip_for_copy(template)
+            set_text(p, value[0])
+            anchor = p
+            for line in value[1:]:
+                np = copy.deepcopy(template)
+                set_text(np, line)
+                anchor.addnext(np)
+                anchor = np
+        else:
+            sys.exit(f"오류: {key} 값은 문자열 또는 문자열 리스트여야 합니다.")
+
+    changed = {name: etree.tostring(tree, xml_declaration=True, encoding="UTF-8", standalone=True)
+               for name, tree in sections.values()}
+    with zipfile.ZipFile(src) as zin, zipfile.ZipFile(dst, "w") as zout:
+        infos = zin.infolist()
+        infos.sort(key=lambda i: i.filename != "mimetype")       # mimetype 첫 항목
+        for info in infos:
+            data = changed.get(info.filename, zin.read(info.filename))
+            ctype = zipfile.ZIP_STORED if info.filename == "mimetype" else info.compress_type
+            zout.writestr(info.filename, data, compress_type=ctype)
+    print(f"저장: {dst} (수정 {len(targets)}건)")
+
+
+def main():
+    a = sys.argv[1:]
+    if len(a) == 2 and a[0] == "dump":
+        cmd_dump(a[1])
+    elif len(a) == 2 and a[0] == "text":
+        cmd_text(a[1])
+    elif len(a) == 4 and a[0] == "fill":
+        cmd_fill(a[1], a[2], a[3])
+    else:
+        print(__doc__)
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()
+
 
 ---
 

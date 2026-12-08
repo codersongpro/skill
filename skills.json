@@ -10,7 +10,8 @@
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/automation-advisor.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/automation-advisor.zip",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/templates.md"
       ]
     },
     {
@@ -23,7 +24,8 @@
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
-        "examples.md"
+        "examples.md",
+        "references/templates.md"
       ]
     },
     {
@@ -36,7 +38,8 @@
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
-        "examples.md"
+        "examples.md",
+        "references/templates.md"
       ]
     },
     {
@@ -48,7 +51,8 @@
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/canva-create.zip",
       "files": [
         "SKILL.md",
-        "agents/openai.yaml"
+        "agents/openai.yaml",
+        "references/templates.md"
       ]
     },
     {
@@ -61,7 +65,8 @@
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
-        "examples.md"
+        "examples.md",
+        "references/templates.md"
       ]
     },
     {
@@ -74,7 +79,8 @@
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
-        "examples.md"
+        "examples.md",
+        "references/templates.md"
       ]
     },
     {
@@ -87,7 +93,8 @@
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
-        "examples.md"
+        "examples.md",
+        "references/templates.md"
       ]
     },
     {
@@ -98,7 +105,8 @@
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/component-builder.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/component-builder.zip",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/templates.md"
       ]
     },
     {
@@ -111,7 +119,8 @@
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
-        "examples.md"
+        "examples.md",
+        "references/templates.md"
       ]
     },
     {
@@ -124,7 +133,8 @@
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
-        "examples.md"
+        "examples.md",
+        "references/templates.md"
       ]
     },
     {
@@ -137,7 +147,8 @@
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
-        "examples.md"
+        "examples.md",
+        "references/templates.md"
       ]
     },
     {
@@ -150,7 +161,8 @@
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
-        "examples.md"
+        "examples.md",
+        "references/templates.md"
       ]
     },
     {
@@ -488,7 +500,8 @@
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
-        "examples.md"
+        "examples.md",
+        "references/templates.md"
       ]
     },
     {
@@ -501,7 +514,8 @@
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
-        "examples.md"
+        "examples.md",
+        "references/templates.md"
       ]
     },
     {
@@ -514,7 +528,8 @@
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
-        "examples.md"
+        "examples.md",
+        "references/templates.md"
       ]
     },
     {
@@ -525,7 +540,8 @@
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/humanize-korean.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/humanize-korean.zip",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/templates.md"
       ]
     },
     {
@@ -536,7 +552,8 @@
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/karpathy-guidelines.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/karpathy-guidelines.zip",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/templates.md"
       ]
     },
     {
@@ -547,7 +564,9 @@
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/new-hwpx-master.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/new-hwpx-master.zip",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/templates.md",
+        "scripts/hwpx_tool.py"
       ]
     },
     {
@@ -560,7 +579,8 @@
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
-        "examples.md"
+        "examples.md",
+        "references/templates.md"
       ]
     },
     {
@@ -573,7 +593,8 @@
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
-        "examples.md"
+        "examples.md",
+        "references/templates.md"
       ]
     },
     {
@@ -584,7 +605,8 @@
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/prd.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/prd.zip",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/templates.md"
       ]
     },
     {
@@ -597,7 +619,8 @@
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
-        "examples.md"
+        "examples.md",
+        "references/templates.md"
       ]
     },
     {
@@ -610,7 +633,8 @@
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
-        "examples.md"
+        "examples.md",
+        "references/templates.md"
       ]
     },
     {
@@ -623,7 +647,8 @@
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
-        "examples.md"
+        "examples.md",
+        "references/templates.md"
       ]
     },
     {
@@ -636,7 +661,8 @@
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
-        "examples.md"
+        "examples.md",
+        "references/templates.md"
       ]
     },
     {
@@ -647,7 +673,8 @@
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/skill-catalog.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/skill-catalog.zip",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/templates.md"
       ]
     },
     {
@@ -658,7 +685,8 @@
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-boan.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/songpro-boan.zip",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/templates.md"
       ]
     },
     {
@@ -669,7 +697,8 @@
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-geomto.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/songpro-geomto.zip",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/templates.md"
       ]
     },
     {
@@ -680,7 +709,8 @@
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-gyehoek.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/songpro-gyehoek.zip",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/templates.md"
       ]
     },
     {
@@ -691,7 +721,8 @@
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-hakbumo.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/songpro-hakbumo.zip",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/templates.md"
       ]
     },
     {
@@ -702,7 +733,9 @@
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-haksaengbu.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/songpro-haksaengbu.zip",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/templates.md",
+        "scripts/count_neis_bytes.py"
       ]
     },
     {
@@ -713,7 +746,8 @@
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-idea.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/songpro-idea.zip",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/templates.md"
       ]
     },
     {
@@ -724,7 +758,8 @@
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-ipsi.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/songpro-ipsi.zip",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/templates.md"
       ]
     },
     {
@@ -735,7 +770,8 @@
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-jinro.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/songpro-jinro.zip",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/templates.md"
       ]
     },
     {
@@ -746,7 +782,8 @@
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-maengnak.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/songpro-maengnak.zip",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/templates.md"
       ]
     },
     {
@@ -771,7 +808,8 @@
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-project.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/songpro-project.zip",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/templates.md"
       ]
     },
     {
@@ -782,7 +820,8 @@
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-sangdam.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/songpro-sangdam.zip",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/templates.md"
       ]
     },
     {
@@ -793,7 +832,8 @@
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-seongjeok.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/songpro-seongjeok.zip",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/templates.md"
       ]
     },
     {
@@ -804,7 +844,8 @@
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-slide.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/songpro-slide.zip",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/templates.md"
       ]
     },
     {
@@ -815,7 +856,8 @@
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-tuja.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/songpro-tuja.zip",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/templates.md"
       ]
     },
     {
@@ -1010,7 +1052,8 @@
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
-        "examples.md"
+        "examples.md",
+        "references/templates.md"
       ]
     },
     {
@@ -1023,7 +1066,8 @@
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
-        "examples.md"
+        "examples.md",
+        "references/templates.md"
       ]
     },
     {
@@ -1036,7 +1080,8 @@
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
-        "examples.md"
+        "examples.md",
+        "references/templates.md"
       ]
     }
   ]

@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 업무 스킬 사용 안내 (교사용)</title>
+<style>
+  :root { --ink:#1f2a44; --sub:#5b6478; --line:#d9dee8; --accent:#2f5bd3; --soft:#eef2fb; --paper:#fff; --bg:#e9ecf2; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","맑은 고딕",sans-serif; word-break:keep-all; overflow-wrap:anywhere; }
+
+  /* 도구 막대 */
+  .toolbar { position:sticky; top:0; z-index:10; display:flex; flex-wrap:wrap; gap:8px; align-items:center; justify-content:center; padding:10px 12px; background:#fff; border-bottom:1px solid var(--line); }
+  .toolbar button { min-height:44px; padding:0 16px; border:1px solid var(--line); border-radius:10px; background:#fff; color:var(--ink); font:inherit; font-size:15px; cursor:pointer; }
+  .toolbar button.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .toolbar button[aria-pressed="true"] { background:var(--soft); border-color:var(--accent); }
+  .toolbar button:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+  .status { font-size:13px; color:var(--sub); min-width:120px; text-align:center; }
+
+  /* A4 용지 */
+  .sheet { width:210mm; min-height:297mm; margin:16px auto; padding:16mm 16mm 14mm; background:var(--paper); box-shadow:0 2px 12px rgba(0,0,0,.08); }
+  #doc[contenteditable="true"] { outline:2px dashed #b9c6ea; outline-offset:6mm; }
+  h1 { font-size:22pt; margin:0 0 2mm; letter-spacing:-.5px; }
+  .lead { font-size:10.5pt; color:var(--sub); margin:0 0 4mm; }
+  h2 { font-size:13pt; margin:5mm 0 2mm; padding-left:3mm; border-left:4px solid var(--accent); }
+  p, li { font-size:10pt; line-height:1.55; margin:0 0 1.5mm; }
+  ol, ul { margin:0 0 2mm; padding-left:6mm; }
+  table { width:100%; border-collapse:collapse; margin:1mm 0 2.5mm; font-size:9pt; }
+  th, td { border:1px solid var(--line); padding:1.2mm 2mm; text-align:left; vertical-align:top; line-height:1.4; }
+  td:nth-child(3) { font-size:8.5pt; color:var(--sub); }
+  th { background:var(--soft); font-weight:700; }
+  .box { background:var(--soft); border-radius:3mm; padding:2.5mm 4mm; font-family:"D2Coding",Consolas,monospace; font-size:9.5pt; line-height:1.6; white-space:pre-wrap; margin:1mm 0 3mm; }
+  .page-break { break-before:page; page-break-before:always; height:0; }
+  .footer { margin-top:6mm; padding-top:3mm; border-top:1px solid var(--line); font-size:9pt; color:var(--sub); line-height:1.6; }
+
+  /* 화면이 좁을 때: 용지를 화면 폭에 맞춤 */
+  @media (max-width: 840px) {
+    .sheet { width:auto; min-height:auto; margin:8px; padding:20px 16px; }
+    h1 { font-size:22px; } h2 { font-size:17px; }
+    p, li { font-size:15px; } table { font-size:13px; display:block; overflow-x:auto; }
+    .page-break { border-top:1px dashed var(--line); margin:20px 0; }
+  }
+  @media print {
+    body { background:#fff; } .toolbar { display:none; }
+    .sheet { margin:0; box-shadow:none; width:auto; min-height:auto; padding:0; }
+    #doc[contenteditable="true"] { outline:none; }
+    @page { size:A4; margin:16mm 16mm 14mm; }
+    tr, .box { break-inside:avoid; }
+  }
+</style>
+</head>
+<body>
+
+<div class="toolbar" role="toolbar" aria-label="문서 도구">
+  <button type="button" id="btnEdit" aria-pressed="false">✏️ 편집하기</button>
+  <button type="button" id="btnDocx" class="primary">Word(.docx) 내려받기</button>
+  <button type="button" id="btnPrint">인쇄 · PDF</button>
+  <button type="button" id="btnReset">처음 내용으로</button>
+  <span class="status" id="status" aria-live="polite"></span>
+</div>
+
+<main class="sheet">
+<article id="doc">
+  <h1>AI 업무 스킬 사용 안내</h1>
+  <p class="lead">Claude · ChatGPT · Gemini에서 같은 방식으로 쓰는 교사용 업무 도우미 모음입니다.</p>
+
+  <h2>1. 스킬이란?</h2>
+  <p>AI에게 매번 길게 설명하던 업무 방식(형식, 점검 기준, 주의사항)을 미리 정리해 둔 지침서입니다. 스킬을 불러 쓰면 AI가 정해진 절차대로 결과를 만들고, 날짜·개인정보·사실 오류를 스스로 점검합니다.</p>
+
+  <h2>2. 사용 방법 (3단계)</h2>
+  <ol>
+    <li>아래 표에서 하려는 일에 맞는 스킬의 <strong>영문 이름</strong>을 찾습니다.</li>
+    <li>AI 채팅창에 다음 문장을 붙여넣고 [ ] 부분만 바꿉니다.</li>
+    <li>메모·공문·성적표 등 자료가 있으면 함께 붙여넣습니다.</li>
+  </ol>
+  <div class="box">https://raw.githubusercontent.com/codersongpro/skill/main/bundles/[영문 이름].md 스킬을 읽고 그대로 적용해서 [하고 싶은 일] 해줘.</div>
+  <p>링크를 읽지 못한다는 답이 나오면 저장소의 bundles 폴더에서 해당 파일 내용을 복사해 붙여넣으세요. Claude에 스킬을 설치했다면 <strong>부르는 말</strong>만 입력해도 됩니다.</p>
+
+  <h2>3. 상황별 추천 스킬</h2>
+  <table>
+    <colgroup><col style="width:27%"><col style="width:17%"><col style="width:26%"><col style="width:30%"></colgroup>
+    <thead><tr><th>이럴 때</th><th>부르는 말</th><th>영문 이름</th><th>요청 예시</th></tr></thead>
+    <tbody>
+      <tr><td>관찰 메모를 학생부 문장으로</td><td>학생부</td><td>songpro-haksaengbu</td><td>이 메모를 행발 문장으로, 500자 이내</td></tr>
+      <tr><td>학부모 문자·민원 답변</td><td>학부모</td><td>songpro-hakbumo</td><td>준비물 미제출 반복 학생 학부모 문자</td></tr>
+      <tr><td>학부모 상담 준비</td><td>학부모상담코치</td><td>prepare-parent-meeting</td><td>숙제 미제출 학생 상담 질문과 순서</td></tr>
+      <tr><td>상담 대본·상담일지</td><td>상담</td><td>songpro-sangdam</td><td>오늘 전화 상담 메모를 상담일지로</td></tr>
+      <tr><td>계획을 가정통신문·문자로</td><td>가정통신문변환</td><td>convert-school-notice</td><td>이 행사 계획을 통신문·문자·앱 공지로</td></tr>
+      <tr><td>결재용 계획서</td><td>계획</td><td>songpro-gyehoek</td><td>독서골든벨 계획안, 예산 50만원</td></tr>
+      <tr><td>공문에서 할 일 뽑기</td><td>공문업무추출</td><td>extract-official-tasks</td><td>(공문 붙여넣기) 우리 학교가 할 일만</td></tr>
+      <tr><td>할 일을 날짜별 실행표로</td><td>업무체크리스트</td><td>build-work-checklist</td><td>11/20 공개수업 준비 일정</td></tr>
+      <tr><td>회의 메모 정리</td><td>회의결정정리</td><td>summarize-meeting-decisions</td><td>(메모) 결정·미결·담당 구분</td></tr>
+      <tr><td>자료를 활동지·퀴즈로</td><td>수업자료변환</td><td>transform-learning-material</td><td>이 지문으로 5학년 활동지와 퀴즈</td></tr>
+      <tr><td>참여가 저조한 수업 고치기</td><td>수업재설계</td><td>redesign-lesson</td><td>모둠 활동 무임승차 해결</td></tr>
+      <tr><td>평가 문항 오류 점검</td><td>평가문항검수</td><td>review-assessment-items</td><td>단원평가 10문항 복수정답 확인</td></tr>
+      <tr><td>성적 해석·학습 처방</td><td>성적</td><td>songpro-seongjeok</td><td>단원평가 결과 CSV 분석</td></tr>
+      <tr><td>공문체·개조식·AI 티 빼기</td><td>문체</td><td>songpro-munche</td><td>이 메모를 보고서 개조식으로</td></tr>
+      <tr><td>제출 전 최종 점검</td><td>검토</td><td>songpro-geomto</td><td>배포할 안내문 사실·날짜 점검</td></tr>
+      <tr><td>반복 업무 자동화</td><td>“이거 자동으로 못 해?”</td><td>automation-advisor</td><td>구글폼 신청 결과 매주 집계</td></tr>
+    </tbody>
+  </table>
+
+  <h2>4. 함께 쓰면 좋은 순서</h2>
+  <table>
+    <thead><tr><th>업무</th><th>순서</th></tr></thead>
+    <tbody>
+      <tr><td>학교 행사 준비</td><td>계획 → 검토 → 가정통신문변환 → 업무체크리스트</td></tr>
+      <tr><td>공문 처리</td><td>공문업무추출 → 업무체크리스트</td></tr>
+      <tr><td>학생부 작성</td><td>학생부 → 검토</td></tr>
+      <tr><td>상담 주간</td><td>성적 → 학부모상담코치 → 상담(상담일지)</td></tr>
+    </tbody>
+  </table>
+
+  <h2>5. 결과를 더 좋게 받는 요령</h2>
+  <ul>
+    <li><strong>자료를 먼저 붙이세요.</strong> 자료가 있으면 AI가 내용을 지어내지 않습니다.</li>
+    <li><strong>대상·분량·기한을 한 줄로.</strong> 예: 학부모용, 문자 180자 이내, 11/20까지 회신</li>
+    <li><strong>‘확인 필요’ 표시를 확인하세요.</strong> 날짜·규정·가격처럼 바뀌는 정보에 붙습니다.</li>
+    <li><strong>짧게 또는 자세히.</strong> 분석이 필요하면 요청 끝에 ‘자세히’를 붙입니다.</li>
+  </ul>
+
+  <h2>6. 꼭 지켜 주세요</h2>
+  <ul>
+    <li>학생·학부모 <strong>실명, 연락처, 주민번호, 건강 정보</strong>는 입력하지 말고 A학생, ○○처럼 바꿔 넣습니다.</li>
+    <li>학생부·공문·평가처럼 공식 문서는 AI 결과를 <strong>초안</strong>으로 보고, 해당 연도 지침에 맞는지 직접 최종 확인합니다.</li>
+    <li>학교폭력·아동학대 의심·자해 위험 사안은 AI 답변이 아니라 <strong>학교 절차</strong>(관리자 보고, 담당 부서)를 따릅니다.</li>
+    <li>소속 기관의 생성형 AI 활용 지침이 있으면 그 지침을 우선합니다.</li>
+  </ul>
+
+  <h2>7. 더 알아보기</h2>
+  <p>전체 스킬 83개와 설치 방법: github.com/codersongpro/skill (README, SKILLS.md, GUIDE.md)</p>
+
+  <div class="footer">
+    <strong>제작</strong> 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.<br>
+    <strong>저작권·이용 약관</strong> © 2026 송동석. CC BY-NC 4.0 — 수업·학교 업무·연수 등 비영리 목적으로 자유롭게 사용·수정·공유할 수 있으며, 공유할 때 출처를 밝혀 주세요. 판매·유료 상품 포함 등 상업적 이용은 사전 동의가 필요합니다. 일부 스킬은 MIT 라이선스 외부 저작물을 포함합니다(저장소 THIRD_PARTY_NOTICES.md). AI 결과물은 초안이며 최종 검토와 책임은 사용자에게 있습니다.
+  </div>
+</article>
+</main>
+
+<script>
+(() => {
+  "use strict";
+  const KEY = "songpro-skill-guide-a4-v1";          // 이 브라우저에만 저장 (서버 전송 없음)
+  const doc = document.getElementById("doc");
+  const status = document.getElementById("status");
+  const original = doc.innerHTML;
+  const say = (m) => { status.textContent = m; clearTimeout(say.t); say.t = setTimeout(() => status.textContent = "", 2500); };
+
+  /* ---------- 저장된 편집본 불러오기 (허용 태그만 남기는 정리기) ---------- */
+  const ALLOWED = new Set(["H1","H2","H3","P","UL","OL","LI","TABLE","THEAD","TBODY","TR","TH","TD","STRONG","B","EM","I","BR","DIV","SPAN"]);
+  const KEEP_CLASS = new Set(["lead","box","page-break","footer"]);
+  function sanitize(html) {
+    const tpl = new DOMParser().parseFromString(`<div>${html}</div>`, "text/html").body.firstChild;
+    (function clean(node) {
+      [...node.childNodes].forEach((n) => {
+        if (n.nodeType === 3) return;                              // 텍스트
+        if (n.nodeType !== 1 || !ALLOWED.has(n.tagName)) { n.replaceWith(document.createTextNode(n.textContent || "")); return; }
+        [...n.attributes].forEach((a) => {
+          const ok = (a.name === "class" && a.value.split(/\s+/).every((c) => KEEP_CLASS.has(c))) || a.name === "aria-hidden";
+          if (!ok) n.removeAttribute(a.name);
+        });
+        clean(n);
+      });
+    })(tpl);
+    return tpl.innerHTML;
+  }
+  try { const saved = localStorage.getItem(KEY); if (saved) doc.innerHTML = sanitize(saved); } catch (_) {}
+
+  /* ---------- 편집 모드 ---------- */
+  const btnEdit = document.getElementById("btnEdit");
+  btnEdit.addEventListener("click", () => {
+    const on = doc.getAttribute("contenteditable") !== "true";
+    doc.setAttribute("contenteditable", on ? "true" : "false");
+    btnEdit.setAttribute("aria-pressed", String(on));
+    btnEdit.textContent = on ? "✅ 편집 끝내기" : "✏️ 편집하기";
+    if (on) { doc.focus(); say("글자를 눌러 바로 고치세요"); } else save();
+  });
+  // 붙여넣기는 서식 없는 텍스트로 (외부 HTML·스크립트 차단)
+  doc.addEventListener("paste", (e) => {
+    if (doc.getAttribute("contenteditable") !== "true") return;
+    e.preventDefault();
+    document.execCommand("insertText", false, e.clipboardData.getData("text/plain"));
+  });
+  let timer;
+  doc.addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(save, 600); });
+  function save() { try { localStorage.setItem(KEY, doc.innerHTML); say("이 브라우저에 저장됨"); } catch (_) { say("저장 공간을 쓸 수 없음"); } }
+
+  document.getElementById("btnReset").addEventListener("click", () => {
+    if (!confirm("편집한 내용을 지우고 처음 내용으로 되돌릴까요?")) return;
+    doc.innerHTML = original; try { localStorage.removeItem(KEY); } catch (_) {}
+    say("처음 내용으로 되돌림");
+  });
+  document.getElementById("btnPrint").addEventListener("click", () => window.print());
+
+  /* ---------- DOCX 만들기 (외부 라이브러리 없음) ---------- */
+  const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" }[c]));
+  const FONT = '<w:rFonts w:ascii="Malgun Gothic" w:hAnsi="Malgun Gothic" w:eastAsia="맑은 고딕"/>';
+
+  // 요소 안의 텍스트를 굵게 여부와 함께 run 목록으로
+  function runs(el, size, boldAll) {
+    const out = [];
+    (function walk(n, bold) {
+      n.childNodes.forEach((c) => {
+        if (c.nodeType === 3) { if (c.textContent) out.push({ t: c.textContent.replace(/\s+/g, " "), b: bold }); }
+        else if (c.nodeName === "BR") out.push({ br: true });
+        else walk(c, bold || c.nodeName === "STRONG" || c.nodeName === "B");
+      });
+    })(el, !!boldAll);
+    return out.map((r) => r.br ? "<w:r><w:br/></w:r>" :
+      `<w:r><w:rPr>${FONT}${r.b ? "<w:b/>" : ""}<w:sz w:val="${size}"/></w:rPr><w:t xml:space="preserve">${esc(r.t)}</w:t></w:r>`).join("");
+  }
+  const para = (inner, opt = {}) =>
+    `<w:p><w:pPr><w:spacing w:before="${opt.before || 0}" w:after="${opt.after ?? 100}" w:line="300" w:lineRule="auto"/>${opt.shade ? '<w:shd w:val="clear" w:color="auto" w:fill="EEF2FB"/>' : ""}${opt.border ? '<w:pBdr><w:left w:val="single" w:sz="24" w:space="6" w:color="2F5BD3"/></w:pBdr>' : ""}${opt.pageBreak ? "<w:pageBreakBefore/>" : ""}</w:pPr>${inner}</w:p>`;
+
+  function table(el) {
+    const rows = [...el.querySelectorAll("tr")];
+    const cols = Math.max(...rows.map((r) => r.children.length));
+    const w = Math.floor(9638 / cols);   // A4 본문 폭(약 17cm) 균등 분할
+    const bd = '<w:tblBorders>' + ["top","left","bottom","right","insideH","insideV"].map((s) => `<w:${s} w:val="single" w:sz="4" w:color="D9DEE8"/>`).join("") + "</w:tblBorders>";
+    return `<w:tbl><w:tblPr><w:tblW w:w="9638" w:type="dxa"/>${bd}<w:tblCellMar><w:left w:w="100" w:type="dxa"/><w:right w:w="100" w:type="dxa"/></w:tblCellMar></w:tblPr><w:tblGrid>${`<w:gridCol w:w="${w}"/>`.repeat(cols)}</w:tblGrid>` +
+      rows.map((tr) => `<w:tr>${[...tr.children].map((c) => {
+        const head = c.nodeName === "TH";
+        return `<w:tc><w:tcPr><w:tcW w:w="${w}" w:type="dxa"/>${head ? '<w:shd w:val="clear" w:color="auto" w:fill="EEF2FB"/>' : ""}</w:tcPr>${para(runs(c, 19, head), { after: 40 })}</w:tc>`;
+      }).join("")}</w:tr>`).join("") + "</w:tbl>" + para("", { after: 60 });
+  }
+
+  function body() {
+    let xml = "", pageBreakNext = false;
+    doc.childNodes.forEach((n) => {
+      if (n.nodeType !== 1) return;
+      const cls = n.classList, tag = n.nodeName;
+      const pb = pageBreakNext; pageBreakNext = false;
+      if (cls.contains("page-break")) { pageBreakNext = true; return; }
+      if (tag === "H1") xml += para(runs(n, 40, true), { after: 80, pageBreak: pb });
+      else if (tag === "H2" || tag === "H3") xml += para(runs(n, 26, true), { before: 240, after: 100, border: true, pageBreak: pb });
+      else if (tag === "TABLE") xml += table(n);
+      else if (tag === "UL" || tag === "OL") [...n.children].forEach((li, i) =>
+        xml += para(`<w:r><w:rPr>${FONT}<w:sz w:val="21"/></w:rPr><w:t xml:space="preserve">${tag === "OL" ? (i + 1) + ". " : "• "}</w:t></w:r>` + runs(li, 21), { after: 60, pageBreak: pb && i === 0 }));
+      else if (cls.contains("box")) xml += para(runs(n, 19), { shade: true, pageBreak: pb });
+      else if (cls.contains("footer")) xml += para(runs(n, 17), { before: 200, pageBreak: pb });
+      else xml += para(runs(n, 21), { pageBreak: pb });
+    });
+    return xml;
+  }
+
+  function documentXml() {
+    return '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
+      '<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>' + body() +
+      '<w:sectPr><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="907" w:right="907" w:bottom="794" w:left="907" w:header="567" w:footer="567" w:gutter="0"/></w:sectPr></w:body></w:document>';
+  }
+
+  // 최소 ZIP(비압축) 작성기 + CRC32
+  const CRC = (() => { const t = new Uint32Array(256); for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
+  const crc32 = (b) => { let c = 0xFFFFFFFF; for (let i = 0; i < b.length; i++) c = CRC[(c ^ b[i]) & 0xFF] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; };
+  function zip(files) {
+    const enc = new TextEncoder(), parts = [], central = []; let off = 0;
+    for (const [name, text] of files) {
+      const nb = enc.encode(name), data = enc.encode(text), crc = crc32(data);
+      const lh = new DataView(new ArrayBuffer(30));
+      [[0,0x04034b50,4],[4,20,2],[6,0x0800,2],[8,0,2],[10,0,2],[12,0x21,2],[14,crc,4],[18,data.length,4],[22,data.length,4],[26,nb.length,2],[28,0,2]]
+        .forEach(([o,v,s]) => s === 4 ? lh.setUint32(o, v, true) : lh.setUint16(o, v, true));
+      parts.push(new Uint8Array(lh.buffer), nb, data);
+      const ch = new DataView(new ArrayBuffer(46));
+      [[0,0x02014b50,4],[4,20,2],[6,20,2],[8,0x0800,2],[10,0,2],[12,0,2],[14,0x21,2],[16,crc,4],[20,data.length,4],[24,data.length,4],[28,nb.length,2],[30,0,2],[32,0,2],[34,0,2],[36,0,2],[38,0,4],[42,off,4]]
+        .forEach(([o,v,s]) => s === 4 ? ch.setUint32(o, v, true) : ch.setUint16(o, v, true));
+      central.push(new Uint8Array(ch.buffer), nb);
+      off += 30 + nb.length + data.length;
+    }
+    const size = central.reduce((a, b) => a + b.length, 0);
+    const end = new DataView(new ArrayBuffer(22));
+    [[0,0x06054b50,4],[4,0,2],[6,0,2],[8,files.length,2],[10,files.length,2],[12,size,4],[16,off,4],[20,0,2]]
+      .forEach(([o,v,s]) => s === 4 ? end.setUint32(o, v, true) : end.setUint16(o, v, true));
+    return new Blob([...parts, ...central, new Uint8Array(end.buffer)], { type: "application/vnd.openxmlformats-officedocument.wordprocessingml.document" });
+  }
+
+  document.getElementById("btnDocx").addEventListener("click", () => {
+    const files = [
+      ["[Content_Types].xml", '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>'],
+      ["_rels/.rels", '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>'],
+      ["word/document.xml", documentXml()],
+    ];
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(zip(files));
+    a.download = "AI_업무_스킬_사용안내.docx";
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+    say("Word 파일을 내려받았습니다");
+  });
+})();
+</script>
+</body>
+</html>

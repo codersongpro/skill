@@ -2,6 +2,8 @@
 
 Claude·ChatGPT·Gemini 어디서든 **이 저장소 링크만 주면** 바로 쓸 수 있는 개인 스킬 83개입니다.
 
+- 🧭 상황별 스킬 안내문: [GUIDE.md](GUIDE.md)
+- 🖨 동료 교사 배포용 A4 안내문: [docs/guide-a4.html](docs/guide-a4.html) (내려받아 브라우저로 열기 → 화면에서 수정 → Word·PDF 저장)
 - 📋 전체 목록: [SKILLS.md](SKILLS.md)
 - 🤖 AI가 읽는 사용 규칙: [AGENTS.md](AGENTS.md)
 - 🗂 프로그램용 인덱스: [skills.json](skills.json)
@@ -67,11 +69,15 @@ git clone https://github.com/codersongpro/skill.git $HOME\songpro-skill; New-Ite
 ## 4. 폴더 구조
 
 ```text
-skills/<이름>/SKILL.md   원본 스킬 (Claude 스킬 표준 형식, 참고 파일 포함)
+skills/<이름>/SKILL.md   원본 스킬 (Claude 스킬 표준 형식)
+skills/<이름>/references/ 템플릿·점검표·예시 (모든 스킬)
+skills/<이름>/scripts/    실행 도구 (학생부 바이트 계산, HWPX 채우기)
 bundles/<이름>.md        단일 파일 번들 – ChatGPT·Gemini용
 dist/<이름>.zip          Claude.ai 업로드용 zip
 SKILLS.md / skills.json  자동 생성 목록
 AGENTS.md                AI용 사용 규칙
+GUIDE.md                 상황별 스킬 안내문
+docs/guide-a4.html       배포용 A4 안내문 (편집·Word 저장)
 scripts/build.py         목록·번들·zip 재생성 스크립트
 ```
 
