@@ -197,9 +197,15 @@ UI 주제의 질문이 곧 시각적 질문은 아니다. "여기서 '개성'은
 - 원문의 시각 도우미 서버는 이 저장소에 없다. 시각적 질문이 생기면 HTML 아티팩트나 간단한 도식(표, ASCII, Mermaid)으로 대신 보여 주고, 그렇게 대체했다고 한 줄 알린다.
 - 파일 저장·git 커밋을 할 수 없는 채팅 환경이면 명세를 하나의 마크다운 블록으로 주고 저장 경로를 안내한다.
 
-## 이 저장소에 없는 보조 파일
+## 보조 자료
 
-원문이 가리키는 보조 파일 `visual-companion.md`은 이 저장소에 들어 있지 않습니다. 원문에서 그 파일을 읽으라고 하면 건너뛰지 말고, 원문 본문에 있는 설명만으로 같은 목적을 이루고 필요하면 사용자에게 해당 파일이 있는지 묻습니다.
+이 스킬의 영어 원문과 같은 커밋에서 보조 자료를 확인했습니다.
+
+- [`references/spec-document-reviewer-prompt.md`](references/spec-document-reviewer-prompt.md)
+
+시각 도우미는 [설치형 visual-companion.md](https://github.com/obra/superpowers/blob/b36e0829c6d0140e93cfef2ca599b1b07d4a7797/skills/brainstorming/visual-companion.md)와 [같은 버전의 실행 도구](https://github.com/obra/superpowers/tree/b36e0829c6d0140e93cfef2ca599b1b07d4a7797/skills/brainstorming/scripts)가 함께 필요합니다. 실행할 수 없는 환경에서는 대화 안에서 저해상도 화면 구조나 비교안을 보여 줍니다.
+
+[같은 버전의 원본 디렉터리](https://github.com/obra/superpowers/tree/b36e0829c6d0140e93cfef2ca599b1b07d4a7797/skills/brainstorming) · [라이선스](https://github.com/obra/superpowers/blob/b36e0829c6d0140e93cfef2ca599b1b07d4a7797/LICENSE)
 
 ## 원문
 

@@ -89,7 +89,7 @@ metadata:
 A학생, 초등 5학년 수업 관찰 기록 초안입니다. 9/3 두 자료의 출처를 비교하고 차이를 표시함. 9/10 친구 설명을 듣고 본인 비교표의 근거 칸을 수정함. 2문장으로 써 주세요. 공식 지침은 제공하지 않았습니다.
 ```
 
-다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](examples.md)를 참조합니다.
+다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/write-student-observations/examples.md)를 참조합니다.
 
 ## 참고 파일
 

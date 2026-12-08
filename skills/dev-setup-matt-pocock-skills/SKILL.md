@@ -29,7 +29,15 @@ metadata:
 
 이 스킬의 실제 절차는 `references/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
 
-원문이 가리키는 보조 파일 `domain.md`, `issue-tracker-github.md`, `issue-tracker-gitlab.md`, `issue-tracker-local.md`, `triage-labels.md`은 이 저장소에 들어 있지 않습니다. 원문에서 그 파일을 읽으라고 하면 건너뛰지 말고, 원문 본문에 있는 설명만으로 같은 목적을 이루고 필요하면 사용자에게 해당 파일이 있는지 묻습니다.
+이 스킬의 영어 원문과 같은 커밋에서 보조 자료를 확인했습니다.
+
+- [`references/domain.md`](references/domain.md)
+- [`references/issue-tracker-github.md`](references/issue-tracker-github.md)
+- [`references/issue-tracker-gitlab.md`](references/issue-tracker-gitlab.md)
+- [`references/issue-tracker-local.md`](references/issue-tracker-local.md)
+- [`references/triage-labels.md`](references/triage-labels.md)
+
+[같은 버전의 원본 디렉터리](https://github.com/mattpocock/skills/tree/5c89081d4bbeb3d039a42093653f90bb698d780e/skills/engineering/setup-matt-pocock-skills) · [라이선스](https://github.com/mattpocock/skills/blob/5c89081d4bbeb3d039a42093653f90bb698d780e/LICENSE)
 
 ## 최소 인터뷰와 입력 검증
 

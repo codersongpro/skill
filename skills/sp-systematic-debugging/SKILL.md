@@ -225,7 +225,16 @@ metadata:
 
 ## 보조 기법
 
-원문 저장소에는 `root-cause-tracing.md`(호출 스택을 거슬러 원래 발생 지점 찾기), `defense-in-depth.md`(원인을 찾은 뒤 여러 계층에 검증 추가), `condition-based-waiting.md`(임의 대기 시간 대신 조건 확인 반복) 문서가 있다. 이 저장소에는 포함하지 않았다. 필요한 내용은 위 1단계 5번과 4단계에 요약되어 있다.
+이 스킬의 영어 원문과 같은 커밋에서 보조 자료를 확인했습니다.
+
+- [`references/root-cause-tracing.md`](references/root-cause-tracing.md)
+- [`references/defense-in-depth.md`](references/defense-in-depth.md)
+- [`references/condition-based-waiting.md`](references/condition-based-waiting.md)
+- [`references/condition-based-waiting-example.ts`](references/condition-based-waiting-example.ts)
+
+대기 예제는 조건 대기 문서와 함께 읽습니다. 실제 수정 전에는 재현 및 검증 범위에 맞는 입력을 사용합니다.
+
+[같은 버전의 원본 디렉터리](https://github.com/obra/superpowers/tree/c74782ead66b8ded584d9b9cf64dcba95457f320/skills/systematic-debugging) · [라이선스](https://github.com/obra/superpowers/blob/c74782ead66b8ded584d9b9cf64dcba95457f320/LICENSE)
 
 ## 환경 차이
 

@@ -875,6 +875,13 @@ Tech startups, software launches, innovation showcases, AI/ML presentations, dig
 
 ---
 
+## 📎 다운로드용 참고 파일
+
+- [`references/theme-showcase.pdf`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-landing/references/theme-showcase.pdf)
+
+
+---
+
 # 저작권 및 이용 약관: songpro-landing
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.

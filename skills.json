@@ -179,7 +179,8 @@
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/critique.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/critique.zip",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/four-way-example.md"
       ]
     },
     {
@@ -220,6 +221,7 @@
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
+        "references/PHASE-BOUNDARIES.md",
         "references/original-en.md"
       ]
     },
@@ -246,6 +248,8 @@
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
+        "references/DEEPENING.md",
+        "references/DESIGN-IT-TWICE.md",
         "references/original-en.md"
       ]
     },
@@ -259,7 +263,8 @@
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
-        "references/original-en.md"
+        "references/original-en.md",
+        "scripts/hitl-loop.template.sh"
       ]
     },
     {
@@ -272,6 +277,8 @@
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
+        "references/ADR-FORMAT.md",
+        "references/CONTEXT-FORMAT.md",
         "references/original-en.md"
       ]
     },
@@ -350,6 +357,7 @@
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
+        "references/HTML-REPORT.md",
         "references/original-en.md"
       ]
     },
@@ -363,6 +371,8 @@
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
+        "references/LOGIC.md",
+        "references/UI.md",
         "references/original-en.md"
       ]
     },
@@ -402,7 +412,12 @@
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
-        "references/original-en.md"
+        "references/domain.md",
+        "references/issue-tracker-github.md",
+        "references/issue-tracker-gitlab.md",
+        "references/issue-tracker-local.md",
+        "references/original-en.md",
+        "references/triage-labels.md"
       ]
     },
     {
@@ -415,7 +430,9 @@
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
-        "references/original-en.md"
+        "references/mocking.md",
+        "references/original-en.md",
+        "references/tests.md"
       ]
     },
     {
@@ -428,6 +445,10 @@
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
+        "references/GLOSSARY-FORMAT.md",
+        "references/LEARNING-RECORD-FORMAT.md",
+        "references/MISSION-FORMAT.md",
+        "references/RESOURCES-FORMAT.md",
         "references/original-en.md"
       ]
     },
@@ -480,6 +501,8 @@
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
+        "references/AGENT-BRIEF.md",
+        "references/OUT-OF-SCOPE.md",
         "references/original-en.md"
       ]
     },
@@ -532,6 +555,7 @@
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
+        "references/SKILL-MECHANICS.md",
         "references/original-en.md"
       ]
     },
@@ -589,7 +613,8 @@
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/expert-mode.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/expert-mode.zip",
       "files": [
-        "SKILL.md"
+        "SKILL.md",
+        "references/evidence-check.md"
       ]
     },
     {
@@ -1159,7 +1184,8 @@
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
-        "references/original-en.md"
+        "references/original-en.md",
+        "references/spec-document-reviewer-prompt.md"
       ]
     },
     {
@@ -1224,6 +1250,7 @@
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
+        "references/code-reviewer.md",
         "references/original-en.md"
       ]
     },
@@ -1237,7 +1264,14 @@
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
-        "references/original-en.md"
+        "references/code-reviewer.md",
+        "references/implementer-prompt.md",
+        "references/original-en.md",
+        "references/re-review-prompt.md",
+        "references/task-reviewer-prompt.md",
+        "scripts/review-package",
+        "scripts/sdd-workspace",
+        "scripts/task-brief"
       ]
     },
     {
@@ -1250,7 +1284,11 @@
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
-        "references/original-en.md"
+        "references/condition-based-waiting-example.ts",
+        "references/condition-based-waiting.md",
+        "references/defense-in-depth.md",
+        "references/original-en.md",
+        "references/root-cause-tracing.md"
       ]
     },
     {
@@ -1263,7 +1301,8 @@
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
-        "references/original-en.md"
+        "references/original-en.md",
+        "references/writing-good-tests.md"
       ]
     },
     {
@@ -1289,7 +1328,12 @@
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
-        "references/original-en.md"
+        "references/antigravity-tools.md",
+        "references/codex-tools.md",
+        "references/gemini-tools.md",
+        "references/hermes-tools.md",
+        "references/original-en.md",
+        "references/pi-tools.md"
       ]
     },
     {
@@ -1328,7 +1372,11 @@
       "files": [
         "SKILL.md",
         "agents/openai.yaml",
-        "references/original-en.md"
+        "references/original-en.md",
+        "references/persuasion-principles.md",
+        "references/testing-skills-with-subagents.md",
+        "scripts/graphviz-conventions.dot",
+        "scripts/render-graphs.js"
       ]
     },
     {
