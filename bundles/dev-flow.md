@@ -12,6 +12,8 @@ metadata:
 
 # 개발길잡이 (개발 워크플로 입구)
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-flow#skills)
+
 현재 단계가 모호한 개발 작업의 다음 행동을 고른다. 요청과 결과물이 정해진 작은 일은 해당 단계 스킬로 직행한다.
 
 ## 전체 흐름
@@ -92,6 +94,8 @@ metadata:
 ---
 
 # 개발작업길잡이
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-ask-matt#skills)
 
 ## 역할
 
@@ -333,6 +337,8 @@ metadata:
 ---
 
 # 개발스킬설정안내
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-setup-matt-pocock-skills#skills)
 
 ## 역할
 
@@ -764,6 +770,8 @@ metadata:
 ---
 
 # 이슈우선순위분류
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-triage#skills)
 
 ## 역할
 
@@ -1293,6 +1301,8 @@ metadata:
 
 # 맥락점검
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-wait-what#skills)
+
 ## 역할
 
 복잡하거나 어긋난 대화·작업에서 현재 목표와 결정 상태를 짧게 재정렬합니다.
@@ -1383,6 +1393,8 @@ metadata:
 ---
 
 # 개발흐름시작
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-using-superpowers#skills)
 
 ## 역할
 

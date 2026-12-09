@@ -11,6 +11,8 @@ metadata:
 
 # 구현계획 (개발 3단계)
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-plan#skills)
+
 명세(`docs/spec.md`, PRD)나 결정 기록을 받아, 다른 사람이나 에이전트가 그대로 따라 구현할 수 있는 계획을 만든다.
 
 ## 절차

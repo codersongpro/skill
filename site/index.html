@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>송프로 스킬 · 학교와 일상에서 쓰는 AI 스킬</title>
 <meta name="description" content="학생부 문장부터 여행 계획까지. Claude·ChatGPT·Gemini에 붙여넣어 쓰는 AI 스킬 모음입니다.">
+<meta name="author" content="송동석 (Songpro)">
+<link rel="canonical" href="https://skill.songpro.app/">
 <meta name="theme-color" content="#14161a">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://skill.songpro.app/">
@@ -12,6 +14,20 @@
 <meta property="og:description" content="학생부 문장부터 여행 계획까지. Claude·ChatGPT·Gemini에 붙여넣어 쓰는 AI 스킬 모음입니다.">
 <meta property="og:image" content="https://skill.songpro.app/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "송프로 스킬",
+  "url": "https://skill.songpro.app/",
+  "inLanguage": "ko",
+  "creator": {
+    "@type": "Person",
+    "name": "송동석",
+    "alternateName": "Songpro"
+  }
+}
+</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2314161a'/%3E%3Cpath d='M8 20h16' stroke='%23d4f24a' stroke-width='6' stroke-linecap='round' opacity='.9'/%3E%3Cpath d='M10 12h12M10 20h8' stroke='%23f1f2ee' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E">
 <!-- 폰트: Pretendard Variable (orioncactus/pretendard, SIL OFL 1.1) · jsDelivr dynamic subset -->
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
@@ -197,6 +213,8 @@ section{padding:88px 0}
 .card h3{font-size:19px;font-weight:800}
 .card p{font-size:16px;color:var(--text-2)}
 .card .id{font-family:var(--mono);font-size:14px;color:var(--text-3)}
+.card-credit{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:2px 8px;font-size:14px;color:var(--text-3)}
+.card-credit a{color:inherit;text-underline-offset:2px}
 .grid[data-shared]{grid-template-columns:minmax(0,1fr);max-width:640px;margin-inline:auto}
 .card .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:10px}
 .card .acts .mini{padding-inline:8px;white-space:nowrap}
@@ -673,6 +691,7 @@ const GH = "https://github.com/codersongpro/skill/";
 const RAWS = "https://raw.githubusercontent.com/codersongpro/skill/main/skills/";
 const skillPrompt = path => RAWS + path + " 를 읽고 적용해줘. 이 파일의 폴더를 기준으로 필요한 단계와 자료만 열어줘. ";
 const SITE_URL = document.querySelector('meta[property="og:url"]').content;
+const CREATOR = document.querySelector('meta[name="author"]').content;
 const $ = (s, el = document) => el.querySelector(s);
 const REDUCE = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -920,6 +939,30 @@ function renderUsage(skill) {
   return usage;
 }
 
+function skillPageUrl(id) {
+  const url = new URL(SITE_URL);
+  url.searchParams.set("skill", id);
+  url.hash = "skills";
+  return url.href;
+}
+
+function renderCredit(title, url) {
+  const credit = el("div", "card-credit");
+  const source = el("a", null, "제작·편집 " + CREATOR);
+  source.href = url;
+  source.setAttribute("aria-label", title + " 공식 출처, 제작·편집 " + CREATOR);
+  const copy = el("button", "example-copy");
+  copy.type = "button";
+  copy.setAttribute("aria-label", title + " 출처 포함 복사");
+  copy.innerHTML = '<span><svg width="14" height="14" aria-hidden="true"><use href="#i-copy"/></svg>출처 포함 복사</span>';
+  copy.addEventListener("click", async () => {
+    const text = title + "\n제작·편집: " + CREATOR + "\n공식 출처: " + url;
+    toast(await copyText(text) ? "스킬 이름과 출처를 복사했어요." : "출처를 복사하지 못했어요.");
+  });
+  credit.append(source, copy);
+  return credit;
+}
+
 function render() {
   const term = q.value.trim().toLowerCase();
   const list = sharedSkill ? [sharedSkill] : DATA.skills.filter(s =>
@@ -936,8 +979,10 @@ function render() {
     const stage = sharedLegacy || (DATA.legacy[term] === s.id ? term : null);
     const entry = stage ? s.id + "/references/" + stage + "/guide.md" : s.id + "/SKILL.md";
     const download = stage || s.id;
+    const url = skillPageUrl(download);
+    const title = stage ? s.call + " (" + stage + ")" : s.call;
     const c = el("article", "card");
-    c.append(el("p", "g", s.group), el("h3", null, s.call), el("p", null, s.what), el("p", "id", s.id));
+    c.append(el("p", "g", s.group), el("h3", null, s.call), el("p", null, s.what), el("p", "id", s.id), renderCredit(title, url));
     if (!stage) c.appendChild(renderUsage(s));
     if (s.refs && s.refs.length) {
       const d = el("details", "refs"), sm = el("summary", null, "참고 자료");
@@ -981,10 +1026,7 @@ function render() {
     const share = el("button", "mini", "공유 링크 복사"); share.type = "button";
     share.setAttribute("aria-label", s.call + " 스킬 공유 링크 복사");
     share.addEventListener("click", async () => {
-      const url = new URL(SITE_URL);
-      url.searchParams.set("skill", download);
-      url.hash = "skills";
-      toast(await copyText(url.href) ? s.call + " 스킬 공유 링크를 복사했습니다." : "공유 링크를 복사하지 못했습니다.");
+      toast(await copyText(url) ? s.call + " 스킬 공유 링크를 복사했습니다." : "공유 링크를 복사하지 못했습니다.");
     });
     acts.append(copy, view, share);
     if (sharedSkill) {

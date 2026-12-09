@@ -5,6 +5,8 @@ description: "학사일정표·가정통신문 일정·학원/가족 일정·연
 
 # 캘린더변환
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=calendar-ics-maker#skills)
+
 ## 목적
 일정을 하나씩 캘린더 앱에 입력하는 대신, **파일 하나를 가져오기로 한 번에 등록**한다.
 

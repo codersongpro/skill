@@ -12,6 +12,8 @@ metadata:
 
 # 개발흐름시작
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-using-superpowers#skills)
+
 ## 역할
 
 작업의 성격에 따라 Superpowers의 설계·계획·테스트·검증 흐름을 시작합니다.

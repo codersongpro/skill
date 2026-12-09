@@ -11,6 +11,8 @@ metadata:
 
 # 질문지제작
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-to-questionnaire#skills)
+
 ## 역할
 
 결정에 필요한 답을 얻을 수 있도록 부담이 적고 분석 가능한 질문지를 작성합니다.

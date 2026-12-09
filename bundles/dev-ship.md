@@ -12,6 +12,8 @@ metadata:
 
 # 개발마무리 (개발 6단계)
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-ship#skills)
+
 ## 절차
 
 1. **검증:** 테스트 전체를 실제로 돌린다. 실패가 있으면 마무리하지 않고 `dev-debug`로 돌아간다.
@@ -85,6 +87,8 @@ metadata:
 ---
 
 # 작업인수인계
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-handoff#skills)
 
 ## 역할
 
@@ -185,6 +189,8 @@ metadata:
 
 # 병합충돌해결
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-resolving-merge-conflicts#skills)
+
 ## 역할
 
 양쪽 변경의 의도를 비교해 충돌을 안전하게 해결하고 결과를 검증합니다.
@@ -282,6 +288,8 @@ metadata:
 ---
 
 # 개발마무리
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-finishing-a-development-branch#skills)
 
 ## 역할
 

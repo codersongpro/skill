@@ -92,6 +92,8 @@ description: "학생부: 교사의 관찰·활동 메모를 근거에 충실한 
 
 # 학생부 스킬
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-haksaengbu#skills)
+
 ## 목적
 교사의 관찰 사실을 근거로, 학생의 구체적 행동과 성장이 드러나는 학생부 문장을 만든다. 학생부는 공식 기록이므로 "잘 쓴 문장"보다 "사실에 근거하고 기재요령에 맞는 문장"이 우선이다.
 
@@ -342,6 +344,8 @@ metadata:
 
 # 생활기록부문장
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=write-student-observations#skills)
+
 ## 간편 한국어 호출
 
 `생활기록부문장`만 입력하면 됩니다. 공백, `@`, `$`, `/` 같은 특수문자는 필요하지 않습니다. 환경이 스킬을 자동 선택하지 못할 때만 목록에서 **생활기록부문장**를 선택합니다.
@@ -543,6 +547,8 @@ description: "상담: 학생·학부모 상담(대면·전화·상담주간, 진
 
 # 상담 스킬
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-sangdam#skills)
+
 ## 목적
 상담이 평가나 통보가 아니라 **가정과 학교가 함께 다음 행동을 정하는 자리**가 되도록 준비물(대본·질문·기록)을 만든다.
 
@@ -695,6 +701,8 @@ metadata:
 ---
 
 # 학부모상담코치
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=prepare-parent-meeting#skills)
 
 ## 간편 한국어 호출
 
@@ -960,6 +968,8 @@ description: "학부모 글: 학부모에게 보낼 문자·알림장·학교앱
 
 # 학부모 스킬
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-hakbumo#skills)
+
 ## 목적
 학부모가 한 번 읽고 **무엇이 사실이고 무엇을 해야 하는지** 알 수 있으면서, 기록으로 남아도 교사에게 부담이 없는 문안을 만든다.
 
@@ -1107,6 +1117,8 @@ metadata:
 ---
 
 # 가정통신문변환
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=convert-school-notice#skills)
 
 ## 간편 한국어 호출
 
@@ -1386,6 +1398,8 @@ description: "성적·평가 결과(단원평가, 성취기준 도달도, 수행
 
 # 성적 스킬
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-seongjeok#skills)
+
 ## 목적
 점수를 평가로 끝내지 않고 **다음 2주 동안 할 구체 학습 행동**으로 번역한다.
 
@@ -1602,6 +1616,8 @@ description: "학생의 흥미, 강점, 좋아하는 과목, 활동 경험을 �
 
 # 진로 스킬
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-jinro#skills)
+
 ## 목적
 진로를 "직업 맞히기"가 아니라 **관심의 방향을 확인하고 넓혀 가는 과정**으로 설계한다.
 
@@ -1773,6 +1789,8 @@ description: "학생의 성적·학생부·진로 희망을 바탕으로 고입�
 ---
 
 # 입시 스킬
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-ipsi#skills)
 
 ## 목적
 "갈 수 있다/없다"를 판정하는 것이 아니라, **지금 위치에서 무엇을 보완하면 선택지가 넓어지는지**를 근거와 함께 보여 준다.
@@ -1950,6 +1968,8 @@ metadata:
 
 # 수업설계
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=lesson-design#skills)
+
 ## 모드
 
 | 상황 | 모드 | 상세 |
@@ -2015,6 +2035,8 @@ metadata:
 ---
 
 # 수업학습설계
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-teach#skills)
 
 ## 역할
 
@@ -2461,6 +2483,8 @@ metadata:
 
 # 수업재설계
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=redesign-lesson#skills)
+
 ## 간편 한국어 호출
 
 `수업재설계`만 입력하면 됩니다. 공백, `@`, `$`, `/` 같은 특수문자는 필요하지 않습니다. 환경이 스킬을 자동 선택하지 못할 때만 목록에서 **수업재설계**를 선택합니다.
@@ -2662,6 +2686,8 @@ metadata:
 ---
 
 # 수업자료변환
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=transform-learning-material#skills)
 
 ## 간편 한국어 호출
 
@@ -2899,6 +2925,8 @@ description: "평가: 성취기준으로 수행평가 과제·평가요소·채�
 
 # 수행평가 생성·점검
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=performance-assessment#skills)
+
 ## 목적
 수행평가를 **설계 → 채점기준 점검 → 채점 결과 분석 → 피드백**까지 한 흐름으로 돕는다. 숫자와 형식 점검은 코드로 하고, 과제 설계와 문장 다듬기는 교사와 함께 한다.
 
@@ -3091,6 +3119,8 @@ metadata:
 ---
 
 # 평가문항검수
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=review-assessment-items#skills)
 
 ## 간편 한국어 호출
 
@@ -3289,6 +3319,8 @@ description: "학생 응답표(엑셀·CSV·구글폼 퀴즈 결과)로 문항�
 
 # 문항분석
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=item-analysis#skills)
+
 ## 목적
 채점이 끝난 응답표에서 **다시 가르칠 문항, 오해의 정체(매력 오답), 정답 키·문항 오류**를 찾아 다음 차시 지도로 연결한다. 수치는 반드시 코드로 계산한다.
 
@@ -3391,6 +3423,8 @@ description: "계획서: 학교 제출·결재용 계획서(행사·교육활동
 ---
 
 # 계획 스킬
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-gyehoek#skills)
 
 ## 목적
 아이디어를 결재권자와 심사자가 "실행 가능하다"고 판단할 수 있는 공식 계획서로 바꾼다.
@@ -3549,6 +3583,8 @@ metadata:
 ---
 
 # 학교계획서
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=draft-school-plan#skills)
 
 ## 간편 한국어 호출
 
@@ -3871,6 +3907,8 @@ metadata:
 
 # 업무체크리스트
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=build-work-checklist#skills)
+
 ## 간편 한국어 호출
 
 `업무체크리스트`만 입력하면 됩니다. 공백, `@`, `$`, `/` 같은 특수문자는 필요하지 않습니다. 환경이 스킬을 자동 선택하지 못할 때만 목록에서 **업무체크리스트**를 선택합니다.
@@ -4090,6 +4128,8 @@ metadata:
 ---
 
 # 공문업무추출
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=extract-official-tasks#skills)
 
 ## 간편 한국어 호출
 
@@ -4324,6 +4364,8 @@ metadata:
 ---
 
 # 회의결정정리
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=summarize-meeting-decisions#skills)
 
 ## 간편 한국어 호출
 
@@ -4567,6 +4609,8 @@ metadata:
 
 # 질문지제작
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=questionnaire#skills)
+
 ## 절차
 
 1. **결정 먼저:** 이 설문으로 무엇을 결정하는지, 응답자는 누구인지 한 문장씩. 결정에 쓰이지 않을 문항은 넣지 않는다.
@@ -4626,6 +4670,8 @@ metadata:
 ---
 
 # 질문지제작
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-to-questionnaire#skills)
 
 ## 역할
 
@@ -4782,6 +4828,8 @@ description: "구글폼·네이버폼·학교 설문 응답 파일(CSV·XLSX)을
 
 # 설문정리
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=form-response-organizer#skills)
+
 ## 목적
 교사가 매번 손으로 하는 **응답 회수 확인 → 중복 정리 → 집계 → 미제출자 안내**를 몇 분 안에 끝낸다. 숫자와 명단은 코드가 만들고, AI는 서술형 요약과 안내 문구를 맡는다.
 
@@ -4879,6 +4927,8 @@ description: "반복 업무를 찾아 자동화 방안을 설계한다. 학교 �
 ---
 
 # 자동화 어드바이저 스킬
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=automation-advisor#skills)
 
 ## 목적
 시간을 실제로 줄이면서 오류·보안 위험·유지보수 부담을 늘리지 않는 **가장 단순한 자동화 수준**을 고른다.
@@ -5050,6 +5100,8 @@ description: "사용자가 첨부한 한글(HWPX) 공문·기안문·계획서·
 ---
 
 # HWPX 공문/기안문 자동 채우기 스킬
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=new-hwpx-master#skills)
 
 ## 전체 흐름
 `파일 확인 → 문단 목록 추출 → 필드 매핑 → 내용 작성 → edits.json → 채우기·재패키징 → 텍스트 검증 → 전달`
@@ -5251,6 +5303,8 @@ description: "학교 시간표(엑셀·CSV)를 코드로 검사해 교사 중복
 
 # 시간표검사
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=timetable-checker#skills)
+
 ## 목적
 시간표 편성·변경 뒤 사람이 눈으로 찾기 어려운 **겹침과 시수 오류**를 코드로 전수 검사하고, 고칠 수 있는 대안을 제안한다.
 
@@ -5347,6 +5401,8 @@ description: "자리배치: 학급 명렬표와 조건(떨어뜨릴 학생, 앞�
 ---
 
 # 자리배치·모둠 편성
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=seat-planner#skills)
 
 조건이 많을수록 손으로 하면 하나씩 놓친다. 배치는 반드시 스크립트로 만들고, 결과마다 "조건 확인"을 함께 보여 준다.
 
@@ -5451,6 +5507,8 @@ description: "체험학습관리: 교외체험학습 신청 현황으로 학생�
 
 # 교외체험학습 관리
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=field-trip-manager#skills)
+
 담임이 학기 말·학년 말에 손으로 세던 체험학습 일수와 보고서 제출을 한 번에 점검한다.
 일수 계산은 반드시 스크립트로 한다. 주말과 공휴일을 빼먹기 쉽기 때문이다.
 
@@ -5553,6 +5611,8 @@ description: "학교예산: 세부사업별 예산과 에듀파인 집행 내역
 
 # 학교예산 집행 점검
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=school-budget#skills)
+
 부서·학년 예산을 맡은 교사가 "얼마 남았고, 언제까지 무엇을 사야 하는지"를 바로 알게 한다.
 숫자는 스크립트로 계산하고, 공식 수치는 에듀파인·행정실 장부로 확인하라고 안내한다.
 
@@ -5651,6 +5711,8 @@ description: "전문가, /전문가, @전문가, 전문가 모드, 최고 전문
 ---
 
 # 전문가 (Expert Mode)
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=expert-mode#skills)
 
 ## 목적
 
@@ -5783,6 +5845,8 @@ metadata:
 
 # 비판
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=critique#skills)
+
 ## 입력
 
 글이나 초안, 아이디어 설명, 앱 링크·화면·기능 설명을 받는다. `(여기에 초안 붙여 넣기)`처럼 자리표시만 있으면 검토할 자료를 요청한다. 앱을 직접 확인할 수 있으면 주장과 관련된 사용 흐름을 살핀다. 설명이나 화면만 받았다면 그 범위에서 판단하고 직접 사용했다고 말하지 않는다.
@@ -5868,6 +5932,8 @@ description: "문체: 문서 종류(공문·계획서·보고서·가정통신�
 ---
 
 # 문체 스킬
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-munche#skills)
 
 ## 목적
 문서 종류마다 독자가 기대하는 문체가 다르다. 공문은 공문답게, 가정통신문은 학부모가 한 번에 알아듣게, 칼럼은 사람 목소리가 나게 쓴다. 어떤 종류든 마지막에는 AI가 쓴 티를 걷어낸다.
@@ -6110,6 +6176,8 @@ description: "AI가 쓴 한글을 사람이 쓴 글처럼 윤문할 때 사용. 
 ---
 
 # Humanize Korean (채팅용 단일 콜 버전)
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=humanize-korean#skills)
 
 출처: epoko77-ai/im-not-ai v2.3.2 (MIT License, Copyright (c) 2026 epoko77-ai). 원본의 quick-rules.md(monolith fast path 룰북)를 채팅 환경에 맞게 옮겼다. 원본의 Python 게이트 스크립트·다중 에이전트 파이프라인은 Claude Code 플러그인에서만 돈다. 여기서는 변경률·게이트 판정을 스스로 추정한다.
 
@@ -6493,6 +6561,8 @@ description: "교육 자료·보고서·상담자료·입시/진로 자료·안�
 
 # 검토 스킬
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-geomto#skills)
+
 ## 목적
 초안을 제출·배포하기 전에 **틀린 것, 빠진 것, 오해를 부를 것**을 찾아 위치와 대체 문장으로 알려 준다. 칭찬이나 총평보다 발견한 문제의 정확도가 핵심이다.
 
@@ -6666,6 +6736,8 @@ description: "슬라이드제작: 원고·메모, 주제와 연수 조건, 기�
 ---
 
 # 슬라이드제작
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-slide#skills)
 
 호출어: `슬라이드제작`, `/슬라이드`. 연수·수업·발표용 슬라이드를 Claude 슬라이드(Slides 아티팩트)로 바로 만듭니다. Canva로 만들어 달라는 요청이면 canva-create(강의원고제작)를 씁니다.
 
@@ -6888,6 +6960,8 @@ description: "강의원고제작, @강의원고제작, @canva-create를 요청�
 ---
 
 # 강의원고제작
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=canva-create#skills)
 
 ## 간편 한국어 호출
 
@@ -7162,6 +7236,8 @@ description: "앱 개발, 보고서·공모전, 연수·워크숍, 교재 집필
 
 # 프로젝트 스킬
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-project#skills)
+
 ## 목적
 흩어진 할 일을 "이번 주에 무엇을 끝내면 되는가"가 보이는 관리 구조로 바꾼다. 관리 문서는 예쁘게 정리하는 것이 아니라 다음 행동을 만들기 위한 것이다.
 
@@ -7354,6 +7430,8 @@ description: "앱·웹서비스, 수업, 연수, 행사, 부업·사업 아이�
 
 # 아이디어 스킬
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-idea#skills)
+
 ## 목적
 아이디어를 만들기 전에 **누가, 왜, 지금 방식 대신 이것을 반복해서 쓸지** 확인하고, 가장 적은 비용으로 검증하는 첫 단계를 정한다.
 
@@ -7529,6 +7607,8 @@ description: "랜딩페이지 제작: 직접 만든 앱·도구, 연수·행사�
 ---
 
 # 송프로 랜딩페이지 제작
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-landing#skills)
 
 송프로가 만든 앱이나 기획한 행사를 한 페이지로 소개한다. 페이지 디자인은 정해진 틀 하나로 찍어내지 않는다. 소개하는 대상, 보는 사람, 실제 앱 화면을 보고 가장 어울리는 디자인을 매번 새로 정한다. 예시는 참고만 하고 그대로 따르지 않는다.
 
@@ -8642,6 +8722,8 @@ description: "긴 대화, 개발 작업, 회의, 문서 작업의 맥락을 다�
 
 # 맥락 스킬
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-maengnak#skills)
+
 ## 목적
 받는 쪽이 원래 대화를 한 줄도 읽지 않고도 **같은 실수를 반복하지 않고 다음 작업을 시작**할 수 있게 한다. 요약의 가치는 짧음보다 "빠지면 사고 나는 정보"를 남기는 데 있다.
 
@@ -8842,6 +8924,8 @@ description: "스킬: '/스킬', '스킬', '스킬 목록', '무슨 스킬 있�
 ---
 
 # 스킬 목록 조회
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=skill-catalog#skills)
 
 사용자가 직접 만든 스킬을 분류별 표로 보여 준다. 아래 카탈로그를 기준으로 하되, 출력 전에 현재 세션의 사용 가능 스킬 목록과 대조해 실제로 쓸 수 있는 것만 보여 준다.
 
@@ -9056,6 +9140,8 @@ metadata:
 
 # 개발길잡이 (개발 워크플로 입구)
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-flow#skills)
+
 현재 단계가 모호한 개발 작업의 다음 행동을 고른다. 요청과 결과물이 정해진 작은 일은 해당 단계 스킬로 직행한다.
 
 ## 전체 흐름
@@ -9136,6 +9222,8 @@ metadata:
 ---
 
 # 개발작업길잡이
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-ask-matt#skills)
 
 ## 역할
 
@@ -9377,6 +9465,8 @@ metadata:
 ---
 
 # 개발스킬설정안내
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-setup-matt-pocock-skills#skills)
 
 ## 역할
 
@@ -9808,6 +9898,8 @@ metadata:
 ---
 
 # 이슈우선순위분류
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-triage#skills)
 
 ## 역할
 
@@ -10337,6 +10429,8 @@ metadata:
 
 # 맥락점검
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-wait-what#skills)
+
 ## 역할
 
 복잡하거나 어긋난 대화·작업에서 현재 목표와 결정 상태를 짧게 재정렬합니다.
@@ -10427,6 +10521,8 @@ metadata:
 ---
 
 # 개발흐름시작
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-using-superpowers#skills)
 
 ## 역할
 
@@ -10936,6 +11032,8 @@ metadata:
 
 # 아이디어검토 (개발 1단계)
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-shape#skills)
+
 무엇을 왜 만들지 확정한다. 답을 대신 정해 주지 않고, 사용자가 결정하도록 질문한다. 개발이 아닌 계획(사업·행사·진로 결정)에도 쓸 수 있다.
 
 ## 모드 고르기
@@ -11018,6 +11116,8 @@ metadata:
 ---
 
 # 도메인모델링
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-domain-modeling#skills)
 
 ## 역할
 
@@ -11304,6 +11404,8 @@ metadata:
 
 # 아이디어검토
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-grill-me#skills)
+
 ## 역할
 
 아이디어·계획·문서를 가정과 위험 중심으로 검토해 더 단단하게 만듭니다.
@@ -11419,6 +11521,8 @@ metadata:
 
 # 문서기반기획검토
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-grill-with-docs#skills)
+
 ## 역할
 
 기존 문서를 근거로 아이디어·명세·계획의 빈틈을 날카롭게 검토합니다.
@@ -11508,6 +11612,8 @@ metadata:
 ---
 
 # 결정인터뷰
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-grilling#skills)
 
 ## 역할
 
@@ -11640,6 +11746,8 @@ metadata:
 ---
 
 # 프로토타입설계
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-prototype#skills)
 
 ## 역할
 
@@ -11950,6 +12058,8 @@ metadata:
 ---
 
 # 아이디어구체화
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-brainstorming#skills)
 
 ## 역할
 
@@ -12540,6 +12650,8 @@ description: "명세(PRD): 앱·웹서비스 아이디어나 막연한 요청을
 
 # PRD 제작
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=prd#skills)
+
 아이디어를 실제 개발에 필요한 결정과 검증 가능한 요구사항으로 바꿉니다. PRD는 제품 요구사항 문서이며, 이 스킬의 기본 결과물은 개발 도구에 전달할 수 있는 `PRD.md`입니다. 제품을 직접 구현하거나 배포하는 요청으로 확대하지 않습니다.
 
 ## 호출과 기본 원칙
@@ -12722,6 +12834,8 @@ metadata:
 ---
 
 # 구현명세작성
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-to-spec#skills)
 
 ## 역할
 
@@ -13060,6 +13174,8 @@ metadata:
 
 # 구현계획 (개발 3단계)
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-plan#skills)
+
 명세(`docs/spec.md`, PRD)나 결정 기록을 받아, 다른 사람이나 에이전트가 그대로 따라 구현할 수 있는 계획을 만든다.
 
 ## 절차
@@ -13139,6 +13255,8 @@ metadata:
 ---
 
 # 코드베이스설계
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-codebase-design#skills)
 
 ## 역할
 
@@ -13439,6 +13557,8 @@ metadata:
 
 # 코드구조개선
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-improve-codebase-architecture#skills)
+
 ## 역할
 
 현재 코드베이스의 구조 문제를 근거와 함께 찾고 단계적 개선안을 비교합니다.
@@ -13729,6 +13849,8 @@ metadata:
 
 # 개발티켓분할
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-to-tickets#skills)
+
 ## 역할
 
 요구사항을 독립적으로 검증 가능한 작은 개발 티켓으로 나눕니다.
@@ -13916,6 +14038,8 @@ metadata:
 ---
 
 # 구현계획지도
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-wayfinder#skills)
 
 ## 역할
 
@@ -14128,6 +14252,8 @@ metadata:
 ---
 
 # 구현계획작성
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-writing-plans#skills)
 
 ## 역할
 
@@ -14566,6 +14692,8 @@ metadata:
 
 # 구현 (개발 4단계)
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-build#skills)
+
 `docs/plan.md`의 작업을 하나씩 테스트로 고정하고 구현한다. 계획이 없고 일이 작으면 완료 기준 한 줄을 먼저 합의하고 시작한다.
 
 ## 코딩 원칙 (항상)
@@ -14643,6 +14771,8 @@ metadata:
 ---
 
 # 검증구현
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-implement#skills)
 
 ## 역할
 
@@ -14741,6 +14871,8 @@ metadata:
 ---
 
 # 테스트주도개발
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-tdd#skills)
 
 ## 역할
 
@@ -15001,6 +15133,8 @@ license: MIT
 
 # Karpathy Guidelines
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=karpathy-guidelines#skills)
+
 Behavioral guidelines to reduce common LLM coding mistakes, derived from [Andrej Karpathy's observations](https://x.com/karpathy/status/2015883857489522876) on LLM coding pitfalls.
 
 **Tradeoff:** These guidelines bias toward caution over speed. For trivial tasks, use judgment.
@@ -15172,6 +15306,8 @@ metadata:
 ---
 
 # 병렬작업배정
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-dispatching-parallel-agents#skills)
 
 ## 역할
 
@@ -15423,6 +15559,8 @@ metadata:
 
 # 계획실행
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-executing-plans#skills)
+
 ## 역할
 
 승인된 구현 계획을 작은 작업 단위로 실행하고 단계별 확인을 남깁니다.
@@ -15569,6 +15707,8 @@ metadata:
 ---
 
 # 에이전트협업개발
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-subagent-driven-development#skills)
 
 ## 역할
 
@@ -16922,6 +17062,8 @@ metadata:
 
 # 검증우선개발
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-test-driven-development#skills)
+
 ## 역할
 
 실패하는 테스트를 먼저 만든 뒤 최소 구현과 정리를 반복하는 개발 방식을 적용합니다.
@@ -17811,6 +17953,8 @@ metadata:
 
 # 작업공간분리
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-using-git-worktrees#skills)
+
 ## 역할
 
 기존 작업을 건드리지 않고 별도 Git 작업공간에서 기능 개발·검증을 시작합니다.
@@ -18153,6 +18297,8 @@ metadata:
 
 # 디버깅 (개발 ↺단계)
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-debug#skills)
+
 원인을 확인하기 전에는 고치지 않는다. 세 번 고쳐도 안 되면 멈추고 구조 문제를 의심한다.
 
 ## 4단계
@@ -18220,6 +18366,8 @@ metadata:
 ---
 
 # 버그원인진단
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-diagnosing-bugs#skills)
 
 ## 역할
 
@@ -18450,6 +18598,8 @@ metadata:
 ---
 
 # 체계적디버깅
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-systematic-debugging#skills)
 
 ## 역할
 
@@ -19663,6 +19813,8 @@ metadata:
 
 # 코드검토 (개발 5단계)
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-review#skills)
+
 ## 모드 고르기
 
 | 상황 | 모드 | 상세 |
@@ -19741,6 +19893,8 @@ metadata:
 ---
 
 # 코드검토
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-code-review#skills)
 
 ## 역할
 
@@ -19977,6 +20131,8 @@ metadata:
 ---
 
 # 리뷰반영
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-receiving-code-review#skills)
 
 ## 역할
 
@@ -20265,6 +20421,8 @@ metadata:
 ---
 
 # 코드리뷰요청
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-requesting-code-review#skills)
 
 ## 역할
 
@@ -20629,6 +20787,8 @@ metadata:
 
 # 완료전검증
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-verification-before-completion#skills)
+
 ## 역할
 
 완료 선언 전에 실제 명령·결과·변경 내용을 확인해 근거 있는 마무리를 합니다.
@@ -20975,6 +21135,8 @@ metadata:
 
 # 개발마무리 (개발 6단계)
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-ship#skills)
+
 ## 절차
 
 1. **검증:** 테스트 전체를 실제로 돌린다. 실패가 있으면 마무리하지 않고 `dev-debug`로 돌아간다.
@@ -21048,6 +21210,8 @@ metadata:
 ---
 
 # 작업인수인계
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-handoff#skills)
 
 ## 역할
 
@@ -21148,6 +21312,8 @@ metadata:
 
 # 병합충돌해결
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-resolving-merge-conflicts#skills)
+
 ## 역할
 
 양쪽 변경의 의도를 비교해 충돌을 안전하게 해결하고 결과를 검증합니다.
@@ -21245,6 +21411,8 @@ metadata:
 ---
 
 # 개발마무리
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-finishing-a-development-branch#skills)
 
 ## 역할
 
@@ -21603,6 +21771,8 @@ metadata:
 
 # 기술조사
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-research#skills)
+
 ## 역할
 
 결정에 필요한 최신 근거를 신뢰할 수 있는 출처로 조사하고 선택지를 비교합니다.
@@ -21737,6 +21907,8 @@ description: "프론트엔드 컴포넌트(버튼·카드·모달·폼·표·탭
 
 # 컴포넌트 빌더 스킬
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=component-builder#skills)
+
 ## 목적
 기존 프로젝트의 규칙에 맞는, 접근성 있고 재사용 가능한 컴포넌트를 **최소 변경으로** 만든다.
 
@@ -21848,6 +22020,8 @@ metadata:
 ---
 
 # 절차안내
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-wizard#skills)
 
 ## 역할
 
@@ -22106,6 +22280,8 @@ metadata:
 
 # 디자인
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=ui-ux-design#skills)
+
 앱·웹앱·랜딩페이지에서는 핵심 과업과 화면 흐름을 설계하고 어울리는 UI를 적용한다. 슬라이드·문서에서는 독자가 내용을 읽고 이해하는 순서에 맞춰 시각 위계를 잡는다. 테마를 고르기 전에 사용자, 콘텐츠와 사용 환경을 파악한다.
 
 ## 1. 요청과 현재 결과물 확인
@@ -22239,6 +22415,8 @@ description: "웹앱·바이브코딩 앱의 보안과 개인정보 위험을 �
 ---
 
 # 보안 스킬
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-boan#skills)
 
 ## 목적
 비개발자가 만든 앱이 배포 후 **키 도용, 데이터 유출, 과금 폭탄, 학생 개인정보 노출**로 이어지지 않도록, 실제 코드와 설정에서 위험을 찾아 우선순위대로 고친다.
@@ -22473,6 +22651,8 @@ metadata:
 
 # 에이전트문서·스킬 작성
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-agent-docs#skills)
+
 ## 모드
 
 | 만들 것 | 상세 |
@@ -22533,6 +22713,8 @@ metadata:
 ---
 
 # 에이전트문서작성
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-writing-for-agents#skills)
 
 ## 역할
 
@@ -22733,6 +22915,8 @@ metadata:
 ---
 
 # 스킬작성
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-writing-skills#skills)
 
 ## 역할
 
@@ -24156,6 +24340,8 @@ metadata:
 
 # 선택
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=choose#skills)
+
 ## 간편 호출
 
 `선택` 또는 `/선택`만 입력하면 됩니다. 공백, `@`, `$` 같은 특수문자는 필요하지 않습니다. 환경이 스킬을 자동 선택하지 못할 때만 목록에서 **선택**을 선택합니다.
@@ -24414,6 +24600,8 @@ metadata:
 
 # 여행계획
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=plan-trip#skills)
+
 ## 간편 한국어 호출
 
 `여행계획`만 입력하면 됩니다. 공백, `@`, `$`, `/` 같은 특수문자는 필요하지 않습니다. 환경이 스킬을 자동 선택하지 못할 때만 목록에서 **여행계획**를 선택합니다.
@@ -24656,6 +24844,8 @@ metadata:
 
 # 짐싸기자동화
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=build-packing-list#skills)
+
 ## 간편 한국어 호출
 
 `짐싸기자동화`만 입력하면 됩니다. 공백, `@`, `$`, `/` 같은 특수문자는 필요하지 않습니다. 환경이 스킬을 자동 선택하지 못할 때만 목록에서 **짐싸기자동화**를 선택합니다.
@@ -24871,6 +25061,8 @@ metadata:
 ---
 
 # 예약전략
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=plan-booking#skills)
 
 ## 간편 한국어 호출
 
@@ -25126,6 +25318,8 @@ description: "여행·모임·동호회·학년 협의회 경비를 코드로 �
 
 # 경비정산
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=trip-expense-settlement#skills)
+
 ## 목적
 영수증 메모만 있으면 **누가 누구에게 얼마를 보내면 끝나는지**를 정확히 계산해 바로 단톡방에 붙여 넣을 수 있게 한다.
 
@@ -25221,6 +25415,8 @@ metadata:
 ---
 
 # 냉장고털기
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=cook-from-fridge#skills)
 
 ## 간편 한국어 호출
 
@@ -25455,6 +25651,8 @@ metadata:
 
 # 가족일정조정
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=coordinate-family-schedule#skills)
+
 ## 간편 한국어 호출
 
 `가족일정조정`만 입력하면 됩니다. 공백, `@`, `$`, `/` 같은 특수문자는 필요하지 않습니다. 환경이 스킬을 자동 선택하지 못할 때만 목록에서 **가족일정조정**를 선택합니다.
@@ -25688,6 +25886,8 @@ description: "학사일정표·가정통신문 일정·학원/가족 일정·연
 
 # 캘린더변환
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=calendar-ics-maker#skills)
+
 ## 목적
 일정을 하나씩 캘린더 앱에 입력하는 대신, **파일 하나를 가져오기로 한 번에 등록**한다.
 
@@ -25787,6 +25987,8 @@ metadata:
 ---
 
 # 구매결정
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=decide-purchase#skills)
 
 ## 간편 한국어 호출
 
@@ -26007,6 +26209,8 @@ metadata:
 ---
 
 # 최저가판단
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=compare-total-prices#skills)
 
 ## 간편 한국어 호출
 
@@ -26237,6 +26441,8 @@ metadata:
 ---
 
 # 생활비새는곳찾기
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=find-spending-leaks#skills)
 
 ## 간편 한국어 호출
 
@@ -26514,6 +26720,8 @@ metadata:
 
 # 중고판매도우미
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=prepare-secondhand-sale#skills)
+
 ## 간편 한국어 호출
 
 `중고판매도우미`만 입력하면 됩니다. 공백, `@`, `$`, `/` 같은 특수문자는 필요하지 않습니다. 환경이 스킬을 자동 선택하지 못할 때만 목록에서 **중고판매도우미**를 선택합니다.
@@ -26760,6 +26968,8 @@ metadata:
 
 # 문자답장코치
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=coach-message-reply#skills)
+
 ## 간편 한국어 호출
 
 `문자답장코치`만 입력하면 됩니다. 공백, `@`, `$`, `/` 같은 특수문자는 필요하지 않습니다. 환경이 스킬을 자동 선택하지 못할 때만 목록에서 **문자답장코치**를 선택합니다.
@@ -26997,6 +27207,8 @@ description: "대출 상환표(원리금균등·원금균등·만기일시, 거�
 
 # 대출·적금 계산
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=loan-savings-calculator#skills)
+
 ## 목적
 금리·기간·상환 방식에 따른 **실제 금액**을 코드로 계산해, 사용자가 대출·저축 결정을 숫자로 비교하게 돕는다. 암산이나 어림 계산을 쓰지 않는다.
 
@@ -27091,6 +27303,8 @@ description: "내 컴퓨터의 폴더를 코드로 안전하게 정리한다. �
 
 # 파일정리
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=file-organizer#skills)
+
 ## 목적
 수백~수천 개 파일을 손으로 옮기지 않고, **미리보기 → 확인 → 실행 → 필요하면 되돌리기** 순서로 안전하게 정리한다.
 
@@ -27177,6 +27391,8 @@ description: "보험정리: 가족이 든 보험증권(PDF·사진·표)을 보�
 ---
 
 # 보험정리
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=insurance-organizer#skills)
 
 여기저기 흩어진 가족 보험을 한 장의 보장 지도로 만든다.
 목적은 **무엇이 겹치고 무엇이 비었는지 아는 것**이다. 가입·해지 결정은 사용자가 한다.
@@ -27280,6 +27496,8 @@ description: "주식·ETF·산업을 산업 구조, 해자, 현금흐름, 밸류
 ---
 
 # 투자 분석 스킬
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-tuja#skills)
 
 ## 목적
 단기 주가가 아니라 사업의 구조를 보고 판단할 수 있게 돕는다. 후보를 고르고 근거를 정리하는 데까지가 이 스킬의 일이다. 살지 말지, 얼마나 살지는 사용자가 정한다. 사용자의 전체 자산, 현금 필요 시점, 세금 상황을 다 알 수 없기 때문이다.
@@ -27536,6 +27754,8 @@ description: "포트폴리오: 보유 종목표(증권사 엑셀·CSV)로 평가
 
 # 포트폴리오점검
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=portfolio-check#skills)
+
 ## 목적
 "느낌상 괜찮은" 포트폴리오를 **숫자로 확인**하고, 목표 비중이 있으면 **몇 주를 사고팔면 되는지**까지 계산한다. 계산은 코드가, 해석과 질문은 AI가 맡는다.
 
@@ -27612,6 +27832,8 @@ description: "ETF·종목 겹침 분석: 보유한 ETF의 구성종목 파일을
 ---
 
 # ETF·종목 겹침 분석
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=etf-overlap#skills)
 
 ## 목적
 "ETF를 여러 개 샀는데 사실은 같은 종목을 여러 번 산 게 아닐까?"에 숫자로 답한다. 구성종목을 펼쳐 **실질 보유 비중**과 **ETF 간 겹침**을 계산한다. 매수·매도를 권하지 않는다.
@@ -27706,6 +27928,8 @@ description: "상장사 재무제표를 OpenDART(전자공시)에서 연도별�
 ---
 
 # 재무분석
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=financial-statement-analyzer#skills)
 
 ## 목적
 재무 수치를 기억이나 기사에서 옮겨 쓰지 않고 **공시 원자료로 계산**한다. 숫자는 코드가, 해석(왜 그런지, 무엇을 더 확인할지)은 AI가 맡는다.
@@ -27811,6 +28035,8 @@ description: "과거 가격 데이터(야후 파이낸스·인베스팅닷컴·�
 
 # 적립식시뮬레이션
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dca-backtest#skills)
+
 ## 목적
 "꾸준히 사면 결국 오른다" 같은 말을 **실제 과거 가격으로 확인**한다. 좋았던 시작점 하나가 아니라 **시작 시점별 분포와 버텨야 했던 손실 기간**까지 보여 준다.
 
@@ -27902,6 +28128,8 @@ description: "보유 배당주·배당 ETF의 월별 배당 현금흐름(세전�
 ---
 
 # 배당캘린더
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dividend-calendar#skills)
 
 ## 목적
 "배당으로 한 달에 얼마 들어오나"를 **월별·세후 기준으로 정확히** 보여 주고, 비는 달과 세금 기준을 함께 점검한다.
@@ -27999,6 +28227,8 @@ description: 해외주식세금 — 해외주식 거래내역과 환율로 양�
 ---
 
 # 해외주식 양도소득세 계산 (해외주식세금)
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=overseas-stock-tax#skills)
 
 거래내역 한 장으로 "올해 매도분 세금이 얼마인지", "환율이 얼마나 영향을 줬는지",
 "연말 전에 무엇을 하면 세금이 줄어드는지"를 계산한다.
@@ -28123,6 +28353,8 @@ description: "연말정산 미리보기: 근로소득자의 2026년 귀속 연�
 ---
 
 # 연말정산 미리보기
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=year-end-tax#skills)
 
 ## 목적
 홈택스 미리보기나 원천징수영수증 숫자를 넣으면 **결정세액·환급액**을 계산하고, 12월 안에 할 수 있는 행동의 효과를 숫자로 비교한다. 어림 계산은 하지 않는다.

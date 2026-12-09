@@ -11,6 +11,8 @@ metadata:
 
 # 아이디어검토
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-grill-me#skills)
+
 ## 역할
 
 아이디어·계획·문서를 가정과 위험 중심으로 검토해 더 단단하게 만듭니다.

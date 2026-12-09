@@ -12,6 +12,8 @@ metadata:
 
 # 이슈우선순위분류
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-triage#skills)
+
 ## 역할
 
 여러 이슈·PR·요청을 영향도와 긴급도에 따라 분류하고 다음 행동을 정합니다.

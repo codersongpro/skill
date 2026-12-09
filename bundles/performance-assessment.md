@@ -6,6 +6,8 @@ description: "평가: 성취기준으로 수행평가 과제·평가요소·채�
 
 # 수행평가 생성·점검
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=performance-assessment#skills)
+
 ## 목적
 수행평가를 **설계 → 채점기준 점검 → 채점 결과 분석 → 피드백**까지 한 흐름으로 돕는다. 숫자와 형식 점검은 코드로 하고, 과제 설계와 문장 다듬기는 교사와 함께 한다.
 
@@ -198,6 +200,8 @@ metadata:
 ---
 
 # 평가문항검수
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=review-assessment-items#skills)
 
 ## 간편 한국어 호출
 

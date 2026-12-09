@@ -11,6 +11,8 @@ metadata:
 
 # 에이전트문서·스킬 작성
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-agent-docs#skills)
+
 ## 모드
 
 | 만들 것 | 상세 |

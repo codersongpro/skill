@@ -6,6 +6,8 @@ description: "성적·평가 결과(단원평가, 성취기준 도달도, 수행
 
 # 성적 스킬
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-seongjeok#skills)
+
 ## 목적
 점수를 평가로 끝내지 않고 **다음 2주 동안 할 구체 학습 행동**으로 번역한다.
 

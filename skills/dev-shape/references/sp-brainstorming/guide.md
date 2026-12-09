@@ -12,6 +12,8 @@ metadata:
 
 # 아이디어구체화
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-brainstorming#skills)
+
 ## 역할
 
 코드를 작성하기 전에 목표·사용자·제약을 질문으로 정리하고 설계안을 합의합니다.

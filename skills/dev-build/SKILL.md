@@ -11,6 +11,8 @@ metadata:
 
 # 구현 (개발 4단계)
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-build#skills)
+
 `docs/plan.md`의 작업을 하나씩 테스트로 고정하고 구현한다. 계획이 없고 일이 작으면 완료 기준 한 줄을 먼저 합의하고 시작한다.
 
 ## 코딩 원칙 (항상)

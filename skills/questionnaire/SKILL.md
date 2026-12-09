@@ -11,6 +11,8 @@ metadata:
 
 # 질문지제작
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=questionnaire#skills)
+
 ## 절차
 
 1. **결정 먼저:** 이 설문으로 무엇을 결정하는지, 응답자는 누구인지 한 문장씩. 결정에 쓰이지 않을 문항은 넣지 않는다.

@@ -13,6 +13,8 @@ metadata:
 
 # 체계적디버깅
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-systematic-debugging#skills)
+
 ## 역할
 
 추측으로 고치지 않고 재현·원인 추적·수정·재발 방지의 순서로 버그를 해결합니다.

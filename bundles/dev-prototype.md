@@ -12,6 +12,8 @@ metadata:
 
 # 프로토타입설계
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-prototype#skills)
+
 ## 역할
 
 불확실한 아이디어를 빠르게 검증할 수 있는 프로토타입의 질문·범위·측정 방법을 설계합니다.

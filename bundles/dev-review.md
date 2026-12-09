@@ -12,6 +12,8 @@ metadata:
 
 # 코드검토 (개발 5단계)
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-review#skills)
+
 ## 모드 고르기
 
 | 상황 | 모드 | 상세 |
@@ -90,6 +92,8 @@ metadata:
 ---
 
 # 코드검토
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-code-review#skills)
 
 ## 역할
 
@@ -326,6 +330,8 @@ metadata:
 ---
 
 # 리뷰반영
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-receiving-code-review#skills)
 
 ## 역할
 
@@ -614,6 +620,8 @@ metadata:
 ---
 
 # 코드리뷰요청
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-requesting-code-review#skills)
 
 ## 역할
 
@@ -977,6 +985,8 @@ metadata:
 ---
 
 # 완료전검증
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-verification-before-completion#skills)
 
 ## 역할
 

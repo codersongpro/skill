@@ -11,6 +11,8 @@ metadata:
 
 # 결정인터뷰
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-grilling#skills)
+
 ## 역할
 
 중요한 결정을 성급히 확정하지 않도록 한 번에 한 질문씩 깊게 인터뷰합니다.

@@ -13,6 +13,8 @@ metadata:
 
 # 계획실행
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-executing-plans#skills)
+
 ## 역할
 
 승인된 구현 계획을 작은 작업 단위로 실행하고 단계별 확인을 남깁니다.

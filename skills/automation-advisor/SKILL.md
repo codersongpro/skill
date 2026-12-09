@@ -5,6 +5,8 @@ description: "반복 업무를 찾아 자동화 방안을 설계한다. 학교 �
 
 # 자동화 어드바이저 스킬
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=automation-advisor#skills)
+
 ## 목적
 시간을 실제로 줄이면서 오류·보안 위험·유지보수 부담을 늘리지 않는 **가장 단순한 자동화 수준**을 고른다.
 

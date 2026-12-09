@@ -6,6 +6,8 @@ description: "상담: 학생·학부모 상담(대면·전화·상담주간, 진
 
 # 상담 스킬
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-sangdam#skills)
+
 ## 목적
 상담이 평가나 통보가 아니라 **가정과 학교가 함께 다음 행동을 정하는 자리**가 되도록 준비물(대본·질문·기록)을 만든다.
 
@@ -158,6 +160,8 @@ metadata:
 ---
 
 # 학부모상담코치
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=prepare-parent-meeting#skills)
 
 ## 간편 한국어 호출
 

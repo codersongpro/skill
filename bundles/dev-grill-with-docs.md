@@ -12,6 +12,8 @@ metadata:
 
 # 문서기반기획검토
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-grill-with-docs#skills)
+
 ## 역할
 
 기존 문서를 근거로 아이디어·명세·계획의 빈틈을 날카롭게 검토합니다.

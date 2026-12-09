@@ -11,6 +11,8 @@ metadata:
 
 # 공문업무추출
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=extract-official-tasks#skills)
+
 ## 간편 한국어 호출
 
 `공문업무추출`만 입력하면 됩니다. 공백, `@`, `$`, `/` 같은 특수문자는 필요하지 않습니다. 환경이 스킬을 자동 선택하지 못할 때만 목록에서 **공문업무추출**를 선택합니다.

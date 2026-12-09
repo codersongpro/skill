@@ -12,6 +12,8 @@ metadata:
 
 # 아이디어검토 (개발 1단계)
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-shape#skills)
+
 무엇을 왜 만들지 확정한다. 답을 대신 정해 주지 않고, 사용자가 결정하도록 질문한다. 개발이 아닌 계획(사업·행사·진로 결정)에도 쓸 수 있다.
 
 ## 모드 고르기
@@ -94,6 +96,8 @@ metadata:
 ---
 
 # 도메인모델링
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-domain-modeling#skills)
 
 ## 역할
 
@@ -380,6 +384,8 @@ metadata:
 
 # 아이디어검토
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-grill-me#skills)
+
 ## 역할
 
 아이디어·계획·문서를 가정과 위험 중심으로 검토해 더 단단하게 만듭니다.
@@ -495,6 +501,8 @@ metadata:
 
 # 문서기반기획검토
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-grill-with-docs#skills)
+
 ## 역할
 
 기존 문서를 근거로 아이디어·명세·계획의 빈틈을 날카롭게 검토합니다.
@@ -584,6 +592,8 @@ metadata:
 ---
 
 # 결정인터뷰
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-grilling#skills)
 
 ## 역할
 
@@ -716,6 +726,8 @@ metadata:
 ---
 
 # 프로토타입설계
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-prototype#skills)
 
 ## 역할
 
@@ -1026,6 +1038,8 @@ metadata:
 ---
 
 # 아이디어구체화
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-brainstorming#skills)
 
 ## 역할
 

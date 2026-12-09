@@ -12,6 +12,8 @@ metadata:
 
 # 코드베이스설계
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-codebase-design#skills)
+
 ## 역할
 
 새 기능 또는 시스템의 경계·모듈·데이터 흐름을 유지보수와 테스트 관점에서 설계합니다.

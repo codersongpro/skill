@@ -12,6 +12,8 @@ metadata:
 
 # 맥락점검
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-wait-what#skills)
+
 ## 역할
 
 복잡하거나 어긋난 대화·작업에서 현재 목표와 결정 상태를 짧게 재정렬합니다.

@@ -11,6 +11,8 @@ metadata:
 
 # 개발작업길잡이
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-ask-matt#skills)
+
 ## 역할
 
 아이디어·버그·기획·구현 요청을 현재 단계에 맞는 개발 흐름으로 안내합니다.

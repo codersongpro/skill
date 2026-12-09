@@ -12,6 +12,8 @@ metadata:
 
 # 작업인수인계
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-handoff#skills)
+
 ## 역할
 
 다른 사람이나 다음 세션이 바로 이어서 일할 수 있는 인수인계 문서를 만듭니다.

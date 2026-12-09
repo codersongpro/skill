@@ -11,6 +11,8 @@ metadata:
 
 # 개발길잡이 (개발 워크플로 입구)
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-flow#skills)
+
 현재 단계가 모호한 개발 작업의 다음 행동을 고른다. 요청과 결과물이 정해진 작은 일은 해당 단계 스킬로 직행한다.
 
 ## 전체 흐름

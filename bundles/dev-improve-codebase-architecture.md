@@ -12,6 +12,8 @@ metadata:
 
 # 코드구조개선
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-improve-codebase-architecture#skills)
+
 ## 역할
 
 현재 코드베이스의 구조 문제를 근거와 함께 찾고 단계적 개선안을 비교합니다.

@@ -6,6 +6,8 @@ description: "명세(PRD): 앱·웹서비스 아이디어나 막연한 요청을
 
 # PRD 제작
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=prd#skills)
+
 아이디어를 실제 개발에 필요한 결정과 검증 가능한 요구사항으로 바꿉니다. PRD는 제품 요구사항 문서이며, 이 스킬의 기본 결과물은 개발 도구에 전달할 수 있는 `PRD.md`입니다. 제품을 직접 구현하거나 배포하는 요청으로 확대하지 않습니다.
 
 ## 호출과 기본 원칙
@@ -188,6 +190,8 @@ metadata:
 ---
 
 # 구현명세작성
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-to-spec#skills)
 
 ## 역할
 

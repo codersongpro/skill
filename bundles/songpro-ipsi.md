@@ -6,6 +6,8 @@ description: "학생의 성적·학생부·진로 희망을 바탕으로 고입�
 
 # 입시 스킬
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-ipsi#skills)
+
 ## 목적
 "갈 수 있다/없다"를 판정하는 것이 아니라, **지금 위치에서 무엇을 보완하면 선택지가 넓어지는지**를 근거와 함께 보여 준다.
 
