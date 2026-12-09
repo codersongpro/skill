@@ -200,7 +200,14 @@ class PublishedSkillsTests(unittest.TestCase):
         data = json.loads(re.search(r"^const DATA = (.+);$", site, re.M)[1])
         expert = next(skill for skill in data["skills"] if skill["id"] == "expert-mode")
         self.assertEqual(set(expert["aliases"]), {"/전문가", "@전문가", "전문가 모드"})
-        self.assertIn('data-scene-skill="expert-mode"', site)
+
+    def test_washing_machine_example_uses_choice_skill(self):
+        site = (ROOT / "site/index.html").read_text()
+        scene = site.split("<h3>우리 집에 맞는 세탁기 고르기</h3>", 1)[1].split("</article>", 1)[0]
+        self.assertIn('data-scene-skill="choose"', scene)
+        request = re.search(r"<span data-scene-request>(.*?)</span>", scene)[1]
+        for detail in ("A사 [모델명]", "B사 [모델명]", "가로", "깊이", "높이", "공식 사양", "사용 후기"):
+            self.assertIn(detail, request)
 
     def test_zip_entry_is_reproducible(self):
         def create_zip():
