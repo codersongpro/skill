@@ -89,7 +89,7 @@ metadata:
 초등 4학년, 관찰값과 결론을 구분하는 자료로 바꿔 주세요. 가상 원자료: 같은 종류의 식물 A와 B에 같은 양의 물을 주었다. A는 밝은 곳, B는 어두운 곳에 두었다. 7일 뒤 A는 3cm, B는 1cm 자랐다. 이 관찰만으로 모든 식물의 성장 속도를 단정할 수 없다.
 ```
 
-다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](examples.md)를 참조합니다.
+다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/transform-learning-material/examples.md)를 참조합니다.
 
 ## 참고 파일
 

@@ -1,7 +1,7 @@
 <!-- 스킬 번들: songpro-landing | 원본: https://github.com/codersongpro/skill/tree/main/skills/songpro-landing -->
 ---
 name: songpro-landing
-description: 랜딩페이지 제작: 직접 만든 앱·도구, 연수·행사·공모전 소개 페이지를 그 프로젝트에 맞춰 만든다. 정해진 테마 없이 대상·분위기·앱 화면을 보고 가장 어울리는 디자인을 에이전트가 직접 고르고, 폰트도 그에 맞게 고른다. 호출어: 랜딩페이지 제작, /랜딩페이지 제작.
+description: "랜딩페이지 제작: 직접 만든 앱·도구, 연수·행사·공모전 소개 페이지를 그 프로젝트에 맞춰 만든다. 정해진 테마 없이 대상·분위기·앱 화면을 보고 가장 어울리는 디자인을 에이전트가 직접 고르고, 폰트도 그에 맞게 고른다. 호출어: 랜딩페이지 제작, /랜딩페이지 제작."
 ---
 
 # 송프로 랜딩페이지 제작
@@ -73,6 +73,8 @@ description: 랜딩페이지 제작: 직접 만든 앱·도구, 연수·행사·
 앱 URL을 받으면 브라우저로 열어 기능, 화면, 단축키, 사용 순서를 직접 확인한다. 기능을 추측으로 지어내지 않는다.
 
 ## 2. 디자인 고르기
+
+사용자가 `디자인`을 함께 지정하면 [디자인 스킬](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/ui-ux-design.md)에서 테마를 고르고 아래 랜딩 제작 절차에 적용한다.
 
 테마를 미리 정해 두지 않는다. 아래 순서로 이 프로젝트에 가장 어울리는 디자인을 에이전트가 직접 정한다.
 
@@ -869,6 +871,13 @@ Tech startups, software launches, innovation showcases, AI/ML presentations, dig
 2. 내려받을 수 없으면 사용자에게 링크를 열어 파일을 첨부해 달라고 요청합니다.
 3. 코드를 쓸 수 없으면 본문의 계산 규칙대로 계산하되, 결과에 '코드로 검증하지 않음'이라고 밝힙니다. 기억에 의존해 코드를 새로 짜서 결과를 확정하지 않습니다.
 4. Claude에 스킬을 설치했다면(zip) 코드가 이미 들어 있으므로 링크를 쓸 필요가 없습니다.
+
+
+---
+
+## 📎 다운로드용 참고 파일
+
+- [`references/theme-showcase.pdf`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-landing/references/theme-showcase.pdf)
 
 
 ---

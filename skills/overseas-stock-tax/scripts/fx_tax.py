@@ -16,6 +16,7 @@
 import argparse, csv, io, re, sys
 from collections import defaultdict, deque
 from datetime import date, datetime, timedelta
+from math import isfinite
 from pathlib import Path
 
 RULES = {
@@ -130,6 +131,7 @@ def main():
     ap.add_argument("--year", type=int, help="과세연도(기본: 마지막 매도 결제일의 연도)")
     ap.add_argument("--method", choices=["fifo", "avg"], default="fifo", help="fifo=선입선출(기본), avg=이동평균")
     ap.add_argument("--other-gain", type=float, default=0, help="같은 해 국내 과세대상 주식 양도차익(원). 기본공제를 함께 쓴다")
+    ap.add_argument("--ria-scenario", action="store_true", help="RIA 요건을 충족한다고 가정한 별도 참고 세액 표시")
     ap.add_argument("--price", action="append", default=[], help="남은 보유 현재가 'AAPL=232.5'")
     ap.add_argument("--fx-now", type=float, help="현재 환율(남은 보유 평가용)")
     ap.add_argument("--out")
@@ -141,10 +143,14 @@ def main():
         if not c[k]:
             sys.exit(f"오류: 거래내역에 '{k}' 열이 필요합니다.")
     rates = load_rates(a.rates)
-    trades, warn, need_rates = [], [], set()
+    trades, warn, invalid, need_rates = [], [], [], set()
     for i, r in enumerate(rows, 1):
         td = pdate(r[c["체결일"]])
+        ticker = r[c["종목"]].upper()
         if not td:
+            if r[c["체결일"]] in ("합계", "총계", "소계") and not r[c["구분"]]:
+                continue
+            invalid.append(f"{i}번째 거래: 체결일을 확인해 주세요.")
             continue
         cur = (r[c["통화"]].upper() if c["통화"] and r[c["통화"]] else "USD")
         sd = pdate(r[c["결제일"]]) if c["결제일"] and r[c["결제일"]] else None
@@ -153,22 +159,33 @@ def main():
         side = r[c["구분"]]
         side = "매수" if re.search(r"매수|buy|입고", side, re.I) else "매도" if re.search(r"매도|sell|출고", side, re.I) else None
         if not side:
-            warn.append(f"{i}행: 구분 '{r[c['구분']]}'을 매수·매도로 읽지 못해 뺌")
+            invalid.append(f"{i}번째 거래: 구분 '{r[c['구분']]}'을 매수·매도로 읽지 못했습니다.")
             continue
         qty, px = num(r[c["수량"]]), num(r[c["단가"]])
+        if not ticker or any(value is None or not isfinite(value) or value <= 0 for value in (qty, px)):
+            invalid.append(f"{i}번째 거래: 종목, 수량, 단가를 확인해 주세요.")
+            continue
         fee = num(r[c["수수료"]]) if c["수수료"] else 0
         fx = num(r[c["환율"]]) if c["환율"] else None
+        if c["수수료"] and r[c["수수료"]] and (fee is None or not isfinite(fee) or fee < 0):
+            invalid.append(f"{i}번째 거래: 수수료를 확인해 주세요.")
+            continue
         approx = False
         if not fx:
             fx, approx = rate_on(rates, cur, sd)
         if not fx:
             need_rates.add((cur, sd))
             continue
+        if not isfinite(fx) or fx <= 0:
+            invalid.append(f"{i}번째 거래: 양수 환율이 필요합니다.")
+            continue
         if approx:
             warn.append(f"{i}행 {r[c['종목']]}: {sd} 환율이 없어 직전 영업일 환율 사용")
-        trades.append({"i": i, "td": td, "sd": sd, "guessed": guessed, "tic": r[c["종목"]].strip().upper(), "side": side,
+        trades.append({"i": i, "td": td, "sd": sd, "guessed": guessed, "tic": ticker, "side": side,
                        "qty": qty, "px": px, "fee": fee or 0, "fx": fx, "cur": cur,
                        "ria": bool(c["계좌"] and "RIA" in r[c["계좌"]].upper())})
+    if invalid:
+        sys.exit("산출 보류: 거래내역을 수정한 뒤 다시 계산해 주세요.\n" + "\n".join(invalid))
     if need_rates:
         miss = sorted(need_rates)
         sys.exit("오류: 다음 결제일의 환율이 없습니다. 환율 파일에 추가하거나 거래내역에 '환율' 열을 넣어 주세요.\n"
@@ -178,7 +195,7 @@ def main():
 
     lots = defaultdict(deque)   # fifo: [qty, 원화단가(수수료 포함), 외화단가]
     avg = defaultdict(lambda: [0.0, 0.0, 0.0])  # avg: 수량, 원화 총취득가, 외화 총취득가
-    sales = []
+    sales, missing_cost = [], []
     for t in trades:
         k = t["tic"]
         if t["side"] == "매수":
@@ -208,7 +225,12 @@ def main():
                 s[1] -= s[1] * take / s[0]; s[2] -= s[2] * take / s[0]; s[0] -= take
             q -= take
         if q > 1e-9:
-            warn.append(f"{t['i']}행 {k}: 매수 기록보다 {q:g}주 더 팔았음 → 그 부분 취득가 0으로 계산됨. 이전 매수 내역(입고 포함)을 추가할 것")
+            message = f"{t['sd']} {k}: {q:g}주의 취득가를 확인할 수 없습니다 ({t['i']}번째 거래)."
+            if t["sd"].year == year:
+                missing_cost.append(message)
+            else:
+                warn.append(message)
+            continue
         proceeds_fc = t["qty"] * t["px"]
         proceeds = proceeds_fc * t["fx"]
         sell_fee = t["fee"] * t["fx"]
@@ -217,6 +239,13 @@ def main():
         price_part = (proceeds_fc - cost_fc - t["fee"]) * t["fx"]
         sales.append({**t, "proceeds": proceeds, "cost": cost_krw, "fee_krw": sell_fee, "gain": gain,
                       "price_part": price_part, "fx_part": gain - price_part})
+
+    if missing_cost:
+        sys.exit(
+            f"산출 보류: {year}년 매도의 취득가가 누락됐습니다.\n"
+            + "\n".join(missing_cost)
+            + "\n과세연도 이전 매수·입고 내역과 원래 취득가를 추가한 뒤 다시 계산해 주세요."
+        )
 
     ys = [s for s in sales if s["sd"].year == year]
     other = [s for s in sales if s["sd"].year != year]
@@ -230,7 +259,7 @@ def main():
         share = min(s["proceeds"], room) / s["proceeds"] if s["proceeds"] else 0
         ria_used += min(s["proceeds"], room)
         ria_cut += s["gain"] * share * ria_rate(s["td"])
-    income = max(net + a.other_gain - ria_cut, 0)
+    income = max(net + a.other_gain, 0)
     taxable = max(income - RULES["기본공제"], 0)
     tax = taxable * RULES["세율"]
     local = taxable * RULES["지방세율"]
@@ -240,8 +269,10 @@ def main():
     print(f"- 이익 합계 {gains:,.0f}원 · 손실 합계 {losses:,.0f}원 · 통산 양도차익 {net:,.0f}원")
     if a.other_gain:
         print(f"- 국내 과세대상 주식 양도차익 {a.other_gain:,.0f}원 합산 (기본공제 250만원을 함께 씀)")
-    if ria_cut:
-        print(f"- RIA 감면(양도소득금액 공제) {ria_cut:,.0f}원 ※ 요건·감면율 확인 필요")
+    if a.ria_scenario and ria_cut:
+        ria_taxable = max(taxable - ria_cut, 0)
+        ria_tax = ria_taxable * (RULES["세율"] + RULES["지방세율"])
+        print(f"- RIA 가정 시나리오: 예상 세액 {ria_tax:,.0f}원, 소득금액 공제 {ria_cut:,.0f}원. 요건과 감면율 확인 필요.")
     print(f"- 기본공제 {RULES['기본공제']:,.0f}원 → 과세표준 {taxable:,.0f}원 · 세율 {(RULES['세율'] + RULES['지방세율']) * 100:.0f}%")
     if ys:
         fxsum, pxsum = sum(s["fx_part"] for s in ys), sum(s["price_part"] for s in ys)
@@ -276,7 +307,7 @@ def main():
                 print(f"| {k} | {q:g} | {krw:,.0f} | {val:,.0f} | {val - krw:,.0f} |")
             else:
                 print(f"| {k} | {q:g} | {krw:,.0f} | - | - |")
-        room = max(RULES["기본공제"] - max(net + a.other_gain - ria_cut, 0), 0)
+        room = max(RULES["기본공제"] - income, 0)
         print("\n## 연말 전에 확인할 것\n")
         if room > 0:
             print(f"- 기본공제가 {room:,.0f}원 남음. 올해 결제되도록 팔면 이 금액까지 이익은 세금 0원 (미국 주식은 마지막 거래일 전날까지 체결해야 연내 결제)")
@@ -301,9 +332,11 @@ def main():
             ws.append([str(s["td"]), str(s["sd"]), s["tic"], s["qty"], s["px"], s["fx"], round(s["proceeds"]), round(s["cost"]),
                        round(s["fee_krw"]), round(s["gain"]), round(s["price_part"]), round(s["fx_part"]), "예" if s["ria"] else ""])
         ws.append([])
-        for k, v in (("통산 양도차익", net), ("RIA 감면", ria_cut), ("기본공제", RULES["기본공제"]), ("과세표준", taxable),
+        for k, v in (("통산 양도차익", net), ("기본공제", RULES["기본공제"]), ("과세표준", taxable),
                      ("양도소득세", tax), ("지방소득세", local), ("합계", tax + local)):
             ws.append([k, "", "", "", "", "", round(v)])
+        if a.ria_scenario and ria_cut:
+            ws.append(["RIA 가정 세액 (요건 미검증)", "", "", "", "", "", round(ria_tax)])
         wb.save(a.out)
         print(f"\n파일: {a.out}")
 

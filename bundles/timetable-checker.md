@@ -62,6 +62,7 @@ python scripts/timetable_check.py 시간표.csv --ignore-teacher "담임,협력�
 이 스킬의 계산 코드와 예시 데이터는 번들에 넣지 않고 아래 원본 링크로만 둡니다.
 
 - `examples/sample_hours.csv`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/timetable-checker/examples/sample_hours.csv
+- `examples/sample_timetable.xlsx`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/timetable-checker/examples/sample_timetable.xlsx
 - `scripts/timetable_check.py`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/timetable-checker/scripts/timetable_check.py
 
 쓰는 법

@@ -1,6 +1,6 @@
 # 스킬 목록
 
-총 63개. 각 스킬의 **번들** 링크 하나만 읽으면 해당 스킬 전체(본문+참고 파일)를 쓸 수 있습니다. 실행 코드와 예시 데이터는 번들 끝에 원본 링크로 들어 있습니다.
+총 65개. 각 스킬의 **번들**에 본문과 텍스트 참고 자료가 있습니다. 실행 코드, 예시 데이터, PDF 등 다운로드가 필요한 자료는 원본 링크로 제공합니다.
 
 > 이 파일은 `python3 scripts/build.py` 로 자동 생성됩니다. 직접 고치지 마세요.
 
@@ -17,12 +17,14 @@
 | [`dev-review`](skills/dev-review/SKILL.md) | 코드검토: 변경 코드를 명세 충족과 품질 두 축으로 검토하고, 받은 리뷰 의견을 근거로 따져 반영하고, 완료를 말하기 전에 실제 명령 결과로 검증한다. '코드 리뷰해줘', 'PR 검토', '리뷰 의견 반영해줘', '코멘트 처리', '리뷰 받기 전에 변경사항 정리', '리뷰 요청 준… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-review.md) |
 | [`dev-shape`](skills/dev-shape/SKILL.md) | 아이디어검토: 만들기 전에 아이디어·기획·계획을 질문 라운드로 파고들어 결정을 하나씩 확정한다. '허점 찾아줘', '날카롭게 따져 물어줘', '질문으로 인터뷰해줘', '만들기 전에 같이 정리하자', '기존 문서 근거로 빈틈 검토', '용어·개념 정리', '프로토타입으로 검증' 요청… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-shape.md) |
 | [`dev-ship`](skills/dev-ship/SKILL.md) | 개발마무리: 구현·검토가 끝난 작업을 검증하고 병합 충돌을 해결한 뒤 병합·PR·보관 중 하나로 마무리하고, 다른 사람이나 다음 세션이 이어받을 인수인계 문서를 남긴다. '개발 끝났어', 'PR 올릴까 머지할까', '충돌 났어', 'rebase conflict', '인수인계 문서 … | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-ship.md) |
+| [`ui-ux-design`](skills/ui-ux-design/SKILL.md) | 디자인: 앱·웹앱·랜딩페이지의 UX 흐름과 UI 스타일을 설계하거나 적용한다. 슬라이드·문서에서는 시각 위계, 타이포그래피, 레이아웃을 보완한다. 벤토 그리드, 글래스모피즘, 에디토리얼 등 24개 테마와 최신에 확인한 디자인 사례를 대상에 맞게 단독 또는 조합으로 추천한다. 호출어… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/ui-ux-design.md) |
 
 ## 글쓰기·기획·도구
 
 | 스킬 | 설명 | 번들(한 파일) |
 |---|---|---|
 | [`component-builder`](skills/component-builder/SKILL.md) | 프론트엔드 컴포넌트(버튼·카드·모달·폼·표·탭·사이드바·단계형 마법사)를 만들거나 중복 UI를 공통 컴포넌트로 분리·정리한다. '버튼 통일해줘', '모달 만들어줘', '카드 컴포넌트로 빼줘', '입력 폼 만들어줘', '화면마다 디자인이 달라', '단계별 안내 화면(마법사) 설계' … | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/component-builder.md) |
+| [`critique`](skills/critique/SKILL.md) | 비판: 초안·글·아이디어·앱을 논증, 판단의 전제, 사실관계, 개념 이해의 네 갈래로 따로 반박한다. '비판', '/비판', '@비판', '네 갈래로 공격해 줘', '칭찬 빼고 반박만'처럼 오류와 반례만 요청할 때 사용한다. | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/critique.md) |
 | [`expert-mode`](skills/expert-mode/SKILL.md) | 전문가, /전문가, @전문가, 전문가 모드, 최고 전문가처럼, 원자료 기반 심층 분석, 더 크게 말고 더 깊게, 철저하게 검증해 달라는 요청에 사용한다. 분야를 가리지 않고 조사·분석·기획·제작·검토·의사결정의 전문성과 검증 가능성을 높이고 싶을 때 적용한다. Use when th… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/expert-mode.md) |
 | [`prd`](skills/prd/SKILL.md) | 명세(PRD): 앱·웹서비스 아이디어나 막연한 요청을 한 번에 한 질문씩 인터뷰해 문제·사용자·MVP 범위·사용자 이야기·완료 기준이 있는 명세(PRD.md)로 만든다. Cursor·Claude Code·Codex에 넘길 명세, '제품 요구사항 문서', '기획서를 개발 명세로', … | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/prd.md) |
 | [`skill-catalog`](skills/skill-catalog/SKILL.md) | 스킬: '/스킬', '스킬', '스킬 목록', '무슨 스킬 있어?'라고 하면 내 스킬을 분류별로 부르는 말과 한 줄 요약으로 보여줍니다. '/스킬 개발'처럼 분류나 키워드를 붙이면 해당 스킬만 보여줍니다. | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/skill-catalog.md) |
@@ -43,7 +45,7 @@
 | [`loan-savings-calculator`](skills/loan-savings-calculator/SKILL.md) | 대출 상환표(원리금균등·원금균등·만기일시, 거치), 중도상환 이득과 수수료, 상환 방식 비교, 예금·적금 세후 이자, 목표 금액 월 납입액, DSR 간이 계산을 코드로 정확히 계산한다. '주담대 월 얼마 내?', '대출 갚는 게 나아 예금이 나아?', '중도상환하면 얼마 아껴?',… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/loan-savings-calculator.md) |
 | [`plan-trip`](skills/plan-trip/SKILL.md) | 여행: 여행 예산 안에서 숙소·맛집·관광지를 비교해 일정과 동선을 짜고, 예약 오픈 시점·준비물·대안을 정리하고, 개인·공용 짐 목록과 분담까지 만든다. 일정표 파일로 시간·예산을 코드로 점검한다. '부산 2박 3일 일정 짜줘', '동선 효율적으로', '캠핑장 예약 언제 열려', … | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/plan-trip.md) |
 | [`prepare-secondhand-sale`](skills/prepare-secondhand-sale/SKILL.md) | 중고판매도우미: 중고 물품의 상태·시장 근거를 정리해 판매가격 범위와 게시글 초안을 만들 때 사용합니다. 간편 호출어: 중고판매도우미. | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/prepare-secondhand-sale.md) |
-| [`trip-expense-settlement`](skills/trip-expense-settlement/SKILL.md) | 여행·모임·동호회·학년 협의회 경비를 코드로 정산한다. 누가 얼마를 냈는지와 항목별로 누가 함께 썼는지(일부만 참여, 어른·아이 가중치, 특정인 제외, 환불), 외화 환율을 반영해 1인 부담액과 송금 횟수가 가장 적은 송금 목록, 단톡방 공유 문구, 정산표 엑셀을 만든다. '여행 … | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/trip-expense-settlement.md) |
+| [`trip-expense-settlement`](skills/trip-expense-settlement/SKILL.md) | 여행·모임·동호회·학년 협의회 경비를 코드로 정산한다. 누가 얼마를 냈는지와 항목별로 누가 함께 썼는지(일부만 참여, 어른·아이 가중치, 특정인 제외, 환불), 외화 환율을 반영해 1인 부담액과 잔액을 정리하는 추천 송금 목록, 단톡방 공유 문구, 정산표 엑셀을 만든다. '여행 경… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/trip-expense-settlement.md) |
 
 ## 송프로 업무 스킬 (교사·교육)
 

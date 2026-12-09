@@ -37,6 +37,7 @@ def parse_catalog():
 
 # 참고 파일 표시 이름 (파일명 → 한국어 라벨). 없으면 파일명을 그대로 쓴다.
 REF_LABELS = {
+    "themes.md": "UI/UX 디자인 테마 24가지",
     "templates.md": "템플릿·점검표·예시",
     "examples.md": "사용 예시",
     "guide.md": "합쳐진 기능의 상세 절차",
@@ -225,8 +226,11 @@ def main():
     if missing:
         sys.exit(f"사이트에 빠진 스킬: {sorted(missing)} → EXTRA 또는 skill-catalog 표에 추가하세요")
     rows = [r for r in rows if r["id"] in names]
+    import build
     for r in rows:
         r["refs"] = refs(r["id"])
+        source = ROOT / "skills" / r["id"] / "SKILL.md"
+        r["aliases"] = build.aliases(build.frontmatter(source.read_text(encoding="utf-8"), r["id"]))
     groups = list(dict.fromkeys(r["group"] for r in rows))
     data = json.dumps({"groups": groups, "skills": rows}, ensure_ascii=False, separators=(",", ":"))
     data = data.replace("</", "<\\/")  # <script> 안에 넣어도 안전하게

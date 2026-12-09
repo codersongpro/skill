@@ -19,7 +19,16 @@
 
 이 스킬의 실제 절차는 `references/sp-writing-skills/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
 
-원문이 가리키는 보조 파일 `anthropic-best-practices.md`, `persuasion-principles.md`, `testing-skills-with-subagents.md`, `render-graphs.js`은 이 저장소에 들어 있지 않습니다. 원문에서 그 파일을 읽으라고 하면 건너뛰지 말고, 원문 본문에 있는 설명만으로 같은 목적을 이루고 필요하면 사용자에게 해당 파일이 있는지 묻습니다.
+이 스킬의 영어 원문과 같은 커밋에서 보조 자료를 확인했습니다.
+
+- [`references/sp-writing-skills/persuasion-principles.md`](persuasion-principles.md)
+- [`references/sp-writing-skills/testing-skills-with-subagents.md`](testing-skills-with-subagents.md)
+- [`references/sp-writing-skills/scripts/graphviz-conventions.dot`](references/sp-writing-skills/scripts/graphviz-conventions.dot)
+- [`references/sp-writing-skills/scripts/render-graphs.js`](references/sp-writing-skills/scripts/render-graphs.js)
+
+공식 작성 요건은 [Claude 스킬 작성 가이드](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices)와 [Agent Skills 명세](https://agentskills.io/specification)를 확인합니다. Graphviz가 있으면 `node references/sp-writing-skills/scripts/render-graphs.js <그림을 만들 스킬 폴더>`로 도식을 만듭니다. 하위 에이전트 검증은 세션이 지원하고 허용된 경우에만 수행합니다.
+
+[같은 버전의 원본 디렉터리](https://github.com/obra/superpowers/tree/d238a48f5d6b8f51f822fea17d646cfe177747ee/skills/writing-skills) · [라이선스](https://github.com/obra/superpowers/blob/d238a48f5d6b8f51f822fea17d646cfe177747ee/LICENSE)
 
 ## 최소 인터뷰와 입력 검증
 

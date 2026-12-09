@@ -19,7 +19,21 @@
 
 이 스킬의 실제 절차는 `references/sp-subagent-driven-development/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
 
-원문이 가리키는 보조 파일 `implementer-prompt.md`, `task-reviewer-prompt.md`, `re-review-prompt.md`, `code-reviewer.md`은 이 저장소에 들어 있지 않습니다. 원문에서 그 파일을 읽으라고 하면 건너뛰지 말고, 원문 본문에 있는 설명만으로 같은 목적을 이루고 필요하면 사용자에게 해당 파일이 있는지 묻습니다.
+이 스킬의 영어 원문과 같은 커밋에서 보조 자료를 확인했습니다.
+
+- [`references/sp-subagent-driven-development/implementer-prompt.md`](implementer-prompt.md)
+- [`references/sp-subagent-driven-development/task-reviewer-prompt.md`](task-reviewer-prompt.md)
+- [`references/sp-subagent-driven-development/re-review-prompt.md`](re-review-prompt.md)
+- [`references/sp-subagent-driven-development/scripts/sdd-workspace`](references/sp-subagent-driven-development/scripts/sdd-workspace)
+- [`references/sp-subagent-driven-development/scripts/task-brief`](references/sp-subagent-driven-development/scripts/task-brief)
+- [`references/sp-subagent-driven-development/scripts/review-package`](references/sp-subagent-driven-development/scripts/review-package)
+- [`references/sp-subagent-driven-development/code-reviewer.md`](code-reviewer.md) · [원본](https://github.com/obra/superpowers/blob/b36e0829c6d0140e93cfef2ca599b1b07d4a7797/skills/requesting-code-review/code-reviewer.md)
+
+최종 코드 리뷰 양식도 같은 상위 저장소 커밋에서 가져왔습니다. 하위 에이전트는 사용 권한과 도구가 있을 때만 이용합니다. 대화 환경에서는 직접 구현과 검증을 수행하고 실제 수행자를 밝힙니다.
+
+`task-brief`는 이 저장소의 한국어 계획서에 맞춰 `작업 N` 제목도 읽도록 보완했습니다. `task-brief`와 `review-package`는 사람이 읽는 완료 메시지를 출력합니다. 자동화할 때는 마지막 인수로 출력 파일 위치를 명시합니다.
+
+[같은 버전의 원본 디렉터리](https://github.com/obra/superpowers/tree/b36e0829c6d0140e93cfef2ca599b1b07d4a7797/skills/subagent-driven-development) · [라이선스](https://github.com/obra/superpowers/blob/b36e0829c6d0140e93cfef2ca599b1b07d4a7797/LICENSE)
 
 ## 최소 인터뷰와 입력 검증
 
