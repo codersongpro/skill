@@ -1,19 +1,31 @@
-<!-- 원래 `sp-verification-before-completion` 스킬의 본문. 병합되어 `dev-review`의 참고 파일이 됨 -->
+---
+name: "sp-verification-before-completion"
+description: "완료전검증: 완료 선언 전에 실제 명령·결과·변경 내용을 확인해 근거 있는 마무리를 합니다. 한국어 요청 “완료전검증”, “완료전검증 스킬”에 적용합니다. 이런 말에도 씁니다: 다 됐어? 확인해줘, 완료 전에 검증, 진짜 되는지 테스트."
+metadata:
+  display-name: "완료전검증"
+  category: "development"
+  language: "ko"
+  source-skill: "verification-before-completion"
+  source-package: "superpowers"
+  source-license: "MIT"
+---
 
 # 완료전검증
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-verification-before-completion#skills)
 
 ## 역할
 
 완료 선언 전에 실제 명령·결과·변경 내용을 확인해 근거 있는 마무리를 합니다.
 
-이 스킬은 Jesse Vincent의 Superpowers `verification-before-completion`을 한국어 사용 흐름으로 이식한 버전입니다. 원문은 `references/sp-verification-before-completion/original-en.md`에 보관하며, 출처와 MIT 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
+이 스킬은 Jesse Vincent의 Superpowers `verification-before-completion`을 한국어 사용 흐름으로 이식한 버전입니다. 원문은 `references/original-en.md`에 보관하며, 출처와 MIT 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
 
 ## 한국어 호출
 
 - 간편 호출: `완료전검증`만 입력합니다.
 - 자연어: “완료전검증 스킬을 적용해 주세요.”
 - 선택형 화면: **완료전검증**를 선택합니다.
-- 기술 식별자: `$dev-review`(Codex), `/sp-verification-before-completion`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
+- 기술 식별자: `$sp-verification-before-completion`(Codex), `/sp-verification-before-completion`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
 
 ## 개요
 
@@ -136,4 +148,4 @@
 
 ## 원문
 
-영어 원문은 `references/sp-verification-before-completion/original-en.md`에 있습니다. 이 한국어 본문은 원문을 충실히 옮긴 것이며, 뜻이 애매하면 원문을 확인합니다.
+영어 원문은 `references/original-en.md`에 있습니다. 이 한국어 본문은 원문을 충실히 옮긴 것이며, 뜻이 애매하면 원문을 확인합니다.

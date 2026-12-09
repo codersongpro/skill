@@ -1,10 +1,12 @@
-<!-- 스킬 번들: songpro-haksaengbu | 원본: https://github.com/codersongpro/skill/tree/main/skills/songpro-haksaengbu -->
+<!-- 스킬 번들: songpro-haksaengbu | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-haksaengbu/SKILL.md -->
 ---
 name: songpro-haksaengbu
 description: "학생부: 교사의 관찰·활동 메모를 근거에 충실한 학교생활기록부 문장(세특, 행동특성 및 종합의견, 창체 자율·동아리·진로)으로 쓰고 다듬는다. NEIS 바이트 맞추기, 기재 금지 표현 점검 포함. '세특 써줘', '행발 문장', '관찰 메모를 기록 문장으로', '생기부 다듬어줘' 요청이면 호출어가 없어도 이 스킬을 쓴다. 호출어: 학생부, 생활기록부문장."
 ---
 
 # 학생부 스킬
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-haksaengbu#skills)
 
 ## 목적
 교사의 관찰 사실을 근거로, 학생의 구체적 행동과 성장이 드러나는 학생부 문장을 만든다. 학생부는 공식 기록이므로 "잘 쓴 문장"보다 "사실에 근거하고 기재요령에 맞는 문장"이 우선이다.
@@ -110,7 +112,14 @@ python scripts/check_records.py 문장.txt --limit 1500 --words 학교추가금�
 
 ## 함께 들어온 기능
 
-- **관찰 메모 → 기록 초안 (write-student-observations):** 메모에 없는 사실을 만들지 않고, 메모 한 줄마다 근거가 되는 문장으로 옮긴다. 근거가 약한 부분은 교사에게 추가 관찰을 질문한다. 자세히: `references/write-student-observations/guide.md`, 양식 `references/write-student-observations/templates.md`
+- **관찰 메모 → 기록 초안 (write-student-observations):** 메모에 없는 사실을 만들지 않고, 메모 한 줄마다 근거가 되는 문장으로 옮긴다. 근거가 약한 부분은 교사에게 추가 관찰을 질문한다. 자세히: `references/write-student-observations/guide.md`, 양식 `references/write-student-observations/references/templates.md`
+
+## 사용 예시와 연결 스킬
+
+> 이 과학 탐구 관찰 메모를 보고 학생별 세특 초안을 500바이트 이내로 써줘.
+
+- `performance-assessment` — 루브릭과 수행 기록에서 관찰 근거를 정리할 때
+- `songpro-geomto` — 기재 기준과 과장 표현을 점검할 때
 
 
 ---
@@ -180,6 +189,20 @@ python3 scripts/count_neis_bytes.py -f 문장모음.txt --limit 1500
 
 ---
 
+<!-- 참고 파일: references/write-student-observations/agents/openai.yaml -->
+## 📎 참고 파일: `references/write-student-observations/agents/openai.yaml`
+
+interface:
+  display_name: "생활기록부문장"
+  short_description: "생활기록부문장: 교사의 실제 관찰 메모를 근거에 충실한 학생 기록 초안으로 정리할 때 사용합니다. 간편 호출어: 생활기록부문장."
+  default_prompt: "생활기록부문장 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true
+
+
+---
+
 <!-- 참고 파일: references/write-student-observations/examples.md -->
 ## 📎 참고 파일: `references/write-student-observations/examples.md`
 
@@ -223,9 +246,19 @@ python3 scripts/count_neis_bytes.py -f 문장모음.txt --limit 1500
 <!-- 참고 파일: references/write-student-observations/guide.md -->
 ## 📎 참고 파일: `references/write-student-observations/guide.md`
 
-<!-- 원래 `write-student-observations` 스킬의 본문. 병합되어 `songpro-haksaengbu`의 참고 파일이 됨 -->
+---
+name: "write-student-observations"
+description: "생활기록부문장: 교사의 실제 관찰 메모를 근거에 충실한 학생 기록 초안으로 정리할 때 사용합니다. 간편 호출어: 생활기록부문장."
+metadata:
+  display-name: "생활기록부문장"
+  category: "school"
+  version: "1.0.0"
+  language: "ko"
+---
 
 # 생활기록부문장
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=write-student-observations#skills)
 
 ## 간편 한국어 호출
 
@@ -240,7 +273,7 @@ python3 scripts/count_neis_bytes.py -f 문장모음.txt --limit 1500
 ## 트리거·호출 예시
 
 - 자연어: “생활기록부문장 스킬을 적용해 주세요.”
-- 등록된 스킬 선택이 가능한 환경: `$songpro-haksaengbu`를 선택하고 자료를 입력합니다.
+- 등록된 스킬 선택이 가능한 환경: `$write-student-observations`를 선택하고 자료를 입력합니다.
 - 연수용 별칭: `@생활기록부문장`. 한글 별칭만 입력해 자동 등록되는 것은 아닙니다. 파일을 읽히거나 등록된 목록에서 실제 스킬을 선택해야 합니다.
 - 설치 없이: 이 `SKILL.md` 전체를 첨부·붙여넣고 “이 지침을 적용해 아래 요청을 처리해 주세요”라고 요청합니다.
 
@@ -305,17 +338,17 @@ python3 scripts/count_neis_bytes.py -f 문장모음.txt --limit 1500
 A학생, 초등 5학년 수업 관찰 기록 초안입니다. 9/3 두 자료의 출처를 비교하고 차이를 표시함. 9/10 친구 설명을 듣고 본인 비교표의 근거 칸을 수정함. 2문장으로 써 주세요. 공식 지침은 제공하지 않았습니다.
 ```
 
-다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/write-student-observations/examples.md)를 참조합니다.
+다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-haksaengbu/references/write-student-observations/examples.md)를 참조합니다.
 
 ## 참고 파일
 
-- `references/write-student-observations/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+- `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
 
 
 ---
 
-<!-- 참고 파일: references/write-student-observations/templates.md -->
-## 📎 참고 파일: `references/write-student-observations/templates.md`
+<!-- 참고 파일: references/write-student-observations/references/templates.md -->
+## 📎 참고 파일: `references/write-student-observations/references/templates.md`
 
 # 생활기록부문장 참고 자료: 템플릿 · 점검표 · 예시
 
@@ -409,5 +442,8 @@ A학생, 초등 5학년 수업 관찰 기록 초안입니다. 9/3 두 자료의 
 # 저작권 및 이용 약관: songpro-haksaengbu
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

@@ -1,6 +1,16 @@
-<!-- 원래 `prepare-parent-meeting` 스킬의 본문. 병합되어 `songpro-sangdam`의 참고 파일이 됨 -->
+---
+name: "prepare-parent-meeting"
+description: "학부모상담코치: 학생 상황을 바탕으로 학부모 상담의 질문·전달 순서·합의안을 준비할 때 사용합니다. 간편 호출어: 학부모상담코치."
+metadata:
+  display-name: "학부모상담코치"
+  category: "school"
+  version: "1.0.0"
+  language: "ko"
+---
 
 # 학부모상담코치
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=prepare-parent-meeting#skills)
 
 ## 간편 한국어 호출
 
@@ -15,7 +25,7 @@
 ## 트리거·호출 예시
 
 - 자연어: “학부모상담코치 스킬을 적용해 주세요.”
-- 등록된 스킬 선택이 가능한 환경: `$songpro-sangdam`를 선택하고 자료를 입력합니다.
+- 등록된 스킬 선택이 가능한 환경: `$prepare-parent-meeting`를 선택하고 자료를 입력합니다.
 - 연수용 별칭: `@학부모상담코치`. 한글 별칭만 입력해 자동 등록되는 것은 아닙니다. 파일을 읽히거나 등록된 목록에서 실제 스킬을 선택해야 합니다.
 - 설치 없이: 이 `SKILL.md` 전체를 첨부·붙여넣고 “이 지침을 적용해 아래 요청을 처리해 주세요”라고 요청합니다.
 
@@ -81,8 +91,8 @@
 학생 A는 최근 2주 동안 모둠 과제 4회 중 3회에서 시작 후 10분간 참여하지 않았습니다. 개별 질문에는 설명을 잘합니다. 원인은 모릅니다. 15분 전화 상담에서 가정과 함께 시도할 지원 한 가지를 합의하고 싶습니다.
 ```
 
-다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/prepare-parent-meeting/examples.md)를 참조합니다.
+다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](examples.md)를 참조합니다.
 
 ## 참고 파일
 
-- `references/prepare-parent-meeting/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+- `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.

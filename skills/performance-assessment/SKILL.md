@@ -5,6 +5,8 @@ description: "평가: 성취기준으로 수행평가 과제·평가요소·채�
 
 # 수행평가 생성·점검
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=performance-assessment#skills)
+
 ## 목적
 수행평가를 **설계 → 채점기준 점검 → 채점 결과 분석 → 피드백**까지 한 흐름으로 돕는다. 숫자와 형식 점검은 코드로 하고, 과제 설계와 문장 다듬기는 교사와 함께 한다.
 
@@ -55,4 +57,11 @@ python scripts/assess_tool.py feedback 점수.csv --rubric 채점기준.csv --ou
 
 ## 함께 들어온 기능
 
-- **평가문항 검수 (review-assessment-items):** 문항마다 정답 유일성, 발문의 모호함, 조건 누락, 선택지 겹침, 채점 기준과의 일치를 표로 점검하고 고친 문항을 제시한다. 자세히: `references/review-assessment-items/guide.md`, 점검표 `references/review-assessment-items/templates.md`
+- **평가문항 검수 (review-assessment-items):** 문항마다 정답 유일성, 발문의 모호함, 조건 누락, 선택지 겹침, 채점 기준과의 일치를 표로 점검하고 고친 문항을 제시한다. 자세히: `references/review-assessment-items/guide.md`, 점검표 `references/review-assessment-items/references/templates.md`
+
+## 사용 예시와 연결 스킬
+
+> 과학 발표의 근거, 설명, 협업을 평가하는 20점짜리 루브릭을 만들고 채점 예시도 넣어줘.
+
+- `lesson-design` — 평가 과제를 수업 활동과 연결할 때
+- `songpro-haksaengbu` — 수행 과정의 관찰 기록을 학생부 초안으로 옮길 때

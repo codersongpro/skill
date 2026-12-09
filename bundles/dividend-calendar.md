@@ -1,10 +1,12 @@
-<!-- 스킬 번들: dividend-calendar | 원본: https://github.com/codersongpro/skill/tree/main/skills/dividend-calendar -->
+<!-- 스킬 번들: dividend-calendar | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dividend-calendar/SKILL.md -->
 ---
 name: dividend-calendar
 description: "보유 배당주·배당 ETF의 월별 배당 현금흐름(세전·세후), 연 배당, 배당수익률, 배당이 비는 달, 계좌(일반·ISA·연금)·국가(국내·미국)별 세금, 금융소득 2천만원 기준 점검, 목표 월배당까지 필요한 투자금을 코드로 계산하고 월별 캘린더 엑셀을 만든다. '배당금 월별로 얼마 들어와?', '배당 캘린더 만들어줘', '월배당 100만원 받으려면 얼마 필요해?', '배당 비는 달 채우고 싶어', '금융소득종합과세 걸려?'처럼 호출어가 없어도 배당 현금흐름 계산이면 이 스킬을 쓴다. 종목 추천은 하지 않는다. 호출어: 배당캘린더, /배당."
 ---
 
 # 배당캘린더
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dividend-calendar#skills)
 
 ## 목적
 "배당으로 한 달에 얼마 들어오나"를 **월별·세후 기준으로 정확히** 보여 주고, 비는 달과 세금 기준을 함께 점검한다.
@@ -55,6 +57,13 @@ python scripts/dividend.py 배당.csv --tax "KR=15.4,US=15"          # 세율 �
 - 미래 배당을 확정된 것처럼 말하지 않는다. 최근 배당 유지 가정이라고 쓴다.
 - 특정 종목 매수를 권하지 않는다.
 
+## 사용 예시와 연결 스킬
+
+> 이 보유 내역을 바탕으로 예상 배당금과 지급일을 월별로 정리해줘. 출처를 확인하지 못한 금액은 표시해줘.
+
+- `portfolio-check` — 배당 집중이 보유 종목의 쏠림과 이어지는지 살필 때
+- `calendar-ics-maker` — 확인한 지급 예정일을 캘린더로 가져올 때
+
 
 ---
 
@@ -77,5 +86,8 @@ python scripts/dividend.py 배당.csv --tax "KR=15.4,US=15"          # 세율 �
 # 저작권 및 이용 약관: dividend-calendar
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

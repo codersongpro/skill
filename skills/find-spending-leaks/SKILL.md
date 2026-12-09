@@ -10,6 +10,8 @@ metadata:
 
 # 생활비새는곳찾기
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=find-spending-leaks#skills)
+
 ## 간편 한국어 호출
 
 `생활비새는곳찾기`만 입력하면 됩니다. 공백, `@`, `$`, `/` 같은 특수문자는 필요하지 않습니다. 환경이 스킬을 자동 선택하지 못할 때만 목록에서 **생활비새는곳찾기**를 선택합니다.
@@ -111,3 +113,10 @@ python scripts/spending_tool.py 내역.csv --rules 내분류.csv --months 2026-0
 ## 참고 파일
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+
+## 사용 예시와 연결 스킬
+
+> 최근 석 달 카드 내역에서 중복 구독과 줄이기 쉬운 반복 지출을 찾아줘.
+
+- `decide-purchase` — 찾은 지출을 유지할지 대체할지 판단할 때
+- `loan-savings-calculator` — 절약액을 매달 저축했을 때의 결과를 계산할 때

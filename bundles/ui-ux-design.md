@@ -1,4 +1,4 @@
-<!-- 스킬 번들: ui-ux-design | 원본: https://github.com/codersongpro/skill/tree/main/skills/ui-ux-design -->
+<!-- 스킬 번들: ui-ux-design | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/ui-ux-design/SKILL.md -->
 ---
 name: ui-ux-design
 description: "디자인: 앱·웹앱·랜딩페이지의 UX 흐름과 UI 스타일을 설계하거나 적용한다. 슬라이드·문서에서는 시각 위계, 타이포그래피, 레이아웃을 보완한다. 벤토 그리드, 글래스모피즘, 에디토리얼 등 24개 테마와 최신에 확인한 디자인 사례를 대상에 맞게 단독 또는 조합으로 추천한다. 호출어는 디자인, /디자인, @디자인, UX/UI 디자인, 화면 디자인."
@@ -7,6 +7,8 @@ metadata:
 ---
 
 # 디자인
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=ui-ux-design#skills)
 
 앱·웹앱·랜딩페이지에서는 핵심 과업과 화면 흐름을 설계하고 어울리는 UI를 적용한다. 슬라이드·문서에서는 독자가 내용을 읽고 이해하는 순서에 맞춰 시각 위계를 잡는다. 테마를 고르기 전에 사용자, 콘텐츠와 사용 환경을 파악한다.
 
@@ -38,9 +40,16 @@ metadata:
 
 ## 함께 쓰는 스킬
 
-- 랜딩 제작은 [송프로 랜딩페이지 제작](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-landing.md)의 콘텐츠 흐름, 가독성, 제품 연속성, 화면 검증을 참고한다. 앱이나 문서는 기존 기술 스택과 형식을 유지한다.
-- 슬라이드는 [슬라이드 제작](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-slide.md)과 함께 쓸 수 있다. 문서는 해당 출력 도구나 서식 스킬과 함께 사용한다. 콘텐츠 제작 절차는 해당 스킬에서 따르고, 시각 체계는 이 스킬에서 정한다.
+- 랜딩 제작은 [송프로 랜딩페이지 제작](https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-landing/SKILL.md)의 콘텐츠 흐름, 가독성, 제품 연속성, 화면 검증을 참고한다. 앱이나 문서는 기존 기술 스택과 형식을 유지한다.
+- 슬라이드는 [슬라이드 제작](https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-slide/SKILL.md)과 함께 쓸 수 있다. 문서는 해당 출력 도구나 서식 스킬과 함께 사용한다. 콘텐츠 제작 절차는 해당 스킬에서 따르고, 시각 체계는 이 스킬에서 정한다.
 - 호출 예시로는 `디자인 이 앱의 모바일 가입 흐름을 정리하고 어울리는 UI를 적용해줘`, `슬라이드제작 + 디자인 이 연수자료를 스위스 스타일 중심으로 만들어줘`, `디자인 이 보고서의 표와 제목 스타일을 인쇄용으로 정리해줘`가 있다.
+
+## 사용 예시와 연결 스킬
+
+> 모바일 가입 흐름을 단순하게 정리하고 화면 테마를 골라 적용해줘.
+
+- `component-builder` — 선택한 디자인을 공통 입력·버튼·오류 요소로 구현할 때
+- `songpro-landing` — 같은 시각 언어로 앱 소개 페이지를 만들 때
 
 
 ---
@@ -116,5 +125,8 @@ metadata:
 # 저작권 및 이용 약관: ui-ux-design
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

@@ -5,6 +5,8 @@ description: "학부모 글: 학부모에게 보낼 문자·알림장·학교앱
 
 # 학부모 스킬
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-hakbumo#skills)
+
 ## 목적
 학부모가 한 번 읽고 **무엇이 사실이고 무엇을 해야 하는지** 알 수 있으면서, 기록으로 남아도 교사에게 부담이 없는 문안을 만든다.
 
@@ -72,4 +74,11 @@ description: "학부모 글: 학부모에게 보낼 문자·알림장·학교앱
 
 ## 함께 들어온 기능
 
-- **계획서 → 안내문 변환 (convert-school-notice):** 계획서·확정 메모를 받으면 날짜·시간·장소·준비물·비용·회신 기한을 빠짐없이 뽑아 가정통신문 / 문자(90자 안팎) / 학교앱 공지 / 학생 안내 네 가지로 한 번에 만든다. 원문에 없는 정보는 `확인 필요`로 둔다. 자세히: `references/convert-school-notice/guide.md`, 양식 `references/convert-school-notice/templates.md`
+- **계획서 → 안내문 변환 (convert-school-notice):** 계획서·확정 메모를 받으면 날짜·시간·장소·준비물·비용·회신 기한을 빠짐없이 뽑아 가정통신문 / 문자(90자 안팎) / 학교앱 공지 / 학생 안내 네 가지로 한 번에 만든다. 원문에 없는 정보는 `확인 필요`로 둔다. 자세히: `references/convert-school-notice/guide.md`, 양식 `references/convert-school-notice/references/templates.md`
+
+## 사용 예시와 연결 스킬
+
+> 금요일 현장체험학습에 물과 모자를 챙겨 오라는 문자를 짧게 써줘.
+
+- `songpro-gyehoek` — 안내에 필요한 일정과 준비물부터 확정할 때
+- `songpro-geomto` — 발송 전 날짜와 안내 문구를 확인할 때

@@ -1,37 +1,39 @@
 # 스킬 목록
 
-총 65개. 각 스킬의 **번들**에 본문과 텍스트 참고 자료가 있습니다. 실행 코드, 예시 데이터, PDF 등 다운로드가 필요한 자료는 원본 링크로 제공합니다.
+총 65개. 요청과 가장 가까운 스킬의 **본문**을 먼저 열고, 선택한 단계에 필요한 자료를 이어서 읽으세요. 번들은 오프라인에서 본문과 참고 자료를 함께 쓸 때 받습니다.
 
 > 이 파일은 `python3 scripts/build.py` 로 자동 생성됩니다. 직접 고치지 마세요.
 
 ## 개발 워크플로
 
-| 스킬 | 설명 | 번들(한 파일) |
+| 스킬 본문 | 설명 | 번들(한 파일) |
 |---|---|---|
 | [`dev-agent-docs`](skills/dev-agent-docs/SKILL.md) | 에이전트문서: 사람과 AI 에이전트가 같은 방식으로 실행할 수 있는 작업 문서(AGENTS.md, CLAUDE.md, 작업 지침)와 새 Agent Skill(SKILL.md)을 설계·작성·검증한다. 'AGENTS.md 써줘', '에이전트가 따라 할 지침', '스킬 만들어줘', 'S… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-agent-docs.md) |
 | [`dev-build`](skills/dev-build/SKILL.md) | 구현: 승인된 계획·명세대로 테스트를 먼저 쓰고(실패 확인) 최소 구현 후 정리하는 방식으로 코드를 만든다. 범위를 넘지 않고, 필요하면 작업을 하위 에이전트에 병렬로 나누거나 별도 git worktree에서 진행한다. '이대로 구현해줘', '계획대로 실행', '테스트 먼저 작성하… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-build.md) |
 | [`dev-debug`](skills/dev-debug/SKILL.md) | 디버깅: 버그·에러·테스트 실패를 추측으로 고치지 않고 재현→증거 수집→원인 좁히기→수정→재발 방지 테스트 순서로 해결한다. '버그 고쳐줘', '에러 나', '왜 안 돼', '가끔 실패해', '500 에러', '빈 화면' 같은 요청이면 호출어가 없어도 이 스킬을 쓴다. 호출어: 디… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-debug.md) |
-| [`dev-flow`](skills/dev-flow/SKILL.md) | 개발길잡이: 개발 일을 시작하거나 막혔을 때 지금 어느 단계인지 판단하고 다음 단계 스킬로 안내한다. '뭐부터 해야 해?', '앱 만들고 싶어', '이슈가 쌓였어 뭐부터?', '잠깐 지금 어디까지 했지?', '개발 스킬 설정' 같은 요청이면 호출어가 없어도 먼저 이 스킬을 쓴다. … | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-flow.md) |
+| [`dev-flow`](skills/dev-flow/SKILL.md) | 개발길잡이: '앱을 만들려는데 뭐부터 할까?', '이슈가 쌓였어 뭐부터?', '지금 어디까지 했지?', '개발 스킬 설정해줘'처럼 다음 단계가 모호하거나 이슈 분류·맥락 확인·설정이 필요한 개발 요청에 자연스럽게 적용한다. 명세·계획·구현·디버깅·리뷰처럼 결과물이 이미 정해졌으면 … | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-flow.md) |
 | [`dev-plan`](skills/dev-plan/SKILL.md) | 구현계획: 코드를 바꾸기 전에 구조·경계·데이터 흐름을 설계하고, 파일별 작업과 검증 방법이 있는 실행 계획과 작은 티켓으로 나눈다. 기존 코드의 구조 문제 진단과 단계적 리팩터링 계획도 한다. '설계해줘', '구현 계획 써줘', '이슈로 쪼개줘', '리팩터링 어디부터', '모듈 … | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-plan.md) |
 | [`dev-research`](skills/dev-research/SKILL.md) | 기술조사: 라이브러리·서비스·아키텍처 선택에 필요한 최신 근거를 공식 문서·릴리스 노트 같은 1차 출처로 조사하고 선택지를 표로 비교해 추천한다. 'A랑 B 중 뭐 쓸까', '최신 자료로 비교 조사', '요즘 추세', '이 라이브러리 아직 쓸 만해?' 요청이면 호출어가 없어도 이 … | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-research.md) |
 | [`dev-review`](skills/dev-review/SKILL.md) | 코드검토: 변경 코드를 명세 충족과 품질 두 축으로 검토하고, 받은 리뷰 의견을 근거로 따져 반영하고, 완료를 말하기 전에 실제 명령 결과로 검증한다. '코드 리뷰해줘', 'PR 검토', '리뷰 의견 반영해줘', '코멘트 처리', '리뷰 받기 전에 변경사항 정리', '리뷰 요청 준… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-review.md) |
-| [`dev-shape`](skills/dev-shape/SKILL.md) | 아이디어검토: 만들기 전에 아이디어·기획·계획을 질문 라운드로 파고들어 결정을 하나씩 확정한다. '허점 찾아줘', '날카롭게 따져 물어줘', '질문으로 인터뷰해줘', '만들기 전에 같이 정리하자', '기존 문서 근거로 빈틈 검토', '용어·개념 정리', '프로토타입으로 검증' 요청… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-shape.md) |
+| [`dev-shape`](skills/dev-shape/SKILL.md) | 아이디어검토: 개발이나 제품 제작에 들어가기 전에 아이디어·기획·계획을 질문 라운드로 파고들어 결정을 하나씩 확정한다. '허점 찾아줘', '날카롭게 따져 물어줘', '질문으로 인터뷰해줘', '만들기 전에 같이 정리하자', '기존 문서 근거로 빈틈 검토', '용어·개념 정리', '프… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-shape.md) |
 | [`dev-ship`](skills/dev-ship/SKILL.md) | 개발마무리: 구현·검토가 끝난 작업을 검증하고 병합 충돌을 해결한 뒤 병합·PR·보관 중 하나로 마무리하고, 다른 사람이나 다음 세션이 이어받을 인수인계 문서를 남긴다. '개발 끝났어', 'PR 올릴까 머지할까', '충돌 났어', 'rebase conflict', '인수인계 문서 … | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-ship.md) |
 | [`ui-ux-design`](skills/ui-ux-design/SKILL.md) | 디자인: 앱·웹앱·랜딩페이지의 UX 흐름과 UI 스타일을 설계하거나 적용한다. 슬라이드·문서에서는 시각 위계, 타이포그래피, 레이아웃을 보완한다. 벤토 그리드, 글래스모피즘, 에디토리얼 등 24개 테마와 최신에 확인한 디자인 사례를 대상에 맞게 단독 또는 조합으로 추천한다. 호출어… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/ui-ux-design.md) |
 
 ## 글쓰기·기획·도구
 
-| 스킬 | 설명 | 번들(한 파일) |
+| 스킬 본문 | 설명 | 번들(한 파일) |
 |---|---|---|
 | [`component-builder`](skills/component-builder/SKILL.md) | 프론트엔드 컴포넌트(버튼·카드·모달·폼·표·탭·사이드바·단계형 마법사)를 만들거나 중복 UI를 공통 컴포넌트로 분리·정리한다. '버튼 통일해줘', '모달 만들어줘', '카드 컴포넌트로 빼줘', '입력 폼 만들어줘', '화면마다 디자인이 달라', '단계별 안내 화면(마법사) 설계' … | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/component-builder.md) |
 | [`critique`](skills/critique/SKILL.md) | 비판: 초안·글·아이디어·앱을 논증, 판단의 전제, 사실관계, 개념 이해의 네 갈래로 따로 반박한다. '비판', '/비판', '@비판', '네 갈래로 공격해 줘', '칭찬 빼고 반박만'처럼 오류와 반례만 요청할 때 사용한다. | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/critique.md) |
 | [`expert-mode`](skills/expert-mode/SKILL.md) | 전문가, /전문가, @전문가, 전문가 모드, 최고 전문가처럼, 원자료 기반 심층 분석, 더 크게 말고 더 깊게, 철저하게 검증해 달라는 요청에 사용한다. 분야를 가리지 않고 조사·분석·기획·제작·검토·의사결정의 전문성과 검증 가능성을 높이고 싶을 때 적용한다. Use when th… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/expert-mode.md) |
+| [`lesson-design`](skills/lesson-design/SKILL.md) | 수업설계: 기존 수업의 참여 부족·시간 부족·도구 제약을 고치는 재설계와, 학습자가 실제로 할 수 있게 되는 데까지 이어지는 새 수업·실습·연수 과정 설계를 한다. '아이들이 참여를 안 해', '시간이 늘 모자라', '수업 흐름 고쳐줘', '실습 중심 수업 짜줘', '초보자가 할 … | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/lesson-design.md) |
 | [`prd`](skills/prd/SKILL.md) | 명세(PRD): 앱·웹서비스 아이디어나 막연한 요청을 한 번에 한 질문씩 인터뷰해 문제·사용자·MVP 범위·사용자 이야기·완료 기준이 있는 명세(PRD.md)로 만든다. Cursor·Claude Code·Codex에 넘길 명세, '제품 요구사항 문서', '기획서를 개발 명세로', … | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/prd.md) |
+| [`questionnaire`](skills/questionnaire/SKILL.md) | 질문지제작: 만족도 조사·수요 조사·사전 설문·사용자 의견 조사 문항을 결정에 필요한 답만 얻도록, 응답 부담이 적고 나중에 집계·분석하기 쉽게 만든다. '설문 문항 만들어줘', '만족도 조사지', '구글폼 질문 짜줘', '사용자 의견 받을 설문' 요청이면 호출어가 없어도 이 스킬… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/questionnaire.md) |
 | [`skill-catalog`](skills/skill-catalog/SKILL.md) | 스킬: '/스킬', '스킬', '스킬 목록', '무슨 스킬 있어?'라고 하면 내 스킬을 분류별로 부르는 말과 한 줄 요약으로 보여줍니다. '/스킬 개발'처럼 분류나 키워드를 붙이면 해당 스킬만 보여줍니다. | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/skill-catalog.md) |
 
 ## 생활·의사결정
 
-| 스킬 | 설명 | 번들(한 파일) |
+| 스킬 본문 | 설명 | 번들(한 파일) |
 |---|---|---|
 | [`calendar-ics-maker`](skills/calendar-ics-maker/SKILL.md) | 학사일정표·가정통신문 일정·학원/가족 일정·연수 일정을 캘린더 파일(.ics)로 바꿔 구글·애플·아웃룩·삼성 캘린더에 한 번에 등록하게 한다. '2026. 3. 2.(월)', '3/16~3/20', '오후 2시~4시'처럼 제각각인 날짜·시간을 코드로 해석하고, 알림(하루 전 등),… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/calendar-ics-maker.md) |
 | [`choose`](skills/choose/SKILL.md) | 선택: 여러 대안(제품, 숙소, 여행지, 학교·전형, 일정, 진로, 서비스 등) 중 무엇을 고를지 고민될 때 정보 제공과 질문을 통해 사용자가 스스로 결정할 때까지 돕습니다. 간편 호출어: 선택, /선택. | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/choose.md) |
@@ -49,7 +51,7 @@
 
 ## 송프로 업무 스킬 (교사·교육)
 
-| 스킬 | 설명 | 번들(한 파일) |
+| 스킬 본문 | 설명 | 번들(한 파일) |
 |---|---|---|
 | [`songpro-boan`](skills/songpro-boan/SKILL.md) | 웹앱·바이브코딩 앱의 보안과 개인정보 위험을 점검한다. API 키 노출(Gemini, OpenAI, Claude 키), 환경변수, 로그인·권한, Firebase 보안 규칙, Supabase RLS, Vercel 배포, Google Apps Script 웹앱 공개 범위, 파일 업로드… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-boan.md) |
 | [`songpro-geomto`](skills/songpro-geomto/SKILL.md) | 교육 자료·보고서·상담자료·입시/진로 자료·안내문·연수자료를 사실성, 논리, 누락, 위험 표현 기준으로 검토하고 위치별 수정안을 제시한다. '검토해줘', '틀린 데 없나 봐줘', '할루시네이션 찾아줘', '제출 전 점검', '팩트체크'처럼 호출어가 없어도 완성된 초안의 오류·빈틈 … | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-geomto.md) |
@@ -70,7 +72,7 @@
 
 ## 투자·재무
 
-| 스킬 | 설명 | 번들(한 파일) |
+| 스킬 본문 | 설명 | 번들(한 파일) |
 |---|---|---|
 | [`dca-backtest`](skills/dca-backtest/SKILL.md) | 과거 가격 데이터(야후 파이낸스·인베스팅닷컴·증권사 CSV)로 '매달 일정 금액을 적립식으로 샀다면' 결과를 코드로 계산한다. 투자 원금·평가액·연환산 수익률(XIRR)·최대 낙폭·원금 손실 기간·일시 투자 비교·두 자산 비교·시작 시점별 결과 분포(최악·중앙·최고)를 보여 준다.… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dca-backtest.md) |
 | [`dividend-calendar`](skills/dividend-calendar/SKILL.md) | 보유 배당주·배당 ETF의 월별 배당 현금흐름(세전·세후), 연 배당, 배당수익률, 배당이 비는 달, 계좌(일반·ISA·연금)·국가(국내·미국)별 세금, 금융소득 2천만원 기준 점검, 목표 월배당까지 필요한 투자금을 코드로 계산하고 월별 캘린더 엑셀을 만든다. '배당금 월별로 얼마… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dividend-calendar.md) |
@@ -81,7 +83,7 @@
 
 ## 학교·업무
 
-| 스킬 | 설명 | 번들(한 파일) |
+| 스킬 본문 | 설명 | 번들(한 파일) |
 |---|---|---|
 | [`automation-advisor`](skills/automation-advisor/SKILL.md) | 반복 업무를 찾아 자동화 방안을 설계한다. 학교 행정·교무 업무, 문서 작성, 설문·신청 집계, 알림 발송, 파일 정리, 데이터 취합을 템플릿·스프레드시트 수식·Google Apps Script·노코드·API·AI 에이전트·앱 중 알맞은 수준으로 제안하고 시간 절감과 개인정보 위험… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/automation-advisor.md) |
 | [`build-work-checklist`](skills/build-work-checklist/SKILL.md) | 업무정리: 공문·안내문에서 대상별 할 일·제출물·기한을 뽑고, 확정된 행사·업무·프로젝트를 준비 순서와 완료 기준이 있는 체크리스트(실행표)로 만든다. '이 공문에서 할 일만 뽑아줘', '제출 기한 정리', '운동회 준비할 일 순서대로', '체크리스트 만들어줘' 요청이면 호출어가 … | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/build-work-checklist.md) |
@@ -89,10 +91,8 @@
 | [`field-trip-manager`](skills/field-trip-manager/SKILL.md) | 체험학습관리: 교외체험학습 신청 현황으로 학생별 사용 수업일수(주말·공휴일·휴업일 제외)와 남은 일수를 계산하고, 연간 한도 초과, 신청 기한 지남, 보고서 미제출·지연, 기간 겹침을 찾아 담임이 확인할 목록을 만든다. 학부모 안내 문자와 보고서 독촉 문구도 쓴다. '체험학습 며칠… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/field-trip-manager.md) |
 | [`form-response-organizer`](skills/form-response-organizer/SKILL.md) | 구글폼·네이버폼·학교 설문 응답 파일(CSV·XLSX)을 코드로 정리한다. 중복 제출 정리, 명단 대조로 미제출자·오타·번호 착오 찾기, 문항별 집계(복수 선택 포함), 서술형 응답 요약, 학급별 시트 분리까지 한 번에 한다. '구글폼 결과 정리해줘', '안 낸 사람 누구야', '… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/form-response-organizer.md) |
 | [`item-analysis`](skills/item-analysis/SKILL.md) | 학생 응답표(엑셀·CSV·구글폼 퀴즈 결과)로 문항별 정답률·변별도·선택지 분포·매력 오답·정답 키 오류 의심 문항을 코드로 계산하고, 재지도 문항과 보충 지도 계획으로 바꾼다. 단원평가·지필평가·형성평가 채점 후 '문항 분석해줘', '어느 문제를 많이 틀렸어?', '정답률 뽑아줘… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/item-analysis.md) |
-| [`lesson-design`](skills/lesson-design/SKILL.md) | 수업설계: 기존 수업의 참여 부족·시간 부족·도구 제약을 고치는 재설계와, 학습자가 실제로 할 수 있게 되는 데까지 이어지는 새 수업·실습·연수 과정 설계를 한다. '아이들이 참여를 안 해', '시간이 늘 모자라', '수업 흐름 고쳐줘', '실습 중심 수업 짜줘', '초보자가 할 … | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/lesson-design.md) |
 | [`new-hwpx-master`](skills/new-hwpx-master/SKILL.md) | 사용자가 첨부한 한글(HWPX) 공문·기안문·계획서·안내문 양식에 주제에 맞는 내용을 채워 서식이 유지된 .hwpx 파일로 돌려준다. 'hwpx 양식 채워줘', '이 한글 파일에 공문 써줘', '기안문 작성해서 한글 파일로', '양식 그대로 내용만 바꿔줘'처럼 .hwpx 파일이 첨… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/new-hwpx-master.md) |
 | [`performance-assessment`](skills/performance-assessment/SKILL.md) | 평가: 성취기준으로 수행평가 과제·평가요소·채점기준표를 설계하고, 이미 만든 평가문항(지필·단원평가)의 정답·표현·조건·채점 기준을 검수하고, 채점기준표 오류와 채점 결과의 분포·미제출·채점자 간 일치도를 코드로 점검한다. '수행평가 계획 짜줘', '채점기준표 만들어줘', '시험 … | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/performance-assessment.md) |
-| [`questionnaire`](skills/questionnaire/SKILL.md) | 질문지제작: 만족도 조사·수요 조사·사전 설문·사용자 의견 조사 문항을 결정에 필요한 답만 얻도록, 응답 부담이 적고 나중에 집계·분석하기 쉽게 만든다. '설문 문항 만들어줘', '만족도 조사지', '구글폼 질문 짜줘', '사용자 의견 받을 설문' 요청이면 호출어가 없어도 이 스킬… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/questionnaire.md) |
 | [`school-budget`](skills/school-budget/SKILL.md) | 학교예산: 세부사업별 예산과 에듀파인 집행 내역으로 집행률·잔액·품의 중 금액을 계산하고, 회계연도 경과율보다 늦은 사업, 초과 사업, 마감까지 매달 써야 할 금액, 남은 구입 계획이 잔액에 맞는지 점검한다. '예산 얼마 남았어?', '집행률 맞춰야 해', '연말 예산 소진', '… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/school-budget.md) |
 | [`seat-planner`](skills/seat-planner/SKILL.md) | 자리배치: 학급 명렬표와 조건(떨어뜨릴 학생, 앞자리 필요, 성별 섞기, 지난번 짝·모둠 피하기, 수준 고르게)으로 짝 자리표나 모둠 편성표를 코드로 만들고, 조건을 지켰는지 근거까지 보여 준다. '자리 바꿔야 해', '짝 정해줘', '모둠 짜줘', '싸우는 애들 떨어뜨려서', '… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/seat-planner.md) |
 | [`summarize-meeting-decisions`](skills/summarize-meeting-decisions/SKILL.md) | 회의결정정리: 회의 메모·녹취에서 실제 결정과 미결 안건·담당 업무를 구분할 때 사용합니다. 간편 호출어: 회의결정정리. | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/summarize-meeting-decisions.md) |

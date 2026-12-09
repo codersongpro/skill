@@ -1,6 +1,11 @@
-<!-- 원래 `etf-overlap` 스킬의 본문. 병합되어 `portfolio-check`의 참고 파일이 됨 -->
+---
+name: etf-overlap
+description: "ETF·종목 겹침 분석: 보유한 ETF의 구성종목 파일을 펼쳐(look-through) 실제로 어떤 종목에 얼마가 들어가 있는지, ETF끼리 몇 % 겹치는지, 직접 산 종목과 ETF 속 종목이 중복되는지, 상위 종목·섹터 집중도를 코드로 계산한다. 'S&P500이랑 나스닥100 같이 들어도 돼?', '내 ETF들 겹치는 거 확인', '애플이 실제로 몇 %야?', 'ETF 너무 많이 산 것 같아', '분산 잘 됐는지 봐줘'처럼 호출어가 없어도 ETF 중복·실질 보유 비중 질문이면 이 스킬을 쓴다. 자산군·계좌별 비중과 리밸런싱은 portfolio-check를 쓴다. 호출어: 종목겹침, ETF겹침, /종목겹침."
+---
 
 # ETF·종목 겹침 분석
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=etf-overlap#skills)
 
 ## 목적
 "ETF를 여러 개 샀는데 사실은 같은 종목을 여러 번 산 게 아닐까?"에 숫자로 답한다. 구성종목을 펼쳐 **실질 보유 비중**과 **ETF 간 겹침**을 계산한다. 매수·매도를 권하지 않는다.
@@ -14,7 +19,7 @@ python scripts/overlap.py 보유.csv --constituents 구성종목폴더/ --aliase
 - 보유 파일: `종목명, 평가금액`(또는 `수량, 현재가`). ETF 이름과 개별 종목을 같이 적는다.
 - 구성종목: ① 폴더에 ETF마다 파일 하나(파일 이름 = 보유 파일의 ETF 이름), 또는 ② `ETF, 종목명, 비중` 긴 표 하나. 섹터·국가 열이 있으면 함께 집계한다.
 - 같은 회사가 영문·한글로 다르게 적혀 있으면(예: `애플` ↔ `Apple Inc.`) 별칭 파일 `이름,대표이름`으로 묶는다. 영문 표기 차이(`APPLE INC`, `Apple Inc.`)와 Class A/C는 자동으로 합친다.
-- 예시: `examples/sample_etf_holdings.csv`, `examples/sample_constituents.csv` (비중은 가상)
+- 예시: `examples/sample_holdings.csv`, `examples/sample_constituents.csv` (비중은 가상)
 
 ## 구성종목 파일 받는 곳
 | ETF | 받는 곳 |

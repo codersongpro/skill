@@ -1,4 +1,4 @@
-<!-- 스킬 번들: expert-mode | 원본: https://github.com/codersongpro/skill/tree/main/skills/expert-mode -->
+<!-- 스킬 번들: expert-mode | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/expert-mode/SKILL.md -->
 ---
 name: expert-mode
 metadata:
@@ -7,6 +7,8 @@ description: "전문가, /전문가, @전문가, 전문가 모드, 최고 전문
 ---
 
 # 전문가 (Expert Mode)
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=expert-mode#skills)
 
 ## 목적
 
@@ -83,6 +85,13 @@ description: "전문가, /전문가, @전문가, 전문가 모드, 최고 전문
 
 모두 충족하는 것이 목표이며, 충족하지 못한 부분은 숨기지 말고 표시한다.
 
+## 사용 예시와 연결 스킬
+
+> 세탁기 두 모델을 주 4회씩 5년 쓸 때 드는 비용을 계산하고, 계산에 쓴 값이 공식 자료와 맞는지 확인해줘.
+
+- `decide-purchase` — 운영비와 보증 조건을 포함해 구매 선택지를 좁힐 때
+- `critique` — 결론을 바꿀 수 있는 가정이나 반례를 점검할 때
+
 
 ---
 
@@ -111,5 +120,8 @@ description: "전문가, /전문가, @전문가, 전문가 모드, 최고 전문
 # 저작권 및 이용 약관: expert-mode
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

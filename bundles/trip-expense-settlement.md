@@ -1,10 +1,12 @@
-<!-- 스킬 번들: trip-expense-settlement | 원본: https://github.com/codersongpro/skill/tree/main/skills/trip-expense-settlement -->
+<!-- 스킬 번들: trip-expense-settlement | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/trip-expense-settlement/SKILL.md -->
 ---
 name: trip-expense-settlement
 description: "여행·모임·동호회·학년 협의회 경비를 코드로 정산한다. 누가 얼마를 냈는지와 항목별로 누가 함께 썼는지(일부만 참여, 어른·아이 가중치, 특정인 제외, 환불), 외화 환율을 반영해 1인 부담액과 잔액을 정리하는 추천 송금 목록, 단톡방 공유 문구, 정산표 엑셀을 만든다. '여행 경비 정산해줘', 'N빵 계산', '누가 누구한테 얼마 보내야 해?', '회비 정산', '엔화로 쓴 것도 같이 나눠줘'처럼 호출어가 없어도 여러 사람 비용 나누기면 이 스킬을 쓴다. 호출어: 경비정산, 정산, /정산."
 ---
 
 # 경비정산
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=trip-expense-settlement#skills)
 
 ## 목적
 영수증 메모만 있으면 **누가 누구에게 얼마를 보내면 끝나는지**를 정확히 계산해 바로 단톡방에 붙여 넣을 수 있게 한다.
@@ -49,6 +51,13 @@ python scripts/settle.py 경비.xlsx --people "민수,지영,현우,서연"    #
 - 환율을 추측해 넣지 않는다. 모르면 사용자에게 묻거나, 카드 청구 원화 금액을 쓰자고 제안한다.
 - 계좌번호를 결과에 넣지 않는다.
 
+## 사용 예시와 연결 스킬
+
+> 넷이 여행을 갔어. 숙소는 넷이 함께 썼고 택시는 두 명만 탔어. 누가 누구에게 얼마를 보내야 하는지 표로 정리해줘.
+
+- `plan-trip` — 예상 예산과 실제 지출을 비교할 때
+- `find-spending-leaks` — 정산 뒤 개인 지출에서 반복 결제를 확인할 때
+
 
 ---
 
@@ -71,5 +80,8 @@ python scripts/settle.py 경비.xlsx --people "민수,지영,현우,서연"    #
 # 저작권 및 이용 약관: trip-expense-settlement
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

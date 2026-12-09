@@ -1,10 +1,12 @@
-<!-- 스킬 번들: financial-statement-analyzer | 원본: https://github.com/codersongpro/skill/tree/main/skills/financial-statement-analyzer -->
+<!-- 스킬 번들: financial-statement-analyzer | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/financial-statement-analyzer/SKILL.md -->
 ---
 name: financial-statement-analyzer
 description: "상장사 재무제표를 OpenDART(전자공시)에서 연도별로 받아오거나 사용자가 준 표를 읽어, 매출 성장률·영업이익률·ROE·부채비율·유동비율·영업현금흐름·CAPEX·FCF·이자보상배율·CAGR과 PER·PBR·FCF 수익률을 코드로 계산하고 '이익의 질'·적자·유동성 경고 신호를 찾는다. '이 회사 재무제표 분석해줘', '최근 5년 실적 추이', 'FCF 계산', 'ROE 얼마야', '재무 건전성 괜찮아?', '돈 잘 버는 회사 맞아?'처럼 호출어가 없어도 기업 재무 숫자 분석이면 이 스킬을 쓴다. 산업 구조·해자·시나리오 판단은 songpro-tuja와 함께 쓴다. 매수·매도를 권하지 않는다. 호출어: 재무분석, 재무제표, /재무분석."
 ---
 
 # 재무분석
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=financial-statement-analyzer#skills)
 
 ## 목적
 재무 수치를 기억이나 기사에서 옮겨 쓰지 않고 **공시 원자료로 계산**한다. 숫자는 코드가, 해석(왜 그런지, 무엇을 더 확인할지)은 AI가 맡는다.
@@ -63,6 +65,13 @@ python scripts/fs_tool.py analyze 직접표.csv --unit 억
 - API 키를 출력·저장·커밋하지 않는다. 스크립트는 환경변수에서만 읽는다.
 - 매수·매도 의견을 내지 않는다.
 
+## 사용 예시와 연결 스킬
+
+> 첨부한 3년치 재무제표로 매출 성장률, 영업이익률, 잉여현금흐름을 계산해줘.
+
+- `songpro-tuja` — 재무 수치가 변한 이유를 사업 구조와 함께 해석할 때
+- `expert-mode` — 계산 단위와 연결·별도 기준을 공시와 다시 대조할 때
+
 
 ---
 
@@ -84,5 +93,8 @@ python scripts/fs_tool.py analyze 직접표.csv --unit 억
 # 저작권 및 이용 약관: financial-statement-analyzer
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

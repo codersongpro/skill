@@ -1,31 +1,43 @@
-<!-- 원래 `sp-using-superpowers` 스킬의 본문. 병합되어 `dev-flow`의 참고 파일이 됨 -->
+---
+name: "sp-using-superpowers"
+description: "개발흐름시작: 작업의 성격에 따라 Superpowers의 설계·계획·테스트·검증 흐름을 시작합니다. 한국어 요청 “개발흐름시작”, “개발흐름시작 스킬”에 적용합니다. 이런 말에도 씁니다: 개발 시작, 어떤 개발 스킬 쓸지 골라줘."
+metadata:
+  display-name: "개발흐름시작"
+  category: "development"
+  language: "ko"
+  source-skill: "using-superpowers"
+  source-package: "superpowers"
+  source-license: "MIT"
+---
 
 # 개발흐름시작
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-using-superpowers#skills)
 
 ## 역할
 
 작업의 성격에 따라 Superpowers의 설계·계획·테스트·검증 흐름을 시작합니다.
 
-이 스킬은 Jesse Vincent의 Superpowers `using-superpowers`을 한국어 사용 흐름으로 이식한 버전입니다. 원문은 `references/sp-using-superpowers/original-en.md`에 보관하며, 출처와 MIT 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
+이 스킬은 Jesse Vincent의 Superpowers `using-superpowers`을 한국어 사용 흐름으로 이식한 버전입니다. 원문은 `references/original-en.md`에 보관하며, 출처와 MIT 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
 
 ## 한국어 호출
 
 - 간편 호출: `개발흐름시작`만 입력합니다.
 - 자연어: “개발흐름시작 스킬을 적용해 주세요.”
 - 선택형 화면: **개발흐름시작**를 선택합니다.
-- 기술 식별자: `$dev-flow`(Codex), `/sp-using-superpowers`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
+- 기술 식별자: `$sp-using-superpowers`(Codex), `/sp-using-superpowers`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
 
 ## 원문 절차 따르기
 
-이 스킬의 실제 절차는 `references/sp-using-superpowers/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
+이 스킬의 실제 절차는 `references/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
 
 이 스킬의 영어 원문과 같은 커밋에서 보조 자료를 확인했습니다.
 
-- [`references/sp-using-superpowers/antigravity-tools.md`](antigravity-tools.md)
-- [`references/sp-using-superpowers/codex-tools.md`](codex-tools.md)
-- [`references/sp-using-superpowers/gemini-tools.md`](gemini-tools.md)
-- [`references/sp-using-superpowers/hermes-tools.md`](hermes-tools.md)
-- [`references/sp-using-superpowers/pi-tools.md`](pi-tools.md)
+- [`references/antigravity-tools.md`](references/antigravity-tools.md)
+- [`references/codex-tools.md`](references/codex-tools.md)
+- [`references/gemini-tools.md`](references/gemini-tools.md)
+- [`references/hermes-tools.md`](references/hermes-tools.md)
+- [`references/pi-tools.md`](references/pi-tools.md)
 
 현재 사용하는 환경의 도구 대응표 하나를 고릅니다. 지원 여부는 현재 세션에 표시된 기능을 기준으로 판단합니다.
 

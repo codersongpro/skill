@@ -1,19 +1,31 @@
-<!-- 원래 `sp-writing-plans` 스킬의 본문. 병합되어 `dev-plan`의 참고 파일이 됨 -->
+---
+name: "sp-writing-plans"
+description: "구현계획작성: 승인된 설계를 실제 파일·작업·검증 단위로 나눈 실행 계획으로 만듭니다. 한국어 요청 “구현계획작성”, “구현계획작성 스킬”에 적용합니다. 이런 말에도 씁니다: 구현 계획 써줘, 작업 순서 계획, 플랜 문서 작성."
+metadata:
+  display-name: "구현계획작성"
+  category: "development"
+  language: "ko"
+  source-skill: "writing-plans"
+  source-package: "superpowers"
+  source-license: "MIT"
+---
 
 # 구현계획작성
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-writing-plans#skills)
 
 ## 역할
 
 승인된 설계를 실제 파일·작업·검증 단위로 나눈 실행 계획으로 만듭니다.
 
-이 스킬은 Jesse Vincent의 Superpowers `writing-plans`을 한국어 사용 흐름으로 이식한 버전입니다. 원문은 `references/sp-writing-plans/original-en.md`에 보관하며, 출처와 MIT 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
+이 스킬은 Jesse Vincent의 Superpowers `writing-plans`을 한국어 사용 흐름으로 이식한 버전입니다. 원문은 `references/original-en.md`에 보관하며, 출처와 MIT 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
 
 ## 한국어 호출
 
 - 간편 호출: `구현계획작성`만 입력합니다.
 - 자연어: “구현계획작성 스킬을 적용해 주세요.”
 - 선택형 화면: **구현계획작성**를 선택합니다.
-- 기술 식별자: `$dev-plan`(Codex), `/sp-writing-plans`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
+- 기술 식별자: `$sp-writing-plans`(Codex), `/sp-writing-plans`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
 
 ## 개요
 
@@ -176,4 +188,4 @@ git commit -m "feat: add specific feature"
 
 ## 원문
 
-영어 원문은 `references/sp-writing-plans/original-en.md`에 있습니다. 이 한국어 본문은 원문을 충실히 옮긴 것이며, 뜻이 애매하면 원문을 확인합니다.
+영어 원문은 `references/original-en.md`에 있습니다. 이 한국어 본문은 원문을 충실히 옮긴 것이며, 뜻이 애매하면 원문을 확인합니다.

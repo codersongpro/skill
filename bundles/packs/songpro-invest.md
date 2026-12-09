@@ -5,11 +5,11 @@
 
 ## 쓰는 법 (AI에게)
 
-1. 아래 표에서 요청에 맞는 스킬을 고릅니다.
-2. 이 파일에서 `# 스킬: <이름>` 절을 찾아 그 절의 절차·형식·점검 기준을 그대로 따릅니다.
+1. 스킬 이름 없이 자연어로 요청해도 결과물과 현재 단계에 맞는 스킬을 고릅니다.
+2. `# 스킬: <이름>` 절의 본문과 필요한 참고 자료만 읽고 절차·형식·점검 기준을 따릅니다.
 3. 실행 코드는 각 절 끝 "🧰 실행 코드·예시 파일" 링크에 있습니다.
 4. 답의 첫 줄에 어떤 스킬을 썼는지 짧게 밝힙니다.
-5. 전문가 모드를 명시하면 요청에 맞는 분야 스킬로 작업하고, `expert-mode`의 원자료·방법·독립 검증 기준을 함께 적용합니다. 이 묶음에 전문가 모드가 없으면 [전문가 번들](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/expert-mode.md)을 읽습니다. 분야 스킬이 없으면 전문가 모드만 적용합니다.
+5. 전문가 모드를 명시하면 요청에 맞는 분야 스킬로 작업하고, `expert-mode`의 원자료·방법·독립 검증 기준을 함께 적용합니다. 이 묶음에 전문가 모드가 없으면 [전문가 스킬 본문](https://raw.githubusercontent.com/codersongpro/skill/main/skills/expert-mode/SKILL.md)을 읽습니다. 분야 스킬이 없으면 전문가 모드만 적용합니다.
 
 | 부르는 말 | 하는 일 | 읽을 파일 |
 |---|---|---|
@@ -26,13 +26,15 @@
 
 # 스킬: songpro-tuja
 
-<!-- 스킬 번들: songpro-tuja | 원본: https://github.com/codersongpro/skill/tree/main/skills/songpro-tuja -->
+<!-- 스킬 번들: songpro-tuja | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-tuja/SKILL.md -->
 ---
 name: "songpro-tuja"
 description: "주식·ETF·산업을 산업 구조, 해자, 현금흐름, 밸류에이션, 시나리오로 분석해 관심 후보를 추리고 판단 근거를 정리한다. '투자 추천', '이 종목 어때', '살만한 거 찾아줘', 'AI 관련주 후보', '내 포트폴리오 점검', 'A랑 B 중 뭐가 나아'처럼 호출어가 없어도 투자 분석 요청이면 이 스킬을 쓴다. 매수·매도 지시는 하지 않고 상승 논리와 하락 위험을 함께 준다. 호출어: 투자, 종목분석, /투자."
 ---
 
 # 투자 분석 스킬
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-tuja#skills)
 
 ## 목적
 단기 주가가 아니라 사업의 구조를 보고 판단할 수 있게 돕는다. 후보를 고르고 근거를 정리하는 데까지가 이 스킬의 일이다. 살지 말지, 얼마나 살지는 사용자가 정한다. 사용자의 전체 자산, 현금 필요 시점, 세금 상황을 다 알 수 없기 때문이다.
@@ -155,6 +157,13 @@ ETF는 위 항목 대신 추종 지수, 상위 보유 종목과 비중, 총보�
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
 
+## 사용 예시와 연결 스킬
+
+> 이 회사의 돈 버는 구조와 경쟁 우위를 공시 근거로 분석해줘.
+
+- `financial-statement-analyzer` — 공시 숫자로 현금흐름과 수익성을 계산할 때
+- `expert-mode` — 가장 중요한 투자 가정을 독립 자료와 대조할 때
+
 
 ---
 
@@ -263,21 +272,26 @@ ETF는 위 항목 대신 추종 지수, 상위 보유 종목과 비중, 총보�
 # 저작권 및 이용 약관: songpro-tuja
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
 
 # 스킬: portfolio-check
 
-<!-- 스킬 번들: portfolio-check | 원본: https://github.com/codersongpro/skill/tree/main/skills/portfolio-check -->
+<!-- 스킬 번들: portfolio-check | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/portfolio-check/SKILL.md -->
 ---
 name: portfolio-check
 description: "포트폴리오: 보유 종목표(증권사 엑셀·CSV)로 평가액·손익·비중, 자산군·섹터·국가·통화·계좌별 쏠림, 집중도, 목표 비중 리밸런싱 주문 수량을 코드로 계산하고, ETF 구성종목을 펼쳐 ETF끼리 겹침과 종목별 실질 보유액까지 본다. '내 포트폴리오 점검', '리밸런싱 몇 주', '기술주에 쏠렸나', 'QQQ랑 SPY 겹치는 거', '애플에 실제로 얼마' 요청이면 호출어가 없어도 이 스킬을 쓴다. 투자 추천은 하지 않는다. 호출어: 포트폴리오, ETF겹침."
 ---
 
 # 포트폴리오점검
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=portfolio-check#skills)
 
 ## 목적
 "느낌상 괜찮은" 포트폴리오를 **숫자로 확인**하고, 목표 비중이 있으면 **몇 주를 사고팔면 되는지**까지 계산한다. 계산은 코드가, 해석과 질문은 AI가 맡는다.
@@ -332,9 +346,16 @@ python scripts/portfolio.py 보유.csv --target 목표비중.csv --limit-one 15 
 
 - **ETF·종목 겹침 분석 (etf-overlap):** `scripts/overlap.py`로 ETF 구성종목을 펼쳐 실질 보유 상위 종목, ETF 쌍별 겹침률, 직접 보유와 ETF 속 중복을 계산한다.
   ```bash
-  python3 scripts/overlap.py examples/sample_etf_holdings.csv --constituents examples/sample_constituents.csv --fx "USD=1400"
+  python3 scripts/overlap.py examples/sample_etf_holdings.csv --constituents examples/sample_constituents.csv
   ```
   자세히: `references/etf-overlap/guide.md`
+
+## 사용 예시와 연결 스킬
+
+> 내 보유 내역을 보고 종목별 집중도를 계산해줘. QQQ와 SPY는 최신 구성종목 자료로 얼마나 겹치는지도 알려줘.
+
+- `dividend-calendar` — 확인된 보유량으로 월별 배당 흐름을 볼 때
+- `overseas-stock-tax` — 실제로 매도한 거래와 취득가·환율을 확인할 때
 
 
 ---
@@ -342,9 +363,14 @@ python scripts/portfolio.py 보유.csv --target 목표비중.csv --limit-one 15 
 <!-- 참고 파일: references/etf-overlap/guide.md -->
 ## 📎 참고 파일: `references/etf-overlap/guide.md`
 
-<!-- 원래 `etf-overlap` 스킬의 본문. 병합되어 `portfolio-check`의 참고 파일이 됨 -->
+---
+name: etf-overlap
+description: "ETF·종목 겹침 분석: 보유한 ETF의 구성종목 파일을 펼쳐(look-through) 실제로 어떤 종목에 얼마가 들어가 있는지, ETF끼리 몇 % 겹치는지, 직접 산 종목과 ETF 속 종목이 중복되는지, 상위 종목·섹터 집중도를 코드로 계산한다. 'S&P500이랑 나스닥100 같이 들어도 돼?', '내 ETF들 겹치는 거 확인', '애플이 실제로 몇 %야?', 'ETF 너무 많이 산 것 같아', '분산 잘 됐는지 봐줘'처럼 호출어가 없어도 ETF 중복·실질 보유 비중 질문이면 이 스킬을 쓴다. 자산군·계좌별 비중과 리밸런싱은 portfolio-check를 쓴다. 호출어: 종목겹침, ETF겹침, /종목겹침."
+---
 
 # ETF·종목 겹침 분석
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=etf-overlap#skills)
 
 ## 목적
 "ETF를 여러 개 샀는데 사실은 같은 종목을 여러 번 산 게 아닐까?"에 숫자로 답한다. 구성종목을 펼쳐 **실질 보유 비중**과 **ETF 간 겹침**을 계산한다. 매수·매도를 권하지 않는다.
@@ -358,7 +384,7 @@ python scripts/overlap.py 보유.csv --constituents 구성종목폴더/ --aliase
 - 보유 파일: `종목명, 평가금액`(또는 `수량, 현재가`). ETF 이름과 개별 종목을 같이 적는다.
 - 구성종목: ① 폴더에 ETF마다 파일 하나(파일 이름 = 보유 파일의 ETF 이름), 또는 ② `ETF, 종목명, 비중` 긴 표 하나. 섹터·국가 열이 있으면 함께 집계한다.
 - 같은 회사가 영문·한글로 다르게 적혀 있으면(예: `애플` ↔ `Apple Inc.`) 별칭 파일 `이름,대표이름`으로 묶는다. 영문 표기 차이(`APPLE INC`, `Apple Inc.`)와 Class A/C는 자동으로 합친다.
-- 예시: `examples/sample_etf_holdings.csv`, `examples/sample_constituents.csv` (비중은 가상)
+- 예시: `examples/sample_holdings.csv`, `examples/sample_constituents.csv` (비중은 가상)
 
 ## 구성종목 파일 받는 곳
 | ETF | 받는 곳 |
@@ -403,6 +429,9 @@ ETF 겹침 표
 - `examples/sample_constituents.csv`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/portfolio-check/examples/sample_constituents.csv
 - `examples/sample_etf_holdings.csv`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/portfolio-check/examples/sample_etf_holdings.csv
 - `examples/sample_holdings.csv`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/portfolio-check/examples/sample_holdings.csv
+- `references/etf-overlap/examples/sample_constituents.csv`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/portfolio-check/references/etf-overlap/examples/sample_constituents.csv
+- `references/etf-overlap/examples/sample_holdings.csv`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/portfolio-check/references/etf-overlap/examples/sample_holdings.csv
+- `references/etf-overlap/scripts/overlap.py`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/portfolio-check/references/etf-overlap/scripts/overlap.py
 - `scripts/overlap.py`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/portfolio-check/scripts/overlap.py
 - `scripts/portfolio.py`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/portfolio-check/scripts/portfolio.py
 
@@ -418,21 +447,26 @@ ETF 겹침 표
 # 저작권 및 이용 약관: portfolio-check
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
 
 # 스킬: financial-statement-analyzer
 
-<!-- 스킬 번들: financial-statement-analyzer | 원본: https://github.com/codersongpro/skill/tree/main/skills/financial-statement-analyzer -->
+<!-- 스킬 번들: financial-statement-analyzer | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/financial-statement-analyzer/SKILL.md -->
 ---
 name: financial-statement-analyzer
 description: "상장사 재무제표를 OpenDART(전자공시)에서 연도별로 받아오거나 사용자가 준 표를 읽어, 매출 성장률·영업이익률·ROE·부채비율·유동비율·영업현금흐름·CAPEX·FCF·이자보상배율·CAGR과 PER·PBR·FCF 수익률을 코드로 계산하고 '이익의 질'·적자·유동성 경고 신호를 찾는다. '이 회사 재무제표 분석해줘', '최근 5년 실적 추이', 'FCF 계산', 'ROE 얼마야', '재무 건전성 괜찮아?', '돈 잘 버는 회사 맞아?'처럼 호출어가 없어도 기업 재무 숫자 분석이면 이 스킬을 쓴다. 산업 구조·해자·시나리오 판단은 songpro-tuja와 함께 쓴다. 매수·매도를 권하지 않는다. 호출어: 재무분석, 재무제표, /재무분석."
 ---
 
 # 재무분석
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=financial-statement-analyzer#skills)
 
 ## 목적
 재무 수치를 기억이나 기사에서 옮겨 쓰지 않고 **공시 원자료로 계산**한다. 숫자는 코드가, 해석(왜 그런지, 무엇을 더 확인할지)은 AI가 맡는다.
@@ -491,6 +525,13 @@ python scripts/fs_tool.py analyze 직접표.csv --unit 억
 - API 키를 출력·저장·커밋하지 않는다. 스크립트는 환경변수에서만 읽는다.
 - 매수·매도 의견을 내지 않는다.
 
+## 사용 예시와 연결 스킬
+
+> 첨부한 3년치 재무제표로 매출 성장률, 영업이익률, 잉여현금흐름을 계산해줘.
+
+- `songpro-tuja` — 재무 수치가 변한 이유를 사업 구조와 함께 해석할 때
+- `expert-mode` — 계산 단위와 연결·별도 기준을 공시와 다시 대조할 때
+
 
 ---
 
@@ -512,21 +553,26 @@ python scripts/fs_tool.py analyze 직접표.csv --unit 억
 # 저작권 및 이용 약관: financial-statement-analyzer
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
 
 # 스킬: dca-backtest
 
-<!-- 스킬 번들: dca-backtest | 원본: https://github.com/codersongpro/skill/tree/main/skills/dca-backtest -->
+<!-- 스킬 번들: dca-backtest | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dca-backtest/SKILL.md -->
 ---
 name: dca-backtest
 description: "과거 가격 데이터(야후 파이낸스·인베스팅닷컴·증권사 CSV)로 '매달 일정 금액을 적립식으로 샀다면' 결과를 코드로 계산한다. 투자 원금·평가액·연환산 수익률(XIRR)·최대 낙폭·원금 손실 기간·일시 투자 비교·두 자산 비교·시작 시점별 결과 분포(최악·중앙·최고)를 보여 준다. '매달 50만원씩 S&P500 샀으면 지금 얼마?', '적립식 수익률 계산', '코스피 적립 10년 결과', '거치식이랑 적립식 비교', '언제 시작했느냐에 따라 얼마나 달라?'처럼 호출어가 없어도 적립식·과거 수익 시뮬레이션 요청이면 이 스킬을 쓴다. 미래 수익을 예측하거나 상품을 추천하지 않는다. 호출어: 적립식시뮬레이션, 백테스트, /적립식."
 ---
 
 # 적립식시뮬레이션
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dca-backtest#skills)
 
 ## 목적
 "꾸준히 사면 결국 오른다" 같은 말을 **실제 과거 가격으로 확인**한다. 좋았던 시작점 하나가 아니라 **시작 시점별 분포와 버텨야 했던 손실 기간**까지 보여 준다.
@@ -571,6 +617,13 @@ python scripts/dca.py 가격.csv --monthly 30만 --initial 1000만 --day 25 --fe
 
 예시(무작위로 만든 **가상 가격**, 실제 지수 아님): `examples/sample_index_global.csv`(야후 형식), `examples/sample_index_kr.csv`(인베스팅닷컴 한국어 형식)
 
+## 사용 예시와 연결 스킬
+
+> 이 월간 가격 CSV로 월 30만 원씩 투자했을 때 시작 시점별 수익률을 비교해줘.
+
+- `portfolio-check` — 백테스트 이후 실제 포트폴리오의 구성을 점검할 때
+- `expert-mode` — 기간·비용·재투자 가정에 따라 결론이 바뀌는지 확인할 때
+
 
 ---
 
@@ -594,21 +647,26 @@ python scripts/dca.py 가격.csv --monthly 30만 --initial 1000만 --day 25 --fe
 # 저작권 및 이용 약관: dca-backtest
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
 
 # 스킬: dividend-calendar
 
-<!-- 스킬 번들: dividend-calendar | 원본: https://github.com/codersongpro/skill/tree/main/skills/dividend-calendar -->
+<!-- 스킬 번들: dividend-calendar | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dividend-calendar/SKILL.md -->
 ---
 name: dividend-calendar
 description: "보유 배당주·배당 ETF의 월별 배당 현금흐름(세전·세후), 연 배당, 배당수익률, 배당이 비는 달, 계좌(일반·ISA·연금)·국가(국내·미국)별 세금, 금융소득 2천만원 기준 점검, 목표 월배당까지 필요한 투자금을 코드로 계산하고 월별 캘린더 엑셀을 만든다. '배당금 월별로 얼마 들어와?', '배당 캘린더 만들어줘', '월배당 100만원 받으려면 얼마 필요해?', '배당 비는 달 채우고 싶어', '금융소득종합과세 걸려?'처럼 호출어가 없어도 배당 현금흐름 계산이면 이 스킬을 쓴다. 종목 추천은 하지 않는다. 호출어: 배당캘린더, /배당."
 ---
 
 # 배당캘린더
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dividend-calendar#skills)
 
 ## 목적
 "배당으로 한 달에 얼마 들어오나"를 **월별·세후 기준으로 정확히** 보여 주고, 비는 달과 세금 기준을 함께 점검한다.
@@ -659,6 +717,13 @@ python scripts/dividend.py 배당.csv --tax "KR=15.4,US=15"          # 세율 �
 - 미래 배당을 확정된 것처럼 말하지 않는다. 최근 배당 유지 가정이라고 쓴다.
 - 특정 종목 매수를 권하지 않는다.
 
+## 사용 예시와 연결 스킬
+
+> 이 보유 내역을 바탕으로 예상 배당금과 지급일을 월별로 정리해줘. 출처를 확인하지 못한 금액은 표시해줘.
+
+- `portfolio-check` — 배당 집중이 보유 종목의 쏠림과 이어지는지 살필 때
+- `calendar-ics-maker` — 확인한 지급 예정일을 캘린더로 가져올 때
+
 
 ---
 
@@ -681,21 +746,26 @@ python scripts/dividend.py 배당.csv --tax "KR=15.4,US=15"          # 세율 �
 # 저작권 및 이용 약관: dividend-calendar
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
 
 # 스킬: overseas-stock-tax
 
-<!-- 스킬 번들: overseas-stock-tax | 원본: https://github.com/codersongpro/skill/tree/main/skills/overseas-stock-tax -->
+<!-- 스킬 번들: overseas-stock-tax | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/overseas-stock-tax/SKILL.md -->
 ---
 name: overseas-stock-tax
 description: 해외주식세금 — 해외주식 거래내역과 환율로 양도소득세를 계산한다. 결제일 기준환율로 원화 환산, 선입선출·이동평균 취득가, 주가 차익과 환차손익 분리, 연간 손익 통산, 기본공제 250만원, 세율 22%, 국내시장 복귀계좌(RIA) 감면 시나리오, 연말 전 공제 활용·손실 실현 효과까지 보여 준다. '미국 주식 양도세 얼마야', '해외주식 세금 계산', '환율 때문에 세금', '연말에 팔까 말까', '250만원 공제', 'RIA 계좌'처럼 호출어가 없어도 해외주식 세금 계산이면 이 스킬을 쓴다.
 ---
 
 # 해외주식 양도소득세 계산 (해외주식세금)
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=overseas-stock-tax#skills)
 
 거래내역 한 장으로 "올해 매도분 세금이 얼마인지", "환율이 얼마나 영향을 줬는지",
 "연말 전에 무엇을 하면 세금이 줄어드는지"를 계산한다.
@@ -772,6 +842,13 @@ python scripts/fx_tax.py 거래내역.xlsx --year 2026 --method avg --other-gain
 - 이월과세·비거주자·법인 계좌 계산
 - 홈택스 신고서 작성 대행. 신고서 항목에 옮길 숫자(양도가액·취득가액·필요경비)만 정리한다
 
+## 사용 예시와 연결 스킬
+
+> 첨부한 해외주식 거래내역으로 매수 내역과 환율을 대조하고 해당 연도 양도세를 추정해줘.
+
+- `portfolio-check` — 거래와 별도로 현재 보유 내역과 비중을 점검할 때
+- `expert-mode` — 적용 귀속연도와 세법 근거를 공식 원문에서 확인할 때
+
 
 ---
 
@@ -795,21 +872,26 @@ python scripts/fx_tax.py 거래내역.xlsx --year 2026 --method avg --other-gain
 # 저작권 및 이용 약관: overseas-stock-tax
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
 
 # 스킬: year-end-tax
 
-<!-- 스킬 번들: year-end-tax | 원본: https://github.com/codersongpro/skill/tree/main/skills/year-end-tax -->
+<!-- 스킬 번들: year-end-tax | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/year-end-tax/SKILL.md -->
 ---
 name: year-end-tax
 description: "연말정산 미리보기: 근로소득자의 2026년 귀속 연말정산 결정세액과 환급·추가납부액을 코드로 계산하고, 연금저축·IRP 추가 납입, 카드 사용 수단, 월세 공제처럼 남은 기간에 할 수 있는 행동의 효과를 원 단위로 보여 준다. '연말정산 얼마 돌려받아?', '13월의 월급 계산', 'IRP 더 넣으면 얼마 환급?', '체크카드 써야 해 신용카드 써야 해?', '세금 토해내야 해?'처럼 호출어가 없어도 근로소득 연말정산 계산이면 이 스킬을 쓴다. 호출어: 연말정산, /연말정산."
 ---
 
 # 연말정산 미리보기
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=year-end-tax#skills)
 
 ## 목적
 홈택스 미리보기나 원천징수영수증 숫자를 넣으면 **결정세액·환급액**을 계산하고, 12월 안에 할 수 있는 행동의 효과를 숫자로 비교한다. 어림 계산은 하지 않는다.
@@ -872,6 +954,13 @@ python scripts/yearend.py calc 입력.csv --what-if "IRP=+300만" --what-if "체
 - 공제를 받으려고 요건에 맞지 않는 부양가족을 넣으라고 권하지 않는다. 중복 공제(맞벌이 부부가 같은 자녀를 둘 다 넣는 것)는 가산세 대상이라고 알린다.
 - 특정 금융상품 가입을 권하지 않는다. 연금저축·IRP는 효과와 제약만 설명한다.
 
+## 사용 예시와 연결 스킬
+
+> 총급여, 원천징수액, 공제 항목을 정리한 표로 올해 환급액을 추정해줘. IRP에 추가 납입할 때도 비교해줘.
+
+- `expert-mode` — 공제 요건과 수치를 해당 귀속연도의 공식 안내로 확인할 때
+- `loan-savings-calculator` — 목돈을 납입했을 때의 유동성과 이자 효과를 따져볼 때
+
 
 ---
 
@@ -894,5 +983,8 @@ python scripts/yearend.py calc 입력.csv --what-if "IRP=+300만" --what-if "체
 # 저작권 및 이용 약관: year-end-tax
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

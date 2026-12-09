@@ -1,4 +1,4 @@
-<!-- 스킬 번들: plan-trip | 원본: https://github.com/codersongpro/skill/tree/main/skills/plan-trip -->
+<!-- 스킬 번들: plan-trip | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/plan-trip/SKILL.md -->
 ---
 name: "plan-trip"
 description: "여행: 여행 예산 안에서 숙소·맛집·관광지를 비교해 일정과 동선을 짜고, 예약 오픈 시점·준비물·대안을 정리하고, 개인·공용 짐 목록과 분담까지 만든다. 일정표 파일로 시간·예산을 코드로 점검한다. '부산 2박 3일 일정 짜줘', '동선 효율적으로', '캠핑장 예약 언제 열려', '뭐 챙겨야 해', '짐 목록' 요청이면 호출어가 없어도 이 스킬을 쓴다. 다녀온 뒤 경비 나누기는 trip-expense-settlement. 호출어: 여행계획, 예약전략, 짐싸기자동화."
@@ -11,6 +11,8 @@ metadata:
 
 # 여행계획
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=plan-trip#skills)
+
 ## 간편 한국어 호출
 
 `여행계획`만 입력하면 됩니다. 공백, `@`, `$`, `/` 같은 특수문자는 필요하지 않습니다. 환경이 스킬을 자동 선택하지 못할 때만 목록에서 **여행계획**를 선택합니다.
@@ -19,7 +21,7 @@ metadata:
 
 여행 예산 안에서 청결하고 평이 좋은 숙소·맛집·관광지를 비교하고 일정과 이동 동선을 함께 설계할 때 사용합니다.
 
-여행 전체의 후보 탐색·비교·선택·일정 확정을 담당합니다. 특정 예약의 오픈 시점과 신청 준비는 예약전략, 여러 가족의 일상 일정 충돌은 가족일정조정, 준비물은 짐싸기자동화에 속합니다.
+여행 전체의 후보 탐색·비교·선택·일정 확정을 담당합니다. 예약 오픈 시점·신청 준비만 요청하면 아래 예약 전략 단계로, 준비물만 요청하면 짐 목록 단계로 바로 진행합니다. 여러 가족의 일상 일정 충돌은 가족일정조정으로 처리합니다.
 
 ## 트리거·호출 예시
 
@@ -120,6 +122,13 @@ python scripts/trip_check.py 일정.csv --people 4 --budget 150만 --date 2026-1
 - **짐 목록 (build-packing-list):** 여행 조건(기간·날씨·인원·아이 나이)에 맞춘 개인별·공용 준비물, 수량, 분담. 자세히: `references/build-packing-list/guide.md`
 - 순서대로 쓰면 하나의 여행 워크플로가 된다: 일정 → 예약 → 짐 → (다녀와서) 정산.
 
+## 사용 예시와 연결 스킬
+
+> 초등학생과 부산으로 1박 2일 여행을 가. 60만 원 안에서 일정을 짜고 비 오는 날 갈 곳도 골라줘.
+
+- `calendar-ics-maker` — 확정한 이동·예약 일정을 캘린더에 넣을 때
+- `trip-expense-settlement` — 여행 뒤 각자 낸 경비를 정산할 때
+
 
 ---
 
@@ -177,6 +186,20 @@ policy:
 
 ---
 
+<!-- 참고 파일: references/build-packing-list/agents/openai.yaml -->
+## 📎 참고 파일: `references/build-packing-list/agents/openai.yaml`
+
+interface:
+  display_name: "짐싸기자동화"
+  short_description: "짐싸기자동화: 여행 조건에 맞춰 개인별·공용 준비물과 수량·분담을 정리할 때 사용합니다. 간편 호출어: 짐싸기자동화."
+  default_prompt: "짐싸기자동화 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true
+
+
+---
+
 <!-- 참고 파일: references/build-packing-list/examples.md -->
 ## 📎 참고 파일: `references/build-packing-list/examples.md`
 
@@ -220,9 +243,19 @@ policy:
 <!-- 참고 파일: references/build-packing-list/guide.md -->
 ## 📎 참고 파일: `references/build-packing-list/guide.md`
 
-<!-- 원래 `build-packing-list` 스킬의 본문. 병합되어 `plan-trip`의 참고 파일이 됨 -->
+---
+name: "build-packing-list"
+description: "짐싸기자동화: 여행 조건에 맞춰 개인별·공용 준비물과 수량·분담을 정리할 때 사용합니다. 간편 호출어: 짐싸기자동화."
+metadata:
+  display-name: "짐싸기자동화"
+  category: "daily"
+  version: "1.0.0"
+  language: "ko"
+---
 
 # 짐싸기자동화
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=build-packing-list#skills)
 
 ## 간편 한국어 호출
 
@@ -237,7 +270,7 @@ policy:
 ## 트리거·호출 예시
 
 - 자연어: “짐싸기자동화 스킬을 적용해 주세요.”
-- 등록된 스킬 선택이 가능한 환경: `$plan-trip`를 선택하고 자료를 입력합니다.
+- 등록된 스킬 선택이 가능한 환경: `$build-packing-list`를 선택하고 자료를 입력합니다.
 - 연수용 별칭: `@짐싸기자동화`. 한글 별칭만 입력해 자동 등록되는 것은 아닙니다. 파일을 읽히거나 등록된 목록에서 실제 스킬을 선택해야 합니다.
 - 설치 없이: 이 `SKILL.md` 전체를 첨부·붙여넣고 “이 지침을 적용해 아래 요청을 처리해 주세요”라고 요청합니다.
 
@@ -302,17 +335,17 @@ policy:
 2026-10-10 출발, 10-12 귀가하는 국내 2박 3일 자동차 여행입니다. 성인 A·B, 아동 C 한 명. 세탁 없음, 출발 때 입은 옷 1벌씩, 하루 한 벌 기준으로 남은 이틀 옷과 C 여벌 1벌을 챙기겠습니다. 숙소 수건·드라이어 있음. 휴대폰 2대는 같은 충전기 사용 가능, 충전기는 공용 1개만. 실시간 날씨는 미확인입니다.
 ```
 
-다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/build-packing-list/examples.md)를 참조합니다.
+다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/plan-trip/references/build-packing-list/examples.md)를 참조합니다.
 
 ## 참고 파일
 
-- `references/build-packing-list/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+- `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
 
 
 ---
 
-<!-- 참고 파일: references/build-packing-list/templates.md -->
-## 📎 참고 파일: `references/build-packing-list/templates.md`
+<!-- 참고 파일: references/build-packing-list/references/templates.md -->
+## 📎 참고 파일: `references/build-packing-list/references/templates.md`
 
 # 짐싸기자동화 참고 자료: 템플릿 · 점검표 · 예시
 
@@ -371,6 +404,20 @@ policy:
 
 ---
 
+<!-- 참고 파일: references/plan-booking/agents/openai.yaml -->
+## 📎 참고 파일: `references/plan-booking/agents/openai.yaml`
+
+interface:
+  display_name: "예약전략"
+  short_description: "예약전략: 여행·식당·공연·진료 등의 예약 오픈 시점·자격·준비·대안을 정리할 때 사용합니다. 간편 호출어: 예약전략."
+  default_prompt: "예약전략 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true
+
+
+---
+
 <!-- 참고 파일: references/plan-booking/examples.md -->
 ## 📎 참고 파일: `references/plan-booking/examples.md`
 
@@ -414,9 +461,19 @@ policy:
 <!-- 참고 파일: references/plan-booking/guide.md -->
 ## 📎 참고 파일: `references/plan-booking/guide.md`
 
-<!-- 원래 `plan-booking` 스킬의 본문. 병합되어 `plan-trip`의 참고 파일이 됨 -->
+---
+name: "plan-booking"
+description: "예약전략: 여행·식당·공연·진료 등의 예약 오픈 시점·자격·준비·대안을 정리할 때 사용합니다. 간편 호출어: 예약전략."
+metadata:
+  display-name: "예약전략"
+  category: "daily"
+  version: "1.0.0"
+  language: "ko"
+---
 
 # 예약전략
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=plan-booking#skills)
 
 ## 간편 한국어 호출
 
@@ -431,7 +488,7 @@ policy:
 ## 트리거·호출 예시
 
 - 자연어: “예약전략 스킬을 적용해 주세요.”
-- 등록된 스킬 선택이 가능한 환경: `$plan-trip`를 선택하고 자료를 입력합니다.
+- 등록된 스킬 선택이 가능한 환경: `$plan-booking`를 선택하고 자료를 입력합니다.
 - 연수용 별칭: `@예약전략`. 한글 별칭만 입력해 자동 등록되는 것은 아닙니다. 파일을 읽히거나 등록된 목록에서 실제 스킬을 선택해야 합니다.
 - 설치 없이: 이 `SKILL.md` 전체를 첨부·붙여넣고 “이 지침을 적용해 아래 요청을 처리해 주세요”라고 요청합니다.
 
@@ -496,17 +553,17 @@ policy:
 가상 체험관 예약 전략입니다. 공식 안내로 제공된 조건: 이용일 30일 전 오전 10시 Asia/Seoul에 오픈, 달력일 기준. 이용일 2026-11-15, 성인 2명, 1인 12000원, 결제 후 이용일 2일 전 18시까지 무료취소. 그 뒤 환불 조건은 미기재. 이 자료만 사용해 주세요.
 ```
 
-다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/plan-booking/examples.md)를 참조합니다.
+다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/plan-trip/references/plan-booking/examples.md)를 참조합니다.
 
 ## 참고 파일
 
-- `references/plan-booking/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+- `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
 
 
 ---
 
-<!-- 참고 파일: references/plan-booking/templates.md -->
-## 📎 참고 파일: `references/plan-booking/templates.md`
+<!-- 참고 파일: references/plan-booking/references/templates.md -->
+## 📎 참고 파일: `references/plan-booking/references/templates.md`
 
 # 예약전략 참고 자료: 템플릿 · 점검표 · 예시
 
@@ -653,5 +710,8 @@ policy:
 # 저작권 및 이용 약관: plan-trip
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

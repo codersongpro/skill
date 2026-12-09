@@ -5,6 +5,8 @@ description: "슬라이드제작: 원고·메모, 주제와 연수 조건, 기�
 
 # 슬라이드제작
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-slide#skills)
+
 호출어: `슬라이드제작`, `/슬라이드`. 연수·수업·발표용 슬라이드를 Claude 슬라이드(Slides 아티팩트)로 바로 만듭니다. Canva로 만들어 달라는 요청이면 canva-create(강의원고제작)를 씁니다.
 
 ## 1. 입력 확인
@@ -27,7 +29,7 @@ description: "슬라이드제작: 원고·메모, 주제와 연수 조건, 기�
 
 ## 3. 디자인
 
-사용자가 `디자인`을 함께 지정하면 [디자인 스킬](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/ui-ux-design.md)의 슬라이드 절차로 테마, 마스터와 시각 위계를 정한다.
+사용자가 `디자인`을 함께 지정하면 [디자인 스킬](https://raw.githubusercontent.com/codersongpro/skill/main/skills/ui-ux-design/SKILL.md)의 슬라이드 절차로 테마, 마스터와 시각 위계를 정한다.
 
 주제에 맞춰 매번 고릅니다. 6장 이상이면 목차와 함께 한 줄로 제안하고, 5장 이하면 고른 방향을 결과 안내에 한 줄로 밝힙니다.
 
@@ -123,3 +125,10 @@ description: "슬라이드제작: 원고·메모, 주제와 연수 조건, 기�
 ## 참고 파일
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+
+## 사용 예시와 연결 스킬
+
+> 이 연수 원고를 발표 자료 5장으로 만들어줘. 한 장에는 핵심 메시지 하나만 담아줘.
+
+- `ui-ux-design` — 제목, 차트, 본문의 시각적 위계를 잡을 때
+- `canva-create` — 발표 파일을 Canva에서 만들거나 다듬어야 할 때

@@ -1,28 +1,39 @@
-<!-- 원래 `dev-writing-for-agents` 스킬의 본문. 병합되어 `dev-agent-docs`의 참고 파일이 됨 -->
+---
+name: "dev-writing-for-agents"
+description: "에이전트문서작성: 사람과 AI 에이전트가 같은 방식으로 실행할 수 있는 명확한 작업 문서를 작성합니다. 한국어 요청 “에이전트문서작성”, “에이전트문서작성 스킬”, “@에이전트문서작성”에 적용합니다. 이런 말에도 씁니다: AGENTS.md 써줘, 에이전트용 지침 작성, CLAUDE.md 정리."
+metadata:
+  display-name: "에이전트문서작성"
+  category: "development"
+  language: "ko"
+  source-skill: "writing-for-agents"
+  source-license: "MIT"
+---
 
 # 에이전트문서작성
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-writing-for-agents#skills)
 
 ## 역할
 
 사람과 AI 에이전트가 같은 방식으로 실행할 수 있는 명확한 작업 문서를 작성합니다.
 
-이 스킬은 첨부된 Matt Pocock Skills의 `writing-for-agents`을 한국어 사용 흐름으로 재구성한 버전입니다. 원문은 `references/dev-writing-for-agents/original-en.md`에 보관하며, 출처와 사용 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
+이 스킬은 첨부된 Matt Pocock Skills의 `writing-for-agents`을 한국어 사용 흐름으로 재구성한 버전입니다. 원문은 `references/original-en.md`에 보관하며, 출처와 사용 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
 
 ## 한국어 호출
 
 - 간편 호출: `에이전트문서작성`만 입력합니다.
 - 자연어: “에이전트문서작성 스킬을 적용해 주세요.”
 - 선택형 화면: **에이전트문서작성**를 선택합니다.
-- 기술 식별자: `$dev-agent-docs`(Codex), `/dev-writing-for-agents`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
+- 기술 식별자: `$dev-writing-for-agents`(Codex), `/dev-writing-for-agents`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
 - 한국어 간편 호출어 `에이전트문서작성`는 공백과 특수문자가 없습니다. 해당 단어만 입력하거나 문장 안에 넣어 요청합니다.
 
 ## 원문 절차 따르기
 
-이 스킬의 실제 절차는 `references/dev-writing-for-agents/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
+이 스킬의 실제 절차는 `references/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
 
 이 스킬의 영어 원문과 같은 커밋에서 보조 자료를 확인했습니다.
 
-- [`references/dev-writing-for-agents/SKILL-MECHANICS.md`](SKILL-MECHANICS.md)
+- [`references/SKILL-MECHANICS.md`](references/SKILL-MECHANICS.md)
 
 [같은 버전의 원본 디렉터리](https://github.com/mattpocock/skills/tree/321658273cb1d20b76026717d027d505790106d4/skills/productivity/writing-for-agents) · [라이선스](https://github.com/mattpocock/skills/blob/321658273cb1d20b76026717d027d505790106d4/LICENSE)
 

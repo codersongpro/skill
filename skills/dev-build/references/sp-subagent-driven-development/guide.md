@@ -1,33 +1,45 @@
-<!-- 원래 `sp-subagent-driven-development` 스킬의 본문. 병합되어 `dev-build`의 참고 파일이 됨 -->
+---
+name: "sp-subagent-driven-development"
+description: "에이전트협업개발: 큰 구현 계획을 독립 에이전트 작업과 두 단계 검토 흐름으로 운영합니다. 한국어 요청 “에이전트협업개발”, “에이전트협업개발 스킬”에 적용합니다. 이런 말에도 씁니다: 하위 에이전트로 개발, 작업별 에이전트 배정."
+metadata:
+  display-name: "에이전트협업개발"
+  category: "development"
+  language: "ko"
+  source-skill: "subagent-driven-development"
+  source-package: "superpowers"
+  source-license: "MIT"
+---
 
 # 에이전트협업개발
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-subagent-driven-development#skills)
 
 ## 역할
 
 큰 구현 계획을 독립 에이전트 작업과 두 단계 검토 흐름으로 운영합니다.
 
-이 스킬은 Jesse Vincent의 Superpowers `subagent-driven-development`을 한국어 사용 흐름으로 이식한 버전입니다. 원문은 `references/sp-subagent-driven-development/original-en.md`에 보관하며, 출처와 MIT 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
+이 스킬은 Jesse Vincent의 Superpowers `subagent-driven-development`을 한국어 사용 흐름으로 이식한 버전입니다. 원문은 `references/original-en.md`에 보관하며, 출처와 MIT 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
 
 ## 한국어 호출
 
 - 간편 호출: `에이전트협업개발`만 입력합니다.
 - 자연어: “에이전트협업개발 스킬을 적용해 주세요.”
 - 선택형 화면: **에이전트협업개발**를 선택합니다.
-- 기술 식별자: `$dev-build`(Codex), `/sp-subagent-driven-development`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
+- 기술 식별자: `$sp-subagent-driven-development`(Codex), `/sp-subagent-driven-development`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
 
 ## 원문 절차 따르기
 
-이 스킬의 실제 절차는 `references/sp-subagent-driven-development/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
+이 스킬의 실제 절차는 `references/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
 
 이 스킬의 영어 원문과 같은 커밋에서 보조 자료를 확인했습니다.
 
-- [`references/sp-subagent-driven-development/implementer-prompt.md`](implementer-prompt.md)
-- [`references/sp-subagent-driven-development/task-reviewer-prompt.md`](task-reviewer-prompt.md)
-- [`references/sp-subagent-driven-development/re-review-prompt.md`](re-review-prompt.md)
-- [`references/sp-subagent-driven-development/scripts/sdd-workspace`](references/sp-subagent-driven-development/scripts/sdd-workspace)
-- [`references/sp-subagent-driven-development/scripts/task-brief`](references/sp-subagent-driven-development/scripts/task-brief)
-- [`references/sp-subagent-driven-development/scripts/review-package`](references/sp-subagent-driven-development/scripts/review-package)
-- [`references/sp-subagent-driven-development/code-reviewer.md`](code-reviewer.md) · [원본](https://github.com/obra/superpowers/blob/b36e0829c6d0140e93cfef2ca599b1b07d4a7797/skills/requesting-code-review/code-reviewer.md)
+- [`references/implementer-prompt.md`](references/implementer-prompt.md)
+- [`references/task-reviewer-prompt.md`](references/task-reviewer-prompt.md)
+- [`references/re-review-prompt.md`](references/re-review-prompt.md)
+- [`scripts/sdd-workspace`](scripts/sdd-workspace)
+- [`scripts/task-brief`](scripts/task-brief)
+- [`scripts/review-package`](scripts/review-package)
+- [`references/code-reviewer.md`](references/code-reviewer.md) · [원본](https://github.com/obra/superpowers/blob/b36e0829c6d0140e93cfef2ca599b1b07d4a7797/skills/requesting-code-review/code-reviewer.md)
 
 최종 코드 리뷰 양식도 같은 상위 저장소 커밋에서 가져왔습니다. 하위 에이전트는 사용 권한과 도구가 있을 때만 이용합니다. 대화 환경에서는 직접 구현과 검증을 수행하고 실제 수행자를 밝힙니다.
 

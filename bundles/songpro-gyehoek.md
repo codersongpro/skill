@@ -1,10 +1,12 @@
-<!-- 스킬 번들: songpro-gyehoek | 원본: https://github.com/codersongpro/skill/tree/main/skills/songpro-gyehoek -->
+<!-- 스킬 번들: songpro-gyehoek | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-gyehoek/SKILL.md -->
 ---
 name: songpro-gyehoek
 description: "계획서: 학교 제출·결재용 계획서(행사·교육활동 운영계획, 연수 운영계획, 수업·프로그램 계획, 사업계획서, 공모 신청서의 추진계획)를 목적·방침·세부 일정·역할·예산 산출·기대효과·평가 중심으로 쓴다. '계획서 써줘', '운영계획 만들어줘', '기안용 계획안', '예산 짜줘', '행사 계획 초안' 요청이면 호출어가 없어도 이 스킬을 쓴다. 호출어: 계획서, 학교계획서."
 ---
 
 # 계획 스킬
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-gyehoek#skills)
 
 ## 목적
 아이디어를 결재권자와 심사자가 "실행 가능하다"고 판단할 수 있는 공식 계획서로 바꾼다.
@@ -35,6 +37,7 @@ description: "계획서: 학교 제출·결재용 계획서(행사·교육활동
 ```
 
 ## 작성 기준
+- 운영계획서·사업계획서의 항목 기호는 `1.` → `가.` → `1)` → `가)` → `(1)` → `(가)` → `①` → `㉮` 순서로 쓴다. 필요한 층위까지만 쓰고, 상위 항목이 바뀌면 하위 번호를 처음부터 다시 매긴다. 제출처의 지정 서식이나 사용자가 지정한 서식이 있으면 그 서식을 따른다.
 - **목적 vs 기대효과 구분**: 목적은 "왜 하는가(가치·필요)", 기대효과는 "끝나면 무엇이 달라지는가(관찰 가능한 변화)". 같은 문장을 반복하지 않는다.
   - 목적: `교사의 생성형 AI 활용 수업 설계 역량 강화`
   - 기대효과: `참여 교사가 차시별 AI 활용 수업안 1개 이상을 완성하여 2학기 수업에 적용`
@@ -49,6 +52,7 @@ description: "계획서: 학교 제출·결재용 계획서(행사·교육활동
 계획서 본문 전체를 코드블록 또는 연속 본문 하나로 → 아래에 `가정한 내용`과 `채워야 할 빈칸` 목록.
 
 ## 최종 검증
+- 항목 기호가 층위에 맞고 같은 상위 항목 안에서 빠짐없이 이어지는가
 - 예산 합계와 항목 금액의 합이 일치하는가
 - 일정의 날짜·요일이 맞는가 (직접 계산)
 - 목적과 기대효과 문장이 겹치지 않는가
@@ -80,8 +84,29 @@ description: "계획서: 학교 제출·결재용 계획서(행사·교육활동
 
 ## 함께 들어온 기능
 
-- **빠른 초안 (draft-school-plan):** 행사·교육활동 하나의 운영계획서와 예산 초안을 짧은 메모만으로 빨리 만들 때. 자세히: `references/draft-school-plan/guide.md`, 양식 `references/draft-school-plan/templates.md`
+- **빠른 초안 (draft-school-plan):** 행사·교육활동 하나의 운영계획서와 예산 초안을 짧은 메모만으로 빨리 만들 때. 자세히: `references/draft-school-plan/guide.md`, 양식 `references/draft-school-plan/references/templates.md`
 - 계획이 확정된 뒤 학부모 안내는 `songpro-hakbumo`, 할 일 체크리스트는 `build-work-checklist`로 이어진다.
+
+## 사용 예시와 연결 스킬
+
+> 예산 40만 원으로 학급 독서 행사 결재용 계획서를 써줘.
+
+- `school-budget` — 사업에 남은 예산과 집행 내역을 확인할 때
+- `build-work-checklist` — 결재 후 준비할 일과 담당자를 정할 때
+
+
+---
+
+<!-- 참고 파일: references/draft-school-plan/agents/openai.yaml -->
+## 📎 참고 파일: `references/draft-school-plan/agents/openai.yaml`
+
+interface:
+  display_name: "학교계획서"
+  short_description: "학교계획서: 학교 행사·교육활동의 운영계획서와 예산 초안이 필요할 때 사용합니다. 간편 호출어: 학교계획서."
+  default_prompt: "학교계획서 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true
 
 
 ---
@@ -129,9 +154,19 @@ description: "계획서: 학교 제출·결재용 계획서(행사·교육활동
 <!-- 참고 파일: references/draft-school-plan/guide.md -->
 ## 📎 참고 파일: `references/draft-school-plan/guide.md`
 
-<!-- 원래 `draft-school-plan` 스킬의 본문. 병합되어 `songpro-gyehoek`의 참고 파일이 됨 -->
+---
+name: "draft-school-plan"
+description: "학교계획서: 학교 행사·교육활동의 운영계획서와 예산 초안이 필요할 때 사용합니다. 간편 호출어: 학교계획서."
+metadata:
+  display-name: "학교계획서"
+  category: "school"
+  version: "1.0.0"
+  language: "ko"
+---
 
 # 학교계획서
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=draft-school-plan#skills)
 
 ## 간편 한국어 호출
 
@@ -146,7 +181,7 @@ description: "계획서: 학교 제출·결재용 계획서(행사·교육활동
 ## 트리거·호출 예시
 
 - 자연어: “학교계획서 스킬을 적용해 주세요.”
-- 등록된 스킬 선택이 가능한 환경: `$songpro-gyehoek`를 선택하고 자료를 입력합니다.
+- 등록된 스킬 선택이 가능한 환경: `$draft-school-plan`를 선택하고 자료를 입력합니다.
 - 연수용 별칭: `@학교계획서`. 한글 별칭만 입력해 자동 등록되는 것은 아닙니다. 파일을 읽히거나 등록된 목록에서 실제 스킬을 선택해야 합니다.
 - 설치 없이: 이 `SKILL.md` 전체를 첨부·붙여넣고 “이 지침을 적용해 아래 요청을 처리해 주세요”라고 요청합니다.
 
@@ -186,7 +221,9 @@ description: "계획서: 학교 제출·결재용 계획서(행사·교육활동
 
 ## 출력 형식
 
-다음 순서와 필드를 기본으로 사용합니다. 사용자 지정 서식이 있으면 그 서식에 같은 정보를 담습니다. 표의 미확인 값은 빈칸 대신 `미정` 또는 `확인 필요`로 표시합니다.
+다음 순서와 필드를 기본으로 사용합니다. 사용자나 제출처가 지정한 서식이 있으면 그 서식에 같은 정보를 담습니다. 표의 미확인 값은 빈칸 대신 `미정` 또는 `확인 필요`로 표시합니다.
+
+본문은 `1.` → `가.` → `1)` → `가)` → `(1)` → `(가)` → `①` → `㉮` 순서로 항목을 나눕니다. 필요한 층위까지만 쓰고, 상위 항목이 바뀌면 하위 번호를 처음부터 다시 매깁니다.
 
 ```text
 요약 및 초안 상태
@@ -215,19 +252,21 @@ description: "계획서: 학교 제출·결재용 계획서(행사·교육활동
 초등 5학년 60명 대상 협력 독서 행사 계획서를 만들어 주세요. 2026-10-16 09:00~11:00, 교실 2개, 교사 3명, 총예산 20만원입니다. 확정 단가: 활동지 1인 1000원, 재료 1인 2000원. 성공 기준은 모둠마다 책 추천 카드 1장 완성입니다. 실외 활동은 없습니다.
 ```
 
-다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/draft-school-plan/examples.md)를 참조합니다.
+다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-gyehoek/references/draft-school-plan/examples.md)를 참조합니다.
 
 ## 참고 파일
 
-- `references/draft-school-plan/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+- `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
 
 
 ---
 
-<!-- 참고 파일: references/draft-school-plan/templates.md -->
-## 📎 참고 파일: `references/draft-school-plan/templates.md`
+<!-- 참고 파일: references/draft-school-plan/references/templates.md -->
+## 📎 참고 파일: `references/draft-school-plan/references/templates.md`
 
 # 학교계획서 참고 자료: 템플릿 · 점검표 · 예시
+
+본문에 하위 항목이 필요하면 `1.` → `가.` → `1)` → `가)` → `(1)` → `(가)` → `①` → `㉮` 순서로 씁니다. 지정 서식이 있으면 그 서식을 따릅니다.
 
 ## 1. 운영계획 초안 템플릿
 
@@ -236,13 +275,15 @@ description: "계획서: 학교 제출·결재용 계획서(행사·교육활동
 
 1. 목적·운영 방침
   가. 목적:
-  나. 성공 기준(관찰 가능): ① ② ③
+  나. 성공 기준(관찰 가능)
+    1) [첫 번째 성공 기준]
+    2) [두 번째 성공 기준, 필요한 경우]
   다. 운영 방침:
 
 2. 개요
-  - 대상·인원:
-  - 일시: 2026. ○. ○.(○) ○○:○○~○○:○○
-  - 장소: (우천 시 대체 장소: )
+  가. 대상·인원:
+  나. 일시: 2026. ○. ○.(○) ○○:○○~○○:○○
+  다. 장소: (우천 시 대체 장소: )
 
 3. 운영 시간표
 | 시간 | 활동 | 담당 역할 | 준비물 |
@@ -257,8 +298,11 @@ description: "계획서: 학교 제출·결재용 계획서(행사·교육활동
 | 합계 | | | | |
 
 5. 안전·접근성·대체 운영
-  - 안전 담당: / 비상 연락 체계: / 우천·결원 시:
-  - 접근성: (이동 동선, 참여 방법 대안)
+  가. 안전 및 대체 운영
+    1) 안전 담당:
+    2) 비상 연락 체계:
+    3) 우천·결원 시 대안:
+  나. 접근성: (이동 동선, 참여 방법 대안)
 
 6. 기대 결과와 확인 방법
 | 성공 기준 | 확인 방법 |
@@ -278,6 +322,7 @@ description: "계획서: 학교 제출·결재용 계획서(행사·교육활동
 
 ```text
 - [ ] 목적 → 활동 → 평가가 이어짐
+- [ ] 항목 기호가 층위별 순서에 맞음
 - [ ] 예산 소계·합계 직접 계산, 상한 이하
 - [ ] 추정 단가 표시
 - [ ] 담당자 시간 충돌 없음 (역할명 사용)
@@ -303,6 +348,8 @@ description: "계획서: 학교 제출·결재용 계획서(행사·교육활동
 ## 📎 참고 파일: `references/templates.md`
 
 # 계획 스킬 참고 자료: 템플릿 · 점검표 · 예시
+
+운영계획서와 사업계획서는 `1.` → `가.` → `1)` → `가)` → `(1)` → `(가)` → `①` → `㉮` 순서로 항목을 나눕니다. 필요한 층위까지만 쓰고, 지정 서식이 있으면 그 서식을 따릅니다.
 
 ## 1. 운영계획서 빈칸 템플릿
 
@@ -389,6 +436,7 @@ description: "계획서: 학교 제출·결재용 계획서(행사·교육활동
 - [ ] 평가에 목적 연결 지표 1개 이상
 - [ ] 안전·개인정보·저작권 항목 포함
 - [ ] 공문 번호·지침명은 확인된 것만, 아니면 빈칸
+- [ ] 항목 기호가 층위별 순서에 맞음
 - [ ] 개조식 명사형 종결(~함, ~ 운영) 통일
 ```
 
@@ -417,5 +465,8 @@ description: "계획서: 학교 제출·결재용 계획서(행사·교육활동
 # 저작권 및 이용 약관: songpro-gyehoek
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

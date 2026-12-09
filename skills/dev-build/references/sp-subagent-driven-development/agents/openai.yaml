@@ -1,0 +1,7 @@
+interface:
+  display_name: "에이전트협업개발"
+  short_description: "큰 구현 계획을 독립 에이전트 작업과 두 단계 검토 흐름으로 운영합니다. 간편 호출어: 에이전트협업개발."
+  default_prompt: "에이전트협업개발 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,10 +1,12 @@
-<!-- 스킬 번들: year-end-tax | 원본: https://github.com/codersongpro/skill/tree/main/skills/year-end-tax -->
+<!-- 스킬 번들: year-end-tax | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/year-end-tax/SKILL.md -->
 ---
 name: year-end-tax
 description: "연말정산 미리보기: 근로소득자의 2026년 귀속 연말정산 결정세액과 환급·추가납부액을 코드로 계산하고, 연금저축·IRP 추가 납입, 카드 사용 수단, 월세 공제처럼 남은 기간에 할 수 있는 행동의 효과를 원 단위로 보여 준다. '연말정산 얼마 돌려받아?', '13월의 월급 계산', 'IRP 더 넣으면 얼마 환급?', '체크카드 써야 해 신용카드 써야 해?', '세금 토해내야 해?'처럼 호출어가 없어도 근로소득 연말정산 계산이면 이 스킬을 쓴다. 호출어: 연말정산, /연말정산."
 ---
 
 # 연말정산 미리보기
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=year-end-tax#skills)
 
 ## 목적
 홈택스 미리보기나 원천징수영수증 숫자를 넣으면 **결정세액·환급액**을 계산하고, 12월 안에 할 수 있는 행동의 효과를 숫자로 비교한다. 어림 계산은 하지 않는다.
@@ -67,6 +69,13 @@ python scripts/yearend.py calc 입력.csv --what-if "IRP=+300만" --what-if "체
 - 공제를 받으려고 요건에 맞지 않는 부양가족을 넣으라고 권하지 않는다. 중복 공제(맞벌이 부부가 같은 자녀를 둘 다 넣는 것)는 가산세 대상이라고 알린다.
 - 특정 금융상품 가입을 권하지 않는다. 연금저축·IRP는 효과와 제약만 설명한다.
 
+## 사용 예시와 연결 스킬
+
+> 총급여, 원천징수액, 공제 항목을 정리한 표로 올해 환급액을 추정해줘. IRP에 추가 납입할 때도 비교해줘.
+
+- `expert-mode` — 공제 요건과 수치를 해당 귀속연도의 공식 안내로 확인할 때
+- `loan-savings-calculator` — 목돈을 납입했을 때의 유동성과 이자 효과를 따져볼 때
+
 
 ---
 
@@ -89,5 +98,8 @@ python scripts/yearend.py calc 입력.csv --what-if "IRP=+300만" --what-if "체
 # 저작권 및 이용 약관: year-end-tax
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

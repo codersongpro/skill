@@ -1,10 +1,12 @@
-<!-- 스킬 번들: canva-create | 원본: https://github.com/codersongpro/skill/tree/main/skills/canva-create -->
+<!-- 스킬 번들: canva-create | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/canva-create/SKILL.md -->
 ---
 name: canva-create
 description: "강의원고제작, @강의원고제작, @canva-create를 요청하거나 교사 연수·수업·워크숍의 강의원고와 발표자료를 기획하고 Canva 슬라이드로 제작하려는 경우에 사용합니다. 간편 호출어: 강의원고제작."
 ---
 
 # 강의원고제작
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=canva-create#skills)
 
 ## 간편 한국어 호출
 
@@ -127,6 +129,13 @@ description: "강의원고제작, @강의원고제작, @canva-create를 요청�
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
 
+## 사용 예시와 연결 스킬
+
+> 수업 사례가 담긴 연수 메모를 30분 분량 대본과 Canva 발표 자료로 만들어줘.
+
+- `ui-ux-design` — 청중과 발표 환경에 어울리는 장표 디자인을 고를 때
+- `songpro-geomto` — 슬라이드의 통계와 사례 설명을 원자료와 대조할 때
+
 
 ---
 
@@ -190,8 +199,8 @@ policy:
 | 마무리·질의 | 10 | | | | |
 | 합계 | 120 | | | | |
 
-구성 이유: 
-핵심 가정: 
+구성 이유:
+핵심 가정:
 예상 슬라이드 수: 약 ○장
 → 이 목차로 진행해도 될까요?
 ```
@@ -201,15 +210,15 @@ policy:
 ```text
 [모듈 2] AI로 수업안 초안 만들기 (25분)
 [시간] 0:00~0:03
-[강사 발화] 
-[화면·시연] 
-[참여자 활동] 
+[강사 발화]
+[화면·시연]
+[참여자 활동]
 [시간] 0:03~0:20 실습
 [강사 발화] 실습 안내
 [실습 프롬프트] (생략 없이, 가상 자료 표시)
-[막히는 지점 → 안내] 
+[막히는 지점 → 안내]
 [대체 활동] (로그인·무료 사용량 초과 시)
-[결과 공유 질문] 
+[결과 공유 질문]
 [연결 멘트] 다음 모듈로
 ```
 
@@ -228,7 +237,7 @@ policy:
 - 제목:
 - 본문(붙여넣기용):
 - 배치: 좌측 텍스트 / 우측 이미지(○○ 캡처)
-- 노트: 
+- 노트:
 ```
 
 ## 8. 단계별 점검표
@@ -253,5 +262,8 @@ policy:
 # 저작권 및 이용 약관: canva-create
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

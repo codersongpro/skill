@@ -8,6 +8,7 @@
 """
 import html as H, json, re, shutil, sys
 from pathlib import Path
+from merge_map import MERGED
 
 ROOT = Path(__file__).resolve().parent.parent
 CATALOG = ROOT / "skills/skill-catalog/SKILL.md"
@@ -16,6 +17,7 @@ OUT = ROOT / "site/index.html"
 
 # 카탈로그 표에 없는 스킬: 이름 → (부르는 말, 하는 일, 분류)
 EXTRA = {
+    "humanize-korean": ("AI문체제거", "AI가 쓴 한글을 사람이 쓴 글처럼 윤문", "문서·발표·기획"),
     "skill-catalog": ("스킬", "내 스킬을 분류별 목록으로 보기", "문서·발표·기획"),
     "songpro-tuja": ("투자", "산업 구조·해자·현금흐름으로 종목 분석", "투자·재무"),
 }
@@ -40,7 +42,6 @@ REF_LABELS = {
     "themes.md": "UI/UX 디자인 테마 24가지",
     "templates.md": "템플릿·점검표·예시",
     "examples.md": "사용 예시",
-    "guide.md": "합쳐진 기능의 상세 절차",
     "original-en.md": "영어 원문",
     "design-examples.md": "디자인 방향 예시",
     "frontend-design.md": "레이아웃·타이포 원칙",
@@ -63,22 +64,20 @@ def refs(name):
     out, dirs = [], set()
     for f in sorted(d.rglob("*")):
         rel = f.relative_to(d).as_posix()
-        if not f.is_file() or rel == "SKILL.md" or rel.startswith("agents/") \
+        if not f.is_file() or rel == "SKILL.md" or "agents" in f.parts or "__pycache__" in f.parts \
                 or "/licenses/" in rel or f.name.startswith("LICENSE"):
             continue
         parts = rel.split("/")
+        if len(parts) > 2 and parts[0] == "references" and MERGED.get(parts[1]) == name:
+            if parts[2:] == ["guide.md"]:
+                out.append([f"단계별 지침 · {parts[1]}", rel, 0])
+            continue
         if len(parts) > 2:  # references/themes/*.md 처럼 하위 폴더는 폴더 하나로 묶는다
             folder = "/".join(parts[:-1])
             if folder not in dirs:
                 dirs.add(folder)
                 files = sorted(x.relative_to(d).as_posix() for x in (d / folder).glob("*") if x.is_file())
-                g = d / folder / "guide.md"
-                if g.exists():  # 병합으로 들어온 옛 스킬: 그 스킬의 한국어 제목으로 보여 준다
-                    title = next((l[2:].strip() for l in g.read_text(encoding="utf-8").splitlines() if l.startswith("# ")), parts[-2])
-                    label = f"합쳐진 기능: {title} ({len(files)}개)"
-                else:
-                    label = f"{DIR_LABELS.get(parts[-2], parts[-2])} 폴더 ({len(files)}개)"
-                out.append([label, folder, 1, files])
+                out.append([f"{DIR_LABELS.get(parts[-2], parts[-2])} 폴더 ({len(files)}개)", folder, 1, files])
             continue
         out.append([REF_LABELS.get(f.name, f.stem), rel, 0])
     return out
@@ -87,8 +86,8 @@ def refs(name):
 # ── 문서 페이지: 외부 라이브러리 없이 쓰는 작은 마크다운 변환기 ──
 DOCS = [  # (원본, 출력, 제목, 머리 꼬리표, 설명)
     ("GUIDE.md", "guide", "상황별 안내", "안내", "어떤 상황에 어떤 스킬을 부르면 되는지 한 장으로 정리했습니다."),
-    ("LICENSE.md", "license", "저작권 및 이용 약관", "이용 약관", "비영리라면 자유롭게 쓰고 고칠 수 있습니다. 공유할 때는 원제작자 이름을 적어 주세요."),
-    ("THIRD_PARTY_NOTICES.md", "notices", "외부 저작물 고지", "고지", "일부 개발 스킬은 MIT·Apache 2.0 오픈소스를 바탕으로 합니다."),
+    ("LICENSE.md", "license", "저작권 및 이용 약관", "이용 약관", "제작자 스킬의 이용 조건과 공유할 때 필요한 표기를 안내합니다."),
+    ("THIRD_PARTY_NOTICES.md", "notices", "외부 저작물 고지", "고지", "스킬에 포함된 외부 자료의 출처와 라이선스를 확인할 수 있습니다."),
 ]
 GH = "https://github.com/codersongpro/skill/blob/main/"
 PAGE_OF = {src: "/" + out for src, out, *_ in DOCS}
@@ -180,9 +179,6 @@ def md_to_html(md):
             while i < len(lines) and lines[i].strip() and not re.match(r"^(#|```|\||>|\s*([-*]|\d+\.)\s|-{3,}\s*$)", lines[i]):
                 para.append(inline(lines[i].strip()))
                 i += 1
-            if not para:  # 어느 형식에도 안 맞는 줄(머리 없는 표 줄 등): 문단으로 넘겨 무한 반복을 막는다
-                para.append(inline(lines[i].strip()))
-                i += 1
             out.append("<p>" + "<br>".join(para) + "</p>")
     return "\n".join(out), toc
 
@@ -199,7 +195,7 @@ def build_docs():
         for _, n, *_ in DOCS:
             page = page.replace(f"__CUR_{n}__", ' aria-current="page"' if n == name else "")
         page = (page.replace("__TITLE__", title).replace("__EYEBROW__", eyebrow).replace("__DESC__", desc)
-                .replace("__SRC__", src).replace("__TOC__", toc_html).replace("__BODY__", body))
+                .replace("__ROUTE__", name).replace("__SRC__", src).replace("__TOC__", toc_html).replace("__BODY__", body))
         (ROOT / f"site/{name}.html").write_text(page, encoding="utf-8")
     print("문서 페이지: " + ", ".join(f"site/{n}.html" for _, n, *_ in DOCS))
 
@@ -231,8 +227,9 @@ def main():
         r["refs"] = refs(r["id"])
         source = ROOT / "skills" / r["id"] / "SKILL.md"
         r["aliases"] = build.aliases(build.frontmatter(source.read_text(encoding="utf-8"), r["id"]))
+        r.update(build.usage_details(source, names))
     groups = list(dict.fromkeys(r["group"] for r in rows))
-    data = json.dumps({"groups": groups, "skills": rows}, ensure_ascii=False, separators=(",", ":"))
+    data = json.dumps({"groups": groups, "skills": rows, "legacy": MERGED}, ensure_ascii=False, separators=(",", ":"))
     data = data.replace("</", "<\\/")  # <script> 안에 넣어도 안전하게
     html = TEMPLATE.read_text(encoding="utf-8")
     import build_packs  # 묶음별 스킬 수 (설치 섹션 버튼)

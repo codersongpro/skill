@@ -1,6 +1,16 @@
-<!-- 원래 `extract-official-tasks` 스킬의 본문. 병합되어 `build-work-checklist`의 참고 파일이 됨 -->
+---
+name: "extract-official-tasks"
+description: "공문업무추출: 공문·안내문에서 적용 대상별 의무, 제출물, 기한을 추출할 때 사용합니다. 간편 호출어: 공문업무추출."
+metadata:
+  display-name: "공문업무추출"
+  category: "school"
+  version: "1.0.0"
+  language: "ko"
+---
 
 # 공문업무추출
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=extract-official-tasks#skills)
 
 ## 간편 한국어 호출
 
@@ -15,7 +25,7 @@
 ## 트리거·호출 예시
 
 - 자연어: “공문업무추출 스킬을 적용해 주세요.”
-- 등록된 스킬 선택이 가능한 환경: `$build-work-checklist`를 선택하고 자료를 입력합니다.
+- 등록된 스킬 선택이 가능한 환경: `$extract-official-tasks`를 선택하고 자료를 입력합니다.
 - 연수용 별칭: `@공문업무추출`. 한글 별칭만 입력해 자동 등록되는 것은 아닙니다. 파일을 읽히거나 등록된 목록에서 실제 스킬을 선택해야 합니다.
 - 설치 없이: 이 `SKILL.md` 전체를 첨부·붙여넣고 “이 지침을 적용해 아래 요청을 처리해 주세요”라고 요청합니다.
 
@@ -80,8 +90,8 @@
 가상 공문입니다. 기준일 2026-09-15. 희망교는 2026-10-02 16:00까지 교내 업무시스템으로 신청서를 제출합니다. 선정교만 2026-10-09까지 운영계획서를 제출합니다. 담당자는 정하지 않았습니다. 우리 학교는 신청을 검토 중입니다. 적용 대상별로 정리해 주세요.
 ```
 
-다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/extract-official-tasks/examples.md)를 참조합니다.
+다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](examples.md)를 참조합니다.
 
 ## 참고 파일
 
-- `references/extract-official-tasks/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+- `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.

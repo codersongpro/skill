@@ -1,6 +1,16 @@
-<!-- 원래 `convert-school-notice` 스킬의 본문. 병합되어 `songpro-hakbumo`의 참고 파일이 됨 -->
+---
+name: "convert-school-notice"
+description: "가정통신문변환: 학교 계획서·확정 메모를 가정통신문·문자·학교앱 공지·학생 안내로 바꿀 때 사용합니다. 간편 호출어: 가정통신문변환."
+metadata:
+  display-name: "가정통신문변환"
+  category: "school"
+  version: "1.0.0"
+  language: "ko"
+---
 
 # 가정통신문변환
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=convert-school-notice#skills)
 
 ## 간편 한국어 호출
 
@@ -15,7 +25,7 @@
 ## 트리거·호출 예시
 
 - 자연어: “가정통신문변환 스킬을 적용해 주세요.”
-- 등록된 스킬 선택이 가능한 환경: `$songpro-hakbumo`를 선택하고 자료를 입력합니다.
+- 등록된 스킬 선택이 가능한 환경: `$convert-school-notice`를 선택하고 자료를 입력합니다.
 - 연수용 별칭: `@가정통신문변환`. 한글 별칭만 입력해 자동 등록되는 것은 아닙니다. 파일을 읽히거나 등록된 목록에서 실제 스킬을 선택해야 합니다.
 - 설치 없이: 이 `SKILL.md` 전체를 첨부·붙여넣고 “이 지침을 적용해 아래 요청을 처리해 주세요”라고 요청합니다.
 
@@ -80,8 +90,8 @@
 계획을 네 채널 안내문으로 바꿔 주세요. 5학년 독서 행사, 2026-10-16 09:00~11:00, 각 교실, 참가비 없음, 준비물 읽고 싶은 책 1권, 별도 신청 없음. 문의는 담임교사에게 학교앱으로. 문자판은 180자 이내로 부탁합니다.
 ```
 
-다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/convert-school-notice/examples.md)를 참조합니다.
+다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](examples.md)를 참조합니다.
 
 ## 참고 파일
 
-- `references/convert-school-notice/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+- `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.

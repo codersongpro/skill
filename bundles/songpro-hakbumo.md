@@ -1,10 +1,12 @@
-<!-- 스킬 번들: songpro-hakbumo | 원본: https://github.com/codersongpro/skill/tree/main/skills/songpro-hakbumo -->
+<!-- 스킬 번들: songpro-hakbumo | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-hakbumo/SKILL.md -->
 ---
 name: songpro-hakbumo
 description: "학부모 글: 학부모에게 보낼 문자·알림장·학교앱 공지·e알리미·가정통신문·협조 요청·사과·민원 답변을 정중하고 명확하게 쓰거나 다듬고, 학교 계획서나 확정 메모를 가정통신문·문자·앱 공지·학생 안내로 바꾼다. '학부모님께 보낼 문자', '가정통신문 써줘', '계획서를 안내문으로', '민원 답장', '준비물 안내' 요청이면 호출어가 없어도 이 스킬을 쓴다. 호출어: 학부모, 가정통신문, 가정통신문변환."
 ---
 
 # 학부모 스킬
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-hakbumo#skills)
 
 ## 목적
 학부모가 한 번 읽고 **무엇이 사실이고 무엇을 해야 하는지** 알 수 있으면서, 기록으로 남아도 교사에게 부담이 없는 문안을 만든다.
@@ -73,7 +75,28 @@ description: "학부모 글: 학부모에게 보낼 문자·알림장·학교앱
 
 ## 함께 들어온 기능
 
-- **계획서 → 안내문 변환 (convert-school-notice):** 계획서·확정 메모를 받으면 날짜·시간·장소·준비물·비용·회신 기한을 빠짐없이 뽑아 가정통신문 / 문자(90자 안팎) / 학교앱 공지 / 학생 안내 네 가지로 한 번에 만든다. 원문에 없는 정보는 `확인 필요`로 둔다. 자세히: `references/convert-school-notice/guide.md`, 양식 `references/convert-school-notice/templates.md`
+- **계획서 → 안내문 변환 (convert-school-notice):** 계획서·확정 메모를 받으면 날짜·시간·장소·준비물·비용·회신 기한을 빠짐없이 뽑아 가정통신문 / 문자(90자 안팎) / 학교앱 공지 / 학생 안내 네 가지로 한 번에 만든다. 원문에 없는 정보는 `확인 필요`로 둔다. 자세히: `references/convert-school-notice/guide.md`, 양식 `references/convert-school-notice/references/templates.md`
+
+## 사용 예시와 연결 스킬
+
+> 금요일 현장체험학습에 물과 모자를 챙겨 오라는 문자를 짧게 써줘.
+
+- `songpro-gyehoek` — 안내에 필요한 일정과 준비물부터 확정할 때
+- `songpro-geomto` — 발송 전 날짜와 안내 문구를 확인할 때
+
+
+---
+
+<!-- 참고 파일: references/convert-school-notice/agents/openai.yaml -->
+## 📎 참고 파일: `references/convert-school-notice/agents/openai.yaml`
+
+interface:
+  display_name: "가정통신문변환"
+  short_description: "가정통신문변환: 학교 계획서·확정 메모를 가정통신문·문자·학교앱 공지·학생 안내로 바꿀 때 사용합니다. 간편 호출어: 가정통신문변환."
+  default_prompt: "가정통신문변환 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true
 
 
 ---
@@ -121,9 +144,19 @@ description: "학부모 글: 학부모에게 보낼 문자·알림장·학교앱
 <!-- 참고 파일: references/convert-school-notice/guide.md -->
 ## 📎 참고 파일: `references/convert-school-notice/guide.md`
 
-<!-- 원래 `convert-school-notice` 스킬의 본문. 병합되어 `songpro-hakbumo`의 참고 파일이 됨 -->
+---
+name: "convert-school-notice"
+description: "가정통신문변환: 학교 계획서·확정 메모를 가정통신문·문자·학교앱 공지·학생 안내로 바꿀 때 사용합니다. 간편 호출어: 가정통신문변환."
+metadata:
+  display-name: "가정통신문변환"
+  category: "school"
+  version: "1.0.0"
+  language: "ko"
+---
 
 # 가정통신문변환
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=convert-school-notice#skills)
 
 ## 간편 한국어 호출
 
@@ -138,7 +171,7 @@ description: "학부모 글: 학부모에게 보낼 문자·알림장·학교앱
 ## 트리거·호출 예시
 
 - 자연어: “가정통신문변환 스킬을 적용해 주세요.”
-- 등록된 스킬 선택이 가능한 환경: `$songpro-hakbumo`를 선택하고 자료를 입력합니다.
+- 등록된 스킬 선택이 가능한 환경: `$convert-school-notice`를 선택하고 자료를 입력합니다.
 - 연수용 별칭: `@가정통신문변환`. 한글 별칭만 입력해 자동 등록되는 것은 아닙니다. 파일을 읽히거나 등록된 목록에서 실제 스킬을 선택해야 합니다.
 - 설치 없이: 이 `SKILL.md` 전체를 첨부·붙여넣고 “이 지침을 적용해 아래 요청을 처리해 주세요”라고 요청합니다.
 
@@ -203,17 +236,17 @@ description: "학부모 글: 학부모에게 보낼 문자·알림장·학교앱
 계획을 네 채널 안내문으로 바꿔 주세요. 5학년 독서 행사, 2026-10-16 09:00~11:00, 각 교실, 참가비 없음, 준비물 읽고 싶은 책 1권, 별도 신청 없음. 문의는 담임교사에게 학교앱으로. 문자판은 180자 이내로 부탁합니다.
 ```
 
-다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/convert-school-notice/examples.md)를 참조합니다.
+다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-hakbumo/references/convert-school-notice/examples.md)를 참조합니다.
 
 ## 참고 파일
 
-- `references/convert-school-notice/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+- `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
 
 
 ---
 
-<!-- 참고 파일: references/convert-school-notice/templates.md -->
-## 📎 참고 파일: `references/convert-school-notice/templates.md`
+<!-- 참고 파일: references/convert-school-notice/references/templates.md -->
+## 📎 참고 파일: `references/convert-school-notice/references/templates.md`
 
 # 가정통신문변환 참고 자료: 채널별 템플릿 · 점검표 · 예시
 
@@ -384,5 +417,8 @@ description: "학부모 글: 학부모에게 보낼 문자·알림장·학교앱
 # 저작권 및 이용 약관: songpro-hakbumo
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

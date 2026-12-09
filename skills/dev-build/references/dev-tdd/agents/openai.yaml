@@ -1,0 +1,7 @@
+interface:
+  display_name: "테스트주도개발"
+  short_description: "행동을 먼저 검증하는 작은 테스트를 작성하고 구현을 단계적으로 진행합니다."
+  default_prompt: "테스트주도개발 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true

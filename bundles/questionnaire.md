@@ -1,4 +1,4 @@
-<!-- 스킬 번들: questionnaire | 원본: https://github.com/codersongpro/skill/tree/main/skills/questionnaire -->
+<!-- 스킬 번들: questionnaire | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/questionnaire/SKILL.md -->
 ---
 name: "questionnaire"
 description: "질문지제작: 만족도 조사·수요 조사·사전 설문·사용자 의견 조사 문항을 결정에 필요한 답만 얻도록, 응답 부담이 적고 나중에 집계·분석하기 쉽게 만든다. '설문 문항 만들어줘', '만족도 조사지', '구글폼 질문 짜줘', '사용자 의견 받을 설문' 요청이면 호출어가 없어도 이 스킬을 쓴다. 받은 응답 파일 정리·집계는 form-response-organizer. 호출어: 질문지제작, 설문지."
@@ -11,6 +11,8 @@ metadata:
 ---
 
 # 질문지제작
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=questionnaire#skills)
 
 ## 절차
 
@@ -32,33 +34,65 @@ metadata:
 
 원래 절차: `references/dev-to-questionnaire/guide.md` (영어 원문 `original-en.md`, MIT). 응답이 모이면 `form-response-organizer`로 정리한다.
 
+## 사용 예시와 연결 스킬
+
+> 학부모 공개수업에서 좋았던 점과 다음에 바꿀 점을 알 수 있게 만족도 설문 문항 다섯 개를 만들어줘.
+
+- `form-response-organizer` — 응답이 모인 뒤 중복·미제출자를 정리할 때
+- `expert-mode` — 표본과 문항 구조가 결론을 뒷받침하는지 확인할 때
+
+
+---
+
+<!-- 참고 파일: references/dev-to-questionnaire/agents/openai.yaml -->
+## 📎 참고 파일: `references/dev-to-questionnaire/agents/openai.yaml`
+
+interface:
+  display_name: "질문지제작"
+  short_description: "결정에 필요한 답을 얻을 수 있도록 부담이 적고 분석 가능한 질문지를 작성합니다."
+  default_prompt: "질문지제작 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true
+
 
 ---
 
 <!-- 참고 파일: references/dev-to-questionnaire/guide.md -->
 ## 📎 참고 파일: `references/dev-to-questionnaire/guide.md`
 
-<!-- 원래 `dev-to-questionnaire` 스킬의 본문. 병합되어 `questionnaire`의 참고 파일이 됨 -->
+---
+name: "dev-to-questionnaire"
+description: "질문지제작: 결정에 필요한 답을 얻을 수 있도록 부담이 적고 분석 가능한 질문지를 작성합니다. 한국어 요청 “질문지제작”, “질문지제작 스킬”, “@질문지제작”에 적용합니다. 이런 말에도 씁니다: 질문지 만들어줘, 설문 문항 설계, 요구사항 질문 목록."
+metadata:
+  display-name: "질문지제작"
+  category: "development"
+  language: "ko"
+  source-skill: "to-questionnaire"
+  source-license: "MIT"
+---
 
 # 질문지제작
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-to-questionnaire#skills)
 
 ## 역할
 
 결정에 필요한 답을 얻을 수 있도록 부담이 적고 분석 가능한 질문지를 작성합니다.
 
-이 스킬은 첨부된 Matt Pocock Skills의 `to-questionnaire`을 한국어 사용 흐름으로 재구성한 버전입니다. 원문은 `references/dev-to-questionnaire/original-en.md`에 보관하며, 출처와 사용 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
+이 스킬은 첨부된 Matt Pocock Skills의 `to-questionnaire`을 한국어 사용 흐름으로 재구성한 버전입니다. 원문은 `references/original-en.md`에 보관하며, 출처와 사용 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
 
 ## 한국어 호출
 
 - 간편 호출: `질문지제작`만 입력합니다.
 - 자연어: “질문지제작 스킬을 적용해 주세요.”
 - 선택형 화면: **질문지제작**를 선택합니다.
-- 기술 식별자: `$questionnaire`(Codex), `/dev-to-questionnaire`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
+- 기술 식별자: `$dev-to-questionnaire`(Codex), `/dev-to-questionnaire`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
 - 한국어 간편 호출어 `질문지제작`는 공백과 특수문자가 없습니다. 해당 단어만 입력하거나 문장 안에 넣어 요청합니다.
 
 ## 원문 절차 따르기
 
-이 스킬의 실제 절차는 `references/dev-to-questionnaire/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
+이 스킬의 실제 절차는 `references/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
 
 ## 최소 인터뷰와 입력 검증
 
@@ -88,8 +122,8 @@ metadata:
 
 ---
 
-<!-- 참고 파일: references/dev-to-questionnaire/original-en.md -->
-## 📎 참고 파일: `references/dev-to-questionnaire/original-en.md`
+<!-- 참고 파일: references/dev-to-questionnaire/references/original-en.md -->
+## 📎 참고 파일: `references/dev-to-questionnaire/references/original-en.md`
 
 ---
 name: to-questionnaire
@@ -152,10 +186,13 @@ A closing catch-all: anything we didn't ask that we should know?
 # 저작권 및 이용 약관: questionnaire
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
 
-이 스킬은 mattpocock/skills 의 저작물을 포함·재구성했으며, 해당 부분에는 아래 라이선스가 적용됩니다.
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
+
+mattpocock/skills에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 
 ```text
 MIT License

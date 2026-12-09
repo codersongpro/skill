@@ -5,6 +5,8 @@ description: "과거 가격 데이터(야후 파이낸스·인베스팅닷컴·�
 
 # 적립식시뮬레이션
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dca-backtest#skills)
+
 ## 목적
 "꾸준히 사면 결국 오른다" 같은 말을 **실제 과거 가격으로 확인**한다. 좋았던 시작점 하나가 아니라 **시작 시점별 분포와 버텨야 했던 손실 기간**까지 보여 준다.
 
@@ -47,3 +49,10 @@ python scripts/dca.py 가격.csv --monthly 30만 --initial 1000만 --day 25 --fe
 - 가격 데이터 없이 기억으로 수익률을 말하지 않는다.
 
 예시(무작위로 만든 **가상 가격**, 실제 지수 아님): `examples/sample_index_global.csv`(야후 형식), `examples/sample_index_kr.csv`(인베스팅닷컴 한국어 형식)
+
+## 사용 예시와 연결 스킬
+
+> 이 월간 가격 CSV로 월 30만 원씩 투자했을 때 시작 시점별 수익률을 비교해줘.
+
+- `portfolio-check` — 백테스트 이후 실제 포트폴리오의 구성을 점검할 때
+- `expert-mode` — 기간·비용·재투자 가정에 따라 결론이 바뀌는지 확인할 때

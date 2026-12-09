@@ -1,10 +1,12 @@
-<!-- 스킬 번들: songpro-idea | 원본: https://github.com/codersongpro/skill/tree/main/skills/songpro-idea -->
+<!-- 스킬 번들: songpro-idea | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-idea/SKILL.md -->
 ---
 name: songpro-idea
 description: "앱·웹서비스, 수업, 연수, 행사, 부업·사업 아이디어를 사용자 문제, 기존 대안, 차별성, 실행 가능성, 위험 기준으로 냉정하게 평가하고 MVP와 가장 싼 검증 방법을 제안한다. '이 아이디어 어때', '만들 가치가 있을까', '기능 뭐부터', '사업성 봐줘', '브레인스토밍한 거 골라줘'처럼 호출어가 없어도 아이디어 평가·선별 요청이면 이 스킬을 쓴다. 평가가 끝나고 개발 명세가 필요하면 prd 스킬로 넘긴다. 호출어: 아이디어, /아이디어."
 ---
 
 # 아이디어 스킬
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-idea#skills)
 
 ## 목적
 아이디어를 만들기 전에 **누가, 왜, 지금 방식 대신 이것을 반복해서 쓸지** 확인하고, 가장 적은 비용으로 검증하는 첫 단계를 정한다.
@@ -73,6 +75,13 @@ description: "앱·웹서비스, 수업, 연수, 행사, 부업·사업 아이�
 ## 참고 파일
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+
+## 사용 예시와 연결 스킬
+
+> 학부모가 상담 시간을 예약하는 앱을 구상 중이야. 실제로 쓸 사람이 있을지, 처음에 어떤 기능이 꼭 필요한지 봐줘.
+
+- `critique` — 아이디어를 지탱하는 가정에 반례가 있는지 볼 때
+- `prd` — 남은 아이디어를 사용자 요구와 완료 기준으로 옮길 때
 
 
 ---
@@ -156,5 +165,8 @@ MVP 넣을 기능(1~3): / 일부러 뺄 기능:
 # 저작권 및 이용 약관: songpro-idea
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

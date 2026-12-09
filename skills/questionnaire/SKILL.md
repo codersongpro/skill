@@ -11,6 +11,8 @@ metadata:
 
 # 질문지제작
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=questionnaire#skills)
+
 ## 절차
 
 1. **결정 먼저:** 이 설문으로 무엇을 결정하는지, 응답자는 누구인지 한 문장씩. 결정에 쓰이지 않을 문항은 넣지 않는다.
@@ -30,3 +32,10 @@ metadata:
 ```
 
 원래 절차: `references/dev-to-questionnaire/guide.md` (영어 원문 `original-en.md`, MIT). 응답이 모이면 `form-response-organizer`로 정리한다.
+
+## 사용 예시와 연결 스킬
+
+> 학부모 공개수업에서 좋았던 점과 다음에 바꿀 점을 알 수 있게 만족도 설문 문항 다섯 개를 만들어줘.
+
+- `form-response-organizer` — 응답이 모인 뒤 중복·미제출자를 정리할 때
+- `expert-mode` — 표본과 문항 구조가 결론을 뒷받침하는지 확인할 때

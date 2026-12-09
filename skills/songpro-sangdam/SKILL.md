@@ -5,6 +5,8 @@ description: "상담: 학생·학부모 상담(대면·전화·상담주간, 진
 
 # 상담 스킬
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-sangdam#skills)
+
 ## 목적
 상담이 평가나 통보가 아니라 **가정과 학교가 함께 다음 행동을 정하는 자리**가 되도록 준비물(대본·질문·기록)을 만든다.
 
@@ -77,4 +79,11 @@ description: "상담: 학생·학부모 상담(대면·전화·상담주간, 진
 
 ## 함께 들어온 기능
 
-- **학부모 상담 준비 코치 (prepare-parent-meeting):** 학생 상황을 사실·해석·요청으로 나누고, 전달 순서(강점→관찰 사실→함께 할 일), 예상 반응별 답, 합의안과 후속 확인 날짜를 정한다. 자세히: `references/prepare-parent-meeting/guide.md`, 양식 `references/prepare-parent-meeting/templates.md`
+- **학부모 상담 준비 코치 (prepare-parent-meeting):** 학생 상황을 사실·해석·요청으로 나누고, 전달 순서(강점→관찰 사실→함께 할 일), 예상 반응별 답, 합의안과 후속 확인 날짜를 정한다. 자세히: `references/prepare-parent-meeting/guide.md`, 양식 `references/prepare-parent-meeting/references/templates.md`
+
+## 사용 예시와 연결 스킬
+
+> 수업 중 자리를 자주 뜨는 학생과 학부모를 만날 예정이야. 상담에서 물어볼 질문과 함께 정할 약속을 준비해줘.
+
+- `songpro-hakbumo` — 상담 일정을 알리거나 합의 내용을 문자로 전달할 때
+- `summarize-meeting-decisions` — 상담 뒤 결정 사항과 다음 확인 일정을 정리할 때

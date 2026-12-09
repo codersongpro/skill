@@ -1,10 +1,12 @@
-<!-- 스킬 번들: performance-assessment | 원본: https://github.com/codersongpro/skill/tree/main/skills/performance-assessment -->
+<!-- 스킬 번들: performance-assessment | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/performance-assessment/SKILL.md -->
 ---
 name: performance-assessment
 description: "평가: 성취기준으로 수행평가 과제·평가요소·채점기준표를 설계하고, 이미 만든 평가문항(지필·단원평가)의 정답·표현·조건·채점 기준을 검수하고, 채점기준표 오류와 채점 결과의 분포·미제출·채점자 간 일치도를 코드로 점검한다. '수행평가 계획 짜줘', '채점기준표 만들어줘', '시험 문제 검토해줘', '정답이 두 개인 문제 있나' 요청이면 호출어가 없어도 이 스킬을 쓴다. 문항별 정답률 분석은 item-analysis. 호출어: 수행평가, 평가문항검수."
 ---
 
 # 수행평가 생성·점검
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=performance-assessment#skills)
 
 ## 목적
 수행평가를 **설계 → 채점기준 점검 → 채점 결과 분석 → 피드백**까지 한 흐름으로 돕는다. 숫자와 형식 점검은 코드로 하고, 과제 설계와 문장 다듬기는 교사와 함께 한다.
@@ -56,7 +58,14 @@ python scripts/assess_tool.py feedback 점수.csv --rubric 채점기준.csv --ou
 
 ## 함께 들어온 기능
 
-- **평가문항 검수 (review-assessment-items):** 문항마다 정답 유일성, 발문의 모호함, 조건 누락, 선택지 겹침, 채점 기준과의 일치를 표로 점검하고 고친 문항을 제시한다. 자세히: `references/review-assessment-items/guide.md`, 점검표 `references/review-assessment-items/templates.md`
+- **평가문항 검수 (review-assessment-items):** 문항마다 정답 유일성, 발문의 모호함, 조건 누락, 선택지 겹침, 채점 기준과의 일치를 표로 점검하고 고친 문항을 제시한다. 자세히: `references/review-assessment-items/guide.md`, 점검표 `references/review-assessment-items/references/templates.md`
+
+## 사용 예시와 연결 스킬
+
+> 과학 발표의 근거, 설명, 협업을 평가하는 20점짜리 루브릭을 만들고 채점 예시도 넣어줘.
+
+- `lesson-design` — 평가 과제를 수업 활동과 연결할 때
+- `songpro-haksaengbu` — 수행 과정의 관찰 기록을 학생부 초안으로 옮길 때
 
 
 ---
@@ -123,6 +132,20 @@ python scripts/assess_tool.py feedback 점수.csv --rubric 채점기준.csv --ou
 
 ---
 
+<!-- 참고 파일: references/review-assessment-items/agents/openai.yaml -->
+## 📎 참고 파일: `references/review-assessment-items/agents/openai.yaml`
+
+interface:
+  display_name: "평가문항검수"
+  short_description: "평가문항검수: 이미 만든 평가문항의 정답·표현·조건·채점 기준을 검토할 때 사용합니다. 간편 호출어: 평가문항검수."
+  default_prompt: "평가문항검수 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true
+
+
+---
+
 <!-- 참고 파일: references/review-assessment-items/examples.md -->
 ## 📎 참고 파일: `references/review-assessment-items/examples.md`
 
@@ -166,9 +189,19 @@ python scripts/assess_tool.py feedback 점수.csv --rubric 채점기준.csv --ou
 <!-- 참고 파일: references/review-assessment-items/guide.md -->
 ## 📎 참고 파일: `references/review-assessment-items/guide.md`
 
-<!-- 원래 `review-assessment-items` 스킬의 본문. 병합되어 `performance-assessment`의 참고 파일이 됨 -->
+---
+name: "review-assessment-items"
+description: "평가문항검수: 이미 만든 평가문항의 정답·표현·조건·채점 기준을 검토할 때 사용합니다. 간편 호출어: 평가문항검수."
+metadata:
+  display-name: "평가문항검수"
+  category: "school"
+  version: "1.0.0"
+  language: "ko"
+---
 
 # 평가문항검수
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=review-assessment-items#skills)
 
 ## 간편 한국어 호출
 
@@ -183,7 +216,7 @@ python scripts/assess_tool.py feedback 점수.csv --rubric 채점기준.csv --ou
 ## 트리거·호출 예시
 
 - 자연어: “평가문항검수 스킬을 적용해 주세요.”
-- 등록된 스킬 선택이 가능한 환경: `$performance-assessment`를 선택하고 자료를 입력합니다.
+- 등록된 스킬 선택이 가능한 환경: `$review-assessment-items`를 선택하고 자료를 입력합니다.
 - 연수용 별칭: `@평가문항검수`. 한글 별칭만 입력해 자동 등록되는 것은 아닙니다. 파일을 읽히거나 등록된 목록에서 실제 스킬을 선택해야 합니다.
 - 설치 없이: 이 `SKILL.md` 전체를 첨부·붙여넣고 “이 지침을 적용해 아래 요청을 처리해 주세요”라고 요청합니다.
 
@@ -247,17 +280,17 @@ python scripts/assess_tool.py feedback 점수.csv --rubric 채점기준.csv --ou
 초등 5학년 분수 문항을 검수해 주세요. 문제: 1/2과 같은 분수를 하나 고르세요. ①2/4 ②3/6 ③2/3 ④3/4. 작성자 정답: ①. 배점 4점.
 ```
 
-다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/review-assessment-items/examples.md)를 참조합니다.
+다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/performance-assessment/references/review-assessment-items/examples.md)를 참조합니다.
 
 ## 참고 파일
 
-- `references/review-assessment-items/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+- `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
 
 
 ---
 
-<!-- 참고 파일: references/review-assessment-items/templates.md -->
-## 📎 참고 파일: `references/review-assessment-items/templates.md`
+<!-- 참고 파일: references/review-assessment-items/references/templates.md -->
+## 📎 참고 파일: `references/review-assessment-items/references/templates.md`
 
 # 평가문항검수 참고 자료: 템플릿 · 점검표 · 예시
 
@@ -348,5 +381,8 @@ python scripts/assess_tool.py feedback 점수.csv --rubric 채점기준.csv --ou
 # 저작권 및 이용 약관: performance-assessment
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

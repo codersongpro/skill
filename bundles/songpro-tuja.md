@@ -1,10 +1,12 @@
-<!-- 스킬 번들: songpro-tuja | 원본: https://github.com/codersongpro/skill/tree/main/skills/songpro-tuja -->
+<!-- 스킬 번들: songpro-tuja | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-tuja/SKILL.md -->
 ---
 name: "songpro-tuja"
 description: "주식·ETF·산업을 산업 구조, 해자, 현금흐름, 밸류에이션, 시나리오로 분석해 관심 후보를 추리고 판단 근거를 정리한다. '투자 추천', '이 종목 어때', '살만한 거 찾아줘', 'AI 관련주 후보', '내 포트폴리오 점검', 'A랑 B 중 뭐가 나아'처럼 호출어가 없어도 투자 분석 요청이면 이 스킬을 쓴다. 매수·매도 지시는 하지 않고 상승 논리와 하락 위험을 함께 준다. 호출어: 투자, 종목분석, /투자."
 ---
 
 # 투자 분석 스킬
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-tuja#skills)
 
 ## 목적
 단기 주가가 아니라 사업의 구조를 보고 판단할 수 있게 돕는다. 후보를 고르고 근거를 정리하는 데까지가 이 스킬의 일이다. 살지 말지, 얼마나 살지는 사용자가 정한다. 사용자의 전체 자산, 현금 필요 시점, 세금 상황을 다 알 수 없기 때문이다.
@@ -127,6 +129,13 @@ ETF는 위 항목 대신 추종 지수, 상위 보유 종목과 비중, 총보�
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
 
+## 사용 예시와 연결 스킬
+
+> 이 회사의 돈 버는 구조와 경쟁 우위를 공시 근거로 분석해줘.
+
+- `financial-statement-analyzer` — 공시 숫자로 현금흐름과 수익성을 계산할 때
+- `expert-mode` — 가장 중요한 투자 가정을 독립 자료와 대조할 때
+
 
 ---
 
@@ -235,5 +244,8 @@ ETF는 위 항목 대신 추종 지수, 상위 보유 종목과 비중, 총보�
 # 저작권 및 이용 약관: songpro-tuja
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

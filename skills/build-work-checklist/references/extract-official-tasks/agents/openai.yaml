@@ -1,0 +1,7 @@
+interface:
+  display_name: "공문업무추출"
+  short_description: "공문업무추출: 공문·안내문에서 적용 대상별 의무, 제출물, 기한을 추출할 때 사용합니다. 간편 호출어: 공문업무추출."
+  default_prompt: "공문업무추출 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true

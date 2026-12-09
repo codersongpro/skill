@@ -1,10 +1,12 @@
-<!-- 스킬 번들: songpro-sangdam | 원본: https://github.com/codersongpro/skill/tree/main/skills/songpro-sangdam -->
+<!-- 스킬 번들: songpro-sangdam | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-sangdam/SKILL.md -->
 ---
 name: songpro-sangdam
 description: "상담: 학생·학부모 상담(대면·전화·상담주간, 진로·성적·생활·교우관계)을 준비하고 말할 순서·질문·합의안·진행 대본·상담일지를 만든다. '상담 준비', '학부모님과 면담하는데 뭐라고 말하지', '전화 상담 대본', '상담일지 정리', '합의할 내용' 요청이면 호출어가 없어도 이 스킬을 쓴다. 호출어: 상담, 학부모상담코치."
 ---
 
 # 상담 스킬
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-sangdam#skills)
 
 ## 목적
 상담이 평가나 통보가 아니라 **가정과 학교가 함께 다음 행동을 정하는 자리**가 되도록 준비물(대본·질문·기록)을 만든다.
@@ -78,7 +80,28 @@ description: "상담: 학생·학부모 상담(대면·전화·상담주간, 진
 
 ## 함께 들어온 기능
 
-- **학부모 상담 준비 코치 (prepare-parent-meeting):** 학생 상황을 사실·해석·요청으로 나누고, 전달 순서(강점→관찰 사실→함께 할 일), 예상 반응별 답, 합의안과 후속 확인 날짜를 정한다. 자세히: `references/prepare-parent-meeting/guide.md`, 양식 `references/prepare-parent-meeting/templates.md`
+- **학부모 상담 준비 코치 (prepare-parent-meeting):** 학생 상황을 사실·해석·요청으로 나누고, 전달 순서(강점→관찰 사실→함께 할 일), 예상 반응별 답, 합의안과 후속 확인 날짜를 정한다. 자세히: `references/prepare-parent-meeting/guide.md`, 양식 `references/prepare-parent-meeting/references/templates.md`
+
+## 사용 예시와 연결 스킬
+
+> 수업 중 자리를 자주 뜨는 학생과 학부모를 만날 예정이야. 상담에서 물어볼 질문과 함께 정할 약속을 준비해줘.
+
+- `songpro-hakbumo` — 상담 일정을 알리거나 합의 내용을 문자로 전달할 때
+- `summarize-meeting-decisions` — 상담 뒤 결정 사항과 다음 확인 일정을 정리할 때
+
+
+---
+
+<!-- 참고 파일: references/prepare-parent-meeting/agents/openai.yaml -->
+## 📎 참고 파일: `references/prepare-parent-meeting/agents/openai.yaml`
+
+interface:
+  display_name: "학부모상담코치"
+  short_description: "학부모상담코치: 학생 상황을 바탕으로 학부모 상담의 질문·전달 순서·합의안을 준비할 때 사용합니다. 간편 호출어: 학부모상담코치."
+  default_prompt: "학부모상담코치 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true
 
 
 ---
@@ -126,9 +149,19 @@ description: "상담: 학생·학부모 상담(대면·전화·상담주간, 진
 <!-- 참고 파일: references/prepare-parent-meeting/guide.md -->
 ## 📎 참고 파일: `references/prepare-parent-meeting/guide.md`
 
-<!-- 원래 `prepare-parent-meeting` 스킬의 본문. 병합되어 `songpro-sangdam`의 참고 파일이 됨 -->
+---
+name: "prepare-parent-meeting"
+description: "학부모상담코치: 학생 상황을 바탕으로 학부모 상담의 질문·전달 순서·합의안을 준비할 때 사용합니다. 간편 호출어: 학부모상담코치."
+metadata:
+  display-name: "학부모상담코치"
+  category: "school"
+  version: "1.0.0"
+  language: "ko"
+---
 
 # 학부모상담코치
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=prepare-parent-meeting#skills)
 
 ## 간편 한국어 호출
 
@@ -143,7 +176,7 @@ description: "상담: 학생·학부모 상담(대면·전화·상담주간, 진
 ## 트리거·호출 예시
 
 - 자연어: “학부모상담코치 스킬을 적용해 주세요.”
-- 등록된 스킬 선택이 가능한 환경: `$songpro-sangdam`를 선택하고 자료를 입력합니다.
+- 등록된 스킬 선택이 가능한 환경: `$prepare-parent-meeting`를 선택하고 자료를 입력합니다.
 - 연수용 별칭: `@학부모상담코치`. 한글 별칭만 입력해 자동 등록되는 것은 아닙니다. 파일을 읽히거나 등록된 목록에서 실제 스킬을 선택해야 합니다.
 - 설치 없이: 이 `SKILL.md` 전체를 첨부·붙여넣고 “이 지침을 적용해 아래 요청을 처리해 주세요”라고 요청합니다.
 
@@ -209,17 +242,17 @@ description: "상담: 학생·학부모 상담(대면·전화·상담주간, 진
 학생 A는 최근 2주 동안 모둠 과제 4회 중 3회에서 시작 후 10분간 참여하지 않았습니다. 개별 질문에는 설명을 잘합니다. 원인은 모릅니다. 15분 전화 상담에서 가정과 함께 시도할 지원 한 가지를 합의하고 싶습니다.
 ```
 
-다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/prepare-parent-meeting/examples.md)를 참조합니다.
+다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-sangdam/references/prepare-parent-meeting/examples.md)를 참조합니다.
 
 ## 참고 파일
 
-- `references/prepare-parent-meeting/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+- `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
 
 
 ---
 
-<!-- 참고 파일: references/prepare-parent-meeting/templates.md -->
-## 📎 참고 파일: `references/prepare-parent-meeting/templates.md`
+<!-- 참고 파일: references/prepare-parent-meeting/references/templates.md -->
+## 📎 참고 파일: `references/prepare-parent-meeting/references/templates.md`
 
 # 학부모상담코치 참고 자료: 템플릿 · 점검표 · 예시
 
@@ -288,13 +321,13 @@ description: "상담: 학생·학부모 상담(대면·전화·상담주간, 진
 ```text
 상담 목적: [한 문장]
 핵심 전달 문장
-1. (강점) 
-2. (관찰 사실) 
-3. (함께 정할 것) 
+1. (강점)
+2. (관찰 사실)
+3. (함께 정할 것)
 질문
-1. 
-2. 
-3. 
+1.
+2.
+3.
 합의 체크리스트
 - [ ] 학교가 할 일:
 - [ ] 가정이 할 일:
@@ -331,11 +364,11 @@ description: "상담: 학생·학부모 상담(대면·전화·상담주간, 진
 ```text
 일시: 2026. ○. ○.(○) ○○:○○ / 형태: 대면·전화·온라인 / 참석: 담임, 보호자(○○)
 상담 요지:
-- 교사 전달: 
-- 보호자 의견(요지): 
+- 교사 전달:
+- 보호자 의견(요지):
 합의 사항:
-- 학교: 
-- 가정: 
+- 학교:
+- 가정:
 후속 조치: [무엇을] [언제] 확인
 비고: (민감 정보는 상담 목적에 필요한 만큼만)
 ```
@@ -375,5 +408,8 @@ description: "상담: 학생·학부모 상담(대면·전화·상담주간, 진
 # 저작권 및 이용 약관: songpro-sangdam
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

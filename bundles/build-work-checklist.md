@@ -1,4 +1,4 @@
-<!-- 스킬 번들: build-work-checklist | 원본: https://github.com/codersongpro/skill/tree/main/skills/build-work-checklist -->
+<!-- 스킬 번들: build-work-checklist | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/build-work-checklist/SKILL.md -->
 ---
 name: "build-work-checklist"
 description: "업무정리: 공문·안내문에서 대상별 할 일·제출물·기한을 뽑고, 확정된 행사·업무·프로젝트를 준비 순서와 완료 기준이 있는 체크리스트(실행표)로 만든다. '이 공문에서 할 일만 뽑아줘', '제출 기한 정리', '운동회 준비할 일 순서대로', '체크리스트 만들어줘' 요청이면 호출어가 없어도 이 스킬을 쓴다. 호출어: 업무체크리스트, 공문업무추출."
@@ -10,6 +10,8 @@ metadata:
 ---
 
 # 업무체크리스트
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=build-work-checklist#skills)
 
 ## 간편 한국어 호출
 
@@ -96,7 +98,14 @@ metadata:
 
 ## 함께 들어온 기능
 
-- **공문 업무 추출 (extract-official-tasks):** 공문을 받으면 먼저 '누가(대상) / 무엇을(제출물·행동) / 언제까지 / 어디로' 표를 만들고, 그 표를 바로 체크리스트로 이어 쓴다. 자세히: `references/extract-official-tasks/guide.md`, 양식 `references/extract-official-tasks/templates.md`
+- **공문 업무 추출 (extract-official-tasks):** 공문을 받으면 먼저 '누가(대상) / 무엇을(제출물·행동) / 언제까지 / 어디로' 표를 만들고, 그 표를 바로 체크리스트로 이어 쓴다. 자세히: `references/extract-official-tasks/guide.md`, 양식 `references/extract-official-tasks/references/templates.md`
+
+## 사용 예시와 연결 스킬
+
+> 이 공문을 읽고 우리 학교가 할 일과 담당자, 제출물, 기한을 표로 정리해줘.
+
+- `summarize-meeting-decisions` — 업무 배정 회의에서 확정한 내용을 기록할 때
+- `calendar-ics-maker` — 최종 마감일을 캘린더 파일로 만들 때
 
 
 ---
@@ -155,6 +164,20 @@ policy:
 
 ---
 
+<!-- 참고 파일: references/extract-official-tasks/agents/openai.yaml -->
+## 📎 참고 파일: `references/extract-official-tasks/agents/openai.yaml`
+
+interface:
+  display_name: "공문업무추출"
+  short_description: "공문업무추출: 공문·안내문에서 적용 대상별 의무, 제출물, 기한을 추출할 때 사용합니다. 간편 호출어: 공문업무추출."
+  default_prompt: "공문업무추출 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true
+
+
+---
+
 <!-- 참고 파일: references/extract-official-tasks/examples.md -->
 ## 📎 참고 파일: `references/extract-official-tasks/examples.md`
 
@@ -198,9 +221,19 @@ policy:
 <!-- 참고 파일: references/extract-official-tasks/guide.md -->
 ## 📎 참고 파일: `references/extract-official-tasks/guide.md`
 
-<!-- 원래 `extract-official-tasks` 스킬의 본문. 병합되어 `build-work-checklist`의 참고 파일이 됨 -->
+---
+name: "extract-official-tasks"
+description: "공문업무추출: 공문·안내문에서 적용 대상별 의무, 제출물, 기한을 추출할 때 사용합니다. 간편 호출어: 공문업무추출."
+metadata:
+  display-name: "공문업무추출"
+  category: "school"
+  version: "1.0.0"
+  language: "ko"
+---
 
 # 공문업무추출
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=extract-official-tasks#skills)
 
 ## 간편 한국어 호출
 
@@ -215,7 +248,7 @@ policy:
 ## 트리거·호출 예시
 
 - 자연어: “공문업무추출 스킬을 적용해 주세요.”
-- 등록된 스킬 선택이 가능한 환경: `$build-work-checklist`를 선택하고 자료를 입력합니다.
+- 등록된 스킬 선택이 가능한 환경: `$extract-official-tasks`를 선택하고 자료를 입력합니다.
 - 연수용 별칭: `@공문업무추출`. 한글 별칭만 입력해 자동 등록되는 것은 아닙니다. 파일을 읽히거나 등록된 목록에서 실제 스킬을 선택해야 합니다.
 - 설치 없이: 이 `SKILL.md` 전체를 첨부·붙여넣고 “이 지침을 적용해 아래 요청을 처리해 주세요”라고 요청합니다.
 
@@ -280,17 +313,17 @@ policy:
 가상 공문입니다. 기준일 2026-09-15. 희망교는 2026-10-02 16:00까지 교내 업무시스템으로 신청서를 제출합니다. 선정교만 2026-10-09까지 운영계획서를 제출합니다. 담당자는 정하지 않았습니다. 우리 학교는 신청을 검토 중입니다. 적용 대상별로 정리해 주세요.
 ```
 
-다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/extract-official-tasks/examples.md)를 참조합니다.
+다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/build-work-checklist/references/extract-official-tasks/examples.md)를 참조합니다.
 
 ## 참고 파일
 
-- `references/extract-official-tasks/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+- `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
 
 
 ---
 
-<!-- 참고 파일: references/extract-official-tasks/templates.md -->
-## 📎 참고 파일: `references/extract-official-tasks/templates.md`
+<!-- 참고 파일: references/extract-official-tasks/references/templates.md -->
+## 📎 참고 파일: `references/extract-official-tasks/references/templates.md`
 
 # 공문업무추출 참고 자료: 템플릿 · 점검표 · 예시
 
@@ -412,5 +445,8 @@ policy:
 # 저작권 및 이용 약관: build-work-checklist
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

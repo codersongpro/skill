@@ -1,4 +1,4 @@
-<!-- 스킬 번들: coordinate-family-schedule | 원본: https://github.com/codersongpro/skill/tree/main/skills/coordinate-family-schedule -->
+<!-- 스킬 번들: coordinate-family-schedule | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/coordinate-family-schedule/SKILL.md -->
 ---
 name: "coordinate-family-schedule"
 description: "가족일정조정: 여러 가족 구성원의 고정 일정·이동·차량·돌봄 충돌을 해결할 때 사용합니다. 간편 호출어: 가족일정조정."
@@ -10,6 +10,8 @@ metadata:
 ---
 
 # 가족일정조정
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=coordinate-family-schedule#skills)
 
 ## 간편 한국어 호출
 
@@ -94,6 +96,13 @@ metadata:
 ## 참고 파일
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+
+## 사용 예시와 연결 스킬
+
+> 화요일 병원 예약과 학원 시간이 겹쳐. 가족끼리 누가 데려다주고 데리러 갈지 정리해줘.
+
+- `calendar-ics-maker` — 정한 일정을 가족 캘린더로 가져올 파일로 만들 때
+- `coach-message-reply` — 변경된 픽업 일정을 상대에게 알릴 문구를 쓸 때
 
 
 ---
@@ -218,5 +227,8 @@ policy:
 # 저작권 및 이용 약관: coordinate-family-schedule
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

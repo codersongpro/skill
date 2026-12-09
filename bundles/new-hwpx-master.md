@@ -1,10 +1,12 @@
-<!-- 스킬 번들: new-hwpx-master | 원본: https://github.com/codersongpro/skill/tree/main/skills/new-hwpx-master -->
+<!-- 스킬 번들: new-hwpx-master | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/new-hwpx-master/SKILL.md -->
 ---
 name: new-hwpx-master
 description: "사용자가 첨부한 한글(HWPX) 공문·기안문·계획서·안내문 양식에 주제에 맞는 내용을 채워 서식이 유지된 .hwpx 파일로 돌려준다. 'hwpx 양식 채워줘', '이 한글 파일에 공문 써줘', '기안문 작성해서 한글 파일로', '양식 그대로 내용만 바꿔줘'처럼 .hwpx 파일이 첨부되었거나 한글 문서 결과물을 요구하면 반드시 이 스킬을 쓴다. .hwp(구버전 바이너리)는 직접 수정할 수 없으므로 한글에서 HWPX로 다시 저장해 달라고 안내한다."
 ---
 
 # HWPX 공문/기안문 자동 채우기 스킬
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=new-hwpx-master#skills)
 
 ## 전체 흐름
 `파일 확인 → 문단 목록 추출 → 필드 매핑 → 내용 작성 → edits.json → 채우기·재패키징 → 텍스트 검증 → 전달`
@@ -91,6 +93,13 @@ python .../hwpx_tool.py batch 양식.hwpx 명단.csv 출력폴더 edits.json --n
 ## 참고 파일
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+
+## 사용 예시와 연결 스킬
+
+> 첨부한 HWPX 양식의 표 구조와 글꼴을 유지하면서 행사 계획 항목만 채워줘.
+
+- `songpro-gyehoek` — 양식에 들어갈 행사 계획을 먼저 작성할 때
+- `songpro-munche` — 채우기 전에 문구를 결재용 문체로 다듬을 때
 
 
 ---
@@ -180,5 +189,8 @@ Claude 이외 환경(ChatGPT 코드 실행 등)에서도 Python 3 + lxml이 있�
 # 저작권 및 이용 약관: new-hwpx-master
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

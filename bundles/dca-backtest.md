@@ -1,10 +1,12 @@
-<!-- 스킬 번들: dca-backtest | 원본: https://github.com/codersongpro/skill/tree/main/skills/dca-backtest -->
+<!-- 스킬 번들: dca-backtest | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dca-backtest/SKILL.md -->
 ---
 name: dca-backtest
 description: "과거 가격 데이터(야후 파이낸스·인베스팅닷컴·증권사 CSV)로 '매달 일정 금액을 적립식으로 샀다면' 결과를 코드로 계산한다. 투자 원금·평가액·연환산 수익률(XIRR)·최대 낙폭·원금 손실 기간·일시 투자 비교·두 자산 비교·시작 시점별 결과 분포(최악·중앙·최고)를 보여 준다. '매달 50만원씩 S&P500 샀으면 지금 얼마?', '적립식 수익률 계산', '코스피 적립 10년 결과', '거치식이랑 적립식 비교', '언제 시작했느냐에 따라 얼마나 달라?'처럼 호출어가 없어도 적립식·과거 수익 시뮬레이션 요청이면 이 스킬을 쓴다. 미래 수익을 예측하거나 상품을 추천하지 않는다. 호출어: 적립식시뮬레이션, 백테스트, /적립식."
 ---
 
 # 적립식시뮬레이션
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dca-backtest#skills)
 
 ## 목적
 "꾸준히 사면 결국 오른다" 같은 말을 **실제 과거 가격으로 확인**한다. 좋았던 시작점 하나가 아니라 **시작 시점별 분포와 버텨야 했던 손실 기간**까지 보여 준다.
@@ -49,6 +51,13 @@ python scripts/dca.py 가격.csv --monthly 30만 --initial 1000만 --day 25 --fe
 
 예시(무작위로 만든 **가상 가격**, 실제 지수 아님): `examples/sample_index_global.csv`(야후 형식), `examples/sample_index_kr.csv`(인베스팅닷컴 한국어 형식)
 
+## 사용 예시와 연결 스킬
+
+> 이 월간 가격 CSV로 월 30만 원씩 투자했을 때 시작 시점별 수익률을 비교해줘.
+
+- `portfolio-check` — 백테스트 이후 실제 포트폴리오의 구성을 점검할 때
+- `expert-mode` — 기간·비용·재투자 가정에 따라 결론이 바뀌는지 확인할 때
+
 
 ---
 
@@ -72,5 +81,8 @@ python scripts/dca.py 가격.csv --monthly 30만 --initial 1000만 --day 25 --fe
 # 저작권 및 이용 약관: dca-backtest
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

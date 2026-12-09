@@ -1,0 +1,33 @@
+# 예시용 가상 비중입니다. 실제 분석에는 운용사에서 받은 최신 구성종목 파일을 쓰세요.
+ETF,종목명,비중,섹터
+미국S&P500,Apple Inc.,7.0,정보기술
+미국S&P500,Microsoft Corp,6.5,정보기술
+미국S&P500,NVIDIA Corp,6.8,정보기술
+미국S&P500,Amazon.com Inc,3.8,경기소비재
+미국S&P500,Meta Platforms Inc Class A,2.6,커뮤니케이션
+미국S&P500,Alphabet Inc Class A,2.1,커뮤니케이션
+미국S&P500,Alphabet Inc Class C,1.7,커뮤니케이션
+미국S&P500,Broadcom Inc,2.2,정보기술
+미국S&P500,Tesla Inc,1.8,경기소비재
+미국S&P500,JPMorgan Chase & Co,1.4,금융
+미국S&P500,기타 490종목,64.1,기타
+미국나스닥100,APPLE INC,8.8,정보기술
+미국나스닥100,MICROSOFT CORP,8.2,정보기술
+미국나스닥100,NVIDIA CORP,8.6,정보기술
+미국나스닥100,AMAZON COM INC,5.4,경기소비재
+미국나스닥100,BROADCOM INC,4.9,정보기술
+미국나스닥100,META PLATFORMS INC,3.8,커뮤니케이션
+미국나스닥100,ALPHABET INC CL A,2.6,커뮤니케이션
+미국나스닥100,ALPHABET INC CL C,2.5,커뮤니케이션
+미국나스닥100,TESLA INC,2.9,경기소비재
+미국나스닥100,COSTCO WHOLESALE CORP,2.6,필수소비재
+미국배당다우존스,Verizon Communications,4.3,커뮤니케이션
+미국배당다우존스,Chevron Corp,4.2,에너지
+미국배당다우존스,Coca-Cola Co,4.1,필수소비재
+미국배당다우존스,PepsiCo Inc,4.0,필수소비재
+미국배당다우존스,Home Depot Inc,4.0,경기소비재
+미국배당다우존스,Altria Group Inc,4.0,필수소비재
+미국배당다우존스,Cisco Systems Inc,4.1,정보기술
+미국배당다우존스,AbbVie Inc,4.0,헬스케어
+미국배당다우존스,Pfizer Inc,3.9,헬스케어
+미국배당다우존스,Amgen Inc,3.9,헬스케어

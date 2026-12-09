@@ -5,6 +5,8 @@ description: "포트폴리오: 보유 종목표(증권사 엑셀·CSV)로 평가
 
 # 포트폴리오점검
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=portfolio-check#skills)
+
 ## 목적
 "느낌상 괜찮은" 포트폴리오를 **숫자로 확인**하고, 목표 비중이 있으면 **몇 주를 사고팔면 되는지**까지 계산한다. 계산은 코드가, 해석과 질문은 AI가 맡는다.
 
@@ -58,6 +60,13 @@ python scripts/portfolio.py 보유.csv --target 목표비중.csv --limit-one 15 
 
 - **ETF·종목 겹침 분석 (etf-overlap):** `scripts/overlap.py`로 ETF 구성종목을 펼쳐 실질 보유 상위 종목, ETF 쌍별 겹침률, 직접 보유와 ETF 속 중복을 계산한다.
   ```bash
-  python3 scripts/overlap.py examples/sample_etf_holdings.csv --constituents examples/sample_constituents.csv --fx "USD=1400"
+  python3 scripts/overlap.py examples/sample_etf_holdings.csv --constituents examples/sample_constituents.csv
   ```
   자세히: `references/etf-overlap/guide.md`
+
+## 사용 예시와 연결 스킬
+
+> 내 보유 내역을 보고 종목별 집중도를 계산해줘. QQQ와 SPY는 최신 구성종목 자료로 얼마나 겹치는지도 알려줘.
+
+- `dividend-calendar` — 확인된 보유량으로 월별 배당 흐름을 볼 때
+- `overseas-stock-tax` — 실제로 매도한 거래와 취득가·환율을 확인할 때

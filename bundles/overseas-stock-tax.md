@@ -1,10 +1,12 @@
-<!-- 스킬 번들: overseas-stock-tax | 원본: https://github.com/codersongpro/skill/tree/main/skills/overseas-stock-tax -->
+<!-- 스킬 번들: overseas-stock-tax | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/overseas-stock-tax/SKILL.md -->
 ---
 name: overseas-stock-tax
 description: 해외주식세금 — 해외주식 거래내역과 환율로 양도소득세를 계산한다. 결제일 기준환율로 원화 환산, 선입선출·이동평균 취득가, 주가 차익과 환차손익 분리, 연간 손익 통산, 기본공제 250만원, 세율 22%, 국내시장 복귀계좌(RIA) 감면 시나리오, 연말 전 공제 활용·손실 실현 효과까지 보여 준다. '미국 주식 양도세 얼마야', '해외주식 세금 계산', '환율 때문에 세금', '연말에 팔까 말까', '250만원 공제', 'RIA 계좌'처럼 호출어가 없어도 해외주식 세금 계산이면 이 스킬을 쓴다.
 ---
 
 # 해외주식 양도소득세 계산 (해외주식세금)
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=overseas-stock-tax#skills)
 
 거래내역 한 장으로 "올해 매도분 세금이 얼마인지", "환율이 얼마나 영향을 줬는지",
 "연말 전에 무엇을 하면 세금이 줄어드는지"를 계산한다.
@@ -81,6 +83,13 @@ python scripts/fx_tax.py 거래내역.xlsx --year 2026 --method avg --other-gain
 - 이월과세·비거주자·법인 계좌 계산
 - 홈택스 신고서 작성 대행. 신고서 항목에 옮길 숫자(양도가액·취득가액·필요경비)만 정리한다
 
+## 사용 예시와 연결 스킬
+
+> 첨부한 해외주식 거래내역으로 매수 내역과 환율을 대조하고 해당 연도 양도세를 추정해줘.
+
+- `portfolio-check` — 거래와 별도로 현재 보유 내역과 비중을 점검할 때
+- `expert-mode` — 적용 귀속연도와 세법 근거를 공식 원문에서 확인할 때
+
 
 ---
 
@@ -104,5 +113,8 @@ python scripts/fx_tax.py 거래내역.xlsx --year 2026 --method avg --other-gain
 # 저작권 및 이용 약관: overseas-stock-tax
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

@@ -18,7 +18,7 @@ REPO = build.REPO
 EXPERT_RULE = ("전문가 모드를 명시하면 요청에 맞는 분야 스킬로 작업하고, "
                "`expert-mode`의 원자료·방법·독립 검증 기준을 함께 적용합니다. "
                "이 묶음에 전문가 모드가 없으면 "
-               f"[전문가 번들]({build.RAW}/bundles/expert-mode.md)을 읽습니다. "
+               f"[전문가 스킬 본문]({build.RAW}/skills/expert-mode/SKILL.md)을 읽습니다. "
                "분야 스킬이 없으면 전문가 모드만 적용합니다.")
 
 # (팩 이름, 표시 이름, 카탈로그 분류들 / None=전체, 한 줄 설명)
@@ -76,19 +76,21 @@ description: "{desc.replace('"', "'")}"
 
 스킬 {len(items)}개를 한 번에 설치한 묶음입니다. 요청이 오면 아래 순서를 따릅니다.
 
-1. 아래 표에서 요청에 맞는 스킬을 하나 고릅니다. 부르는 말이나 영문 이름을 말하면 그 스킬입니다.
-2. 그 스킬의 `skills/<이름>/{INSTR}`를 읽고, 절차·형식·점검 기준을 그대로 따릅니다.
-3. 그 안에 나오는 `scripts/`, `references/`, `examples/` 경로는 `skills/<이름>/` 기준입니다.
-   예: `python scripts/x.py` → `python skills/<이름>/scripts/x.py`
+1. 요청의 결과물과 현재 단계로 아래 표에서 스킬을 하나 고릅니다. 사용자가 스킬 이름을 말하지 않아도 적용합니다. 해당하는 일이 없으면 일반 답변으로 처리합니다.
+2. 선택한 `skills/<이름>/{INSTR}`와 실제로 필요한 단계의 참고 파일만 읽습니다. 읽은 지침은 같은 대화에서 재사용합니다.
+3. 상대 경로는 지침 파일이 있는 폴더 기준입니다. 합쳐진 기능의 `guide.md`에서 `scripts/`를 가리키면 그 가이드의 폴더에서 찾습니다.
 4. 답의 첫 줄에 어떤 스킬을 썼는지 짧게 밝힙니다.
-5. 여러 스킬이 맞으면 가장 구체적인 하나를 고르고, 필요할 때만 둘을 이어서 씁니다.
+5. 완료를 알리기 전에 요청한 형식, 핵심 조건, 실제 계산·출처·실행 결과를 확인합니다. 확인하지 못한 부분은 짧게 밝힙니다.
 6. {EXPERT_RULE}
 
 {table(items, lambda n: f"skills/{n}/{INSTR}")}
 
 ---
 
-원제작자: 송동석 (Songpro) · 출처: 송프로 스킬 모음 https://github.com/{REPO} (CC BY-NC 4.0)
+원제작자 송동석 (Songpro) · [송프로 스킬 모음](https://github.com/{REPO})
+
+{build.PERMISSION_NOTICE}
+
 각 스킬의 저작권·외부 저작물 고지는 `skills/<이름>/LICENSE.md`에 있습니다.
 """
 
@@ -117,8 +119,8 @@ def write_bundle(pack, label, summary, items):
 
 ## 쓰는 법 (AI에게)
 
-1. 아래 표에서 요청에 맞는 스킬을 고릅니다.
-2. 이 파일에서 `# 스킬: <이름>` 절을 찾아 그 절의 절차·형식·점검 기준을 그대로 따릅니다.
+1. 스킬 이름 없이 자연어로 요청해도 결과물과 현재 단계에 맞는 스킬을 고릅니다.
+2. `# 스킬: <이름>` 절의 본문과 필요한 참고 자료만 읽고 절차·형식·점검 기준을 따릅니다.
 3. 실행 코드는 각 절 끝 "🧰 실행 코드·예시 파일" 링크에 있습니다.
 4. 답의 첫 줄에 어떤 스킬을 썼는지 짧게 밝힙니다.
 5. {EXPERT_RULE}
@@ -132,6 +134,26 @@ def write_bundle(pack, label, summary, items):
     return out
 
 
+def write_link_bundle(pack, label, items):
+    out = ROOT / "bundles" / "packs" / f"{pack}-links.md"
+    lines = [
+        f"# 송프로 {label} 스킬 링크 목록",
+        "",
+        "사용자가 평소 말투로 요청하면, 원하는 결과물과 현재 단계에 맞는 스킬을 아래에서 하나 고릅니다.",
+        "선택한 스킬 본문 링크를 열고, 그 문서에서 실제로 필요한 단계의 자료만 따라갑니다.",
+        "이미 읽은 지침은 같은 대화에서 재사용합니다. 작업 후 결과물·계산·출처·실행 결과를 확인합니다.",
+        "이 목록에 맞는 스킬이 없으면 요청을 직접 처리합니다. 링크를 열 수 없는 환경에서는 전체 Markdown 묶음을 사용합니다.",
+        "",
+        "| 부르는 말 | 하는 일 | 본문 |",
+        "|---|---|---|",
+        *(f"| {r['call']} | {r['what']} | [{r['id']}]({build.RAW}/skills/{r['id']}/SKILL.md) |" for r in items),
+        "",
+        f"원제작자 송동석 (Songpro) · [송프로 스킬 모음](https://github.com/{REPO}) · [이용 약관]({build.TERMS_URL})",
+    ]
+    out.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    return out
+
+
 def write_marketplace(packs):
     mp = {
         "name": "songpro",
@@ -141,7 +163,7 @@ def write_marketplace(packs):
     }
     for pack, label, summary, items, groups in packs:
         e = {"name": pack, "source": "./", "description": f"{summary} 스킬 {len(items)}개",
-             "version": "1.0.0", "author": {"name": "송동석 (Songpro)"}, "license": "CC-BY-NC-4.0",
+             "version": "2.0.0", "author": {"name": "송동석 (Songpro)"},
              "homepage": f"https://github.com/{REPO}", "strict": False}
         if groups is not None:
             e["skills"] = [f"./skills/{r['id']}" for r in items]
@@ -160,6 +182,7 @@ def main():
         items = members(groups, rows)
         z = write_zip(pack, label, summary, items)
         b = write_bundle(pack, label, summary, items)
+        write_link_bundle(pack, label, items)
         built.append((pack, label, summary, items, groups))
         print(f"{pack}: 스킬 {len(items)}개 · zip {z.stat().st_size // 1024}KB · 번들 {b.stat().st_size // 1024}KB")
     covered = {r["id"] for r in rows}

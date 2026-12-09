@@ -1,10 +1,12 @@
-<!-- 스킬 번들: seat-planner | 원본: https://github.com/codersongpro/skill/tree/main/skills/seat-planner -->
+<!-- 스킬 번들: seat-planner | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/seat-planner/SKILL.md -->
 ---
 name: seat-planner
 description: "자리배치: 학급 명렬표와 조건(떨어뜨릴 학생, 앞자리 필요, 성별 섞기, 지난번 짝·모둠 피하기, 수준 고르게)으로 짝 자리표나 모둠 편성표를 코드로 만들고, 조건을 지켰는지 근거까지 보여 준다. '자리 바꿔야 해', '짝 정해줘', '모둠 짜줘', '싸우는 애들 떨어뜨려서', '지난번이랑 안 겹치게'처럼 호출어가 없어도 자리·모둠 편성이면 이 스킬을 쓴다. 호출어: 자리배치, 모둠편성."
 ---
 
 # 자리배치·모둠 편성
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=seat-planner#skills)
 
 조건이 많을수록 손으로 하면 하나씩 놓친다. 배치는 반드시 스크립트로 만들고, 결과마다 "조건 확인"을 함께 보여 준다.
 
@@ -60,6 +62,13 @@ python scripts/seats.py 명렬.csv --groups 6 --mix --balance 수준 --apart 3-7
 - 성적 순위로 자리를 정하지 않는다. 수준 열은 모둠 균형용으로만 쓴다.
 - 실명이 든 자리표를 게시용으로 만들지 않는다. 게시용은 번호만, 이름은 교사가 직접 적는다.
 
+## 사용 예시와 연결 스킬
+
+> 24명을 4인 모둠으로 나누고, 3번과 7번은 다른 모둠에 배정해줘.
+
+- `lesson-design` — 모둠 편성에 맞춰 역할과 활동 순서를 정할 때
+- `performance-assessment` — 모둠 과제의 참여와 기여를 확인할 기준을 만들 때
+
 
 ---
 
@@ -83,5 +92,8 @@ python scripts/seats.py 명렬.csv --groups 6 --mix --balance 수준 --apart 3-7
 # 저작권 및 이용 약관: seat-planner
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

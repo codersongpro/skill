@@ -1,6 +1,16 @@
-<!-- 원래 `review-assessment-items` 스킬의 본문. 병합되어 `performance-assessment`의 참고 파일이 됨 -->
+---
+name: "review-assessment-items"
+description: "평가문항검수: 이미 만든 평가문항의 정답·표현·조건·채점 기준을 검토할 때 사용합니다. 간편 호출어: 평가문항검수."
+metadata:
+  display-name: "평가문항검수"
+  category: "school"
+  version: "1.0.0"
+  language: "ko"
+---
 
 # 평가문항검수
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=review-assessment-items#skills)
 
 ## 간편 한국어 호출
 
@@ -15,7 +25,7 @@
 ## 트리거·호출 예시
 
 - 자연어: “평가문항검수 스킬을 적용해 주세요.”
-- 등록된 스킬 선택이 가능한 환경: `$performance-assessment`를 선택하고 자료를 입력합니다.
+- 등록된 스킬 선택이 가능한 환경: `$review-assessment-items`를 선택하고 자료를 입력합니다.
 - 연수용 별칭: `@평가문항검수`. 한글 별칭만 입력해 자동 등록되는 것은 아닙니다. 파일을 읽히거나 등록된 목록에서 실제 스킬을 선택해야 합니다.
 - 설치 없이: 이 `SKILL.md` 전체를 첨부·붙여넣고 “이 지침을 적용해 아래 요청을 처리해 주세요”라고 요청합니다.
 
@@ -79,8 +89,8 @@
 초등 5학년 분수 문항을 검수해 주세요. 문제: 1/2과 같은 분수를 하나 고르세요. ①2/4 ②3/6 ③2/3 ④3/4. 작성자 정답: ①. 배점 4점.
 ```
 
-다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/review-assessment-items/examples.md)를 참조합니다.
+다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](examples.md)를 참조합니다.
 
 ## 참고 파일
 
-- `references/review-assessment-items/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+- `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.

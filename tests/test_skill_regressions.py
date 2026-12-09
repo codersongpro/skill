@@ -15,9 +15,110 @@ from openpyxl import load_workbook
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import build
+from merge_map import MERGED
 
 
 class PublishedSkillsTests(unittest.TestCase):
+    def test_every_skill_entry_and_download_carries_its_official_credit(self):
+        entries = {path.parent.name: path for path in (ROOT / "skills").glob("*/SKILL.md")}
+        entries.update({
+            old: ROOT / "skills" / current / "references" / old / "guide.md"
+            for old, current in MERGED.items()
+        })
+        for name, entry in entries.items():
+            with self.subTest(skill=name):
+                url = f"https://skill.songpro.app/?skill={name}#skills"
+                credit = f"송프로판 제작·편집: 송동석 (Songpro) · [공식 출처]({url})"
+                source = entry.read_text(encoding="utf-8")
+                heading = re.search(r"^# .+$", source, re.M)
+                self.assertIsNotNone(heading)
+                self.assertTrue(source[heading.end():].startswith(f"\n\n{credit}\n"))
+                self.assertIn(credit, (ROOT / "bundles" / f"{name}.md").read_text())
+                with ZipFile(ROOT / "dist" / f"{name}.zip") as archive:
+                    self.assertIn(credit, archive.read(f"{name}/SKILL.md").decode())
+
+    def test_mixed_license_notices_limit_permissions_to_creator_material(self):
+        examples = {
+            "dev-build": ("MIT-superpowers.txt", "MIT-mattpocock-skills.txt", "MIT-andrej-karpathy-skills.txt"),
+            "sp-test-driven-development": ("MIT-superpowers.txt",),
+            "songpro-landing": ("MIT-im-not-ai.txt", "Apache-2.0-anthropic-skills.txt"),
+        }
+        for name, licenses in examples.items():
+            with self.subTest(skill=name):
+                with ZipFile(ROOT / "dist" / f"{name}.zip") as archive:
+                    notice = archive.read(f"{name}/LICENSE.md").decode()
+                self.assertIn("제작자가 권리를 보유한 부분", notice)
+                self.assertIn("사전 허락이 필요합니다", notice)
+                self.assertIn("mailto:diungst.me@gmail.com", notice)
+                self.assertNotIn("CC BY-NC 4.0", notice)
+                self.assertIn(notice.strip(), (ROOT / "bundles" / f"{name}.md").read_text())
+                for filename in licenses:
+                    license_text = (ROOT / "licenses" / filename).read_text().strip()
+                    self.assertIn(license_text, notice)
+
+    def test_current_downloads_and_site_list_creator_permission_terms(self):
+        for page in ("index", "license", "guide", "notices"):
+            with self.subTest(page=page):
+                content = (ROOT / f"site/{page}.html").read_text()
+                self.assertIn('href="mailto:diungst.me@gmail.com"', content)
+                self.assertNotIn("비영리 사용·수정·공유 가능", content)
+        terms = (ROOT / "site/license.html").read_text()
+        self.assertIn("CC BY-NC 4.0", terms)
+        self.assertIn("당시 라이선스 조건에 따라 계속 이용할 수 있습니다", terms)
+        marketplace = json.loads((ROOT / ".claude-plugin/marketplace.json").read_text())
+        for plugin in marketplace["plugins"]:
+            self.assertNotEqual(plugin.get("license"), "CC-BY-NC-4.0")
+        with ZipFile(ROOT / "dist/packs/songpro-all.zip") as archive:
+            router = archive.read("songpro-all/SKILL.md").decode()
+        self.assertIn(build.PERMISSION_NOTICE, router)
+
+    def test_catalog_examples_and_related_skills_match_each_active_skill(self):
+        index = json.loads((ROOT / "skills.json").read_text())
+        website = (ROOT / "site/index.html").read_text()
+        data = json.loads(re.search(r"^const DATA = (.+);$", website, re.M)[1])
+        active = {skill["name"]: skill for skill in index["skills"]}
+        self.assertEqual({card["id"] for card in data["skills"]}, set(active))
+        for card in data["skills"]:
+            name = card["id"]
+            with self.subTest(skill=name):
+                self.assertEqual(card["example"], active[name]["example"])
+                self.assertEqual(card["related"], active[name]["related"])
+                self.assertTrue(card["example"].strip())
+                self.assertTrue(card["related"])
+                for item in card["related"]:
+                    self.assertIn(item["id"], active)
+                    self.assertNotEqual(item["id"], name)
+                    self.assertTrue(item["reason"].strip())
+                bundle = (ROOT / "bundles" / f"{name}.md").read_text()
+                self.assertIn(card["example"], bundle)
+
+    def test_link_pack_lists_active_skill_entries_without_embedded_guides(self):
+        index = json.loads((ROOT / "skills.json").read_text())
+        link_pack = ROOT / "bundles/packs/songpro-all-links.md"
+        content = link_pack.read_text()
+        for skill in index["skills"]:
+            self.assertIn(f"]({skill['skill_md']})", content)
+        self.assertEqual(content.count("/SKILL.md)"), index["count"])
+        self.assertNotIn("<!-- 참고 파일:", content)
+        self.assertLess(link_pack.stat().st_size, (ROOT / "bundles/packs/songpro-all.md").stat().st_size // 30)
+        self.assertEqual(link_pack.read_bytes(), (ROOT / "site/dl" / link_pack.name).read_bytes())
+
+    def test_old_urls_preserve_stage_without_adding_active_skill(self):
+        index = json.loads((ROOT / "skills.json").read_text())
+        website = (ROOT / "site/index.html").read_text()
+        data = json.loads(re.search(r"^const DATA = (.+);$", website, re.M)[1])
+        self.assertEqual(data["legacy"], MERGED)
+        self.assertFalse(set(MERGED) & {skill["name"] for skill in index["skills"]})
+        self.assertEqual(index["count"], len(data["skills"]))
+        for old, current in MERGED.items():
+            with self.subTest(skill=old):
+                stage = ROOT / "skills" / current / "references" / old
+                self.assertTrue((ROOT / "bundles" / f"{old}.md").is_file())
+                self.assertEqual(index["legacy"][old]["skill"], current)
+                self.assertIn(f"/skills/{current}/references/{old}/guide.md", index["legacy"][old]["skill_md"])
+                with ZipFile(ROOT / "dist" / f"{old}.zip") as archive:
+                    self.assertEqual(archive.read(f"{old}/SKILL.md"), (stage / "guide.md").read_bytes())
+
     def test_supporting_files_are_published_in_each_skill(self):
         declared_path = re.compile(r"(?:`|\]\()((?:references|examples|scripts)/[^\s`<>)]*)(?:`|\))")
         for source in sorted((ROOT / "skills").glob("*/SKILL.md")):
@@ -99,7 +200,14 @@ class PublishedSkillsTests(unittest.TestCase):
         data = json.loads(re.search(r"^const DATA = (.+);$", site, re.M)[1])
         expert = next(skill for skill in data["skills"] if skill["id"] == "expert-mode")
         self.assertEqual(set(expert["aliases"]), {"/전문가", "@전문가", "전문가 모드"})
-        self.assertIn('data-scene-skill="expert-mode"', site)
+
+    def test_washing_machine_example_uses_choice_skill(self):
+        site = (ROOT / "site/index.html").read_text()
+        scene = site.split("<h3>우리 집에 맞는 세탁기 고르기</h3>", 1)[1].split("</article>", 1)[0]
+        self.assertIn('data-scene-skill="choose"', scene)
+        request = re.search(r"<span data-scene-request>(.*?)</span>", scene)[1]
+        for detail in ("A사 [모델명]", "B사 [모델명]", "가로", "깊이", "높이", "공식 사양", "사용 후기"):
+            self.assertIn(detail, request)
 
     def test_zip_entry_is_reproducible(self):
         def create_zip():
@@ -117,7 +225,7 @@ class PublishedSkillsTests(unittest.TestCase):
 
 class SkillScriptTests(unittest.TestCase):
     def test_task_brief_accepts_english_and_korean_plan_headings(self):
-        script = ROOT / "skills/sp-subagent-driven-development/scripts/task-brief"
+        script = ROOT / "skills/dev-build/references/sp-subagent-driven-development/scripts/task-brief"
         plan = self.temp / "plan.md"
         output = self.temp / "brief.md"
         for heading in ("Task", "작업"):
@@ -128,6 +236,15 @@ class SkillScriptTests(unittest.TestCase):
                 self.assertEqual(result.returncode, 0, result.stderr)
                 self.assertIn("first task", output.read_text())
                 self.assertNotIn("second task", output.read_text())
+
+    def test_etf_overlap_runs_with_the_documented_arguments(self):
+        skill = ROOT / "skills/portfolio-check"
+        instructions = (skill / "SKILL.md").read_text()
+        command = next(line for line in instructions.splitlines() if "scripts/overlap.py examples/" in line)
+        result = subprocess.run(command.split(), cwd=skill, capture_output=True, text=True, timeout=15)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertIn("35,000,000원", result.stdout)
+        self.assertIn("펼친 종목 21개", result.stdout)
 
     def setUp(self):
         temporary = TemporaryDirectory()

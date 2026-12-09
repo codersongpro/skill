@@ -1,10 +1,12 @@
-<!-- 스킬 번들: songpro-maengnak | 원본: https://github.com/codersongpro/skill/tree/main/skills/songpro-maengnak -->
+<!-- 스킬 번들: songpro-maengnak | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-maengnak/SKILL.md -->
 ---
 name: songpro-maengnak
 description: "긴 대화, 개발 작업, 회의, 문서 작업의 맥락을 다음 작업자(새 채팅의 Claude, Claude Code, Codex, Antigravity, 동료 교사)가 바로 이어받을 수 있는 인수인계 요약·작업 지시 프롬프트로 압축한다. '새 채팅으로 옮길 요약', '지금까지 정리해줘', 'Claude Code에 넘길 지시문', 'CLAUDE.md에 추가할 내용', '회의록 실행과제로'처럼 호출어가 없어도 맥락 압축·인수인계 요청이면 이 스킬을 쓴다. 호출어: 맥락, 맥락정리, 인수인계, /맥락."
 ---
 
 # 맥락 스킬
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-maengnak#skills)
 
 ## 목적
 받는 쪽이 원래 대화를 한 줄도 읽지 않고도 **같은 실수를 반복하지 않고 다음 작업을 시작**할 수 있게 한다. 요약의 가치는 짧음보다 "빠지면 사고 나는 정보"를 남기는 데 있다.
@@ -75,6 +77,13 @@ description: "긴 대화, 개발 작업, 회의, 문서 작업의 맥락을 다�
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
 
+## 사용 예시와 연결 스킬
+
+> 이 대화에서 목표, 결정한 내용, 남은 질문을 추려서 새 채팅에 붙여넣을 프롬프트로 정리해줘.
+
+- `summarize-meeting-decisions` — 대화가 회의 기록이며 담당자와 기한이 중요할 때
+- `dev-ship` — 개발 작업을 넘기기 전에 변경 파일과 검증 결과를 정리할 때
+
 
 ---
 
@@ -138,14 +147,14 @@ description: "긴 대화, 개발 작업, 회의, 문서 작업의 맥락을 다�
 
 ---
 (CLAUDE.md / AGENTS.md 에 넣을 영구 규칙 — 이번 지시와 분리)
-- 
+-
 ```
 
 ## 3. 회의록 → 실행과제 템플릿
 
 ```text
 ## 결정 사항
-- 
+-
 ## 실행 과제
 | 과제 | 담당 | 기한 | 완료 기준 |
 |---|---|---|---|
@@ -181,5 +190,8 @@ description: "긴 대화, 개발 작업, 회의, 문서 작업의 맥락을 다�
 # 저작권 및 이용 약관: songpro-maengnak
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

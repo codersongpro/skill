@@ -1,0 +1,7 @@
+interface:
+  display_name: "프로토타입설계"
+  short_description: "불확실한 아이디어를 빠르게 검증할 수 있는 프로토타입의 질문·범위·측정 방법을 설계합니다."
+  default_prompt: "프로토타입설계 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true

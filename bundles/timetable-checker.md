@@ -1,10 +1,12 @@
-<!-- 스킬 번들: timetable-checker | 원본: https://github.com/codersongpro/skill/tree/main/skills/timetable-checker -->
+<!-- 스킬 번들: timetable-checker | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/timetable-checker/SKILL.md -->
 ---
 name: timetable-checker
 description: "학교 시간표(엑셀·CSV)를 코드로 검사해 교사 중복 배정, 특별실·강당 중복, 학급 칸 충돌, 기준 시수 과부족, 교사 연속·하루 수업 과다, 같은 날 같은 과목 몰림을 찾고 교사별 주간표를 만든다. 시간표 편성·변경, 강사·전담 시간 조정, 특별실 배정 확인 때 '시간표 겹치는 거 있나 봐줘', '시수 맞는지 확인', '전담 시간표 충돌', '강당 사용 겹쳐?', '시간표 바꿨는데 문제없어?'처럼 호출어가 없어도 시간표 점검이면 이 스킬을 쓴다. 호출어: 시간표검사, /시간표검사."
 ---
 
 # 시간표검사
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=timetable-checker#skills)
 
 ## 목적
 시간표 편성·변경 뒤 사람이 눈으로 찾기 어려운 **겹침과 시수 오류**를 코드로 전수 검사하고, 고칠 수 있는 대안을 제안한다.
@@ -54,6 +56,13 @@ python scripts/timetable_check.py 시간표.csv --ignore-teacher "담임,협력�
 
 예시: `examples/sample_timetable.xlsx`(학급별 시트 2개), `examples/sample_hours.csv`
 
+## 사용 예시와 연결 스킬
+
+> 첨부한 시간표에서 교사나 특별실이 같은 시간에 중복 배정된 곳과 시수가 부족한 과목을 찾아줘.
+
+- `build-work-checklist` — 발견한 시간표 오류를 담당자별 수정 목록으로 넘길 때
+- `calendar-ics-maker` — 확정한 일정만 캘린더 파일로 저장할 때
+
 
 ---
 
@@ -77,5 +86,8 @@ python scripts/timetable_check.py 시간표.csv --ignore-teacher "담임,협력�
 # 저작권 및 이용 약관: timetable-checker
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

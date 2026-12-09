@@ -5,6 +5,8 @@ description: "문체: 문서 종류(공문·계획서·보고서·가정통신�
 
 # 문체 스킬
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-munche#skills)
+
 ## 목적
 문서 종류마다 독자가 기대하는 문체가 다르다. 공문은 공문답게, 가정통신문은 학부모가 한 번에 알아듣게, 칼럼은 사람 목소리가 나게 쓴다. 어떤 종류든 마지막에는 AI가 쓴 티를 걷어낸다.
 
@@ -16,7 +18,7 @@ description: "문체: 문서 종류(공문·계획서·보고서·가정통신�
 
 원문이 있고 문서 종류만 바꾸라는 요청(예: 계획서를 가정통신문으로)도 다듬기로 본다.
 
-문체와 `디자인`을 함께 요청하면 [디자인 스킬](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/ui-ux-design.md)의 문서 절차로 제목·본문·표의 스타일과 인쇄 가독성을 정한다.
+문체와 `디자인`을 함께 요청하면 [디자인 스킬](https://raw.githubusercontent.com/codersongpro/skill/main/skills/ui-ux-design/SKILL.md)의 문서 절차로 제목·본문·표의 스타일과 인쇄 가독성을 정한다.
 
 ## 먼저 파악할 것 (없으면 가정)
 | 항목 | 없을 때 기본 가정 |
@@ -39,9 +41,9 @@ description: "문체: 문서 종류(공문·계획서·보고서·가정통신�
 
 ## 공통 표기
 - 같은 층위 항목은 같은 종결을 쓴다.
-- 공문 항목 기호: `1.` → `가.` → `1)` → `가)` → `(1)` → `(가)` → `①` → `㉮`
-- 내부 보고서·계획서 항목 기호: `□` → `○` → `-` → `·`
-- 사용자 원문이나 기관 양식의 체계가 있으면 그것을 따른다.
+- 공문·운영계획서·사업계획서 항목 기호: `1.` → `가.` → `1)` → `가)` → `(1)` → `(가)` → `①` → `㉮`. 필요한 깊이까지만 쓴다.
+- 내부 보고서 항목 기호: `□` → `○` → `-` → `·`
+- 사용자가 유지하라고 한 서식이나 제출처의 지정 서식이 있으면 그 체계를 따른다. 지정 서식 없이 운영계획서·사업계획서로 다듬을 때는 위 순서에 맞춰 원문의 기호를 정리한다.
 - 날짜 `2026. 9. 15.(화)`, 금액 `금1,500,000원(금일백오십만원)` 표기는 공문·계획서에서만 쓴다. 문자·SNS에서는 `9월 15일(화)`.
 
 ## 출력 형식
@@ -81,4 +83,11 @@ humanize-rules.md는 epoko77-ai/im-not-ai v2.3.2(MIT License, Copyright (c) 2026
 
 ## 함께 들어온 기능
 
-- **AI 문체 제거만 (humanize-korean):** 문체 변환 없이 AI 티·번역투만 걷어 달라고 하면 이 모드만 쓴다. 내용·수치·고유명사는 그대로 두고, 고친 곳 목록을 짧게 붙인다. 자세히: `references/humanize-korean/guide.md`, 점검 표: `references/humanize-korean/templates.md` (원 저작물 MIT, THIRD_PARTY_NOTICES.md)
+- **AI 문체 제거만 (humanize-korean):** 문체 변환 없이 AI 티·번역투만 걷어 달라고 하면 이 모드만 쓴다. 내용·수치·고유명사는 그대로 두고, 고친 곳 목록을 짧게 붙인다. 자세히: `references/humanize-korean/guide.md`, 점검 표: `references/humanize-korean/references/templates.md` (원 저작물 MIT, THIRD_PARTY_NOTICES.md)
+
+## 사용 예시와 연결 스킬
+
+> 이 행사 결과보고서를 핵심 수치를 유지하면서 결재용 개조식으로 바꿔줘.
+
+- `songpro-geomto` — 다듬은 문장의 사실과 근거를 다시 확인할 때
+- `new-hwpx-master` — 완성 문안을 지정된 한글 양식에 넣을 때

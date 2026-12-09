@@ -1,10 +1,12 @@
-<!-- 스킬 번들: automation-advisor | 원본: https://github.com/codersongpro/skill/tree/main/skills/automation-advisor -->
+<!-- 스킬 번들: automation-advisor | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/automation-advisor/SKILL.md -->
 ---
 name: automation-advisor
 description: "반복 업무를 찾아 자동화 방안을 설계한다. 학교 행정·교무 업무, 문서 작성, 설문·신청 집계, 알림 발송, 파일 정리, 데이터 취합을 템플릿·스프레드시트 수식·Google Apps Script·노코드·API·AI 에이전트·앱 중 알맞은 수준으로 제안하고 시간 절감과 개인정보 위험을 함께 따진다. '매번 반복하는 일', '이거 자동으로 못 해?', '업무 줄이고 싶어', '구글폼 결과 자동으로', '스크립트로 처리'처럼 호출어가 없어도 반복 작업 감소 요청이면 이 스킬을 쓴다. Use for workflow automation, repetitive task reduction, AI agent workflows, scripts, no-code, and school administration automation."
 ---
 
 # 자동화 어드바이저 스킬
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=automation-advisor#skills)
 
 ## 목적
 시간을 실제로 줄이면서 오류·보안 위험·유지보수 부담을 늘리지 않는 **가장 단순한 자동화 수준**을 고른다.
@@ -70,6 +72,13 @@ description: "반복 업무를 찾아 자동화 방안을 설계한다. 학교 �
 ## 참고 파일
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+
+## 사용 예시와 연결 스킬
+
+> 매주 제출 명단을 스프레드시트에 옮겨 적는데, 손이 덜 가는 방법을 비교해줘.
+
+- `build-work-checklist` — 정한 자동화 방법을 실행 순서로 바꿀 때
+- `form-response-organizer` — 설문 응답 자체의 중복과 누락부터 정리할 때
 
 
 ---
@@ -151,5 +160,8 @@ function onFormSubmit(e) {
 # 저작권 및 이용 약관: automation-advisor
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

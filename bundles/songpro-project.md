@@ -1,10 +1,12 @@
-<!-- 스킬 번들: songpro-project | 원본: https://github.com/codersongpro/skill/tree/main/skills/songpro-project -->
+<!-- 스킬 번들: songpro-project | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-project/SKILL.md -->
 ---
 name: songpro-project
 description: "앱 개발, 보고서·공모전, 연수·워크숍, 교재 집필, 행사 준비 같은 프로젝트를 목표, 범위, 산출물, 마일스톤, 결정 사항, 리스크 중심으로 구조화하고 다음 행동을 정한다. '일이 너무 많아 정리해줘', '우선순위 잡아줘', '로드맵', '마감까지 뭐부터 해야 해', '진행 상황 정리'처럼 호출어가 없어도 여러 작업을 묶어 관리하는 요청이면 이 스킬을 쓴다. 결재·제출용 계획서 문서는 songpro-gyehoek, 개발 명세서는 prd 스킬을 쓴다. 호출어: 프로젝트, /프로젝트."
 ---
 
 # 프로젝트 스킬
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-project#skills)
 
 ## 목적
 흩어진 할 일을 "이번 주에 무엇을 끝내면 되는가"가 보이는 관리 구조로 바꾼다. 관리 문서는 예쁘게 정리하는 것이 아니라 다음 행동을 만들기 위한 것이다.
@@ -69,6 +71,13 @@ description: "앱 개발, 보고서·공모전, 연수·워크숍, 교재 집필
 ## 참고 파일
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+
+## 사용 예시와 연결 스킬
+
+> 공모전, 교재 마감, 다음 달 연수가 겹쳤어. 우선순위와 마일스톤을 정리해줘.
+
+- `build-work-checklist` — 이번 주 마일스톤을 구체적인 실행표로 내려쓸 때
+- `summarize-meeting-decisions` — 팀 회의에서 결정 사항과 담당자를 확정할 때
 
 
 ---
@@ -172,5 +181,8 @@ description: "앱 개발, 보고서·공모전, 연수·워크숍, 교재 집필
 # 저작권 및 이용 약관: songpro-project
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

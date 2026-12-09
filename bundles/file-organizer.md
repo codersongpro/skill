@@ -1,10 +1,12 @@
-<!-- 스킬 번들: file-organizer | 원본: https://github.com/codersongpro/skill/tree/main/skills/file-organizer -->
+<!-- 스킬 번들: file-organizer | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/file-organizer/SKILL.md -->
 ---
 name: file-organizer
 description: "내 컴퓨터의 폴더를 코드로 안전하게 정리한다. 사진·영상을 촬영일(EXIF) 기준 연/월 폴더로 나누고 날짜 이름으로 바꾸기, 다운로드 폴더를 문서·이미지·영상·압축·설치파일로 분류, 내용이 같은 중복 파일 찾기, 규칙대로 이름 일괄 변경, 정리 되돌리기. 기본은 미리보기이고 삭제는 하지 않는다. '사진 날짜별로 정리해줘', '다운로드 폴더 정리', '중복 사진 찾아줘', '파일 이름 한꺼번에 바꿔줘', '폰 백업 사진 정리'처럼 호출어가 없어도 로컬 파일 정리 요청이면 이 스킬을 쓴다. 호출어: 파일정리, /파일정리."
 ---
 
 # 파일정리
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=file-organizer#skills)
 
 ## 목적
 수백~수천 개 파일을 손으로 옮기지 않고, **미리보기 → 확인 → 실행 → 필요하면 되돌리기** 순서로 안전하게 정리한다.
@@ -46,6 +48,13 @@ python scripts/organize_files.py undo   "D:/사진/정리/정리기록_20260308_
 - `rm`, `del` 같은 삭제 명령을 대신 제안하지 않는다. 지우는 것은 사용자가 직접 확인하고 한다.
 - 파일 내용(문서 본문, 사진)을 열어 보거나 외부로 보내지 않는다. 이름·크기·날짜·해시만 쓴다.
 
+## 사용 예시와 연결 스킬
+
+> 이 사진 폴더를 날짜별로 나눌 계획과 중복 후보만 먼저 보여줘.
+
+- `automation-advisor` — 새 파일을 넣을 때마다 같은 분류를 반복하고 싶을 때
+- `prepare-secondhand-sale` — 정리한 상품 사진으로 판매 자료를 만들 때
+
 
 ---
 
@@ -67,5 +76,8 @@ python scripts/organize_files.py undo   "D:/사진/정리/정리기록_20260308_
 # 저작권 및 이용 약관: file-organizer
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

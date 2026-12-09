@@ -3,15 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>송프로 스킬 · 어느 AI에서나 같은 결과를 내는 업무 스킬</title>
-<meta name="description" content="학생부 문장, 학부모 문자, 성적 처리, 공문 정리까지. 교사가 만든 AI 스킬을 Claude·ChatGPT·Gemini에서 그대로 씁니다.">
+<title>송프로 스킬 · 학교와 일상에서 쓰는 AI 스킬</title>
+<meta name="description" content="학생부 문장부터 여행 계획까지. Claude·ChatGPT·Gemini에 붙여넣어 쓰는 AI 스킬 모음입니다.">
+<meta name="author" content="송동석 (Songpro)">
+<link rel="canonical" href="https://skill.songpro.app/">
 <meta name="theme-color" content="#14161a">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://skill.songpro.app/">
-<meta property="og:title" content="송프로 스킬 · 어느 AI에서나 같은 결과">
-<meta property="og:description" content="학생부, 학부모 문자, 성적 처리, 공문 정리까지. 교사가 만든 AI 스킬을 Claude·ChatGPT·Gemini에서 그대로 씁니다.">
+<meta property="og:title" content="송프로 스킬 · 학교와 일상에서 쓰는 AI 스킬">
+<meta property="og:description" content="학생부 문장부터 여행 계획까지. Claude·ChatGPT·Gemini에 붙여넣어 쓰는 AI 스킬 모음입니다.">
 <meta property="og:image" content="https://skill.songpro.app/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "송프로 스킬",
+  "url": "https://skill.songpro.app/",
+  "inLanguage": "ko",
+  "creator": {
+    "@type": "Person",
+    "name": "송동석",
+    "alternateName": "Songpro"
+  }
+}
+</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2314161a'/%3E%3Cpath d='M8 20h16' stroke='%23d4f24a' stroke-width='6' stroke-linecap='round' opacity='.9'/%3E%3Cpath d='M10 12h12M10 20h8' stroke='%23f1f2ee' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E">
 <!-- 폰트: Pretendard Variable (orioncactus/pretendard, SIL OFL 1.1) · jsDelivr dynamic subset -->
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
@@ -141,7 +157,7 @@ section{padding:88px 0}
 /* 쓰는 장면 */
 .scenes{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .scene{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:24px;display:flex;flex-direction:column;gap:10px;box-shadow:var(--shadow)}
-.scene .when{font-size:15px;font-weight:700;color:var(--text-3)}
+.scene .when{font-size:16px;font-weight:700;color:var(--text-3)}
 .scene h3{font-size:20px;font-weight:800}
 .scene p{color:var(--text-2);font-size:16px}
 .scene .say{margin-top:auto;padding-top:12px;border-top:1px dashed var(--line-2);font-size:16px;color:var(--text-3)}
@@ -197,26 +213,36 @@ section{padding:88px 0}
 .card h3{font-size:19px;font-weight:800}
 .card p{font-size:16px;color:var(--text-2)}
 .card .id{font-family:var(--mono);font-size:14px;color:var(--text-3)}
+.card-credit{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:2px 8px;font-size:14px;color:var(--text-3)}
+.card-credit a{color:inherit;text-underline-offset:2px}
 .grid[data-shared]{grid-template-columns:minmax(0,1fr);max-width:640px;margin-inline:auto}
 .card .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:10px}
 .card .acts .mini{padding-inline:8px;white-space:nowrap}
 .mini{flex:1;min-height:44px;border-radius:10px;border:1.5px solid var(--line-2);background:var(--surface);font:inherit;font-size:15px;font-weight:700;color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px;text-decoration:none}
 .mini.primary{background:var(--ink);border-color:var(--ink);color:#fff}
 .mini:hover{border-color:var(--ink)}
+.example-copy{align-self:flex-start;display:inline-flex;align-items:center;justify-content:center;min-height:30px;padding:0;border:0;background:transparent;color:var(--link);font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+.example-copy span{display:inline-flex;align-items:center;gap:5px;padding:4px 8px;border-radius:6px;background:var(--bg)}
+.example-copy:hover span,.example-copy:focus-visible span{background:var(--hl-soft)}
+.example-copy svg{flex:none}
+@media (pointer:coarse){.example-copy{min-height:44px}}
 .btn-line[hidden]{display:none}
 .refs{margin-top:4px;border-top:1px dashed var(--line-2);padding-top:6px}
-.refs summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;color:var(--link);min-height:40px;display:flex;align-items:center;gap:6px}
+.refs summary{cursor:pointer;list-style:none;font-size:15px;font-weight:700;color:var(--link);min-height:40px;display:flex;align-items:center;gap:6px}
 .refs summary::-webkit-details-marker{display:none}
 .refs summary::before{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg);transition:transform .15s}
 .refs[open] summary::before{transform:rotate(45deg)}
 .refs ul{list-style:none;margin:0 0 4px;padding:0;display:flex;flex-direction:column;gap:2px}
-.refs li{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:16px;padding:2px 0;border-bottom:1px solid var(--bg)}
+.refs li{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:15px;padding:2px 0;border-bottom:1px solid var(--bg)}
 .ref-info{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px;min-width:0}
 .ref-copy{flex:none;display:inline-flex;align-items:center;gap:4px;min-height:40px;padding:0 10px;border-radius:8px;border:1.5px solid var(--line-2);background:var(--surface);font:inherit;font-size:14px;font-weight:700;color:var(--ink);cursor:pointer}
 .ref-copy:hover,.ref-all:hover{border-color:var(--ink)}
-.ref-all{width:100%;min-height:44px;margin:2px 0 8px;border-radius:10px;border:1.5px dashed var(--ink);background:var(--hl-soft);font:inherit;font-size:16px;font-weight:700;color:var(--ink);cursor:pointer}
+.ref-all{width:100%;min-height:44px;margin:2px 0 8px;border-radius:10px;border:1.5px dashed var(--ink);background:var(--hl-soft);font:inherit;font-size:15px;font-weight:700;color:var(--ink);cursor:pointer}
 .refs li a{font-weight:600;padding:3px 0}
 .refs li span{font-family:var(--mono);font-size:14px;color:var(--text-3)}
+.skill-usage blockquote{margin:4px 0;padding:4px 10px;border-left:2px solid var(--line-2);font-size:16px;color:var(--ink);overflow-wrap:anywhere}
+.skill-usage .example-copy{display:flex;width:max-content;margin:0 0 4px auto}
+.skill-usage li{display:block;padding:6px 0;overflow-wrap:anywhere}
 .empty{padding:40px;text-align:center;color:var(--text-3);background:var(--surface);border:1px dashed var(--line-2);border-radius:var(--r)}
 
 /* 스마트폰 */
@@ -343,8 +369,8 @@ footer{background:#0e0f12;color:var(--on-night-2);padding:40px 0;font-size:16px}
   <div class="wrap hero-grid">
     <div>
       <p class="kicker"><span>Claude</span><span>ChatGPT</span><span>Gemini</span></p>
-      <h1>스킬 하나로<br><span class="hl">어느 AI든</span> 같은 결과</h1>
-      <p class="lead">학생부, 학부모 문자, 성적 처리, 공문 정리. 교사가 만든 스킬을 링크 하나로 불러 씁니다.</p>
+      <h1><span class="hl">학교와 일상</span>에서<br>쓰는 AI 스킬</h1>
+      <p class="lead">학생부 문장부터 여행 계획까지. 필요한 스킬을 골라 평소 쓰는 AI 채팅창에 붙여넣으세요.</p>
       <div class="cta">
         <a class="btn btn-hl" href="#skills">스킬 찾아보기</a>
         <a class="btn btn-ghost" href="#install">설치 방법</a>
@@ -380,40 +406,40 @@ footer{background:#0e0f12;color:var(--on-night-2);padding:40px 0;font-size:16px}
     <div class="sec-head">
       <p class="eyebrow">쓰는 장면</p>
       <h2>바로 꺼내 쓰는 네 가지</h2>
-      <p>학교 업무와 일상에서 자주 마주치는 상황입니다. 예시 문장을 복사해 내 상황에 맞게 바꿔 보세요.</p>
+      <p>예시를 복사해 채팅창에 붙여넣고, 필요한 부분만 바꿔 보세요.</p>
     </div>
     <div class="scenes">
       <article class="scene">
         <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z M14 3v5h5 M9 13h7 M9 17h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
         <p class="when">생기부 마감 주간</p>
         <h3>관찰 메모를 세특 문장으로</h3>
-        <p>관찰 근거를 바탕으로 문장을 쓰고 NEIS 바이트를 확인합니다.</p>
-        <p class="say"><b>학생부</b> <span data-scene-request>이 과학 탐구 관찰 메모로 세특 문장을 써줘. 500바이트 이내로 맞춰줘.</span></p>
-        <button class="mini" type="button" data-scene-skill="songpro-haksaengbu" aria-label="학생부 예시 복사">예시 복사</button>
+        <p>관찰 메모로 세특 초안을 쓰고 NEIS 바이트 수를 확인합니다.</p>
+        <p class="say"><b>학생부</b> <span data-scene-request>이 과학 탐구 관찰 메모로 세특 문장을 500바이트 이내로 써줘.</span></p>
+        <button class="example-copy" type="button" data-scene-skill="songpro-haksaengbu" aria-label="학생부 예시 복사"><span><svg width="14" height="14" aria-hidden="true"><use href="#i-copy"/></svg>복사</span></button>
       </article>
       <article class="scene">
         <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H8l-4 4z M8 9h8 M8 12h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
         <p class="when">학부모에게 안내할 때</p>
         <h3>준비물 안내를 문자 한 통으로</h3>
-        <p>준비물과 기한이 한눈에 들어오는 문자 초안을 씁니다.</p>
-        <p class="say"><b>학부모</b> <span data-scene-request>금요일 현장체험학습 준비물인 물, 모자, 도시락을 안내하는 짧은 문자를 써줘.</span></p>
-        <button class="mini" type="button" data-scene-skill="songpro-hakbumo" aria-label="학부모 예시 복사">예시 복사</button>
+        <p>무엇을 언제까지 챙겨야 하는지 짧은 문자로 알립니다.</p>
+        <p class="say"><b>학부모</b> <span data-scene-request>금요일 현장체험학습에 물, 모자, 도시락을 챙겨 오라는 문자를 짧게 써줘.</span></p>
+        <button class="example-copy" type="button" data-scene-skill="songpro-hakbumo" aria-label="학부모 예시 복사"><span><svg width="14" height="14" aria-hidden="true"><use href="#i-copy"/></svg>복사</span></button>
       </article>
       <article class="scene">
         <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14v13H5z M9 8V5a3 3 0 0 1 6 0v3 M9 13v4 M15 13v4" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
         <p class="when">가족과 주말여행 갈 때</p>
-        <h3>아이와 무리 없는 여행 동선</h3>
-        <p>이동 시간에 여유를 두고 예산과 비 오는 날 대안을 함께 잡습니다.</p>
-        <p class="say"><b>여행계획</b> <span data-scene-request>초등학생과 부산 1박 2일, 가족 4명 60만 원 안에서 비 오는 날도 다닐 수 있게 짜줘.</span></p>
-        <button class="mini" type="button" data-scene-skill="plan-trip" aria-label="여행계획 예시 복사">예시 복사</button>
+        <h3>아이와 여유 있게 떠나는 여행</h3>
+        <p>이동 시간과 예산을 따져 보고, 비가 올 때 갈 곳도 골라 둡니다.</p>
+        <p class="say"><b>여행계획</b> <span data-scene-request>초등학생을 포함한 가족 4명이 부산으로 1박 2일 여행을 가. 60만 원 안에서 일정을 짜고 비 오는 날 갈 곳도 골라줘.</span></p>
+        <button class="example-copy" type="button" data-scene-skill="plan-trip" aria-label="여행계획 예시 복사"><span><svg width="14" height="14" aria-hidden="true"><use href="#i-copy"/></svg>복사</span></button>
       </article>
       <article class="scene">
         <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m15 15 5 5 M8 10.5l2 2 3-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
         <p class="when">가전제품을 바꿀 때</p>
-        <h3>세탁기 두 모델을 근거로 비교</h3>
-        <p>공식 사양과 독립 시험 결과를 대조해 설치 조건, 전기료, 보증을 비교합니다.</p>
-        <p class="say"><b>전문가</b> <span data-scene-request>세탁기 [모델 A]와 [모델 B]를 비교해줘. 주 4회 사용 기준 5년 비용을 계산하고, 확인한 출처와 가정을 알려줘.</span></p>
-        <button class="mini" type="button" data-scene-skill="expert-mode" aria-label="전문가 예시 복사">예시 복사</button>
+        <h3>우리 집에 맞는 세탁기 고르기</h3>
+        <p>우리 집에 설치할 수 있는지 살피고 사양과 사용 후기를 비교합니다.</p>
+        <p class="say"><b>선택</b> <span data-scene-request>A사 [모델명]과 B사 [모델명] 세탁기를 비교해줘. 설치 공간은 가로 70cm, 깊이 75cm, 높이 100cm야. 문을 열고 호스를 연결할 여유까지 확인해줘. 공식 사양(용량·에너지 효율·소음)과 사용 후기의 장단점을 표로 정리하고 우리 집에 맞는 모델을 추천해줘.</span></p>
+        <button class="example-copy" type="button" data-scene-skill="choose" aria-label="세탁기 비교 예시 복사"><span><svg width="14" height="14" aria-hidden="true"><use href="#i-copy"/></svg>복사</span></button>
       </article>
     </div>
   </div>
@@ -423,18 +449,18 @@ footer{background:#0e0f12;color:var(--on-night-2);padding:40px 0;font-size:16px}
   <div class="wrap">
     <div class="sec-head">
       <p class="eyebrow">바로 쓰기</p>
-      <h2>설치 없이 30초면 됩니다</h2>
-      <p>아래 문장을 AI 채팅창에 붙여넣고, 끝에 할 일만 적으세요.</p>
+      <h2>설치 없이 시작하기</h2>
+      <p>아래 문장을 AI 채팅창에 붙여넣고 끝에 할 일을 적으세요.</p>
     </div>
     <div class="steps">
       <div class="step"><h3>문장 복사</h3><p>아래 시작 문장이나 스킬 카드의 '프롬프트 복사'를 누릅니다.</p></div>
-      <div class="step"><h3>붙여넣고 할 일 적기</h3><p>어느 AI든 붙여넣고 "○○ 해줘"를 이어 씁니다.</p></div>
-      <div class="step"><h3>결과 확인</h3><p>첫 줄에 쓴 스킬이 나옵니다. 학생 이름은 가명으로 넣으세요.</p></div>
+      <div class="step"><h3>붙여넣고 할 일 적기</h3><p>채팅창에 붙여넣고 “○○ 해줘”를 이어 씁니다.</p></div>
+      <div class="step"><h3>결과 확인</h3><p>어떤 스킬을 썼는지 확인하고 결과를 검토하세요.</p></div>
     </div>
     <div class="code-label">모든 AI 공통 시작 문장</div>
     <div class="code" id="starter"><span class="k">https://raw.githubusercontent.com/codersongpro/skill/main/AGENTS.md</span> 를 읽고 그 규칙대로 해줘.
 그다음 <span class="k">https://raw.githubusercontent.com/codersongpro/skill/main/SKILLS.md</span> 에서 알맞은 스킬을 골라
-그 스킬의 bundle 링크를 읽고 적용해서 ○○○ 해줘.<button class="btn btn-hl copy" type="button" data-copy="starter"><svg width="18" height="18" aria-hidden="true"><use href="#i-copy"/></svg>복사</button></div>
+그 스킬의 본문과 필요한 단계의 참고 자료만 읽고 ○○○ 해줘.<button class="btn btn-hl copy" type="button" data-copy="starter"><svg width="18" height="18" aria-hidden="true"><use href="#i-copy"/></svg>복사</button></div>
   </div>
 </section>
 
@@ -471,7 +497,7 @@ footer{background:#0e0f12;color:var(--on-night-2);padding:40px 0;font-size:16px}
           <li>오른쪽 버튼으로 <b>묶음 zip 하나</b>를 받습니다. 압축은 풀지 않습니다.</li>
           <li>claude.ai → <b>설정 → 기능</b>에서 <b>코드 실행 및 파일 생성</b>을 켭니다.</li>
           <li>같은 화면 <b>스킬 → 스킬 업로드</b>로 zip을 올리면 끝입니다.</li>
-          <li>새 대화에서 "학생부", "성적"처럼 부르는 말로 요청합니다.</li>
+          <li>새 대화에서 "이 성적표를 분석해줘"처럼 평소 말투로 요청합니다.</li>
         </ol>
         <p class="note">묶음 하나가 스킬 하나로 올라가고, 안의 스킬을 알아서 골라 씁니다. 휴대폰 앱에서도 같이 됩니다.</p>
       </div>
@@ -488,7 +514,7 @@ footer{background:#0e0f12;color:var(--on-night-2);padding:40px 0;font-size:16px}
           <li>설치 범위를 물으면 <b>나만 쓰기(user)</b>를 고릅니다.</li>
           <li>업데이트: <kbd>/plugin marketplace update songpro</kbd></li>
         </ol>
-        <p class="note">묶음은 여러 개 같이 설치해도 됩니다. 전체(__N_songpro-all__개)는 대화마다 스킬 목록을 더 읽으니 필요한 묶음만 권합니다.</p>
+        <p class="note">주로 쓰는 분야의 묶음을 설치하면 처음 읽는 스킬 설명을 줄일 수 있습니다.</p>
       </div>
       <div class="side">
         <div class="code-label">Claude Code 대화창에 입력</div>
@@ -500,29 +526,31 @@ footer{background:#0e0f12;color:var(--on-night-2);padding:40px 0;font-size:16px}
     <div class="panel" role="tabpanel" id="p-gpt" aria-labelledby="t-gpt" hidden>
       <div>
         <ol>
-          <li>오른쪽 버튼으로 <b>묶음 파일(.md) 하나</b>를 받습니다.</li>
+          <li>오른쪽 버튼으로 <b>스킬 링크 목록</b>을 받습니다.</li>
           <li><b>GPT 만들기 → 지식</b> 또는 <b>프로젝트 → 파일</b>에 올립니다.</li>
           <li>지침 칸에 아래 문장을 붙여넣습니다.</li>
         </ol>
-        <div class="code code-sm" id="gi">올린 송프로 스킬 묶음 파일에서 요청에 맞는 스킬을 골라, 그 절차와 형식을 그대로 따른다. 첫 줄에 쓴 스킬 이름을 밝힌다.<button class="btn btn-hl copy" type="button" data-copy="gi"><svg width="18" height="18" aria-hidden="true"><use href="#i-copy"/></svg>복사</button></div>
+        <div class="code code-sm" id="gi">스킬 이름을 말하지 않아도 송프로 목록에서 요청에 맞는 스킬을 골라 본문과 필요한 단계만 읽고 적용한다. 결과를 확인하고 첫 줄에 쓴 스킬 이름을 밝힌다.<button class="btn btn-hl copy" type="button" data-copy="gi"><svg width="18" height="18" aria-hidden="true"><use href="#i-copy"/></svg>복사</button></div>
       </div>
       <div class="side">
-        <a class="btn btn-ink" data-pack-file="md" href="/dl/songpro-school.md" download><svg width="18" height="18" aria-hidden="true"><use href="#i-dl"/></svg><span data-pack-label>교사 업무</span> 묶음 파일 받기</a>
-        <p class="side-note">대화창에 바로 첨부해도 됩니다.</p>
+        <a class="btn btn-ink" data-pack-file="links.md" href="/dl/songpro-school-links.md" download><svg width="18" height="18" aria-hidden="true"><use href="#i-dl"/></svg><span data-pack-label>교사 업무</span> 링크 목록 받기</a>
+        <p class="side-note">링크를 열 수 없으면 <a data-pack-file="md" href="/dl/songpro-school.md" download>전체 Markdown 묶음</a>을 받으세요.</p>
+
       </div>
     </div>
 
     <div class="panel" role="tabpanel" id="p-gemini" aria-labelledby="t-gemini" hidden>
       <div>
         <ol>
-          <li>오른쪽 버튼으로 <b>묶음 파일(.md) 하나</b>를 받습니다.</li>
+          <li>오른쪽 버튼으로 <b>스킬 링크 목록</b>을 받습니다.</li>
           <li><b>Gem 만들기 → 지식</b>에 올리거나 대화창에 첨부합니다.</li>
-          <li>"학생부 스킬로 ○○ 해줘"처럼 요청합니다.</li>
+          <li>"이 관찰 메모로 세특을 써줘"처럼 평소 말투로 요청합니다.</li>
         </ol>
-        <p class="note">Gem 하나에 묶음 파일 하나면 됩니다. 계산이 많은 스킬은 Claude가 더 정확합니다.</p>
+        <p class="note">Gem 지침에는 목록에서 요청에 맞는 스킬을 자동으로 골라 적용하라고 적습니다.</p>
       </div>
       <div class="side">
-        <a class="btn btn-ink" data-pack-file="md" href="/dl/songpro-school.md" download><svg width="18" height="18" aria-hidden="true"><use href="#i-dl"/></svg><span data-pack-label>교사 업무</span> 묶음 파일 받기</a>
+        <a class="btn btn-ink" data-pack-file="links.md" href="/dl/songpro-school-links.md" download><svg width="18" height="18" aria-hidden="true"><use href="#i-dl"/></svg><span data-pack-label>교사 업무</span> 링크 목록 받기</a>
+        <p class="side-note">링크를 열 수 없으면 <a data-pack-file="md" href="/dl/songpro-school.md" download>전체 Markdown 묶음</a>을 받으세요.</p>
       </div>
     </div>
 
@@ -612,21 +640,21 @@ footer{background:#0e0f12;color:var(--on-night-2);padding:40px 0;font-size:16px}
       <h2>쓰기 전에 많이 묻는 것들</h2>
     </div>
     <div class="faq">
-      <details><summary>무료인가요? 학교에서 써도 되나요?</summary><div class="a">네. 수업·업무·연수 같은 비영리 목적이면 자유롭게 쓰고 고치고 나눌 수 있습니다(CC BY-NC 4.0). 나눌 때는 원제작자 <b>송동석 (Songpro)</b>을 꼭 적어 주세요. 판매나 유료 강의 교재로 쓰려면 먼저 연락해 주세요.</div></details>
+      <details><summary>무료인가요? 학교에서 써도 되나요?</summary><div class="a">네. 제작자 스킬은 비영리 수업·업무나 무료 비영리 연수에 쓸 수 있습니다. 유료 연수를 준비하거나 진행할 때 스킬을 도구로 쓰려면 제작자에게 먼저 허락을 받아 주세요. 문의는 <a href="mailto:diungst.me@gmail.com">diungst.me@gmail.com</a>으로 보내 주세요.</div></details>
       <details><summary>묶음을 여러 개 설치해도 되나요?</summary><div class="a">네. 교사 업무와 투자처럼 필요한 묶음을 각각 올리면 됩니다. 처음이라면 전체보다 자주 쓰는 분야 묶음 하나로 시작하세요. 같은 스킬을 낱개로도 올렸다면 하나는 지워 주세요.</div></details>
-      <details><summary>학생 개인정보를 넣어도 되나요?</summary><div class="a">실명, 주민번호, 연락처는 넣지 마세요. "학생A"처럼 가명으로 넣어도 결과는 같습니다. 성적·학생부 스킬은 이름을 가려서 보여 줍니다.</div></details>
+      <details><summary>학생 개인정보를 넣어도 되나요?</summary><div class="a">실명, 주민등록번호, 연락처는 빼고 입력하세요. 이름이 필요하면 ‘학생 A’처럼 가명을 쓰고, 소속 기관의 생성형 AI 지침을 따라 주세요.</div></details>
       <details><summary>AI가 링크를 못 읽는다고 해요</summary><div class="a">ChatGPT는 웹 검색이 꺼져 있으면 링크를 못 읽습니다. 스킬 카드의 '내용 보기'에서 복사해 붙여넣거나 파일을 첨부하세요.</div></details>
       <details><summary>계산하는 스킬이 코드를 못 돌린다고 해요</summary><div class="a">Claude는 설정 → 기능에서 <b>코드 실행 및 파일 생성</b>을 켜 주세요. Gemini처럼 코드 실행이 제한된 곳에서는 계산 절차만 안내하므로, 숫자 작업은 Claude를 권장합니다.</div></details>
       <details><summary>결과를 그대로 공문이나 생기부에 써도 되나요?</summary><div class="a">초안으로 쓰세요. 사실관계, 날짜, 학교 규정은 선생님이 마지막에 확인해야 합니다. 스킬의 점검표가 확인할 곳을 짚어 줍니다.</div></details>
-      <details><summary>제 업무에 맞게 고쳐 써도 되나요?</summary><div class="a">됩니다. 고쳐서 쓰거나 나눌 때도 원제작자 이름은 지우지 말고, 고친 사람과 내용을 함께 적어 주세요.<br><code style="display:block;margin-top:10px;font-family:var(--mono);font-size:14px;background:var(--bg);padding:10px 12px;border-radius:8px;word-break:break-all">원제작자: 송동석 (Songpro) · 출처: https://github.com/codersongpro/skill (CC BY-NC 4.0)<br>수정: ○○○ · 수정 내용: ○○○</code></div></details>
+      <details><summary>제 업무에 맞게 고쳐 써도 되나요?</summary><div class="a">네. 비영리 목적으로 내가 쓸 스킬을 고칠 수 있습니다. 제작자 스킬의 원본이나 수정본을 다른 사람과 공유하려면 <a href="mailto:diungst.me@gmail.com">이메일로 먼저 허락을 받아 주세요</a>. 공식 스킬 페이지 링크는 바로 전달할 수 있습니다. <a href="/license#5-원제작자-표기-필수">공유할 때 필요한 표기 보기</a></div></details>
     </div>
   </div>
 </section>
 
 <section class="end">
   <div class="wrap">
-    <h2>오늘 제일 귀찮은 일 하나부터</h2>
-    <p>학부모 문자 한 통이면 충분합니다. 마음에 들면 동료 선생님께 이 페이지를 보내 주세요.</p>
+    <h2>오늘 필요한 일부터</h2>
+    <p>여행 계획부터 답장, 회의 메모 정리까지. 내 상황에 맞는 스킬을 골라 보세요.</p>
     <div class="cta">
       <a class="btn btn-hl" href="#skills">스킬 찾아보기</a>
       <a class="btn btn-ghost" href="https://github.com/codersongpro/skill" target="_blank" rel="noopener"><svg width="18" height="18" aria-hidden="true"><use href="#i-gh"/></svg>GitHub 저장소</a>
@@ -649,7 +677,7 @@ footer{background:#0e0f12;color:var(--on-night-2);padding:40px 0;font-size:16px}
         <a href="/notices">외부 저작물 고지</a>
       </nav>
     </div>
-    <div class="license"><p>© 2026 송동석 (Songpro). <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.ko" target="_blank" rel="noopener license">CC BY-NC 4.0</a>. 비영리 사용·수정·공유 가능.</p><p><b style="color:var(--on-night)">공유·변형 시 원제작자 이름 표기 필수.</b> 상업적 이용은 사전 동의 필요.</p><p>일부 개발 스킬은 MIT·Apache 2.0 원저작물을 바탕으로 합니다.</p><p>Claude, ChatGPT, Gemini는 각 회사의 상표입니다. 이 페이지는 각 회사와 관계가 없습니다.</p></div>
+    <div class="license"><p>© 2026 송동석 (Songpro). 제작자 스킬의 원본·수정본을 공유하거나 유료 연수에서 도구로 쓰려면 사전 허락이 필요합니다.</p><p>이용 허락 문의 <a href="mailto:diungst.me@gmail.com">diungst.me@gmail.com</a></p><p>외부 자료에는 <a href="/notices">각 자료의 라이선스</a>가 적용됩니다.</p><p>Claude, ChatGPT, Gemini는 각 회사의 상표입니다. 이 페이지는 각 회사와 관계가 없습니다.</p></div>
   </div>
 </footer>
 
@@ -661,7 +689,9 @@ const DATA = /*__SKILLS__*/null;
 const RAW = "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/";
 const GH = "https://github.com/codersongpro/skill/";
 const RAWS = "https://raw.githubusercontent.com/codersongpro/skill/main/skills/";
+const skillPrompt = path => RAWS + path + " 를 읽고 적용해줘. 이 파일의 폴더를 기준으로 필요한 단계와 자료만 열어줘. ";
 const SITE_URL = document.querySelector('meta[property="og:url"]').content;
+const CREATOR = document.querySelector('meta[name="author"]').content;
 const $ = (s, el = document) => el.querySelector(s);
 const REDUCE = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -692,11 +722,15 @@ burger.addEventListener("click", () => {
 menu.addEventListener("click", e => { if (e.target.closest("a")) { menu.classList.remove("open"); burger.setAttribute("aria-expanded", "false"); } });
 
 /* 바로 쓰는 예시 */
+async function copyExample(id, example) {
+  const prompt = skillPrompt(id + "/SKILL.md") + example;
+  toast(await copyText(prompt) ? "예시를 복사했어요." : "복사하지 못했어요. 예시 문장을 직접 선택해 주세요.");
+}
+
 document.querySelectorAll("[data-scene-skill]").forEach(button => {
-  button.addEventListener("click", async () => {
+  button.addEventListener("click", () => {
     const request = button.closest(".scene").querySelector("[data-scene-request]").textContent;
-    const prompt = RAW + button.dataset.sceneSkill + ".md 를 읽고 이 스킬대로 해줘. " + request;
-    toast(await copyText(prompt) ? "예시를 복사했습니다." : "복사하지 못했습니다. 예시 문장을 직접 복사해 주세요.");
+    return copyExample(button.dataset.sceneSkill, request);
   });
 });
 
@@ -706,7 +740,7 @@ const packs = [...document.querySelectorAll(".pack")];
 function pickPack(btn) {
   packs.forEach(b => { const on = b === btn; b.setAttribute("aria-checked", on); b.tabIndex = on ? 0 : -1; });
   const id = btn.dataset.pack, label = btn.querySelector("b").textContent;
-  document.querySelectorAll("[data-pack-file]").forEach(a => a.href = "/dl/" + id + "." + a.dataset.packFile);
+  document.querySelectorAll("[data-pack-file]").forEach(a => a.href = "/dl/" + id + (a.dataset.packFile === "links.md" ? "-links.md" : "." + a.dataset.packFile));
   document.querySelectorAll("[data-pack-label]").forEach(e => e.textContent = label);
   document.querySelectorAll("[data-pack-name]").forEach(e => e.textContent = id);
 }
@@ -851,8 +885,10 @@ else {
 
 /* 스킬 찾기: 데이터는 textContent 로만 넣는다 */
 let group = "전체", showAll = false;
+const skillsById = new Map(DATA.skills.map(skill => [skill.id, skill]));
 const requestedSkill = new URLSearchParams(location.search).get("skill");
-let sharedSkill = DATA.skills.find(s => s.id === requestedSkill);
+let sharedLegacy = Object.hasOwn(DATA.legacy, requestedSkill) ? requestedSkill : null;
+let sharedSkill = skillsById.get(sharedLegacy ? DATA.legacy[sharedLegacy] : requestedSkill);
 const LIMIT = 12;
 const grid = $("#grid"), chips = $("#chips"), q = $("#q"), count = $("#count");
 function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
@@ -860,6 +896,7 @@ function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.
 function clearSharedSkill() {
   if (!sharedSkill) return;
   sharedSkill = undefined;
+  sharedLegacy = null;
   const url = new URL(location.href);
   url.searchParams.delete("skill");
   history.replaceState(null, "", url);
@@ -880,11 +917,57 @@ function renderChips() {
     chips.appendChild(b);
   });
 }
+
+function renderUsage(skill) {
+  const usage = el("details", "refs skill-usage");
+  usage.open = Boolean(sharedSkill);
+  const copy = el("button", "example-copy");
+  copy.innerHTML = '<span><svg width="14" height="14" aria-hidden="true"><use href="#i-copy"/></svg>복사</span>';
+  copy.type = "button";
+  copy.setAttribute("aria-label", skill.call + " 예시 복사");
+  copy.addEventListener("click", () => copyExample(skill.id, skill.example));
+  const related = el("ul");
+  for (const item of skill.related) {
+    const row = el("li");
+    const link = el("a", null, skillsById.get(item.id).call);
+    link.href = "?skill=" + encodeURIComponent(item.id) + "#skills";
+    row.append(link, document.createTextNode(" — " + item.reason));
+    related.appendChild(row);
+  }
+  usage.append(el("summary", null, "예시와 관련 스킬"),
+    el("blockquote", null, skill.example), copy, related);
+  return usage;
+}
+
+function skillPageUrl(id) {
+  const url = new URL(SITE_URL);
+  url.searchParams.set("skill", id);
+  url.hash = "skills";
+  return url.href;
+}
+
+function renderCredit(title, url) {
+  const credit = el("div", "card-credit");
+  const source = el("a", null, "제작·편집 " + CREATOR);
+  source.href = url;
+  source.setAttribute("aria-label", title + " 공식 출처, 제작·편집 " + CREATOR);
+  const copy = el("button", "example-copy");
+  copy.type = "button";
+  copy.setAttribute("aria-label", title + " 출처 포함 복사");
+  copy.innerHTML = '<span><svg width="14" height="14" aria-hidden="true"><use href="#i-copy"/></svg>출처 포함 복사</span>';
+  copy.addEventListener("click", async () => {
+    const text = title + "\n제작·편집: " + CREATOR + "\n공식 출처: " + url;
+    toast(await copyText(text) ? "스킬 이름과 출처를 복사했어요." : "출처를 복사하지 못했어요.");
+  });
+  credit.append(source, copy);
+  return credit;
+}
+
 function render() {
   const term = q.value.trim().toLowerCase();
   const list = sharedSkill ? [sharedSkill] : DATA.skills.filter(s =>
     (group === "전체" || s.group === group) &&
-    (!term || [s.call, s.what, s.id, s.group, ...s.aliases].some(value => value.toLowerCase().includes(term))));
+    (!term || DATA.legacy[term] === s.id || [s.call, s.what, s.id, s.group, ...s.aliases].some(value => value.toLowerCase().includes(term))));
   grid.toggleAttribute("data-shared", Boolean(sharedSkill));
   grid.replaceChildren();
   if (!list.length) {
@@ -893,8 +976,14 @@ function render() {
   const limited = !term && group === "전체" && !showAll && list.length > LIMIT;
   const frag = document.createDocumentFragment();
   (limited ? list.slice(0, LIMIT) : list).forEach(s => {
+    const stage = sharedLegacy || (DATA.legacy[term] === s.id ? term : null);
+    const entry = stage ? s.id + "/references/" + stage + "/guide.md" : s.id + "/SKILL.md";
+    const download = stage || s.id;
+    const url = skillPageUrl(download);
+    const title = stage ? s.call + " (" + stage + ")" : s.call;
     const c = el("article", "card");
-    c.append(el("p", "g", s.group), el("h3", null, s.call), el("p", null, s.what), el("p", "id", s.id));
+    c.append(el("p", "g", s.group), el("h3", null, s.call), el("p", null, s.what), el("p", "id", s.id), renderCredit(title, url));
+    if (!stage) c.appendChild(renderUsage(s));
     if (s.refs && s.refs.length) {
       const d = el("details", "refs"), sm = el("summary", null, "참고 자료");
       const ul = el("ul");
@@ -903,7 +992,7 @@ function render() {
       const all = el("button", "ref-all", "참고 자료 모두 복사"); all.type = "button";
       all.addEventListener("click", async () => {
         const urls = s.refs.flatMap(rawOf);
-        const text = RAW + s.id + ".md 스킬을 따르고, 아래 참고 자료도 모두 읽고 참고해서 해줘.\n" + urls.join("\n") + "\n할 일: ";
+        const text = skillPrompt(entry) + "\n아래 자료 중 요청에 필요한 부분을 참고해줘.\n" + urls.join("\n") + "\n할 일: ";
         toast(await copyText(text) ? "'" + s.call + "' 스킬과 참고 자료를 함께 복사했습니다." : "복사하지 못했습니다.");
       });
       d.append(sm, all);
@@ -929,23 +1018,20 @@ function render() {
     const copy = el("button", "mini primary", "프롬프트 복사"); copy.type = "button";
     copy.setAttribute("aria-label", s.call + " 스킬 프롬프트 복사");
     copy.addEventListener("click", async () => {
-      const text = RAW + s.id + ".md 를 읽고 이 스킬대로 해줘. 할 일: ";
+      const text = skillPrompt(entry) + "할 일: ";
       toast(await copyText(text) ? "'" + s.call + "' 문장을 복사했습니다. 붙여넣고 할 일을 이어 쓰세요." : "복사하지 못했습니다.");
     });
-    const view = el("a", "mini", "내용 보기"); view.href = RAW + s.id + ".md"; view.target = "_blank"; view.rel = "noopener";
+    const view = el("a", "mini", "내용 보기"); view.href = RAW + download + ".md"; view.target = "_blank"; view.rel = "noopener";
     view.setAttribute("aria-label", s.call + " 스킬 내용 보기 (새 창)");
     const share = el("button", "mini", "공유 링크 복사"); share.type = "button";
     share.setAttribute("aria-label", s.call + " 스킬 공유 링크 복사");
     share.addEventListener("click", async () => {
-      const url = new URL(SITE_URL);
-      url.searchParams.set("skill", s.id);
-      url.hash = "skills";
-      toast(await copyText(url.href) ? s.call + " 스킬 공유 링크를 복사했습니다." : "공유 링크를 복사하지 못했습니다.");
+      toast(await copyText(url) ? s.call + " 스킬 공유 링크를 복사했습니다." : "공유 링크를 복사하지 못했습니다.");
     });
     acts.append(copy, view, share);
     if (sharedSkill) {
       const zip = el("a", "mini", "개별 ZIP 받기");
-      zip.href = GH + "raw/main/dist/" + s.id + ".zip";
+      zip.href = GH + "raw/main/dist/" + download + ".zip";
       acts.appendChild(zip);
     }
     c.appendChild(acts); frag.appendChild(c);
@@ -953,7 +1039,7 @@ function render() {
   grid.appendChild(frag);
   more.hidden = !limited && !sharedSkill;
   more.textContent = sharedSkill ? "전체 목록으로 돌아가기" : "전체 스킬 모두 보기";
-  count.textContent = sharedSkill ? "공유된 스킬" : term ? "'" + q.value.trim() + "' 검색 결과" : "";
+  count.textContent = sharedLegacy ? "공유된 단계 · " + sharedLegacy : sharedSkill ? "공유된 스킬" : term ? "'" + q.value.trim() + "' 검색 결과" : "";
 }
 const more = $("#more");
 more.addEventListener("click", () => {

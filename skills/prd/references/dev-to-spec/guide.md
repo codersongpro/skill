@@ -1,26 +1,37 @@
-<!-- 원래 `dev-to-spec` 스킬의 본문. 병합되어 `prd`의 참고 파일이 됨 -->
+---
+name: "dev-to-spec"
+description: "구현명세작성: 모호한 요청을 개발 가능한 문제 정의·해결안·사용자 이야기·검증 기준으로 정리합니다. 한국어 요청 “구현명세작성”, “구현명세작성 스킬”, “@구현명세작성”에 적용합니다. 이런 말에도 씁니다: 명세서 써줘, PRD로 정리, 요구사항 문서화, 기획을 스펙으로."
+metadata:
+  display-name: "구현명세작성"
+  category: "development"
+  language: "ko"
+  source-skill: "to-spec"
+  source-license: "MIT"
+---
 
 # 구현명세작성
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-to-spec#skills)
 
 ## 역할
 
 모호한 요청을 개발 가능한 문제 정의·해결안·사용자 이야기·검증 기준으로 정리합니다.
 
-이 스킬은 첨부된 Matt Pocock Skills의 `to-spec`을 한국어 사용 흐름으로 재구성한 버전입니다. 원문은 `references/dev-to-spec/original-en.md`에 보관하며, 출처와 사용 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
+이 스킬은 첨부된 Matt Pocock Skills의 `to-spec`을 한국어 사용 흐름으로 재구성한 버전입니다. 원문은 `references/original-en.md`에 보관하며, 출처와 사용 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
 
 ## 한국어 호출
 
 - 간편 호출: `구현명세작성`만 입력합니다.
 - 자연어: “구현명세작성 스킬을 적용해 주세요.”
 - 선택형 화면: **구현명세작성**를 선택합니다.
-- 기술 식별자: `$prd`(Codex), `/dev-to-spec`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
+- 기술 식별자: `$dev-to-spec`(Codex), `/dev-to-spec`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
 - 한국어 간편 호출어 `구현명세작성`는 공백과 특수문자가 없습니다. 해당 단어만 입력하거나 문장 안에 넣어 요청합니다.
 
 ## 개요
 
 이 스킬은 지금까지의 대화 맥락과 코드베이스 이해를 바탕으로 명세를 만든다. 사용자를 **인터뷰하지 않는다.** 이미 아는 것을 종합하기만 한다.
 
-이슈 트래커와 분류 라벨 정보가 주어져 있어야 한다. 없으면 사용자에게 `개발스킬설정안내`(dev-flow)를 먼저 실행하라고 알린다.
+이슈 트래커와 분류 라벨 정보가 주어져 있어야 한다. 없으면 사용자에게 `개발스킬설정안내`(dev-setup-matt-pocock-skills)를 먼저 실행하라고 알린다.
 
 ## 절차
 
@@ -94,4 +105,4 @@
 
 ## 원문
 
-영어 원문은 `references/dev-to-spec/original-en.md`에 있습니다. 이 한국어 본문은 원문을 충실히 옮긴 것이며, 뜻이 애매하면 원문을 확인합니다.
+영어 원문은 `references/original-en.md`에 있습니다. 이 한국어 본문은 원문을 충실히 옮긴 것이며, 뜻이 애매하면 원문을 확인합니다.

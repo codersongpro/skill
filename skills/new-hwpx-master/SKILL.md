@@ -5,6 +5,8 @@ description: "사용자가 첨부한 한글(HWPX) 공문·기안문·계획서·
 
 # HWPX 공문/기안문 자동 채우기 스킬
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=new-hwpx-master#skills)
+
 ## 전체 흐름
 `파일 확인 → 문단 목록 추출 → 필드 매핑 → 내용 작성 → edits.json → 채우기·재패키징 → 텍스트 검증 → 전달`
 
@@ -90,3 +92,10 @@ python .../hwpx_tool.py batch 양식.hwpx 명단.csv 출력폴더 edits.json --n
 ## 참고 파일
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+
+## 사용 예시와 연결 스킬
+
+> 첨부한 HWPX 양식의 표 구조와 글꼴을 유지하면서 행사 계획 항목만 채워줘.
+
+- `songpro-gyehoek` — 양식에 들어갈 행사 계획을 먼저 작성할 때
+- `songpro-munche` — 채우기 전에 문구를 결재용 문체로 다듬을 때

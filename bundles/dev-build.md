@@ -1,4 +1,4 @@
-<!-- 스킬 번들: dev-build | 원본: https://github.com/codersongpro/skill/tree/main/skills/dev-build -->
+<!-- 스킬 번들: dev-build | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/SKILL.md -->
 ---
 name: "dev-build"
 description: "구현: 승인된 계획·명세대로 테스트를 먼저 쓰고(실패 확인) 최소 구현 후 정리하는 방식으로 코드를 만든다. 범위를 넘지 않고, 필요하면 작업을 하위 에이전트에 병렬로 나누거나 별도 git worktree에서 진행한다. '이대로 구현해줘', '계획대로 실행', '테스트 먼저 작성하고 개발', 'TDD로', '에이전트 여러 개로 나눠서', '워크트리 만들어' 요청이면 호출어가 없어도 이 스킬을 쓴다. 호출어: 구현, 검증구현, 계획실행, 테스트주도개발, 검증우선개발, 병렬작업배정, 에이전트협업개발, 작업공간분리."
@@ -11,6 +11,8 @@ metadata:
 ---
 
 # 구현 (개발 4단계)
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-build#skills)
 
 `docs/plan.md`의 작업을 하나씩 테스트로 고정하고 구현한다. 계획이 없고 일이 작으면 완료 기준 한 줄을 먼저 합의하고 시작한다.
 
@@ -50,33 +52,65 @@ metadata:
 - 계획에서 벗어난 것, 남은 작업, 새로 발견한 위험을 적는다.
 - 다음 단계: `dev-review`.
 
+## 사용 예시와 연결 스킬
+
+> 이 계획대로 빈 검색 결과를 표시하는 기능을 구현하고 회귀 테스트를 돌려줘.
+
+- `dev-debug` — 테스트 실패 원인을 재현하고 좁힐 때
+- `dev-review` — 완성한 변경을 명세와 정상 흐름에 대조할 때
+
+
+---
+
+<!-- 참고 파일: references/dev-implement/agents/openai.yaml -->
+## 📎 참고 파일: `references/dev-implement/agents/openai.yaml`
+
+interface:
+  display_name: "검증구현"
+  short_description: "승인된 명세와 계획에 맞춰 최소 범위로 구현하고 관련 검증을 실행합니다."
+  default_prompt: "검증구현 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true
+
 
 ---
 
 <!-- 참고 파일: references/dev-implement/guide.md -->
 ## 📎 참고 파일: `references/dev-implement/guide.md`
 
-<!-- 원래 `dev-implement` 스킬의 본문. 병합되어 `dev-build`의 참고 파일이 됨 -->
+---
+name: "dev-implement"
+description: "검증구현: 승인된 명세와 계획에 맞춰 최소 범위로 구현하고 관련 검증을 실행합니다. 한국어 요청 “검증구현”, “검증구현 스킬”, “@검증구현”에 적용합니다. 이런 말에도 씁니다: 이 계획대로 구현해줘, 명세대로 만들어줘."
+metadata:
+  display-name: "검증구현"
+  category: "development"
+  language: "ko"
+  source-skill: "implement"
+  source-license: "MIT"
+---
 
 # 검증구현
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-implement#skills)
 
 ## 역할
 
 승인된 명세와 계획에 맞춰 최소 범위로 구현하고 관련 검증을 실행합니다.
 
-이 스킬은 첨부된 Matt Pocock Skills의 `implement`을 한국어 사용 흐름으로 재구성한 버전입니다. 원문은 `references/dev-implement/original-en.md`에 보관하며, 출처와 사용 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
+이 스킬은 첨부된 Matt Pocock Skills의 `implement`을 한국어 사용 흐름으로 재구성한 버전입니다. 원문은 `references/original-en.md`에 보관하며, 출처와 사용 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
 
 ## 한국어 호출
 
 - 간편 호출: `검증구현`만 입력합니다.
 - 자연어: “검증구현 스킬을 적용해 주세요.”
 - 선택형 화면: **검증구현**를 선택합니다.
-- 기술 식별자: `$dev-build`(Codex), `/dev-implement`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
+- 기술 식별자: `$dev-implement`(Codex), `/dev-implement`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
 - 한국어 간편 호출어 `검증구현`는 공백과 특수문자가 없습니다. 해당 단어만 입력하거나 문장 안에 넣어 요청합니다.
 
 ## 원문 절차 따르기
 
-이 스킬의 실제 절차는 `references/dev-implement/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
+이 스킬의 실제 절차는 `references/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
 
 ## 최소 인터뷰와 입력 검증
 
@@ -106,8 +140,8 @@ metadata:
 
 ---
 
-<!-- 참고 파일: references/dev-implement/original-en.md -->
-## 📎 참고 파일: `references/dev-implement/original-en.md`
+<!-- 참고 파일: references/dev-implement/references/original-en.md -->
+## 📎 참고 파일: `references/dev-implement/references/original-en.md`
 
 ---
 name: implement
@@ -128,35 +162,60 @@ Commit your work to the current branch.
 
 ---
 
+<!-- 참고 파일: references/dev-tdd/agents/openai.yaml -->
+## 📎 참고 파일: `references/dev-tdd/agents/openai.yaml`
+
+interface:
+  display_name: "테스트주도개발"
+  short_description: "행동을 먼저 검증하는 작은 테스트를 작성하고 구현을 단계적으로 진행합니다."
+  default_prompt: "테스트주도개발 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true
+
+
+---
+
 <!-- 참고 파일: references/dev-tdd/guide.md -->
 ## 📎 참고 파일: `references/dev-tdd/guide.md`
 
-<!-- 원래 `dev-tdd` 스킬의 본문. 병합되어 `dev-build`의 참고 파일이 됨 -->
+---
+name: "dev-tdd"
+description: "테스트주도개발: 행동을 먼저 검증하는 작은 테스트를 작성하고 구현을 단계적으로 진행합니다. 한국어 요청 “테스트주도개발”, “테스트주도개발 스킬”, “@테스트주도개발”에 적용합니다. 이런 말에도 씁니다: 테스트 먼저 작성, TDD로 개발, 레드 그린 리팩터."
+metadata:
+  display-name: "테스트주도개발"
+  category: "development"
+  language: "ko"
+  source-skill: "tdd"
+  source-license: "MIT"
+---
 
 # 테스트주도개발
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-tdd#skills)
 
 ## 역할
 
 행동을 먼저 검증하는 작은 테스트를 작성하고 구현을 단계적으로 진행합니다.
 
-이 스킬은 첨부된 Matt Pocock Skills의 `tdd`을 한국어 사용 흐름으로 재구성한 버전입니다. 원문은 `references/dev-tdd/original-en.md`에 보관하며, 출처와 사용 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
+이 스킬은 첨부된 Matt Pocock Skills의 `tdd`을 한국어 사용 흐름으로 재구성한 버전입니다. 원문은 `references/original-en.md`에 보관하며, 출처와 사용 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
 
 ## 한국어 호출
 
 - 간편 호출: `테스트주도개발`만 입력합니다.
 - 자연어: “테스트주도개발 스킬을 적용해 주세요.”
 - 선택형 화면: **테스트주도개발**를 선택합니다.
-- 기술 식별자: `$dev-build`(Codex), `/dev-tdd`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
+- 기술 식별자: `$dev-tdd`(Codex), `/dev-tdd`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
 - 한국어 간편 호출어 `테스트주도개발`는 공백과 특수문자가 없습니다. 해당 단어만 입력하거나 문장 안에 넣어 요청합니다.
 
 ## 원문 절차 따르기
 
-이 스킬의 실제 절차는 `references/dev-tdd/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
+이 스킬의 실제 절차는 `references/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
 
 이 스킬의 영어 원문과 같은 커밋에서 보조 자료를 확인했습니다.
 
-- [`references/dev-tdd/tests.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/dev-tdd/tests.md)
-- [`references/dev-tdd/mocking.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/dev-tdd/mocking.md)
+- [`references/tests.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/dev-tdd/references/tests.md)
+- [`references/mocking.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/dev-tdd/references/mocking.md)
 
 [같은 버전의 원본 디렉터리](https://github.com/mattpocock/skills/tree/321658273cb1d20b76026717d027d505790106d4/skills/engineering/tdd) · [라이선스](https://github.com/mattpocock/skills/blob/321658273cb1d20b76026717d027d505790106d4/LICENSE)
 
@@ -188,8 +247,8 @@ Commit your work to the current branch.
 
 ---
 
-<!-- 참고 파일: references/dev-tdd/mocking.md -->
-## 📎 참고 파일: `references/dev-tdd/mocking.md`
+<!-- 참고 파일: references/dev-tdd/references/mocking.md -->
+## 📎 참고 파일: `references/dev-tdd/references/mocking.md`
 
 # When to Mock
 
@@ -254,8 +313,8 @@ The SDK approach means:
 
 ---
 
-<!-- 참고 파일: references/dev-tdd/original-en.md -->
-## 📎 참고 파일: `references/dev-tdd/original-en.md`
+<!-- 참고 파일: references/dev-tdd/references/original-en.md -->
+## 📎 참고 파일: `references/dev-tdd/references/original-en.md`
 
 ---
 name: tdd
@@ -272,7 +331,7 @@ When exploring the codebase, read `CONTEXT.md` (if it exists) so test names and 
 
 Tests verify behavior through public interfaces, not implementation details. Code can change entirely; tests shouldn't. A good test reads like a specification: "user can checkout with valid cart" tells you exactly what capability exists, and it survives refactors because it doesn't care about internal structure.
 
-See [tests.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/dev-tdd/tests.md) for examples and [mocking.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/dev-tdd/mocking.md) for mocking guidelines.
+See [tests.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/dev-tdd/references/tests.md) for examples and [mocking.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/dev-tdd/references/mocking.md) for mocking guidelines.
 
 ## Seams: where tests go
 
@@ -299,8 +358,8 @@ When the shape of that interface is itself in question (how deep the module is, 
 
 ---
 
-<!-- 참고 파일: references/dev-tdd/tests.md -->
-## 📎 참고 파일: `references/dev-tdd/tests.md`
+<!-- 참고 파일: references/dev-tdd/references/tests.md -->
+## 📎 참고 파일: `references/dev-tdd/references/tests.md`
 
 # Good and Bad Tests
 
@@ -386,9 +445,15 @@ test("calculateTotal sums line items", () => {
 <!-- 참고 파일: references/karpathy-guidelines/guide.md -->
 ## 📎 참고 파일: `references/karpathy-guidelines/guide.md`
 
-<!-- 원래 `karpathy-guidelines` 스킬의 본문. 병합되어 `dev-build`의 참고 파일이 됨 -->
+---
+name: karpathy-guidelines
+description: Behavioral guidelines to reduce common LLM coding mistakes. Use when writing, reviewing, or refactoring code to avoid overcomplication, make surgical changes, surface assumptions, and define verifiable success criteria.
+license: MIT
+---
 
 # Karpathy Guidelines
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=karpathy-guidelines#skills)
 
 Behavioral guidelines to reduce common LLM coding mistakes, derived from [Andrej Karpathy's observations](https://x.com/karpathy/status/2015883857489522876) on LLM coding pitfalls.
 
@@ -461,13 +526,13 @@ The user is a non-developer teacher who builds apps with AI and prefers fast pro
 
 ## 참고 파일
 
-- `references/karpathy-guidelines/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+- `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
 
 
 ---
 
-<!-- 참고 파일: references/karpathy-guidelines/templates.md -->
-## 📎 참고 파일: `references/karpathy-guidelines/templates.md`
+<!-- 참고 파일: references/karpathy-guidelines/references/templates.md -->
+## 📎 참고 파일: `references/karpathy-guidelines/references/templates.md`
 
 # Karpathy Guidelines 참고 자료: 작업 템플릿 · 점검표 · 예시
 
@@ -531,29 +596,55 @@ The user is a non-developer teacher who builds apps with AI and prefers fast pro
 
 ---
 
+<!-- 참고 파일: references/sp-dispatching-parallel-agents/agents/openai.yaml -->
+## 📎 참고 파일: `references/sp-dispatching-parallel-agents/agents/openai.yaml`
+
+interface:
+  display_name: "병렬작업배정"
+  short_description: "서로 의존하지 않는 조사·검토·구현 작업을 나눠 동시에 진행할 수 있게 설계합니다. 간편 호출어: 병렬작업배정."
+  default_prompt: "병렬작업배정 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true
+
+
+---
+
 <!-- 참고 파일: references/sp-dispatching-parallel-agents/guide.md -->
 ## 📎 참고 파일: `references/sp-dispatching-parallel-agents/guide.md`
 
-<!-- 원래 `sp-dispatching-parallel-agents` 스킬의 본문. 병합되어 `dev-build`의 참고 파일이 됨 -->
+---
+name: "sp-dispatching-parallel-agents"
+description: "병렬작업배정: 서로 의존하지 않는 조사·검토·구현 작업을 나눠 동시에 진행할 수 있게 설계합니다. 한국어 요청 “병렬작업배정”, “병렬작업배정 스킬”에 적용합니다. 이런 말에도 씁니다: 여러 작업 동시에, 병렬로 나눠서 처리, 에이전트 여러 개."
+metadata:
+  display-name: "병렬작업배정"
+  category: "development"
+  language: "ko"
+  source-skill: "dispatching-parallel-agents"
+  source-package: "superpowers"
+  source-license: "MIT"
+---
 
 # 병렬작업배정
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-dispatching-parallel-agents#skills)
 
 ## 역할
 
 서로 의존하지 않는 조사·검토·구현 작업을 나눠 동시에 진행할 수 있게 설계합니다.
 
-이 스킬은 Jesse Vincent의 Superpowers `dispatching-parallel-agents`을 한국어 사용 흐름으로 이식한 버전입니다. 원문은 `references/sp-dispatching-parallel-agents/original-en.md`에 보관하며, 출처와 MIT 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
+이 스킬은 Jesse Vincent의 Superpowers `dispatching-parallel-agents`을 한국어 사용 흐름으로 이식한 버전입니다. 원문은 `references/original-en.md`에 보관하며, 출처와 MIT 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
 
 ## 한국어 호출
 
 - 간편 호출: `병렬작업배정`만 입력합니다.
 - 자연어: “병렬작업배정 스킬을 적용해 주세요.”
 - 선택형 화면: **병렬작업배정**를 선택합니다.
-- 기술 식별자: `$dev-build`(Codex), `/sp-dispatching-parallel-agents`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
+- 기술 식별자: `$sp-dispatching-parallel-agents`(Codex), `/sp-dispatching-parallel-agents`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
 
 ## 원문 절차 따르기
 
-이 스킬의 실제 절차는 `references/sp-dispatching-parallel-agents/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
+이 스킬의 실제 절차는 `references/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
 
 ## 최소 인터뷰와 입력 검증
 
@@ -583,8 +674,8 @@ The user is a non-developer teacher who builds apps with AI and prefers fast pro
 
 ---
 
-<!-- 참고 파일: references/sp-dispatching-parallel-agents/original-en.md -->
-## 📎 참고 파일: `references/sp-dispatching-parallel-agents/original-en.md`
+<!-- 참고 파일: references/sp-dispatching-parallel-agents/references/original-en.md -->
+## 📎 참고 파일: `references/sp-dispatching-parallel-agents/references/original-en.md`
 
 ---
 name: dispatching-parallel-agents
@@ -757,29 +848,55 @@ After agents return:
 
 ---
 
+<!-- 참고 파일: references/sp-executing-plans/agents/openai.yaml -->
+## 📎 참고 파일: `references/sp-executing-plans/agents/openai.yaml`
+
+interface:
+  display_name: "계획실행"
+  short_description: "승인된 구현 계획을 작은 작업 단위로 실행하고 단계별 확인을 남깁니다. 간편 호출어: 계획실행."
+  default_prompt: "계획실행 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true
+
+
+---
+
 <!-- 참고 파일: references/sp-executing-plans/guide.md -->
 ## 📎 참고 파일: `references/sp-executing-plans/guide.md`
 
-<!-- 원래 `sp-executing-plans` 스킬의 본문. 병합되어 `dev-build`의 참고 파일이 됨 -->
+---
+name: "sp-executing-plans"
+description: "계획실행: 승인된 구현 계획을 작은 작업 단위로 실행하고 단계별 확인을 남깁니다. 한국어 요청 “계획실행”, “계획실행 스킬”에 적용합니다. 이런 말에도 씁니다: 계획대로 실행해줘, 작성한 플랜 진행."
+metadata:
+  display-name: "계획실행"
+  category: "development"
+  language: "ko"
+  source-skill: "executing-plans"
+  source-package: "superpowers"
+  source-license: "MIT"
+---
 
 # 계획실행
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-executing-plans#skills)
 
 ## 역할
 
 승인된 구현 계획을 작은 작업 단위로 실행하고 단계별 확인을 남깁니다.
 
-이 스킬은 Jesse Vincent의 Superpowers `executing-plans`을 한국어 사용 흐름으로 이식한 버전입니다. 원문은 `references/sp-executing-plans/original-en.md`에 보관하며, 출처와 MIT 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
+이 스킬은 Jesse Vincent의 Superpowers `executing-plans`을 한국어 사용 흐름으로 이식한 버전입니다. 원문은 `references/original-en.md`에 보관하며, 출처와 MIT 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
 
 ## 한국어 호출
 
 - 간편 호출: `계획실행`만 입력합니다.
 - 자연어: “계획실행 스킬을 적용해 주세요.”
 - 선택형 화면: **계획실행**를 선택합니다.
-- 기술 식별자: `$dev-build`(Codex), `/sp-executing-plans`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
+- 기술 식별자: `$sp-executing-plans`(Codex), `/sp-executing-plans`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
 
 ## 원문 절차 따르기
 
-이 스킬의 실제 절차는 `references/sp-executing-plans/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
+이 스킬의 실제 절차는 `references/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
 
 ## 최소 인터뷰와 입력 검증
 
@@ -809,8 +926,8 @@ After agents return:
 
 ---
 
-<!-- 참고 파일: references/sp-executing-plans/original-en.md -->
-## 📎 참고 파일: `references/sp-executing-plans/original-en.md`
+<!-- 참고 파일: references/sp-executing-plans/references/original-en.md -->
+## 📎 참고 파일: `references/sp-executing-plans/references/original-en.md`
 
 ---
 name: executing-plans
@@ -880,8 +997,102 @@ After all tasks complete and verified:
 
 ---
 
-<!-- 참고 파일: references/sp-subagent-driven-development/code-reviewer.md -->
-## 📎 참고 파일: `references/sp-subagent-driven-development/code-reviewer.md`
+<!-- 참고 파일: references/sp-subagent-driven-development/agents/openai.yaml -->
+## 📎 참고 파일: `references/sp-subagent-driven-development/agents/openai.yaml`
+
+interface:
+  display_name: "에이전트협업개발"
+  short_description: "큰 구현 계획을 독립 에이전트 작업과 두 단계 검토 흐름으로 운영합니다. 간편 호출어: 에이전트협업개발."
+  default_prompt: "에이전트협업개발 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true
+
+
+---
+
+<!-- 참고 파일: references/sp-subagent-driven-development/guide.md -->
+## 📎 참고 파일: `references/sp-subagent-driven-development/guide.md`
+
+---
+name: "sp-subagent-driven-development"
+description: "에이전트협업개발: 큰 구현 계획을 독립 에이전트 작업과 두 단계 검토 흐름으로 운영합니다. 한국어 요청 “에이전트협업개발”, “에이전트협업개발 스킬”에 적용합니다. 이런 말에도 씁니다: 하위 에이전트로 개발, 작업별 에이전트 배정."
+metadata:
+  display-name: "에이전트협업개발"
+  category: "development"
+  language: "ko"
+  source-skill: "subagent-driven-development"
+  source-package: "superpowers"
+  source-license: "MIT"
+---
+
+# 에이전트협업개발
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-subagent-driven-development#skills)
+
+## 역할
+
+큰 구현 계획을 독립 에이전트 작업과 두 단계 검토 흐름으로 운영합니다.
+
+이 스킬은 Jesse Vincent의 Superpowers `subagent-driven-development`을 한국어 사용 흐름으로 이식한 버전입니다. 원문은 `references/original-en.md`에 보관하며, 출처와 MIT 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
+
+## 한국어 호출
+
+- 간편 호출: `에이전트협업개발`만 입력합니다.
+- 자연어: “에이전트협업개발 스킬을 적용해 주세요.”
+- 선택형 화면: **에이전트협업개발**를 선택합니다.
+- 기술 식별자: `$sp-subagent-driven-development`(Codex), `/sp-subagent-driven-development`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
+
+## 원문 절차 따르기
+
+이 스킬의 실제 절차는 `references/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
+
+이 스킬의 영어 원문과 같은 커밋에서 보조 자료를 확인했습니다.
+
+- [`references/implementer-prompt.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-subagent-driven-development/references/implementer-prompt.md)
+- [`references/task-reviewer-prompt.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-subagent-driven-development/references/task-reviewer-prompt.md)
+- [`references/re-review-prompt.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-subagent-driven-development/references/re-review-prompt.md)
+- [`scripts/sdd-workspace`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-subagent-driven-development/scripts/sdd-workspace)
+- [`scripts/task-brief`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-subagent-driven-development/scripts/task-brief)
+- [`scripts/review-package`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-subagent-driven-development/scripts/review-package)
+- [`references/code-reviewer.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-subagent-driven-development/references/code-reviewer.md) · [원본](https://github.com/obra/superpowers/blob/b36e0829c6d0140e93cfef2ca599b1b07d4a7797/skills/requesting-code-review/code-reviewer.md)
+
+최종 코드 리뷰 양식도 같은 상위 저장소 커밋에서 가져왔습니다. 하위 에이전트는 사용 권한과 도구가 있을 때만 이용합니다. 대화 환경에서는 직접 구현과 검증을 수행하고 실제 수행자를 밝힙니다.
+
+`task-brief`는 이 저장소의 한국어 계획서에 맞춰 `작업 N` 제목도 읽도록 보완했습니다. `task-brief`와 `review-package`는 사람이 읽는 완료 메시지를 출력합니다. 자동화할 때는 마지막 인수로 출력 파일 위치를 명시합니다.
+
+[같은 버전의 원본 디렉터리](https://github.com/obra/superpowers/tree/b36e0829c6d0140e93cfef2ca599b1b07d4a7797/skills/subagent-driven-development) · [라이선스](https://github.com/obra/superpowers/blob/b36e0829c6d0140e93cfef2ca599b1b07d4a7797/LICENSE)
+
+## 최소 인터뷰와 입력 검증
+
+기존 요청·계획·코드·검증 결과를 먼저 사용하고 이미 답한 내용을 다시 묻지 않습니다. 결과를 바꾸는 미결정 하나만 질문합니다. 비밀키, 실명, 접근 토큰은 입력에서 제외합니다. 실제 파일·브랜치·테스트 결과는 실행 전 상태와 실행 후 결과를 구분합니다.
+
+## 실행 절차
+
+1. **목표와 경계:** 요청의 완료 기준과 현재 상태를 짧게 확인합니다.
+2. **핵심 흐름:** 승인된 계획을 작은 작업으로 나눕니다. 각 작업에 명세 준수 검토와 품질 검토를 연결합니다. 충돌·공유 파일·실패 기준을 관리하고, 사용자에게 중간 결정과 검증 결과를 보고합니다.
+3. **검증:** 변경·계획·주장을 실제 확인 결과와 대조합니다.
+4. **다음 행동:** 결과, 남은 위험, 사용자가 결정할 항목을 짧게 정리합니다.
+
+## 출력 형식
+
+1. **현재 판단:** 지금 적용할 흐름과 이유
+2. **실행 단계:** 순서, 관련 파일 또는 자료, 완료 기준
+3. **검증 결과:** 확인한 사실과 미확인 항목
+4. **다음 행동:** 바로 진행할 한 가지 행동 또는 필요한 결정
+
+## 예외와 안전 규칙
+
+- 원인이 확인되기 전에는 추측으로 코드를 바꾸지 않습니다.
+- 브랜치·파일·외부 시스템을 삭제, 병합, 게시, 전송하기 전에는 대상과 영향을 확인합니다.
+- Superpowers 원본의 세션 시작 자동 주입·도구 연동은 호스트별 플러그인 기능입니다. 이 이식본에서는 `에이전트협업개발` 호출 또는 자동 선택으로 시작합니다.
+- 계획·초안·검토 의견을 실제 실행·검증 완료와 구분해 보고합니다.
+
+
+---
+
+<!-- 참고 파일: references/sp-subagent-driven-development/references/code-reviewer.md -->
+## 📎 참고 파일: `references/sp-subagent-driven-development/references/code-reviewer.md`
 
 # Code Reviewer Prompt Template
 
@@ -1068,76 +1279,8 @@ Subagent (general-purpose):
 
 ---
 
-<!-- 참고 파일: references/sp-subagent-driven-development/guide.md -->
-## 📎 참고 파일: `references/sp-subagent-driven-development/guide.md`
-
-<!-- 원래 `sp-subagent-driven-development` 스킬의 본문. 병합되어 `dev-build`의 참고 파일이 됨 -->
-
-# 에이전트협업개발
-
-## 역할
-
-큰 구현 계획을 독립 에이전트 작업과 두 단계 검토 흐름으로 운영합니다.
-
-이 스킬은 Jesse Vincent의 Superpowers `subagent-driven-development`을 한국어 사용 흐름으로 이식한 버전입니다. 원문은 `references/sp-subagent-driven-development/original-en.md`에 보관하며, 출처와 MIT 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
-
-## 한국어 호출
-
-- 간편 호출: `에이전트협업개발`만 입력합니다.
-- 자연어: “에이전트협업개발 스킬을 적용해 주세요.”
-- 선택형 화면: **에이전트협업개발**를 선택합니다.
-- 기술 식별자: `$dev-build`(Codex), `/sp-subagent-driven-development`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
-
-## 원문 절차 따르기
-
-이 스킬의 실제 절차는 `references/sp-subagent-driven-development/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
-
-이 스킬의 영어 원문과 같은 커밋에서 보조 자료를 확인했습니다.
-
-- [`references/sp-subagent-driven-development/implementer-prompt.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-subagent-driven-development/implementer-prompt.md)
-- [`references/sp-subagent-driven-development/task-reviewer-prompt.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-subagent-driven-development/task-reviewer-prompt.md)
-- [`references/sp-subagent-driven-development/re-review-prompt.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-subagent-driven-development/re-review-prompt.md)
-- [`references/sp-subagent-driven-development/scripts/sdd-workspace`](references/sp-subagent-driven-development/scripts/sdd-workspace)
-- [`references/sp-subagent-driven-development/scripts/task-brief`](references/sp-subagent-driven-development/scripts/task-brief)
-- [`references/sp-subagent-driven-development/scripts/review-package`](references/sp-subagent-driven-development/scripts/review-package)
-- [`references/sp-subagent-driven-development/code-reviewer.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-subagent-driven-development/code-reviewer.md) · [원본](https://github.com/obra/superpowers/blob/b36e0829c6d0140e93cfef2ca599b1b07d4a7797/skills/requesting-code-review/code-reviewer.md)
-
-최종 코드 리뷰 양식도 같은 상위 저장소 커밋에서 가져왔습니다. 하위 에이전트는 사용 권한과 도구가 있을 때만 이용합니다. 대화 환경에서는 직접 구현과 검증을 수행하고 실제 수행자를 밝힙니다.
-
-`task-brief`는 이 저장소의 한국어 계획서에 맞춰 `작업 N` 제목도 읽도록 보완했습니다. `task-brief`와 `review-package`는 사람이 읽는 완료 메시지를 출력합니다. 자동화할 때는 마지막 인수로 출력 파일 위치를 명시합니다.
-
-[같은 버전의 원본 디렉터리](https://github.com/obra/superpowers/tree/b36e0829c6d0140e93cfef2ca599b1b07d4a7797/skills/subagent-driven-development) · [라이선스](https://github.com/obra/superpowers/blob/b36e0829c6d0140e93cfef2ca599b1b07d4a7797/LICENSE)
-
-## 최소 인터뷰와 입력 검증
-
-기존 요청·계획·코드·검증 결과를 먼저 사용하고 이미 답한 내용을 다시 묻지 않습니다. 결과를 바꾸는 미결정 하나만 질문합니다. 비밀키, 실명, 접근 토큰은 입력에서 제외합니다. 실제 파일·브랜치·테스트 결과는 실행 전 상태와 실행 후 결과를 구분합니다.
-
-## 실행 절차
-
-1. **목표와 경계:** 요청의 완료 기준과 현재 상태를 짧게 확인합니다.
-2. **핵심 흐름:** 승인된 계획을 작은 작업으로 나눕니다. 각 작업에 명세 준수 검토와 품질 검토를 연결합니다. 충돌·공유 파일·실패 기준을 관리하고, 사용자에게 중간 결정과 검증 결과를 보고합니다.
-3. **검증:** 변경·계획·주장을 실제 확인 결과와 대조합니다.
-4. **다음 행동:** 결과, 남은 위험, 사용자가 결정할 항목을 짧게 정리합니다.
-
-## 출력 형식
-
-1. **현재 판단:** 지금 적용할 흐름과 이유
-2. **실행 단계:** 순서, 관련 파일 또는 자료, 완료 기준
-3. **검증 결과:** 확인한 사실과 미확인 항목
-4. **다음 행동:** 바로 진행할 한 가지 행동 또는 필요한 결정
-
-## 예외와 안전 규칙
-
-- 원인이 확인되기 전에는 추측으로 코드를 바꾸지 않습니다.
-- 브랜치·파일·외부 시스템을 삭제, 병합, 게시, 전송하기 전에는 대상과 영향을 확인합니다.
-- Superpowers 원본의 세션 시작 자동 주입·도구 연동은 호스트별 플러그인 기능입니다. 이 이식본에서는 `에이전트협업개발` 호출 또는 자동 선택으로 시작합니다.
-- 계획·초안·검토 의견을 실제 실행·검증 완료와 구분해 보고합니다.
-
-
----
-
-<!-- 참고 파일: references/sp-subagent-driven-development/implementer-prompt.md -->
-## 📎 참고 파일: `references/sp-subagent-driven-development/implementer-prompt.md`
+<!-- 참고 파일: references/sp-subagent-driven-development/references/implementer-prompt.md -->
+## 📎 참고 파일: `references/sp-subagent-driven-development/references/implementer-prompt.md`
 
 # Implementer Subagent Prompt Template
 
@@ -1297,8 +1440,8 @@ Subagent (general-purpose):
 
 ---
 
-<!-- 참고 파일: references/sp-subagent-driven-development/original-en.md -->
-## 📎 참고 파일: `references/sp-subagent-driven-development/original-en.md`
+<!-- 참고 파일: references/sp-subagent-driven-development/references/original-en.md -->
+## 📎 참고 파일: `references/sp-subagent-driven-development/references/original-en.md`
 
 ---
 name: subagent-driven-development
@@ -1583,7 +1726,7 @@ and fix-round diffs need it.
   fix-loop rounds 1-3 resume this agent.
 - Never dispatch multiple implementation subagents in parallel (conflicts).
 
-Template: [implementer-prompt.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-subagent-driven-development/implementer-prompt.md)
+Template: [implementer-prompt.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-subagent-driven-development/references/implementer-prompt.md)
 
 ### 2. Handle the report
 
@@ -1651,7 +1794,7 @@ complete: you hold the plan and cross-task context the reviewer
 lacks. If you confirm an item is a real gap, treat it as a failed spec
 review — it enters the fix loop with the other findings.
 
-Template: [task-reviewer-prompt.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-subagent-driven-development/task-reviewer-prompt.md)
+Template: [task-reviewer-prompt.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-subagent-driven-development/references/task-reviewer-prompt.md)
 
 ### 4. The fix loop
 
@@ -1697,7 +1840,7 @@ whole suite.
 
 **The re-review is scoped.** Run `scripts/review-package PLAN_FILE FIX_BASE HEAD`
 where FIX_BASE is the head the previous review saw, and dispatch
-[re-review-prompt.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-subagent-driven-development/re-review-prompt.md) with the findings list, the
+[re-review-prompt.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-subagent-driven-development/references/re-review-prompt.md) with the findings list, the
 brief, the report file, and the printed diff path. The re-reviewer verdicts
 each finding ADDRESSED or NOT ADDRESSED and flags new breakage in the fix
 diff only. New Critical/Important breakage in the fix diff joins the open
@@ -1763,7 +1906,7 @@ Per-finding fixers each rebuild context and re-run suites; a real
 session's final-review fix wave cost more than all its tasks combined.
 Then run exactly one scoped re-review of the fix wave
 (`scripts/review-package PLAN_FILE FIX_BASE HEAD` over the fix range,
-[re-review-prompt.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-subagent-driven-development/re-review-prompt.md)).
+[re-review-prompt.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-subagent-driven-development/references/re-review-prompt.md)).
 Adjudicate any residual findings as in the task loop's breaker: park with
 rulings, or rule on the load-bearing ones and ledger what you decided. Only
 the four classes above stop you here. There is no second fix wave —
@@ -1872,8 +2015,8 @@ Done! Using superpowers:finishing-a-development-branch.
 
 ---
 
-<!-- 참고 파일: references/sp-subagent-driven-development/re-review-prompt.md -->
-## 📎 참고 파일: `references/sp-subagent-driven-development/re-review-prompt.md`
+<!-- 참고 파일: references/sp-subagent-driven-development/references/re-review-prompt.md -->
+## 📎 참고 파일: `references/sp-subagent-driven-development/references/re-review-prompt.md`
 
 # Scoped Re-Review Prompt Template
 
@@ -1994,158 +2137,8 @@ new breakage in the fix diff, out-of-scope observations, and a round verdict.
 
 ---
 
-<!-- 참고 파일: references/sp-subagent-driven-development/scripts/review-package -->
-## 📎 참고 파일: `references/sp-subagent-driven-development/scripts/review-package`
-
-#!/usr/bin/env bash
-# Generate a review package: commit list, stat summary, and the net
-# diff with extended context, written to a file the reviewer reads in one
-# call. Using the recorded per-task BASE (not HEAD~1) keeps multi-commit
-# tasks intact.
-#
-# Usage: review-package PLAN_FILE BASE HEAD [OUTFILE]
-# Default OUTFILE: <repo-root>/.superpowers/sdd/<plan-basename>/review-<base7>..<head7>.diff
-# (named per range, so a re-review after fixes gets a distinct fresh file).
-set -euo pipefail
-
-if [ $# -lt 3 ] || [ $# -gt 4 ]; then
-  echo "usage: review-package PLAN_FILE BASE HEAD [OUTFILE]" >&2
-  exit 2
-fi
-
-plan=$1
-base=$2
-head=$3
-[ -f "$plan" ] || { echo "no such plan file: $plan" >&2; exit 2; }
-
-git rev-parse --verify --quiet "$base" >/dev/null || { echo "bad BASE: $base" >&2; exit 2; }
-git rev-parse --verify --quiet "$head" >/dev/null || { echo "bad HEAD: $head" >&2; exit 2; }
-
-if [ $# -eq 4 ]; then
-  out=$4
-else
-  dir=$("$(cd "$(dirname "$0")" && pwd)/sdd-workspace" "$plan")
-  out="$dir/review-$(git rev-parse --short "$base")..$(git rev-parse --short "$head").diff"
-fi
-
-{
-  echo "# Review package: ${base}..${head}"
-  echo
-  echo "## Commits"
-  git log --oneline "${base}..${head}"
-  echo
-  echo "## Files changed"
-  git diff --stat "${base}..${head}"
-  echo
-  echo "## Diff"
-  git diff -U10 "${base}..${head}"
-} > "$out"
-
-commits=$(git rev-list --count "${base}..${head}")
-echo "wrote ${out}: ${commits} commit(s), $(wc -c < "$out" | tr -d ' ') bytes"
-
-
----
-
-<!-- 참고 파일: references/sp-subagent-driven-development/scripts/sdd-workspace -->
-## 📎 참고 파일: `references/sp-subagent-driven-development/scripts/sdd-workspace`
-
-#!/usr/bin/env bash
-# Resolve and ensure the working-tree directory SDD uses for one plan's
-# short-lived artifacts: task briefs, implementer reports, review packages,
-# and the progress ledger. Print the plan directory's absolute path.
-#
-# One directory per plan (.superpowers/sdd/<plan-basename>/) so a follow-up
-# plan in the same working tree can never read or overwrite another plan's
-# artifacts. A stale ledger misread as current progress makes controllers
-# skip whole task sequences — plan-scoping removes that failure structurally.
-#
-# The workspace lives in the working tree (not under .git/) because Claude Code
-# treats .git/ as a protected path and denies agent writes there — which blocks
-# an implementer subagent from writing its report file. A self-ignoring
-# .gitignore at .superpowers/sdd/ keeps every plan's workspace out of
-# `git status` and out of accidental commits without modifying any tracked file.
-#
-# Single source of truth for the workspace location, so task-brief and
-# review-package cannot drift to different directories.
-#
-# Usage: sdd-workspace PLAN_FILE
-set -euo pipefail
-
-if [ $# -ne 1 ]; then
-  echo "usage: sdd-workspace PLAN_FILE" >&2
-  exit 2
-fi
-
-plan=$1
-[ -f "$plan" ] || { echo "no such plan file: $plan" >&2; exit 2; }
-
-slug=$(basename "$plan" .md)
-[ -n "$slug" ] && [ "$slug" != "." ] && [ "$slug" != ".." ] \
-  || { echo "cannot derive a workspace name from: $plan" >&2; exit 2; }
-
-root=$(git rev-parse --show-toplevel)
-base="$root/.superpowers/sdd"
-dir="$base/$slug"
-mkdir -p "$dir"
-printf '*\n' > "$base/.gitignore"
-cd "$dir" && pwd
-
-
----
-
-<!-- 참고 파일: references/sp-subagent-driven-development/scripts/task-brief -->
-## 📎 참고 파일: `references/sp-subagent-driven-development/scripts/task-brief`
-
-#!/usr/bin/env bash
-# Extract one task's full text from an implementation plan into a file the
-# implementer reads in one call, so the task text never has to be pasted
-# through the controller's context.
-# Songpro adaptation: accept Korean "작업 N" headings as well as "Task N".
-#
-# Usage: task-brief PLAN_FILE TASK_NUMBER [OUTFILE]
-# Default OUTFILE: <repo-root>/.superpowers/sdd/<plan-basename>/task-<N>-brief.md
-# (per plan and per worktree; concurrent runs of the SAME plan in the same
-# working tree share it).
-set -euo pipefail
-
-if [ $# -lt 2 ] || [ $# -gt 3 ]; then
-  echo "usage: task-brief PLAN_FILE TASK_NUMBER [OUTFILE]" >&2
-  exit 2
-fi
-
-plan=$1
-n=$2
-[ -f "$plan" ] || { echo "no such plan file: $plan" >&2; exit 2; }
-
-if [ $# -eq 3 ]; then
-  out=$3
-else
-  dir=$("$(cd "$(dirname "$0")" && pwd)/sdd-workspace" "$plan")
-  out="$dir/task-${n}-brief.md"
-fi
-
-awk -v n="$n" '
-  BEGIN { heading = "^#+[ \t]+(Task|작업)[ \t]+" }
-  /^```/ { infence = !infence }
-  !infence && $0 ~ (heading "[0-9]+") {
-    intask = ($0 ~ (heading n "([^0-9]|$)"))
-  }
-  intask { print }
-' "$plan" > "$out"
-
-if [ ! -s "$out" ]; then
-  echo "task ${n} not found in ${plan} (no heading matching 'Task ${n}' or '작업 ${n}')" >&2
-  exit 3
-fi
-
-echo "wrote ${out}: $(wc -l < "$out" | tr -d ' ') lines"
-
-
----
-
-<!-- 참고 파일: references/sp-subagent-driven-development/task-reviewer-prompt.md -->
-## 📎 참고 파일: `references/sp-subagent-driven-development/task-reviewer-prompt.md`
+<!-- 참고 파일: references/sp-subagent-driven-development/references/task-reviewer-prompt.md -->
+## 📎 참고 파일: `references/sp-subagent-driven-development/references/task-reviewer-prompt.md`
 
 # Task Reviewer Prompt Template
 
@@ -2358,25 +2351,51 @@ Subagent (general-purpose):
 
 ---
 
+<!-- 참고 파일: references/sp-test-driven-development/agents/openai.yaml -->
+## 📎 참고 파일: `references/sp-test-driven-development/agents/openai.yaml`
+
+interface:
+  display_name: "검증우선개발"
+  short_description: "실패하는 테스트를 먼저 만든 뒤 최소 구현과 정리를 반복하는 개발 방식을 적용합니다. 간편 호출어: 검증우선개발."
+  default_prompt: "검증우선개발 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true
+
+
+---
+
 <!-- 참고 파일: references/sp-test-driven-development/guide.md -->
 ## 📎 참고 파일: `references/sp-test-driven-development/guide.md`
 
-<!-- 원래 `sp-test-driven-development` 스킬의 본문. 병합되어 `dev-build`의 참고 파일이 됨 -->
+---
+name: "sp-test-driven-development"
+description: "검증우선개발: 실패하는 테스트를 먼저 만든 뒤 최소 구현과 정리를 반복하는 개발 방식을 적용합니다. 한국어 요청 “검증우선개발”, “검증우선개발 스킬”에 적용합니다. 이런 말에도 씁니다: 테스트 먼저, 기능 추가 전에 테스트, TDD."
+metadata:
+  display-name: "검증우선개발"
+  category: "development"
+  language: "ko"
+  source-skill: "test-driven-development"
+  source-package: "superpowers"
+  source-license: "MIT"
+---
 
 # 검증우선개발
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-test-driven-development#skills)
 
 ## 역할
 
 실패하는 테스트를 먼저 만든 뒤 최소 구현과 정리를 반복하는 개발 방식을 적용합니다.
 
-이 스킬은 Jesse Vincent의 Superpowers `test-driven-development`을 한국어 사용 흐름으로 이식한 버전입니다. 원문은 `references/sp-test-driven-development/original-en.md`에 보관하며, 출처와 MIT 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
+이 스킬은 Jesse Vincent의 Superpowers `test-driven-development`을 한국어 사용 흐름으로 이식한 버전입니다. 원문은 `references/original-en.md`에 보관하며, 출처와 MIT 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
 
 ## 한국어 호출
 
 - 간편 호출: `검증우선개발`만 입력합니다.
 - 자연어: “검증우선개발 스킬을 적용해 주세요.”
 - 선택형 화면: **검증우선개발**를 선택합니다.
-- 기술 식별자: `$dev-build`(Codex), `/sp-test-driven-development`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
+- 기술 식별자: `$sp-test-driven-development`(Codex), `/sp-test-driven-development`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
 
 ## 개요
 
@@ -2680,19 +2699,19 @@ PASS
 
 이 스킬의 영어 원문과 같은 커밋에서 보조 자료를 확인했습니다.
 
-- [`references/sp-test-driven-development/writing-good-tests.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-test-driven-development/writing-good-tests.md)
+- [`references/writing-good-tests.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-test-driven-development/references/writing-good-tests.md)
 
 [같은 버전의 원본 디렉터리](https://github.com/obra/superpowers/tree/b9e75dddec7a384f42ce08532ec17bb1ef5d9459/skills/test-driven-development) · [라이선스](https://github.com/obra/superpowers/blob/b9e75dddec7a384f42ce08532ec17bb1ef5d9459/LICENSE)
 
 ## 원문
 
-영어 원문은 `references/sp-test-driven-development/original-en.md`에 있습니다. 이 한국어 본문은 원문을 충실히 옮긴 것이며, 뜻이 애매하면 원문을 확인합니다.
+영어 원문은 `references/original-en.md`에 있습니다. 이 한국어 본문은 원문을 충실히 옮긴 것이며, 뜻이 애매하면 원문을 확인합니다.
 
 
 ---
 
-<!-- 참고 파일: references/sp-test-driven-development/original-en.md -->
-## 📎 참고 파일: `references/sp-test-driven-development/original-en.md`
+<!-- 참고 파일: references/sp-test-driven-development/references/original-en.md -->
+## 📎 참고 파일: `references/sp-test-driven-development/references/original-en.md`
 
 ---
 name: test-driven-development
@@ -2899,7 +2918,7 @@ Next failing test for next feature.
 | **Clear** | Name describes behavior | `test('test1')` |
 | **Shows intent** | Demonstrates desired API | Obscures what code should do |
 
-When writing or changing any test, read [writing-good-tests.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-test-driven-development/writing-good-tests.md) for the rules that keep tests honest:
+When writing or changing any test, read [writing-good-tests.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-test-driven-development/references/writing-good-tests.md) for the rules that keep tests honest:
 - Name the production change that would make the test fail — before writing it
 - Assert on real behavior, never on mock behavior
 - Keep test-only code in test utilities, out of production classes
@@ -3018,8 +3037,8 @@ No exceptions without your human partner's permission.
 
 ---
 
-<!-- 참고 파일: references/sp-test-driven-development/writing-good-tests.md -->
-## 📎 참고 파일: `references/sp-test-driven-development/writing-good-tests.md`
+<!-- 참고 파일: references/sp-test-driven-development/references/writing-good-tests.md -->
+## 📎 참고 파일: `references/sp-test-driven-development/references/writing-good-tests.md`
 
 # Writing Good Tests
 
@@ -3223,29 +3242,55 @@ test as tautological.
 
 ---
 
+<!-- 참고 파일: references/sp-using-git-worktrees/agents/openai.yaml -->
+## 📎 참고 파일: `references/sp-using-git-worktrees/agents/openai.yaml`
+
+interface:
+  display_name: "작업공간분리"
+  short_description: "기존 작업을 건드리지 않고 별도 Git 작업공간에서 기능 개발·검증을 시작합니다. 간편 호출어: 작업공간분리."
+  default_prompt: "작업공간분리 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true
+
+
+---
+
 <!-- 참고 파일: references/sp-using-git-worktrees/guide.md -->
 ## 📎 참고 파일: `references/sp-using-git-worktrees/guide.md`
 
-<!-- 원래 `sp-using-git-worktrees` 스킬의 본문. 병합되어 `dev-build`의 참고 파일이 됨 -->
+---
+name: "sp-using-git-worktrees"
+description: "작업공간분리: 기존 작업을 건드리지 않고 별도 Git 작업공간에서 기능 개발·검증을 시작합니다. 한국어 요청 “작업공간분리”, “작업공간분리 스킬”에 적용합니다. 이런 말에도 씁니다: 워크트리 만들어줘, 브랜치 따로 작업, 작업공간 분리."
+metadata:
+  display-name: "작업공간분리"
+  category: "development"
+  language: "ko"
+  source-skill: "using-git-worktrees"
+  source-package: "superpowers"
+  source-license: "MIT"
+---
 
 # 작업공간분리
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-using-git-worktrees#skills)
 
 ## 역할
 
 기존 작업을 건드리지 않고 별도 Git 작업공간에서 기능 개발·검증을 시작합니다.
 
-이 스킬은 Jesse Vincent의 Superpowers `using-git-worktrees`을 한국어 사용 흐름으로 이식한 버전입니다. 원문은 `references/sp-using-git-worktrees/original-en.md`에 보관하며, 출처와 MIT 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
+이 스킬은 Jesse Vincent의 Superpowers `using-git-worktrees`을 한국어 사용 흐름으로 이식한 버전입니다. 원문은 `references/original-en.md`에 보관하며, 출처와 MIT 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
 
 ## 한국어 호출
 
 - 간편 호출: `작업공간분리`만 입력합니다.
 - 자연어: “작업공간분리 스킬을 적용해 주세요.”
 - 선택형 화면: **작업공간분리**를 선택합니다.
-- 기술 식별자: `$dev-build`(Codex), `/sp-using-git-worktrees`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
+- 기술 식별자: `$sp-using-git-worktrees`(Codex), `/sp-using-git-worktrees`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
 
 ## 원문 절차 따르기
 
-이 스킬의 실제 절차는 `references/sp-using-git-worktrees/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
+이 스킬의 실제 절차는 `references/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
 
 ## 최소 인터뷰와 입력 검증
 
@@ -3275,8 +3320,8 @@ test as tautological.
 
 ---
 
-<!-- 참고 파일: references/sp-using-git-worktrees/original-en.md -->
-## 📎 참고 파일: `references/sp-using-git-worktrees/original-en.md`
+<!-- 참고 파일: references/sp-using-git-worktrees/references/original-en.md -->
+## 📎 참고 파일: `references/sp-using-git-worktrees/references/original-en.md`
 
 ---
 name: using-git-worktrees
@@ -3449,13 +3494,33 @@ Ready to implement <feature-name>
 
 ---
 
+## 🧰 실행 코드·예시 파일 (링크)
+
+이 스킬의 계산 코드와 예시 데이터는 번들에 넣지 않고 아래 원본 링크로만 둡니다.
+
+- `references/sp-subagent-driven-development/scripts/review-package`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-subagent-driven-development/scripts/review-package
+- `references/sp-subagent-driven-development/scripts/sdd-workspace`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-subagent-driven-development/scripts/sdd-workspace
+- `references/sp-subagent-driven-development/scripts/task-brief`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-build/references/sp-subagent-driven-development/scripts/task-brief
+
+쓰는 법
+1. 코드를 실행할 수 있는 환경이면 위 링크에서 파일을 그대로 내려받아 실행합니다. 예: `curl -sLO <링크>` 또는 파이썬 `urllib.request.urlretrieve(<링크>, <파일이름>)`. 본문에 나오는 `scripts/…` 경로는 내려받은 파일 위치로 바꿔 씁니다.
+2. 내려받을 수 없으면 사용자에게 링크를 열어 파일을 첨부해 달라고 요청합니다.
+3. 코드를 쓸 수 없으면 본문의 계산 규칙대로 계산하되, 결과에 '코드로 검증하지 않음'이라고 밝힙니다. 기억에 의존해 코드를 새로 짜서 결과를 확정하지 않습니다.
+4. Claude에 스킬을 설치했다면(zip) 코드가 이미 들어 있으므로 링크를 쓸 필요가 없습니다.
+
+
+---
+
 # 저작권 및 이용 약관: dev-build
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
 
-이 스킬은 obra/superpowers 의 저작물을 포함·재구성했으며, 해당 부분에는 아래 라이선스가 적용됩니다.
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
+
+obra/superpowers에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 
 ```text
 MIT License
@@ -3481,7 +3546,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-이 스킬은 mattpocock/skills 의 저작물을 포함·재구성했으며, 해당 부분에는 아래 라이선스가 적용됩니다.
+mattpocock/skills에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 
 ```text
 MIT License
@@ -3507,7 +3572,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-이 스킬은 forrestchang/andrej-karpathy-skills 의 저작물을 포함·재구성했으며, 해당 부분에는 아래 라이선스가 적용됩니다.
+forrestchang/andrej-karpathy-skills에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 
 ```text
 MIT License

@@ -1,0 +1,7 @@
+interface:
+  display_name: "개발작업길잡이"
+  short_description: "아이디어·버그·기획·구현 요청을 현재 단계에 맞는 개발 흐름으로 안내합니다."
+  default_prompt: "개발작업길잡이 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true

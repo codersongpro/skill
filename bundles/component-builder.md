@@ -1,10 +1,12 @@
-<!-- 스킬 번들: component-builder | 원본: https://github.com/codersongpro/skill/tree/main/skills/component-builder -->
+<!-- 스킬 번들: component-builder | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/component-builder/SKILL.md -->
 ---
 name: component-builder
 description: "프론트엔드 컴포넌트(버튼·카드·모달·폼·표·탭·사이드바·단계형 마법사)를 만들거나 중복 UI를 공통 컴포넌트로 분리·정리한다. '버튼 통일해줘', '모달 만들어줘', '카드 컴포넌트로 빼줘', '입력 폼 만들어줘', '화면마다 디자인이 달라', '단계별 안내 화면(마법사) 설계' 요청이면 호출어가 없어도 이 스킬을 쓴다. 페이지 전체 디자인과 랜딩페이지는 songpro-landing. Use when creating or standardizing reusable frontend components. 호출어: 컴포넌트, 절차안내."
 ---
 
 # 컴포넌트 빌더 스킬
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=component-builder#skills)
 
 ## 목적
 기존 프로젝트의 규칙에 맞는, 접근성 있고 재사용 가능한 컴포넌트를 **최소 변경으로** 만든다.
@@ -78,33 +80,65 @@ JavaScript 프로젝트면 타입을 빼고 같은 구조로 쓴다.
 
 회원가입·신청·설정처럼 단계가 많은 절차는 한 화면에 다 넣지 않고 질문형 단계로 나눈다: 단계마다 한 가지 결정, 진행 표시, 이전으로 돌아가기, 입력 보존, 마지막에 요약 확인. 자세히: `references/dev-wizard/guide.md` (MIT)
 
+## 사용 예시와 연결 스킬
+
+> 폼마다 다른 오류 표시를 공통 컴포넌트로 만들고 키보드 동작도 확인해줘.
+
+- `ui-ux-design` — 공통 컴포넌트의 상태와 디자인 규칙을 먼저 잡을 때
+- `dev-review` — 키보드와 화면 상태의 회귀를 확인할 때
+
+
+---
+
+<!-- 참고 파일: references/dev-wizard/agents/openai.yaml -->
+## 📎 참고 파일: `references/dev-wizard/agents/openai.yaml`
+
+interface:
+  display_name: "절차안내"
+  short_description: "복잡한 절차를 사용자가 한 단계씩 완료할 수 있는 질문형 안내로 설계합니다."
+  default_prompt: "절차안내 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true
+
 
 ---
 
 <!-- 참고 파일: references/dev-wizard/guide.md -->
 ## 📎 참고 파일: `references/dev-wizard/guide.md`
 
-<!-- 원래 `dev-wizard` 스킬의 본문. 병합되어 `component-builder`의 참고 파일이 됨 -->
+---
+name: "dev-wizard"
+description: "절차안내: 복잡한 절차를 사용자가 한 단계씩 완료할 수 있는 질문형 안내로 설계합니다. 한국어 요청 “절차안내”, “절차안내 스킬”, “@절차안내”에 적용합니다. 이런 말에도 씁니다: 단계별 안내 마법사 만들어줘, 설정 절차 안내 스크립트."
+metadata:
+  display-name: "절차안내"
+  category: "development"
+  language: "ko"
+  source-skill: "wizard"
+  source-license: "MIT"
+---
 
 # 절차안내
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-wizard#skills)
 
 ## 역할
 
 복잡한 절차를 사용자가 한 단계씩 완료할 수 있는 질문형 안내로 설계합니다.
 
-이 스킬은 첨부된 Matt Pocock Skills의 `wizard`을 한국어 사용 흐름으로 재구성한 버전입니다. 원문은 `references/dev-wizard/original-en.md`에 보관하며, 출처와 사용 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
+이 스킬은 첨부된 Matt Pocock Skills의 `wizard`을 한국어 사용 흐름으로 재구성한 버전입니다. 원문은 `references/original-en.md`에 보관하며, 출처와 사용 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
 
 ## 한국어 호출
 
 - 간편 호출: `절차안내`만 입력합니다.
 - 자연어: “절차안내 스킬을 적용해 주세요.”
 - 선택형 화면: **절차안내**를 선택합니다.
-- 기술 식별자: `$component-builder`(Codex), `/dev-wizard`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
+- 기술 식별자: `$dev-wizard`(Codex), `/dev-wizard`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
 - 한국어 간편 호출어 `절차안내`는 공백과 특수문자가 없습니다. 해당 단어만 입력하거나 문장 안에 넣어 요청합니다.
 
 ## 원문 절차 따르기
 
-이 스킬의 실제 절차는 `references/dev-wizard/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
+이 스킬의 실제 절차는 `references/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
 
 이 스킬의 영어 원문과 같은 커밋에서 보조 자료를 확인했습니다.
 
@@ -140,8 +174,8 @@ JavaScript 프로젝트면 타입을 빼고 같은 구조로 쓴다.
 
 ---
 
-<!-- 참고 파일: references/dev-wizard/original-en.md -->
-## 📎 참고 파일: `references/dev-wizard/original-en.md`
+<!-- 참고 파일: references/dev-wizard/references/original-en.md -->
+## 📎 참고 파일: `references/dev-wizard/references/original-en.md`
 
 ---
 name: wizard
@@ -298,10 +332,13 @@ body { word-break: keep-all; overflow-wrap: anywhere; }                 /* 한�
 # 저작권 및 이용 약관: component-builder
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
 
-이 스킬은 mattpocock/skills 의 저작물을 포함·재구성했으며, 해당 부분에는 아래 라이선스가 적용됩니다.
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
+
+mattpocock/skills에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 
 ```text
 MIT License

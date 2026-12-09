@@ -1,19 +1,31 @@
-<!-- 원래 `sp-systematic-debugging` 스킬의 본문. 병합되어 `dev-debug`의 참고 파일이 됨 -->
+---
+name: "sp-systematic-debugging"
+description: "체계적디버깅: 추측으로 고치지 않고 재현·원인 추적·수정·재발 방지의 순서로 버그를 해결합니다. 한국어 요청 “체계적디버깅”, “체계적디버깅 스킬”에 적용합니다. 이런 말에도 씁니다: 버그 고쳐줘, 테스트가 실패해, 에러 나, 왜 안 되는지 모르겠어."
+metadata:
+  display-name: "체계적디버깅"
+  category: "development"
+  language: "ko"
+  source-skill: "systematic-debugging"
+  source-package: "superpowers"
+  source-license: "MIT"
+---
 
 # 체계적디버깅
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-systematic-debugging#skills)
 
 ## 역할
 
 추측으로 고치지 않고 재현·원인 추적·수정·재발 방지의 순서로 버그를 해결합니다.
 
-이 스킬은 Jesse Vincent의 Superpowers `systematic-debugging`을 한국어 사용 흐름으로 이식한 버전입니다. 원문은 `references/sp-systematic-debugging/original-en.md`에 보관하며, 출처와 MIT 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
+이 스킬은 Jesse Vincent의 Superpowers `systematic-debugging`을 한국어 사용 흐름으로 이식한 버전입니다. 원문은 `references/original-en.md`에 보관하며, 출처와 MIT 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
 
 ## 한국어 호출
 
 - 간편 호출: `체계적디버깅`만 입력합니다.
 - 자연어: “체계적디버깅 스킬을 적용해 주세요.”
 - 선택형 화면: **체계적디버깅**를 선택합니다.
-- 기술 식별자: `$dev-debug`(Codex), `/sp-systematic-debugging`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
+- 기술 식별자: `$sp-systematic-debugging`(Codex), `/sp-systematic-debugging`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
 
 ## 핵심 원칙
 
@@ -217,10 +229,10 @@
 
 이 스킬의 영어 원문과 같은 커밋에서 보조 자료를 확인했습니다.
 
-- [`references/sp-systematic-debugging/root-cause-tracing.md`](root-cause-tracing.md)
-- [`references/sp-systematic-debugging/defense-in-depth.md`](defense-in-depth.md)
-- [`references/sp-systematic-debugging/condition-based-waiting.md`](condition-based-waiting.md)
-- [`references/sp-systematic-debugging/condition-based-waiting-example.ts`](condition-based-waiting-example.ts)
+- [`references/root-cause-tracing.md`](references/root-cause-tracing.md)
+- [`references/defense-in-depth.md`](references/defense-in-depth.md)
+- [`references/condition-based-waiting.md`](references/condition-based-waiting.md)
+- [`references/condition-based-waiting-example.ts`](references/condition-based-waiting-example.ts)
 
 대기 예제는 조건 대기 문서와 함께 읽습니다. 실제 수정 전에는 재현 및 검증 범위에 맞는 입력을 사용합니다.
 
@@ -232,4 +244,4 @@
 
 ## 원문
 
-영어 원문은 `references/sp-systematic-debugging/original-en.md`에 있습니다. 이 한국어 본문은 원문을 충실히 옮긴 것이며, 뜻이 애매하면 원문을 확인합니다.
+영어 원문은 `references/original-en.md`에 있습니다. 이 한국어 본문은 원문을 충실히 옮긴 것이며, 뜻이 애매하면 원문을 확인합니다.

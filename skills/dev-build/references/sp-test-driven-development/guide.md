@@ -1,19 +1,31 @@
-<!-- 원래 `sp-test-driven-development` 스킬의 본문. 병합되어 `dev-build`의 참고 파일이 됨 -->
+---
+name: "sp-test-driven-development"
+description: "검증우선개발: 실패하는 테스트를 먼저 만든 뒤 최소 구현과 정리를 반복하는 개발 방식을 적용합니다. 한국어 요청 “검증우선개발”, “검증우선개발 스킬”에 적용합니다. 이런 말에도 씁니다: 테스트 먼저, 기능 추가 전에 테스트, TDD."
+metadata:
+  display-name: "검증우선개발"
+  category: "development"
+  language: "ko"
+  source-skill: "test-driven-development"
+  source-package: "superpowers"
+  source-license: "MIT"
+---
 
 # 검증우선개발
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-test-driven-development#skills)
 
 ## 역할
 
 실패하는 테스트를 먼저 만든 뒤 최소 구현과 정리를 반복하는 개발 방식을 적용합니다.
 
-이 스킬은 Jesse Vincent의 Superpowers `test-driven-development`을 한국어 사용 흐름으로 이식한 버전입니다. 원문은 `references/sp-test-driven-development/original-en.md`에 보관하며, 출처와 MIT 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
+이 스킬은 Jesse Vincent의 Superpowers `test-driven-development`을 한국어 사용 흐름으로 이식한 버전입니다. 원문은 `references/original-en.md`에 보관하며, 출처와 MIT 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
 
 ## 한국어 호출
 
 - 간편 호출: `검증우선개발`만 입력합니다.
 - 자연어: “검증우선개발 스킬을 적용해 주세요.”
 - 선택형 화면: **검증우선개발**를 선택합니다.
-- 기술 식별자: `$dev-build`(Codex), `/sp-test-driven-development`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
+- 기술 식별자: `$sp-test-driven-development`(Codex), `/sp-test-driven-development`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
 
 ## 개요
 
@@ -317,10 +329,10 @@ PASS
 
 이 스킬의 영어 원문과 같은 커밋에서 보조 자료를 확인했습니다.
 
-- [`references/sp-test-driven-development/writing-good-tests.md`](writing-good-tests.md)
+- [`references/writing-good-tests.md`](references/writing-good-tests.md)
 
 [같은 버전의 원본 디렉터리](https://github.com/obra/superpowers/tree/b9e75dddec7a384f42ce08532ec17bb1ef5d9459/skills/test-driven-development) · [라이선스](https://github.com/obra/superpowers/blob/b9e75dddec7a384f42ce08532ec17bb1ef5d9459/LICENSE)
 
 ## 원문
 
-영어 원문은 `references/sp-test-driven-development/original-en.md`에 있습니다. 이 한국어 본문은 원문을 충실히 옮긴 것이며, 뜻이 애매하면 원문을 확인합니다.
+영어 원문은 `references/original-en.md`에 있습니다. 이 한국어 본문은 원문을 충실히 옮긴 것이며, 뜻이 애매하면 원문을 확인합니다.

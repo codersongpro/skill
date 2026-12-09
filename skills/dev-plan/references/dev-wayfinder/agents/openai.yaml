@@ -1,0 +1,7 @@
+interface:
+  display_name: "구현계획지도"
+  short_description: "코드를 바꾸기 전에 현재 구조·목적지·결정·검증 방법을 한 장의 구현 계획으로 만듭니다."
+  default_prompt: "구현계획지도 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true

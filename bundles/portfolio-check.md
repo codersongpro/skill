@@ -1,10 +1,12 @@
-<!-- 스킬 번들: portfolio-check | 원본: https://github.com/codersongpro/skill/tree/main/skills/portfolio-check -->
+<!-- 스킬 번들: portfolio-check | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/portfolio-check/SKILL.md -->
 ---
 name: portfolio-check
 description: "포트폴리오: 보유 종목표(증권사 엑셀·CSV)로 평가액·손익·비중, 자산군·섹터·국가·통화·계좌별 쏠림, 집중도, 목표 비중 리밸런싱 주문 수량을 코드로 계산하고, ETF 구성종목을 펼쳐 ETF끼리 겹침과 종목별 실질 보유액까지 본다. '내 포트폴리오 점검', '리밸런싱 몇 주', '기술주에 쏠렸나', 'QQQ랑 SPY 겹치는 거', '애플에 실제로 얼마' 요청이면 호출어가 없어도 이 스킬을 쓴다. 투자 추천은 하지 않는다. 호출어: 포트폴리오, ETF겹침."
 ---
 
 # 포트폴리오점검
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=portfolio-check#skills)
 
 ## 목적
 "느낌상 괜찮은" 포트폴리오를 **숫자로 확인**하고, 목표 비중이 있으면 **몇 주를 사고팔면 되는지**까지 계산한다. 계산은 코드가, 해석과 질문은 AI가 맡는다.
@@ -59,9 +61,16 @@ python scripts/portfolio.py 보유.csv --target 목표비중.csv --limit-one 15 
 
 - **ETF·종목 겹침 분석 (etf-overlap):** `scripts/overlap.py`로 ETF 구성종목을 펼쳐 실질 보유 상위 종목, ETF 쌍별 겹침률, 직접 보유와 ETF 속 중복을 계산한다.
   ```bash
-  python3 scripts/overlap.py examples/sample_etf_holdings.csv --constituents examples/sample_constituents.csv --fx "USD=1400"
+  python3 scripts/overlap.py examples/sample_etf_holdings.csv --constituents examples/sample_constituents.csv
   ```
   자세히: `references/etf-overlap/guide.md`
+
+## 사용 예시와 연결 스킬
+
+> 내 보유 내역을 보고 종목별 집중도를 계산해줘. QQQ와 SPY는 최신 구성종목 자료로 얼마나 겹치는지도 알려줘.
+
+- `dividend-calendar` — 확인된 보유량으로 월별 배당 흐름을 볼 때
+- `overseas-stock-tax` — 실제로 매도한 거래와 취득가·환율을 확인할 때
 
 
 ---
@@ -69,9 +78,14 @@ python scripts/portfolio.py 보유.csv --target 목표비중.csv --limit-one 15 
 <!-- 참고 파일: references/etf-overlap/guide.md -->
 ## 📎 참고 파일: `references/etf-overlap/guide.md`
 
-<!-- 원래 `etf-overlap` 스킬의 본문. 병합되어 `portfolio-check`의 참고 파일이 됨 -->
+---
+name: etf-overlap
+description: "ETF·종목 겹침 분석: 보유한 ETF의 구성종목 파일을 펼쳐(look-through) 실제로 어떤 종목에 얼마가 들어가 있는지, ETF끼리 몇 % 겹치는지, 직접 산 종목과 ETF 속 종목이 중복되는지, 상위 종목·섹터 집중도를 코드로 계산한다. 'S&P500이랑 나스닥100 같이 들어도 돼?', '내 ETF들 겹치는 거 확인', '애플이 실제로 몇 %야?', 'ETF 너무 많이 산 것 같아', '분산 잘 됐는지 봐줘'처럼 호출어가 없어도 ETF 중복·실질 보유 비중 질문이면 이 스킬을 쓴다. 자산군·계좌별 비중과 리밸런싱은 portfolio-check를 쓴다. 호출어: 종목겹침, ETF겹침, /종목겹침."
+---
 
 # ETF·종목 겹침 분석
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=etf-overlap#skills)
 
 ## 목적
 "ETF를 여러 개 샀는데 사실은 같은 종목을 여러 번 산 게 아닐까?"에 숫자로 답한다. 구성종목을 펼쳐 **실질 보유 비중**과 **ETF 간 겹침**을 계산한다. 매수·매도를 권하지 않는다.
@@ -85,7 +99,7 @@ python scripts/overlap.py 보유.csv --constituents 구성종목폴더/ --aliase
 - 보유 파일: `종목명, 평가금액`(또는 `수량, 현재가`). ETF 이름과 개별 종목을 같이 적는다.
 - 구성종목: ① 폴더에 ETF마다 파일 하나(파일 이름 = 보유 파일의 ETF 이름), 또는 ② `ETF, 종목명, 비중` 긴 표 하나. 섹터·국가 열이 있으면 함께 집계한다.
 - 같은 회사가 영문·한글로 다르게 적혀 있으면(예: `애플` ↔ `Apple Inc.`) 별칭 파일 `이름,대표이름`으로 묶는다. 영문 표기 차이(`APPLE INC`, `Apple Inc.`)와 Class A/C는 자동으로 합친다.
-- 예시: `examples/sample_etf_holdings.csv`, `examples/sample_constituents.csv` (비중은 가상)
+- 예시: `examples/sample_holdings.csv`, `examples/sample_constituents.csv` (비중은 가상)
 
 ## 구성종목 파일 받는 곳
 | ETF | 받는 곳 |
@@ -130,6 +144,9 @@ ETF 겹침 표
 - `examples/sample_constituents.csv`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/portfolio-check/examples/sample_constituents.csv
 - `examples/sample_etf_holdings.csv`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/portfolio-check/examples/sample_etf_holdings.csv
 - `examples/sample_holdings.csv`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/portfolio-check/examples/sample_holdings.csv
+- `references/etf-overlap/examples/sample_constituents.csv`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/portfolio-check/references/etf-overlap/examples/sample_constituents.csv
+- `references/etf-overlap/examples/sample_holdings.csv`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/portfolio-check/references/etf-overlap/examples/sample_holdings.csv
+- `references/etf-overlap/scripts/overlap.py`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/portfolio-check/references/etf-overlap/scripts/overlap.py
 - `scripts/overlap.py`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/portfolio-check/scripts/overlap.py
 - `scripts/portfolio.py`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/portfolio-check/scripts/portfolio.py
 
@@ -145,5 +162,8 @@ ETF 겹침 표
 # 저작권 및 이용 약관: portfolio-check
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

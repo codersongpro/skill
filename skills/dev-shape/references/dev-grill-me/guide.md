@@ -1,24 +1,35 @@
-<!-- 원래 `dev-grill-me` 스킬의 본문. 병합되어 `dev-shape`의 참고 파일이 됨 -->
+---
+name: "dev-grill-me"
+description: "아이디어검토: 아이디어·계획·문서를 라운드별 질문으로 집요하게 파고들어 결정을 하나씩 확정합니다. 한국어 요청 “아이디어검토”, “아이디어검토 스킬”, “@아이디어검토”에 적용합니다. 이런 말에도 씁니다: 내 아이디어 검증해줘, 계획 허점 찾아줘, 날카롭게 따져줘."
+metadata:
+  display-name: "아이디어검토"
+  category: "development"
+  language: "ko"
+  source-skill: "grill-me"
+  source-license: "MIT"
+---
 
 # 아이디어검토
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-grill-me#skills)
 
 ## 역할
 
 아이디어·계획·문서를 가정과 위험 중심으로 검토해 더 단단하게 만듭니다.
 
-이 스킬은 첨부된 Matt Pocock Skills의 `grill-me`을 한국어 사용 흐름으로 재구성한 버전입니다. 원문은 `references/dev-grill-me/original-en.md`에 보관하며, 출처와 사용 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
+이 스킬은 첨부된 Matt Pocock Skills의 `grill-me`을 한국어 사용 흐름으로 재구성한 버전입니다. 원문은 `references/original-en.md`에 보관하며, 출처와 사용 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
 
 ## 한국어 호출
 
 - 간편 호출: `아이디어검토`만 입력합니다.
 - 자연어: “아이디어검토 스킬을 적용해 주세요.”
 - 선택형 화면: **아이디어검토**를 선택합니다.
-- 기술 식별자: `$dev-shape`(Codex), `/dev-grill-me`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
+- 기술 식별자: `$dev-grill-me`(Codex), `/dev-grill-me`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
 - 한국어 간편 호출어 `아이디어검토`는 공백과 특수문자가 없습니다. 해당 단어만 입력하거나 문장 안에 넣어 요청합니다.
 
 ## 이 스킬의 원래 동작
 
-원문(`references/dev-grill-me/original-en.md`)은 '결정인터뷰'(dev-shape) 스킬을 부르는 한 줄짜리 진입점이다. 어느 AI에서나 똑같이 쓰도록 그 절차를 아래에 그대로 옮겨 둔다. 아이디어·계획·문서를 받으면 바로 첫 라운드를 시작한다.
+원문(`references/original-en.md`)은 '결정인터뷰'(dev-grilling) 스킬을 부르는 한 줄짜리 진입점이다. 어느 AI에서나 똑같이 쓰도록 그 절차를 아래에 그대로 옮겨 둔다. 아이디어·계획·문서를 받으면 바로 첫 라운드를 시작한다.
 
 ## 개요
 
@@ -68,4 +79,4 @@
 
 ## 원문
 
-영어 원문은 `references/dev-grill-me/original-en.md`에 있습니다. 이 한국어 본문은 원문을 충실히 옮긴 것이며, 뜻이 애매하면 원문을 확인합니다.
+영어 원문은 `references/original-en.md`에 있습니다. 이 한국어 본문은 원문을 충실히 옮긴 것이며, 뜻이 애매하면 원문을 확인합니다.

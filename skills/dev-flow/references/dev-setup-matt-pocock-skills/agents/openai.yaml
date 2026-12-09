@@ -1,0 +1,7 @@
+interface:
+  display_name: "개발스킬설정안내"
+  short_description: "프로젝트에 개발 스킬을 안전하게 설치·연결하기 위한 현재 상태 점검과 설정 절차를 안내합니다."
+  default_prompt: "개발스킬설정안내 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true

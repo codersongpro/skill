@@ -1,10 +1,12 @@
-<!-- 스킬 번들: songpro-munche | 원본: https://github.com/codersongpro/skill/tree/main/skills/songpro-munche -->
+<!-- 스킬 번들: songpro-munche | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-munche/SKILL.md -->
 ---
 name: songpro-munche
 description: "문체: 문서 종류(공문·계획서·보고서·가정통신문·문자·강의 원고·발표 대본·블로그·보도자료 등)에 맞는 문체로 글을 새로 쓰거나 다듬고, AI가 쓴 티와 번역투를 걷어낸다. '이 글 다듬어줘', '공문 문체로 바꿔줘', '보고서체로', 'AI 티 없애줘', '번역투 고쳐', '사람이 쓴 것처럼' 요청이면 호출어가 없어도 이 스킬을 쓴다. 내용·수치는 바꾸지 않는다. 호출어: 문체, 개조식, AI문체제거, 휴머나이저."
 ---
 
 # 문체 스킬
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-munche#skills)
 
 ## 목적
 문서 종류마다 독자가 기대하는 문체가 다르다. 공문은 공문답게, 가정통신문은 학부모가 한 번에 알아듣게, 칼럼은 사람 목소리가 나게 쓴다. 어떤 종류든 마지막에는 AI가 쓴 티를 걷어낸다.
@@ -17,7 +19,7 @@ description: "문체: 문서 종류(공문·계획서·보고서·가정통신�
 
 원문이 있고 문서 종류만 바꾸라는 요청(예: 계획서를 가정통신문으로)도 다듬기로 본다.
 
-문체와 `디자인`을 함께 요청하면 [디자인 스킬](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/ui-ux-design.md)의 문서 절차로 제목·본문·표의 스타일과 인쇄 가독성을 정한다.
+문체와 `디자인`을 함께 요청하면 [디자인 스킬](https://raw.githubusercontent.com/codersongpro/skill/main/skills/ui-ux-design/SKILL.md)의 문서 절차로 제목·본문·표의 스타일과 인쇄 가독성을 정한다.
 
 ## 먼저 파악할 것 (없으면 가정)
 | 항목 | 없을 때 기본 가정 |
@@ -40,9 +42,9 @@ description: "문체: 문서 종류(공문·계획서·보고서·가정통신�
 
 ## 공통 표기
 - 같은 층위 항목은 같은 종결을 쓴다.
-- 공문 항목 기호: `1.` → `가.` → `1)` → `가)` → `(1)` → `(가)` → `①` → `㉮`
-- 내부 보고서·계획서 항목 기호: `□` → `○` → `-` → `·`
-- 사용자 원문이나 기관 양식의 체계가 있으면 그것을 따른다.
+- 공문·운영계획서·사업계획서 항목 기호: `1.` → `가.` → `1)` → `가)` → `(1)` → `(가)` → `①` → `㉮`. 필요한 깊이까지만 쓴다.
+- 내부 보고서 항목 기호: `□` → `○` → `-` → `·`
+- 사용자가 유지하라고 한 서식이나 제출처의 지정 서식이 있으면 그 체계를 따른다. 지정 서식 없이 운영계획서·사업계획서로 다듬을 때는 위 순서에 맞춰 원문의 기호를 정리한다.
 - 날짜 `2026. 9. 15.(화)`, 금액 `금1,500,000원(금일백오십만원)` 표기는 공문·계획서에서만 쓴다. 문자·SNS에서는 `9월 15일(화)`.
 
 ## 출력 형식
@@ -82,7 +84,14 @@ humanize-rules.md는 epoko77-ai/im-not-ai v2.3.2(MIT License, Copyright (c) 2026
 
 ## 함께 들어온 기능
 
-- **AI 문체 제거만 (humanize-korean):** 문체 변환 없이 AI 티·번역투만 걷어 달라고 하면 이 모드만 쓴다. 내용·수치·고유명사는 그대로 두고, 고친 곳 목록을 짧게 붙인다. 자세히: `references/humanize-korean/guide.md`, 점검 표: `references/humanize-korean/templates.md` (원 저작물 MIT, THIRD_PARTY_NOTICES.md)
+- **AI 문체 제거만 (humanize-korean):** 문체 변환 없이 AI 티·번역투만 걷어 달라고 하면 이 모드만 쓴다. 내용·수치·고유명사는 그대로 두고, 고친 곳 목록을 짧게 붙인다. 자세히: `references/humanize-korean/guide.md`, 점검 표: `references/humanize-korean/references/templates.md` (원 저작물 MIT, THIRD_PARTY_NOTICES.md)
+
+## 사용 예시와 연결 스킬
+
+> 이 행사 결과보고서를 핵심 수치를 유지하면서 결재용 개조식으로 바꿔줘.
+
+- `songpro-geomto` — 다듬은 문장의 사실과 근거를 다시 확인할 때
+- `new-hwpx-master` — 완성 문안을 지정된 한글 양식에 넣을 때
 
 
 ---
@@ -94,7 +103,7 @@ humanize-rules.md는 epoko77-ai/im-not-ai v2.3.2(MIT License, Copyright (c) 2026
 
 SKILL.md 1단계에서 문서 종류를 정한 뒤, 해당 항목만 읽는다. 각 항목의 `건너뛸 패턴`은 humanize-rules.md를 적용할 때 예외로 두는 패턴이다. 그 종류의 형식 자체를 무너뜨리는 규칙이라 적용하지 않는다.
 
-사용자 원문이나 기관 양식에 정해진 형식이 있으면 이 가이드보다 그 형식을 먼저 따른다.
+사용자가 유지하라고 한 서식이나 제출처의 지정 서식이 있으면 그 형식을 먼저 따른다.
 
 ---
 
@@ -111,7 +120,8 @@ SKILL.md 1단계에서 문서 종류를 정한 뒤, 해당 항목만 읽는다. 
 
 ### 1-2. 운영계획서·사업계획서
 - 종결: 개조식 `~함/~임` 또는 명사구. 같은 층위 항목은 같은 종결.
-- 항목 기호: `□` → `○` → `-` → `·` (공문에 붙는 계획서는 공문 체계를 따라도 됨)
+- 항목 기호: `1.` → `가.` → `1)` → `가)` → `(1)` → `(가)` → `①` → `㉮`. 필요한 층위까지만 쓰고, 새 상위 항목의 하위 번호는 처음부터 다시 매긴다.
+- 독립 문서와 공문에 붙는 계획서에 같은 순서를 적용한다. 지정 서식이 있으면 해당 서식을 따른다.
 - 기본 뼈대: 목적 → 방침 → 세부 계획(일시·장소·대상·내용) → 역할 분담 → 예산 → 기대효과 → 평가·환류
 - 기대효과는 측정할 수 있는 표현으로 쓴다. `역량 강화` 대신 `참여 교사 30명이 수업 1차시 이상 적용`.
 - 건너뛸 패턴: C-2, C-9, E-1, E-2, F-7(정책동사는 계획서 관용이라 밀집만 줄임)
@@ -233,9 +243,14 @@ SKILL.md 1단계에서 문서 종류를 정한 뒤, 해당 항목만 읽는다. 
 <!-- 참고 파일: references/humanize-korean/guide.md -->
 ## 📎 참고 파일: `references/humanize-korean/guide.md`
 
-<!-- 원래 `humanize-korean` 스킬의 본문. 병합되어 `songpro-munche`의 참고 파일이 됨 -->
+---
+name: "humanize-korean"
+description: "AI가 쓴 한글을 사람이 쓴 글처럼 윤문할 때 사용. 'AI 티 없애줘', '번역투 고쳐', 'AI문체 제거', '사람이 쓴 것처럼', '휴머나이저' 요청이면 호출어가 없어도 쓴다. 내용·수치는 건드리지 않는다."
+---
 
 # Humanize Korean (채팅용 단일 콜 버전)
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=humanize-korean#skills)
 
 출처: epoko77-ai/im-not-ai v2.3.2 (MIT License, Copyright (c) 2026 epoko77-ai). 원본의 quick-rules.md(monolith fast path 룰북)를 채팅 환경에 맞게 옮겼다. 원본의 Python 게이트 스크립트·다중 에이전트 파이프라인은 Claude Code 플러그인에서만 돈다. 여기서는 변경률·게이트 판정을 스스로 추정한다.
 
@@ -364,13 +379,13 @@ SKILL.md 1단계에서 문서 종류를 정한 뒤, 해당 항목만 읽는다. 
 - **D**: S1 잔존 3+ 또는 변경률 50% 초과 → 중단 권고
 ## 참고 파일
 
-- `references/humanize-korean/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+- `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
 
 
 ---
 
-<!-- 참고 파일: references/humanize-korean/templates.md -->
-## 📎 참고 파일: `references/humanize-korean/templates.md`
+<!-- 참고 파일: references/humanize-korean/references/templates.md -->
+## 📎 참고 파일: `references/humanize-korean/references/templates.md`
 
 # Humanize Korean 참고 자료: 출력 템플릿 · 교정 예시 · 점검표
 
@@ -574,10 +589,13 @@ SKILL.md 1단계에서 문서 종류를 정한 뒤, 해당 항목만 읽는다. 
 # 저작권 및 이용 약관: songpro-munche
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
 
-이 스킬은 epoko77-ai/im-not-ai 의 저작물을 포함·재구성했으며, 해당 부분에는 아래 라이선스가 적용됩니다.
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
+
+epoko77-ai/im-not-ai에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 
 ```text
 MIT License

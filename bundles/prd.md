@@ -1,10 +1,12 @@
-<!-- 스킬 번들: prd | 원본: https://github.com/codersongpro/skill/tree/main/skills/prd -->
+<!-- 스킬 번들: prd | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/prd/SKILL.md -->
 ---
 name: prd
 description: "명세(PRD): 앱·웹서비스 아이디어나 막연한 요청을 한 번에 한 질문씩 인터뷰해 문제·사용자·MVP 범위·사용자 이야기·완료 기준이 있는 명세(PRD.md)로 만든다. Cursor·Claude Code·Codex에 넘길 명세, '제품 요구사항 문서', '기획서를 개발 명세로', '사용자 이야기와 완료 기준' 요청이면 호출어가 없어도 이 스킬을 쓴다. 개발 2단계. 호출어: PRD, @PRD, 명세, 구현명세작성."
 ---
 
 # PRD 제작
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=prd#skills)
 
 아이디어를 실제 개발에 필요한 결정과 검증 가능한 요구사항으로 바꿉니다. PRD는 제품 요구사항 문서이며, 이 스킬의 기본 결과물은 개발 도구에 전달할 수 있는 `PRD.md`입니다. 제품을 직접 구현하거나 배포하는 요청으로 확대하지 않습니다.
 
@@ -147,7 +149,28 @@ description: "명세(PRD): 앱·웹서비스 아이디어나 막연한 요청을
 
 - 앞 단계: `dev-shape`(아이디어검토)의 결정 기록이 있으면 먼저 읽고 확정 항목은 다시 묻지 않는다.
 - 저장소에서 작업 중이면 결과를 `docs/spec.md`(또는 `PRD.md`)로 저장하고 다음 단계 `dev-plan`(구현계획)을 안내한다.
-- **빠른 명세 모드:** 이미 결정이 끝났고 개발자용 명세만 필요하면 인터뷰를 건너뛰고 문제 정의·해결안·사용자 이야기·구현 결정·테스트 결정·범위 밖을 바로 쓴다. 자세히: `references/dev-to-spec/guide.md` (영어 원문 `references/dev-to-spec/original-en.md`, MIT)
+- **빠른 명세 모드:** 이미 결정이 끝났고 개발자용 명세만 필요하면 인터뷰를 건너뛰고 문제 정의·해결안·사용자 이야기·구현 결정·테스트 결정·범위 밖을 바로 쓴다. 자세히: `references/dev-to-spec/guide.md` (영어 원문 `references/dev-to-spec/references/original-en.md`, MIT)
+
+## 사용 예시와 연결 스킬
+
+> 합의한 앱 기능을 사용자 스토리, 예외 상황, 완료 기준이 들어간 명세로 정리해줘.
+
+- `dev-shape` — 핵심 범위나 대상 사용자가 아직 정해지지 않았을 때
+- `dev-plan` — 확정된 명세를 파일과 구현 순서로 나눌 때
+
+
+---
+
+<!-- 참고 파일: references/dev-to-spec/agents/openai.yaml -->
+## 📎 참고 파일: `references/dev-to-spec/agents/openai.yaml`
+
+interface:
+  display_name: "구현명세작성"
+  short_description: "모호한 요청을 개발 가능한 문제 정의·해결안·사용자 이야기·검증 기준으로 정리합니다."
+  default_prompt: "구현명세작성 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true
 
 
 ---
@@ -155,29 +178,40 @@ description: "명세(PRD): 앱·웹서비스 아이디어나 막연한 요청을
 <!-- 참고 파일: references/dev-to-spec/guide.md -->
 ## 📎 참고 파일: `references/dev-to-spec/guide.md`
 
-<!-- 원래 `dev-to-spec` 스킬의 본문. 병합되어 `prd`의 참고 파일이 됨 -->
+---
+name: "dev-to-spec"
+description: "구현명세작성: 모호한 요청을 개발 가능한 문제 정의·해결안·사용자 이야기·검증 기준으로 정리합니다. 한국어 요청 “구현명세작성”, “구현명세작성 스킬”, “@구현명세작성”에 적용합니다. 이런 말에도 씁니다: 명세서 써줘, PRD로 정리, 요구사항 문서화, 기획을 스펙으로."
+metadata:
+  display-name: "구현명세작성"
+  category: "development"
+  language: "ko"
+  source-skill: "to-spec"
+  source-license: "MIT"
+---
 
 # 구현명세작성
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-to-spec#skills)
 
 ## 역할
 
 모호한 요청을 개발 가능한 문제 정의·해결안·사용자 이야기·검증 기준으로 정리합니다.
 
-이 스킬은 첨부된 Matt Pocock Skills의 `to-spec`을 한국어 사용 흐름으로 재구성한 버전입니다. 원문은 `references/dev-to-spec/original-en.md`에 보관하며, 출처와 사용 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
+이 스킬은 첨부된 Matt Pocock Skills의 `to-spec`을 한국어 사용 흐름으로 재구성한 버전입니다. 원문은 `references/original-en.md`에 보관하며, 출처와 사용 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
 
 ## 한국어 호출
 
 - 간편 호출: `구현명세작성`만 입력합니다.
 - 자연어: “구현명세작성 스킬을 적용해 주세요.”
 - 선택형 화면: **구현명세작성**를 선택합니다.
-- 기술 식별자: `$prd`(Codex), `/dev-to-spec`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
+- 기술 식별자: `$dev-to-spec`(Codex), `/dev-to-spec`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
 - 한국어 간편 호출어 `구현명세작성`는 공백과 특수문자가 없습니다. 해당 단어만 입력하거나 문장 안에 넣어 요청합니다.
 
 ## 개요
 
 이 스킬은 지금까지의 대화 맥락과 코드베이스 이해를 바탕으로 명세를 만든다. 사용자를 **인터뷰하지 않는다.** 이미 아는 것을 종합하기만 한다.
 
-이슈 트래커와 분류 라벨 정보가 주어져 있어야 한다. 없으면 사용자에게 `개발스킬설정안내`(dev-flow)를 먼저 실행하라고 알린다.
+이슈 트래커와 분류 라벨 정보가 주어져 있어야 한다. 없으면 사용자에게 `개발스킬설정안내`(dev-setup-matt-pocock-skills)를 먼저 실행하라고 알린다.
 
 ## 절차
 
@@ -251,13 +285,13 @@ description: "명세(PRD): 앱·웹서비스 아이디어나 막연한 요청을
 
 ## 원문
 
-영어 원문은 `references/dev-to-spec/original-en.md`에 있습니다. 이 한국어 본문은 원문을 충실히 옮긴 것이며, 뜻이 애매하면 원문을 확인합니다.
+영어 원문은 `references/original-en.md`에 있습니다. 이 한국어 본문은 원문을 충실히 옮긴 것이며, 뜻이 애매하면 원문을 확인합니다.
 
 
 ---
 
-<!-- 참고 파일: references/dev-to-spec/original-en.md -->
-## 📎 참고 파일: `references/dev-to-spec/original-en.md`
+<!-- 참고 파일: references/dev-to-spec/references/original-en.md -->
+## 📎 참고 파일: `references/dev-to-spec/references/original-en.md`
 
 ---
 name: to-spec
@@ -445,10 +479,13 @@ Then 해당 시간은 다른 보호자에게 '마감'으로 보이고, 교사 �
 # 저작권 및 이용 약관: prd
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
 
-이 스킬은 mattpocock/skills 의 저작물을 포함·재구성했으며, 해당 부분에는 아래 라이선스가 적용됩니다.
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
+
+mattpocock/skills에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 
 ```text
 MIT License

@@ -1,4 +1,4 @@
-<!-- 스킬 번들: dev-agent-docs | 원본: https://github.com/codersongpro/skill/tree/main/skills/dev-agent-docs -->
+<!-- 스킬 번들: dev-agent-docs | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-agent-docs/SKILL.md -->
 ---
 name: "dev-agent-docs"
 description: "에이전트문서: 사람과 AI 에이전트가 같은 방식으로 실행할 수 있는 작업 문서(AGENTS.md, CLAUDE.md, 작업 지침)와 새 Agent Skill(SKILL.md)을 설계·작성·검증한다. 'AGENTS.md 써줘', '에이전트가 따라 할 지침', '스킬 만들어줘', 'SKILL.md 작성', '반복 업무를 스킬로' 요청이면 호출어가 없어도 이 스킬을 쓴다. 호출어: 에이전트문서작성, 스킬작성."
@@ -11,6 +11,8 @@ metadata:
 ---
 
 # 에이전트문서·스킬 작성
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-agent-docs#skills)
 
 ## 모드
 
@@ -33,34 +35,26 @@ metadata:
 - 카탈로그 `skills/skill-catalog/SKILL.md` 표에 한 줄 추가 후 `python3 scripts/build.py`.
 - 기존 스킬과 겹치면 새로 만들지 말고 기존 스킬에 모드로 넣는다.
 
+## 사용 예시와 연결 스킬
+
+> 이 저장소의 테스트와 빌드 명령을 확인해서 작업 규칙을 AGENTS.md에 정리해줘.
+
+- `dev-research` — 스킬 명세나 사용하는 도구의 공식 문서를 확인할 때
+- `dev-review` — 작성한 지침이 실제 파일과 실행 흐름에 맞는지 대조할 때
+
 
 ---
 
-<!-- 참고 파일: references/dev-writing-for-agents/SKILL-MECHANICS.md -->
-## 📎 참고 파일: `references/dev-writing-for-agents/SKILL-MECHANICS.md`
+<!-- 참고 파일: references/dev-writing-for-agents/agents/openai.yaml -->
+## 📎 참고 파일: `references/dev-writing-for-agents/agents/openai.yaml`
 
-# Skill mechanics
+interface:
+  display_name: "에이전트문서작성"
+  short_description: "사람과 AI 에이전트가 같은 방식으로 실행할 수 있는 명확한 작업 문서를 작성합니다."
+  default_prompt: "에이전트문서작성 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
 
-The skill-specific branch of [`writing-for-agents`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-agent-docs/references/dev-writing-for-agents/original-en.md): what changes when the document is a skill (frontmatter, the invocation choice, and router skills). Everything else about writing it is the universal reference in `SKILL.md`.
-
-## Invocation
-
-Two choices, trading the two loads:
-
-- A **model-invoked** skill keeps a `description`, so the agent can fire it autonomously, and other skills can reach it. You can still type its name: model-invocation always _includes_ user reach; a description only ever adds agent discovery, never removes the human's. The description is the skill's top-level context pointer, forced to stay loaded at all times: permanent context load in exchange for discoverability. A model-invoked skill whose content is all reference is also one home for shared reference: another skill can invoke it, so reference needed by several skills lives in one place. Mechanics: omit `disable-model-invocation`, and write a model-facing description carrying the trigger branches (the pointer-writing rules in `SKILL.md` apply in full).
-- A **user-invoked** skill strips the description from the agent's reach: only the human typing its name can invoke it, and no other skill can. Zero context load, but it spends cognitive load: you are the index that must remember it exists. Mechanics: set `disable-model-invocation: true`; the `description` becomes human-facing: a one-line summary, trigger lists stripped.
-
-Pick model-invocation only when the agent must reach the skill on its own, or another skill must. If it only ever fires by hand, make it user-invoked and pay no context load.
-
-Shared reference that two user-invoked skills both need can live in neither: with no descriptions, neither can fire the other. Push it to a plain file outside the skill system: external reference any skill can point at.
-
-## Splitting by invocation
-
-The invocation cut of splitting (the sequence cut lives in `SKILL.md`): split off a model-invoked skill when you have a distinct leading word that should trigger it on its own (a trigger word you actually use in your prompts), or another skill must reach it. You pay context load for the new always-loaded description, so that independent reach has to be worth it.
-
-## Router skills
-
-When user-invoked skills multiply past what you can remember, that piled-up cognitive load is cured by a **router skill**: one user-invoked skill that names the others and when to reach for each, so the human has one skill to remember instead of many. It can only hint, never fire them: user-invoked skills have no description, so nothing but the human can reach them.
+policy:
+  allow_implicit_invocation: true
 
 
 ---
@@ -68,31 +62,42 @@ When user-invoked skills multiply past what you can remember, that piled-up cogn
 <!-- 참고 파일: references/dev-writing-for-agents/guide.md -->
 ## 📎 참고 파일: `references/dev-writing-for-agents/guide.md`
 
-<!-- 원래 `dev-writing-for-agents` 스킬의 본문. 병합되어 `dev-agent-docs`의 참고 파일이 됨 -->
+---
+name: "dev-writing-for-agents"
+description: "에이전트문서작성: 사람과 AI 에이전트가 같은 방식으로 실행할 수 있는 명확한 작업 문서를 작성합니다. 한국어 요청 “에이전트문서작성”, “에이전트문서작성 스킬”, “@에이전트문서작성”에 적용합니다. 이런 말에도 씁니다: AGENTS.md 써줘, 에이전트용 지침 작성, CLAUDE.md 정리."
+metadata:
+  display-name: "에이전트문서작성"
+  category: "development"
+  language: "ko"
+  source-skill: "writing-for-agents"
+  source-license: "MIT"
+---
 
 # 에이전트문서작성
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-writing-for-agents#skills)
 
 ## 역할
 
 사람과 AI 에이전트가 같은 방식으로 실행할 수 있는 명확한 작업 문서를 작성합니다.
 
-이 스킬은 첨부된 Matt Pocock Skills의 `writing-for-agents`을 한국어 사용 흐름으로 재구성한 버전입니다. 원문은 `references/dev-writing-for-agents/original-en.md`에 보관하며, 출처와 사용 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
+이 스킬은 첨부된 Matt Pocock Skills의 `writing-for-agents`을 한국어 사용 흐름으로 재구성한 버전입니다. 원문은 `references/original-en.md`에 보관하며, 출처와 사용 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
 
 ## 한국어 호출
 
 - 간편 호출: `에이전트문서작성`만 입력합니다.
 - 자연어: “에이전트문서작성 스킬을 적용해 주세요.”
 - 선택형 화면: **에이전트문서작성**를 선택합니다.
-- 기술 식별자: `$dev-agent-docs`(Codex), `/dev-writing-for-agents`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
+- 기술 식별자: `$dev-writing-for-agents`(Codex), `/dev-writing-for-agents`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
 - 한국어 간편 호출어 `에이전트문서작성`는 공백과 특수문자가 없습니다. 해당 단어만 입력하거나 문장 안에 넣어 요청합니다.
 
 ## 원문 절차 따르기
 
-이 스킬의 실제 절차는 `references/dev-writing-for-agents/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
+이 스킬의 실제 절차는 `references/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
 
 이 스킬의 영어 원문과 같은 커밋에서 보조 자료를 확인했습니다.
 
-- [`references/dev-writing-for-agents/SKILL-MECHANICS.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-agent-docs/references/dev-writing-for-agents/SKILL-MECHANICS.md)
+- [`references/SKILL-MECHANICS.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-agent-docs/references/dev-writing-for-agents/references/SKILL-MECHANICS.md)
 
 [같은 버전의 원본 디렉터리](https://github.com/mattpocock/skills/tree/321658273cb1d20b76026717d027d505790106d4/skills/productivity/writing-for-agents) · [라이선스](https://github.com/mattpocock/skills/blob/321658273cb1d20b76026717d027d505790106d4/LICENSE)
 
@@ -124,8 +129,37 @@ When user-invoked skills multiply past what you can remember, that piled-up cogn
 
 ---
 
-<!-- 참고 파일: references/dev-writing-for-agents/original-en.md -->
-## 📎 참고 파일: `references/dev-writing-for-agents/original-en.md`
+<!-- 참고 파일: references/dev-writing-for-agents/references/SKILL-MECHANICS.md -->
+## 📎 참고 파일: `references/dev-writing-for-agents/references/SKILL-MECHANICS.md`
+
+# Skill mechanics
+
+The skill-specific branch of [`writing-for-agents`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-agent-docs/references/dev-writing-for-agents/references/original-en.md): what changes when the document is a skill (frontmatter, the invocation choice, and router skills). Everything else about writing it is the universal reference in `SKILL.md`.
+
+## Invocation
+
+Two choices, trading the two loads:
+
+- A **model-invoked** skill keeps a `description`, so the agent can fire it autonomously, and other skills can reach it. You can still type its name: model-invocation always _includes_ user reach; a description only ever adds agent discovery, never removes the human's. The description is the skill's top-level context pointer, forced to stay loaded at all times: permanent context load in exchange for discoverability. A model-invoked skill whose content is all reference is also one home for shared reference: another skill can invoke it, so reference needed by several skills lives in one place. Mechanics: omit `disable-model-invocation`, and write a model-facing description carrying the trigger branches (the pointer-writing rules in `SKILL.md` apply in full).
+- A **user-invoked** skill strips the description from the agent's reach: only the human typing its name can invoke it, and no other skill can. Zero context load, but it spends cognitive load: you are the index that must remember it exists. Mechanics: set `disable-model-invocation: true`; the `description` becomes human-facing: a one-line summary, trigger lists stripped.
+
+Pick model-invocation only when the agent must reach the skill on its own, or another skill must. If it only ever fires by hand, make it user-invoked and pay no context load.
+
+Shared reference that two user-invoked skills both need can live in neither: with no descriptions, neither can fire the other. Push it to a plain file outside the skill system: external reference any skill can point at.
+
+## Splitting by invocation
+
+The invocation cut of splitting (the sequence cut lives in `SKILL.md`): split off a model-invoked skill when you have a distinct leading word that should trigger it on its own (a trigger word you actually use in your prompts), or another skill must reach it. You pay context load for the new always-loaded description, so that independent reach has to be worth it.
+
+## Router skills
+
+When user-invoked skills multiply past what you can remember, that piled-up cognitive load is cured by a **router skill**: one user-invoked skill that names the others and when to reach for each, so the human has one skill to remember instead of many. It can only hint, never fire them: user-invoked skills have no description, so nothing but the human can reach them.
+
+
+---
+
+<!-- 참고 파일: references/dev-writing-for-agents/references/original-en.md -->
+## 📎 참고 파일: `references/dev-writing-for-agents/references/original-en.md`
 
 ---
 name: writing-for-agents
@@ -134,7 +168,7 @@ description: Writing documents for agents. Use when creating or editing skills, 
 
 Reference for writing any document an agent consumes: a skill, an `AGENTS.md` / `CLAUDE.md`, a doc reached by a pointer. The packaging differs; the writing does not: the same levers make each one predictable, since the agent takes the same _process_ every run rather than producing the same output.
 
-When the document you're writing is a skill, read [`SKILL-MECHANICS.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-agent-docs/references/dev-writing-for-agents/SKILL-MECHANICS.md) for frontmatter, invocation choice, and router skills.
+When the document you're writing is a skill, read [`SKILL-MECHANICS.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-agent-docs/references/dev-writing-for-agents/references/SKILL-MECHANICS.md) for frontmatter, invocation choice, and router skills.
 
 ## Context pointers
 
@@ -185,7 +219,7 @@ The strongest criteria are both checkable and exhaustive.
 Splitting one document into two spends one of the two loads, so split only when the cut earns it:
 
 - **By sequence**: split a run of steps where the post-completion steps tempt the agent to rush the one in front of it. Keeping them out of view drives more legwork on the current task. Beware the reverse: merging sequences exposes each step's later steps to what follows, inviting premature completion.
-- **By invocation**, skill-specific: see [`SKILL-MECHANICS.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-agent-docs/references/dev-writing-for-agents/SKILL-MECHANICS.md).
+- **By invocation**, skill-specific: see [`SKILL-MECHANICS.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-agent-docs/references/dev-writing-for-agents/references/SKILL-MECHANICS.md).
 
 ## Leading words
 
@@ -212,38 +246,64 @@ You win twice: fewer tokens, and a sharper hook for the agent to hang its thinki
 
 ---
 
+<!-- 참고 파일: references/sp-writing-skills/agents/openai.yaml -->
+## 📎 참고 파일: `references/sp-writing-skills/agents/openai.yaml`
+
+interface:
+  display_name: "스킬작성"
+  short_description: "반복 업무를 안정적으로 처리하는 새 Agent Skill을 설계·작성·검증합니다. 간편 호출어: 스킬작성."
+  default_prompt: "스킬작성 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true
+
+
+---
+
 <!-- 참고 파일: references/sp-writing-skills/guide.md -->
 ## 📎 참고 파일: `references/sp-writing-skills/guide.md`
 
-<!-- 원래 `sp-writing-skills` 스킬의 본문. 병합되어 `dev-agent-docs`의 참고 파일이 됨 -->
+---
+name: "sp-writing-skills"
+description: "스킬작성: 반복 업무를 안정적으로 처리하는 새 Agent Skill을 설계·작성·검증합니다. 한국어 요청 “스킬작성”, “스킬작성 스킬”에 적용합니다. 이런 말에도 씁니다: 스킬 만들어줘, SKILL.md 작성, 새 스킬 설계."
+metadata:
+  display-name: "스킬작성"
+  category: "development"
+  language: "ko"
+  source-skill: "writing-skills"
+  source-package: "superpowers"
+  source-license: "MIT"
+---
 
 # 스킬작성
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-writing-skills#skills)
 
 ## 역할
 
 반복 업무를 안정적으로 처리하는 새 Agent Skill을 설계·작성·검증합니다.
 
-이 스킬은 Jesse Vincent의 Superpowers `writing-skills`을 한국어 사용 흐름으로 이식한 버전입니다. 원문은 `references/sp-writing-skills/original-en.md`에 보관하며, 출처와 MIT 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
+이 스킬은 Jesse Vincent의 Superpowers `writing-skills`을 한국어 사용 흐름으로 이식한 버전입니다. 원문은 `references/original-en.md`에 보관하며, 출처와 MIT 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
 
 ## 한국어 호출
 
 - 간편 호출: `스킬작성`만 입력합니다.
 - 자연어: “스킬작성 스킬을 적용해 주세요.”
 - 선택형 화면: **스킬작성**를 선택합니다.
-- 기술 식별자: `$dev-agent-docs`(Codex), `/sp-writing-skills`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
+- 기술 식별자: `$sp-writing-skills`(Codex), `/sp-writing-skills`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
 
 ## 원문 절차 따르기
 
-이 스킬의 실제 절차는 `references/sp-writing-skills/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
+이 스킬의 실제 절차는 `references/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
 
 이 스킬의 영어 원문과 같은 커밋에서 보조 자료를 확인했습니다.
 
-- [`references/sp-writing-skills/persuasion-principles.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-agent-docs/references/sp-writing-skills/persuasion-principles.md)
-- [`references/sp-writing-skills/testing-skills-with-subagents.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-agent-docs/references/sp-writing-skills/testing-skills-with-subagents.md)
-- [`references/sp-writing-skills/scripts/graphviz-conventions.dot`](references/sp-writing-skills/scripts/graphviz-conventions.dot)
-- [`references/sp-writing-skills/scripts/render-graphs.js`](references/sp-writing-skills/scripts/render-graphs.js)
+- [`references/persuasion-principles.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-agent-docs/references/sp-writing-skills/references/persuasion-principles.md)
+- [`references/testing-skills-with-subagents.md`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-agent-docs/references/sp-writing-skills/references/testing-skills-with-subagents.md)
+- [`scripts/graphviz-conventions.dot`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-agent-docs/references/sp-writing-skills/scripts/graphviz-conventions.dot)
+- [`scripts/render-graphs.js`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-agent-docs/references/sp-writing-skills/scripts/render-graphs.js)
 
-공식 작성 요건은 [Claude 스킬 작성 가이드](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices)와 [Agent Skills 명세](https://agentskills.io/specification)를 확인합니다. Graphviz가 있으면 `node references/sp-writing-skills/scripts/render-graphs.js <그림을 만들 스킬 폴더>`로 도식을 만듭니다. 하위 에이전트 검증은 세션이 지원하고 허용된 경우에만 수행합니다.
+공식 작성 요건은 [Claude 스킬 작성 가이드](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices)와 [Agent Skills 명세](https://agentskills.io/specification)를 확인합니다. Graphviz가 있으면 `node scripts/render-graphs.js <그림을 만들 스킬 폴더>`로 도식을 만듭니다. 하위 에이전트 검증은 세션이 지원하고 허용된 경우에만 수행합니다.
 
 [같은 버전의 원본 디렉터리](https://github.com/obra/superpowers/tree/d238a48f5d6b8f51f822fea17d646cfe177747ee/skills/writing-skills) · [라이선스](https://github.com/obra/superpowers/blob/d238a48f5d6b8f51f822fea17d646cfe177747ee/LICENSE)
 
@@ -275,8 +335,8 @@ You win twice: fewer tokens, and a sharper hook for the agent to hang its thinki
 
 ---
 
-<!-- 참고 파일: references/sp-writing-skills/original-en.md -->
-## 📎 참고 파일: `references/sp-writing-skills/original-en.md`
+<!-- 참고 파일: references/sp-writing-skills/references/original-en.md -->
+## 📎 참고 파일: `references/sp-writing-skills/references/original-en.md`
 
 ---
 name: writing-skills
@@ -864,7 +924,7 @@ Full pressure-scenario runs are the final gate, but they are slow and expensive 
 
 Micro-tests verify wording; they do not replace pressure scenarios for discipline skills.
 
-**Testing methodology:** See [testing-skills-with-subagents.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-agent-docs/references/sp-writing-skills/testing-skills-with-subagents.md) for the complete testing methodology:
+**Testing methodology:** See [testing-skills-with-subagents.md](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-agent-docs/references/sp-writing-skills/references/testing-skills-with-subagents.md) for the complete testing methodology:
 - How to write pressure scenarios
 - Pressure types (time, sunk cost, authority, exhaustion)
 - Plugging holes systematically
@@ -961,8 +1021,8 @@ How future agents find your skill:
 
 ---
 
-<!-- 참고 파일: references/sp-writing-skills/persuasion-principles.md -->
-## 📎 참고 파일: `references/sp-writing-skills/persuasion-principles.md`
+<!-- 참고 파일: references/sp-writing-skills/references/persuasion-principles.md -->
+## 📎 참고 파일: `references/sp-writing-skills/references/persuasion-principles.md`
 
 # Persuasion Principles for Skill Design
 
@@ -1155,183 +1215,8 @@ When designing a skill, ask:
 
 ---
 
-<!-- 참고 파일: references/sp-writing-skills/scripts/render-graphs.js -->
-## 📎 참고 파일: `references/sp-writing-skills/scripts/render-graphs.js`
-
-#!/usr/bin/env node
-
-/**
- * Render graphviz diagrams from a skill's SKILL.md to SVG files.
- *
- * Usage:
- *   ./render-graphs.js <skill-directory>           # Render each diagram separately
- *   ./render-graphs.js <skill-directory> --combine # Combine all into one diagram
- *
- * Extracts all ```dot blocks from SKILL.md and renders to SVG.
- * Useful for helping your human partner visualize the process flows.
- *
- * Requires: graphviz (dot) installed on system
- */
-
-const fs = require('fs');
-const path = require('path');
-const { execSync } = require('child_process');
-
-function extractDotBlocks(markdown) {
-  const blocks = [];
-  const regex = /```dot\n([\s\S]*?)```/g;
-  let match;
-
-  while ((match = regex.exec(markdown)) !== null) {
-    const content = match[1].trim();
-
-    // Extract digraph name
-    const nameMatch = content.match(/digraph\s+(\w+)/);
-    const name = nameMatch ? nameMatch[1] : `graph_${blocks.length + 1}`;
-
-    blocks.push({ name, content });
-  }
-
-  return blocks;
-}
-
-function extractGraphBody(dotContent) {
-  // Extract just the body (nodes and edges) from a digraph
-  const match = dotContent.match(/digraph\s+\w+\s*\{([\s\S]*)\}/);
-  if (!match) return '';
-
-  let body = match[1];
-
-  // Remove rankdir (we'll set it once at the top level)
-  body = body.replace(/^\s*rankdir\s*=\s*\w+\s*;?\s*$/gm, '');
-
-  return body.trim();
-}
-
-function combineGraphs(blocks, skillName) {
-  const bodies = blocks.map((block, i) => {
-    const body = extractGraphBody(block.content);
-    // Wrap each subgraph in a cluster for visual grouping
-    return `  subgraph cluster_${i} {
-    label="${block.name}";
-    ${body.split('\n').map(line => '  ' + line).join('\n')}
-  }`;
-  });
-
-  return `digraph ${skillName}_combined {
-  rankdir=TB;
-  compound=true;
-  newrank=true;
-
-${bodies.join('\n\n')}
-}`;
-}
-
-function renderToSvg(dotContent) {
-  try {
-    return execSync('dot -Tsvg', {
-      input: dotContent,
-      encoding: 'utf-8',
-      maxBuffer: 10 * 1024 * 1024
-    });
-  } catch (err) {
-    console.error('Error running dot:', err.message);
-    if (err.stderr) console.error(err.stderr.toString());
-    return null;
-  }
-}
-
-function main() {
-  const args = process.argv.slice(2);
-  const combine = args.includes('--combine');
-  const skillDirArg = args.find(a => !a.startsWith('--'));
-
-  if (!skillDirArg) {
-    console.error('Usage: render-graphs.js <skill-directory> [--combine]');
-    console.error('');
-    console.error('Options:');
-    console.error('  --combine    Combine all diagrams into one SVG');
-    console.error('');
-    console.error('Example:');
-    console.error('  ./render-graphs.js ../subagent-driven-development');
-    console.error('  ./render-graphs.js ../subagent-driven-development --combine');
-    process.exit(1);
-  }
-
-  const skillDir = path.resolve(skillDirArg);
-  const skillFile = path.join(skillDir, 'SKILL.md');
-  const skillName = path.basename(skillDir).replace(/-/g, '_');
-
-  if (!fs.existsSync(skillFile)) {
-    console.error(`Error: ${skillFile} not found`);
-    process.exit(1);
-  }
-
-  // Check if dot is available
-  try {
-    execSync('which dot', { encoding: 'utf-8' });
-  } catch {
-    console.error('Error: graphviz (dot) not found. Install with:');
-    console.error('  brew install graphviz    # macOS');
-    console.error('  apt install graphviz     # Linux');
-    process.exit(1);
-  }
-
-  const markdown = fs.readFileSync(skillFile, 'utf-8');
-  const blocks = extractDotBlocks(markdown);
-
-  if (blocks.length === 0) {
-    console.log('No ```dot blocks found in', skillFile);
-    process.exit(0);
-  }
-
-  console.log(`Found ${blocks.length} diagram(s) in ${path.basename(skillDir)}/SKILL.md`);
-
-  const outputDir = path.join(skillDir, 'diagrams');
-  if (!fs.existsSync(outputDir)) {
-    fs.mkdirSync(outputDir);
-  }
-
-  if (combine) {
-    // Combine all graphs into one
-    const combined = combineGraphs(blocks, skillName);
-    const svg = renderToSvg(combined);
-    if (svg) {
-      const outputPath = path.join(outputDir, `${skillName}_combined.svg`);
-      fs.writeFileSync(outputPath, svg);
-      console.log(`  Rendered: ${skillName}_combined.svg`);
-
-      // Also write the dot source for debugging
-      const dotPath = path.join(outputDir, `${skillName}_combined.dot`);
-      fs.writeFileSync(dotPath, combined);
-      console.log(`  Source: ${skillName}_combined.dot`);
-    } else {
-      console.error('  Failed to render combined diagram');
-    }
-  } else {
-    // Render each separately
-    for (const block of blocks) {
-      const svg = renderToSvg(block.content);
-      if (svg) {
-        const outputPath = path.join(outputDir, `${block.name}.svg`);
-        fs.writeFileSync(outputPath, svg);
-        console.log(`  Rendered: ${block.name}.svg`);
-      } else {
-        console.error(`  Failed: ${block.name}`);
-      }
-    }
-  }
-
-  console.log(`\nOutput: ${outputDir}/`);
-}
-
-main();
-
-
----
-
-<!-- 참고 파일: references/sp-writing-skills/testing-skills-with-subagents.md -->
-## 📎 참고 파일: `references/sp-writing-skills/testing-skills-with-subagents.md`
+<!-- 참고 파일: references/sp-writing-skills/references/testing-skills-with-subagents.md -->
+## 📎 참고 파일: `references/sp-writing-skills/references/testing-skills-with-subagents.md`
 
 # Testing Skills With Subagents
 
@@ -1721,9 +1606,18 @@ From applying TDD to TDD skill itself (2025-10-03):
 
 ---
 
-## 📎 다운로드용 참고 파일
+## 🧰 실행 코드·예시 파일 (링크)
 
-- [`references/sp-writing-skills/scripts/graphviz-conventions.dot`](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-agent-docs/references/sp-writing-skills/scripts/graphviz-conventions.dot)
+이 스킬의 계산 코드와 예시 데이터는 번들에 넣지 않고 아래 원본 링크로만 둡니다.
+
+- `references/sp-writing-skills/scripts/graphviz-conventions.dot`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-agent-docs/references/sp-writing-skills/scripts/graphviz-conventions.dot
+- `references/sp-writing-skills/scripts/render-graphs.js`: https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-agent-docs/references/sp-writing-skills/scripts/render-graphs.js
+
+쓰는 법
+1. 코드를 실행할 수 있는 환경이면 위 링크에서 파일을 그대로 내려받아 실행합니다. 예: `curl -sLO <링크>` 또는 파이썬 `urllib.request.urlretrieve(<링크>, <파일이름>)`. 본문에 나오는 `scripts/…` 경로는 내려받은 파일 위치로 바꿔 씁니다.
+2. 내려받을 수 없으면 사용자에게 링크를 열어 파일을 첨부해 달라고 요청합니다.
+3. 코드를 쓸 수 없으면 본문의 계산 규칙대로 계산하되, 결과에 '코드로 검증하지 않음'이라고 밝힙니다. 기억에 의존해 코드를 새로 짜서 결과를 확정하지 않습니다.
+4. Claude에 스킬을 설치했다면(zip) 코드가 이미 들어 있으므로 링크를 쓸 필요가 없습니다.
 
 
 ---
@@ -1731,10 +1625,13 @@ From applying TDD to TDD skill itself (2025-10-03):
 # 저작권 및 이용 약관: dev-agent-docs
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
 
-이 스킬은 obra/superpowers 의 저작물을 포함·재구성했으며, 해당 부분에는 아래 라이선스가 적용됩니다.
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
+
+obra/superpowers에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 
 ```text
 MIT License
@@ -1760,7 +1657,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-이 스킬은 mattpocock/skills 의 저작물을 포함·재구성했으며, 해당 부분에는 아래 라이선스가 적용됩니다.
+mattpocock/skills에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 
 ```text
 MIT License

@@ -1,10 +1,12 @@
-<!-- 스킬 번들: songpro-boan | 원본: https://github.com/codersongpro/skill/tree/main/skills/songpro-boan -->
+<!-- 스킬 번들: songpro-boan | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-boan/SKILL.md -->
 ---
 name: songpro-boan
 description: "웹앱·바이브코딩 앱의 보안과 개인정보 위험을 점검한다. API 키 노출(Gemini, OpenAI, Claude 키), 환경변수, 로그인·권한, Firebase 보안 규칙, Supabase RLS, Vercel 배포, Google Apps Script 웹앱 공개 범위, 파일 업로드, 입력 검증, 학생 개인정보 저장·전송, LLM 프롬프트 인젝션·과금 폭탄을 다룬다. '배포 전에 봐줘', '키 노출 괜찮아?', 'GitHub에 올려도 돼?', '학생 데이터 저장해도 돼?'처럼 호출어가 없어도 앱 보안·개인정보 점검 요청이면 이 스킬을 쓴다. 호출어: 보안, /보안."
 ---
 
 # 보안 스킬
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-boan#skills)
 
 ## 목적
 비개발자가 만든 앱이 배포 후 **키 도용, 데이터 유출, 과금 폭탄, 학생 개인정보 노출**로 이어지지 않도록, 실제 코드와 설정에서 위험을 찾아 우선순위대로 고친다.
@@ -77,6 +79,13 @@ description: "웹앱·바이브코딩 앱의 보안과 개인정보 위험을 �
 ## 참고 파일
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+
+## 사용 예시와 연결 스킬
+
+> 이 신청 폼 코드에서 API 키 노출과 불필요한 개인정보 수집이 있는지 점검해줘.
+
+- `dev-review` — 개인정보·권한 검토를 변경 전체의 품질 검토와 함께 할 때
+- `dev-build` — 확인한 위험을 고치고 회귀 테스트를 추가할 때
 
 
 ---
@@ -207,5 +216,8 @@ match /teachers/{uid}/{document=**} {
 # 저작권 및 이용 약관: songpro-boan
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

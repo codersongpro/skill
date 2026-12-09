@@ -5,6 +5,8 @@ description: "학생부: 교사의 관찰·활동 메모를 근거에 충실한 
 
 # 학생부 스킬
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-haksaengbu#skills)
+
 ## 목적
 교사의 관찰 사실을 근거로, 학생의 구체적 행동과 성장이 드러나는 학생부 문장을 만든다. 학생부는 공식 기록이므로 "잘 쓴 문장"보다 "사실에 근거하고 기재요령에 맞는 문장"이 우선이다.
 
@@ -109,4 +111,11 @@ python scripts/check_records.py 문장.txt --limit 1500 --words 학교추가금�
 
 ## 함께 들어온 기능
 
-- **관찰 메모 → 기록 초안 (write-student-observations):** 메모에 없는 사실을 만들지 않고, 메모 한 줄마다 근거가 되는 문장으로 옮긴다. 근거가 약한 부분은 교사에게 추가 관찰을 질문한다. 자세히: `references/write-student-observations/guide.md`, 양식 `references/write-student-observations/templates.md`
+- **관찰 메모 → 기록 초안 (write-student-observations):** 메모에 없는 사실을 만들지 않고, 메모 한 줄마다 근거가 되는 문장으로 옮긴다. 근거가 약한 부분은 교사에게 추가 관찰을 질문한다. 자세히: `references/write-student-observations/guide.md`, 양식 `references/write-student-observations/references/templates.md`
+
+## 사용 예시와 연결 스킬
+
+> 이 과학 탐구 관찰 메모를 보고 학생별 세특 초안을 500바이트 이내로 써줘.
+
+- `performance-assessment` — 루브릭과 수행 기록에서 관찰 근거를 정리할 때
+- `songpro-geomto` — 기재 기준과 과장 표현을 점검할 때

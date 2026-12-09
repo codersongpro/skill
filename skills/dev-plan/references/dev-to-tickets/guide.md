@@ -1,24 +1,35 @@
-<!-- 원래 `dev-to-tickets` 스킬의 본문. 병합되어 `dev-plan`의 참고 파일이 됨 -->
+---
+name: "dev-to-tickets"
+description: "개발티켓분할: 요구사항을 독립적으로 검증 가능한 작은 개발 티켓으로 나눕니다. 한국어 요청 “개발티켓분할”, “개발티켓분할 스킬”, “@개발티켓분할”에 적용합니다. 이런 말에도 씁니다: 이슈로 쪼개줘, 작업 티켓 나눠줘, 할 일 단위로 분할."
+metadata:
+  display-name: "개발티켓분할"
+  category: "development"
+  language: "ko"
+  source-skill: "to-tickets"
+  source-license: "MIT"
+---
 
 # 개발티켓분할
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-to-tickets#skills)
 
 ## 역할
 
 요구사항을 독립적으로 검증 가능한 작은 개발 티켓으로 나눕니다.
 
-이 스킬은 첨부된 Matt Pocock Skills의 `to-tickets`을 한국어 사용 흐름으로 재구성한 버전입니다. 원문은 `references/dev-to-tickets/original-en.md`에 보관하며, 출처와 사용 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
+이 스킬은 첨부된 Matt Pocock Skills의 `to-tickets`을 한국어 사용 흐름으로 재구성한 버전입니다. 원문은 `references/original-en.md`에 보관하며, 출처와 사용 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
 
 ## 한국어 호출
 
 - 간편 호출: `개발티켓분할`만 입력합니다.
 - 자연어: “개발티켓분할 스킬을 적용해 주세요.”
 - 선택형 화면: **개발티켓분할**를 선택합니다.
-- 기술 식별자: `$dev-plan`(Codex), `/dev-to-tickets`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
+- 기술 식별자: `$dev-to-tickets`(Codex), `/dev-to-tickets`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
 - 한국어 간편 호출어 `개발티켓분할`는 공백과 특수문자가 없습니다. 해당 단어만 입력하거나 문장 안에 넣어 요청합니다.
 
 ## 원문 절차 따르기
 
-이 스킬의 실제 절차는 `references/dev-to-tickets/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
+이 스킬의 실제 절차는 `references/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
 
 ## 최소 인터뷰와 입력 검증
 

@@ -5,6 +5,8 @@ description: "학교 시간표(엑셀·CSV)를 코드로 검사해 교사 중복
 
 # 시간표검사
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=timetable-checker#skills)
+
 ## 목적
 시간표 편성·변경 뒤 사람이 눈으로 찾기 어려운 **겹침과 시수 오류**를 코드로 전수 검사하고, 고칠 수 있는 대안을 제안한다.
 
@@ -52,3 +54,10 @@ python scripts/timetable_check.py 시간표.csv --ignore-teacher "담임,협력�
 - 기준 시수를 추측해 채우지 않는다. 학교 교육과정 편제표 값을 받는다.
 
 예시: `examples/sample_timetable.xlsx`(학급별 시트 2개), `examples/sample_hours.csv`
+
+## 사용 예시와 연결 스킬
+
+> 첨부한 시간표에서 교사나 특별실이 같은 시간에 중복 배정된 곳과 시수가 부족한 과목을 찾아줘.
+
+- `build-work-checklist` — 발견한 시간표 오류를 담당자별 수정 목록으로 넘길 때
+- `calendar-ics-maker` — 확정한 일정만 캘린더 파일로 저장할 때

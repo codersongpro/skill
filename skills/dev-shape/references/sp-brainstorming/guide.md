@@ -1,19 +1,31 @@
-<!-- 원래 `sp-brainstorming` 스킬의 본문. 병합되어 `dev-shape`의 참고 파일이 됨 -->
+---
+name: "sp-brainstorming"
+description: "아이디어구체화: 코드를 작성하기 전에 목표·사용자·제약을 질문으로 정리하고 설계안을 합의합니다. 한국어 요청 “아이디어구체화”, “아이디어구체화 스킬”에 적용합니다. 이런 말에도 씁니다: 만들기 전에 아이디어 정리, 기능 설계 같이 하자, 브레인스토밍."
+metadata:
+  display-name: "아이디어구체화"
+  category: "development"
+  language: "ko"
+  source-skill: "brainstorming"
+  source-package: "superpowers"
+  source-license: "MIT"
+---
 
 # 아이디어구체화
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-brainstorming#skills)
 
 ## 역할
 
 코드를 작성하기 전에 목표·사용자·제약을 질문으로 정리하고 설계안을 합의합니다.
 
-이 스킬은 Jesse Vincent의 Superpowers `brainstorming`을 한국어 사용 흐름으로 이식한 버전입니다. 원문은 `references/sp-brainstorming/original-en.md`에 보관하며, 출처와 MIT 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
+이 스킬은 Jesse Vincent의 Superpowers `brainstorming`을 한국어 사용 흐름으로 이식한 버전입니다. 원문은 `references/original-en.md`에 보관하며, 출처와 MIT 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
 
 ## 한국어 호출
 
 - 간편 호출: `아이디어구체화`만 입력합니다.
 - 자연어: “아이디어구체화 스킬을 적용해 주세요.”
 - 선택형 화면: **아이디어구체화**를 선택합니다.
-- 기술 식별자: `$dev-shape`(Codex), `/sp-brainstorming`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
+- 기술 식별자: `$sp-brainstorming`(Codex), `/sp-brainstorming`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
 
 ## 개요
 
@@ -141,7 +153,7 @@
 
 - 확인된 설계(명세)를 `docs/superpowers/specs/YYYY-MM-DD-<주제>-design.md`에 쓴다
   - (사용자가 정한 위치가 있으면 그쪽이 우선)
-- 글을 분명하고 간결하게 쓰는 스킬이 있으면 쓴다(이 저장소에서는 `songpro-munche` 또는 `songpro-munche`)
+- 글을 분명하고 간결하게 쓰는 스킬이 있으면 쓴다(이 저장소에서는 `songpro-munche` 또는 `humanize-korean`)
 - 설계 문서를 git에 커밋한다
 
 **명세 스스로 검토:**
@@ -191,7 +203,7 @@ UI 주제의 질문이 곧 시각적 질문은 아니다. "여기서 '개성'은
 
 이 스킬의 영어 원문과 같은 커밋에서 보조 자료를 확인했습니다.
 
-- [`references/sp-brainstorming/spec-document-reviewer-prompt.md`](spec-document-reviewer-prompt.md)
+- [`references/spec-document-reviewer-prompt.md`](references/spec-document-reviewer-prompt.md)
 
 시각 도우미는 [설치형 visual-companion.md](https://github.com/obra/superpowers/blob/b36e0829c6d0140e93cfef2ca599b1b07d4a7797/skills/brainstorming/visual-companion.md)와 [같은 버전의 실행 도구](https://github.com/obra/superpowers/tree/b36e0829c6d0140e93cfef2ca599b1b07d4a7797/skills/brainstorming/scripts)가 함께 필요합니다. 실행할 수 없는 환경에서는 대화 안에서 저해상도 화면 구조나 비교안을 보여 줍니다.
 
@@ -199,4 +211,4 @@ UI 주제의 질문이 곧 시각적 질문은 아니다. "여기서 '개성'은
 
 ## 원문
 
-영어 원문은 `references/sp-brainstorming/original-en.md`에 있습니다. 이 한국어 본문은 원문을 충실히 옮긴 것이며, 뜻이 애매하면 원문을 확인합니다.
+영어 원문은 `references/original-en.md`에 있습니다. 이 한국어 본문은 원문을 충실히 옮긴 것이며, 뜻이 애매하면 원문을 확인합니다.

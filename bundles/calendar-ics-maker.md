@@ -1,10 +1,12 @@
-<!-- 스킬 번들: calendar-ics-maker | 원본: https://github.com/codersongpro/skill/tree/main/skills/calendar-ics-maker -->
+<!-- 스킬 번들: calendar-ics-maker | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/calendar-ics-maker/SKILL.md -->
 ---
 name: calendar-ics-maker
 description: "학사일정표·가정통신문 일정·학원/가족 일정·연수 일정을 캘린더 파일(.ics)로 바꿔 구글·애플·아웃룩·삼성 캘린더에 한 번에 등록하게 한다. '2026. 3. 2.(월)', '3/16~3/20', '오후 2시~4시'처럼 제각각인 날짜·시간을 코드로 해석하고, 알림(하루 전 등), 기간 일정, 대상별(엄마·아빠·첫째, 학년별) 파일 나누기를 지원한다. '이 일정 캘린더에 넣어줘', '학사일정 구글캘린더로', '가정통신문 일정 등록', '한꺼번에 캘린더 등록', 'ics 만들어줘'처럼 호출어가 없어도 일정을 캘린더로 옮기는 요청이면 이 스킬을 쓴다. 일정 충돌 조정은 coordinate-family-schedule을 쓴다. 호출어: 캘린더변환, /캘린더변환."
 ---
 
 # 캘린더변환
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=calendar-ics-maker#skills)
 
 ## 목적
 일정을 하나씩 캘린더 앱에 입력하는 대신, **파일 하나를 가져오기로 한 번에 등록**한다.
@@ -53,6 +55,13 @@ python scripts/make_ics.py 가족일정.csv --split 대상 --alarm 60 --outdir �
 
 예시: `examples/sample_schedule.csv`
 
+## 사용 예시와 연결 스킬
+
+> 첨부한 학원 시간표를 아이폰 캘린더에 넣을 수 있는 파일로 만들어줘. 매주 같은 수업은 반복 일정으로 등록되게 해줘.
+
+- `coordinate-family-schedule` — 파일을 만들기 전에 가족 일정 충돌을 해결할 때
+- `plan-trip` — 여행에서 확정해둔 일정만 캘린더로 정리할 때
+
 
 ---
 
@@ -75,5 +84,8 @@ python scripts/make_ics.py 가족일정.csv --split 대상 --alarm 60 --outdir �
 # 저작권 및 이용 약관: calendar-ics-maker
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

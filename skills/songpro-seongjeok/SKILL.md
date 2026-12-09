@@ -5,6 +5,8 @@ description: "성적·평가 결과(단원평가, 성취기준 도달도, 수행
 
 # 성적 스킬
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-seongjeok#skills)
+
 ## 목적
 점수를 평가로 끝내지 않고 **다음 2주 동안 할 구체 학습 행동**으로 번역한다.
 
@@ -80,3 +82,10 @@ python scripts/grade_tool.py 성적.csv --cutoffs "A:90,B:80,C:70,D:60" --flag 6
 ## 참고 파일
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+
+## 사용 예시와 연결 스킬
+
+> 이 성적표에서 반 전체가 어려워한 영역을 찾아 2주 보충 계획을 짜줘.
+
+- `item-analysis` — 문항별 오답과 변별도를 더 자세히 살필 때
+- `lesson-design` — 오답 유형에 맞춰 보충 수업을 설계할 때

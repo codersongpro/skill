@@ -1,6 +1,11 @@
-<!-- 원래 `humanize-korean` 스킬의 본문. 병합되어 `songpro-munche`의 참고 파일이 됨 -->
+---
+name: "humanize-korean"
+description: "AI가 쓴 한글을 사람이 쓴 글처럼 윤문할 때 사용. 'AI 티 없애줘', '번역투 고쳐', 'AI문체 제거', '사람이 쓴 것처럼', '휴머나이저' 요청이면 호출어가 없어도 쓴다. 내용·수치는 건드리지 않는다."
+---
 
 # Humanize Korean (채팅용 단일 콜 버전)
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=humanize-korean#skills)
 
 출처: epoko77-ai/im-not-ai v2.3.2 (MIT License, Copyright (c) 2026 epoko77-ai). 원본의 quick-rules.md(monolith fast path 룰북)를 채팅 환경에 맞게 옮겼다. 원본의 Python 게이트 스크립트·다중 에이전트 파이프라인은 Claude Code 플러그인에서만 돈다. 여기서는 변경률·게이트 판정을 스스로 추정한다.
 
@@ -129,4 +134,4 @@
 - **D**: S1 잔존 3+ 또는 변경률 50% 초과 → 중단 권고
 ## 참고 파일
 
-- `references/humanize-korean/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+- `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.

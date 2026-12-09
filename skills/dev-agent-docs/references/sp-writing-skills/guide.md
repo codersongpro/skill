@@ -1,32 +1,44 @@
-<!-- 원래 `sp-writing-skills` 스킬의 본문. 병합되어 `dev-agent-docs`의 참고 파일이 됨 -->
+---
+name: "sp-writing-skills"
+description: "스킬작성: 반복 업무를 안정적으로 처리하는 새 Agent Skill을 설계·작성·검증합니다. 한국어 요청 “스킬작성”, “스킬작성 스킬”에 적용합니다. 이런 말에도 씁니다: 스킬 만들어줘, SKILL.md 작성, 새 스킬 설계."
+metadata:
+  display-name: "스킬작성"
+  category: "development"
+  language: "ko"
+  source-skill: "writing-skills"
+  source-package: "superpowers"
+  source-license: "MIT"
+---
 
 # 스킬작성
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-writing-skills#skills)
 
 ## 역할
 
 반복 업무를 안정적으로 처리하는 새 Agent Skill을 설계·작성·검증합니다.
 
-이 스킬은 Jesse Vincent의 Superpowers `writing-skills`을 한국어 사용 흐름으로 이식한 버전입니다. 원문은 `references/sp-writing-skills/original-en.md`에 보관하며, 출처와 MIT 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
+이 스킬은 Jesse Vincent의 Superpowers `writing-skills`을 한국어 사용 흐름으로 이식한 버전입니다. 원문은 `references/original-en.md`에 보관하며, 출처와 MIT 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
 
 ## 한국어 호출
 
 - 간편 호출: `스킬작성`만 입력합니다.
 - 자연어: “스킬작성 스킬을 적용해 주세요.”
 - 선택형 화면: **스킬작성**를 선택합니다.
-- 기술 식별자: `$dev-agent-docs`(Codex), `/sp-writing-skills`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
+- 기술 식별자: `$sp-writing-skills`(Codex), `/sp-writing-skills`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
 
 ## 원문 절차 따르기
 
-이 스킬의 실제 절차는 `references/sp-writing-skills/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
+이 스킬의 실제 절차는 `references/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
 
 이 스킬의 영어 원문과 같은 커밋에서 보조 자료를 확인했습니다.
 
-- [`references/sp-writing-skills/persuasion-principles.md`](persuasion-principles.md)
-- [`references/sp-writing-skills/testing-skills-with-subagents.md`](testing-skills-with-subagents.md)
-- [`references/sp-writing-skills/scripts/graphviz-conventions.dot`](references/sp-writing-skills/scripts/graphviz-conventions.dot)
-- [`references/sp-writing-skills/scripts/render-graphs.js`](references/sp-writing-skills/scripts/render-graphs.js)
+- [`references/persuasion-principles.md`](references/persuasion-principles.md)
+- [`references/testing-skills-with-subagents.md`](references/testing-skills-with-subagents.md)
+- [`scripts/graphviz-conventions.dot`](scripts/graphviz-conventions.dot)
+- [`scripts/render-graphs.js`](scripts/render-graphs.js)
 
-공식 작성 요건은 [Claude 스킬 작성 가이드](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices)와 [Agent Skills 명세](https://agentskills.io/specification)를 확인합니다. Graphviz가 있으면 `node references/sp-writing-skills/scripts/render-graphs.js <그림을 만들 스킬 폴더>`로 도식을 만듭니다. 하위 에이전트 검증은 세션이 지원하고 허용된 경우에만 수행합니다.
+공식 작성 요건은 [Claude 스킬 작성 가이드](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices)와 [Agent Skills 명세](https://agentskills.io/specification)를 확인합니다. Graphviz가 있으면 `node scripts/render-graphs.js <그림을 만들 스킬 폴더>`로 도식을 만듭니다. 하위 에이전트 검증은 세션이 지원하고 허용된 경우에만 수행합니다.
 
 [같은 버전의 원본 디렉터리](https://github.com/obra/superpowers/tree/d238a48f5d6b8f51f822fea17d646cfe177747ee/skills/writing-skills) · [라이선스](https://github.com/obra/superpowers/blob/d238a48f5d6b8f51f822fea17d646cfe177747ee/LICENSE)
 

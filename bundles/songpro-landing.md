@@ -1,10 +1,12 @@
-<!-- 스킬 번들: songpro-landing | 원본: https://github.com/codersongpro/skill/tree/main/skills/songpro-landing -->
+<!-- 스킬 번들: songpro-landing | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-landing/SKILL.md -->
 ---
 name: songpro-landing
 description: "랜딩페이지 제작: 직접 만든 앱·도구, 연수·행사·공모전 소개 페이지를 그 프로젝트에 맞춰 만든다. 정해진 테마 없이 대상·분위기·앱 화면을 보고 가장 어울리는 디자인을 에이전트가 직접 고르고, 폰트도 그에 맞게 고른다. 호출어: 랜딩페이지 제작, /랜딩페이지 제작."
 ---
 
 # 송프로 랜딩페이지 제작
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-landing#skills)
 
 송프로가 만든 앱이나 기획한 행사를 한 페이지로 소개한다. 페이지 디자인은 정해진 틀 하나로 찍어내지 않는다. 소개하는 대상, 보는 사람, 실제 앱 화면을 보고 가장 어울리는 디자인을 매번 새로 정한다. 예시는 참고만 하고 그대로 따르지 않는다.
 
@@ -74,7 +76,7 @@ description: "랜딩페이지 제작: 직접 만든 앱·도구, 연수·행사�
 
 ## 2. 디자인 고르기
 
-사용자가 `디자인`을 함께 지정하면 [디자인 스킬](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/ui-ux-design.md)에서 테마를 고르고 아래 랜딩 제작 절차에 적용한다.
+사용자가 `디자인`을 함께 지정하면 [디자인 스킬](https://raw.githubusercontent.com/codersongpro/skill/main/skills/ui-ux-design/SKILL.md)에서 테마를 고르고 아래 랜딩 제작 절차에 적용한다.
 
 테마를 미리 정해 두지 않는다. 아래 순서로 이 프로젝트에 가장 어울리는 디자인을 에이전트가 직접 정한다.
 
@@ -131,7 +133,7 @@ description: "랜딩페이지 제작: 직접 만든 앱·도구, 연수·행사�
 송동석 (Songpro / Dustin)
 AI Product Builder · Educator · Data Analyst
 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro). CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요
+© 2026 송동석 (Songpro). 원본·수정본 공유 및 유료 연수 이용은 제작자 사전 허락 필요. 문의 diungst.me@gmail.com
 ```
 
 ## 5. 확인
@@ -160,6 +162,13 @@ Playwright가 없으면 `npm i -D playwright && npx playwright install chromium`
 - 자기 도메인에 올린다고 하면 index.html 파일로 준다. 폰트를 내려받아 썼으면 `fonts/` 폴더까지 zip으로 묶는다. Vercel 배포를 원하면 그 순서까지 안내한다
 - 수정 요청이 오면 해당 섹션만 고친다. 전체를 다시 쓰지 않는다
 - 사용자가 결과 디자인이 마음에 든다고 하면 `references/design-examples.md`에 예시로 추가하자고 제안한다
+
+## 사용 예시와 연결 스킬
+
+> 독서기록 앱을 소개하는 랜딩페이지를 만들어줘. 앱의 기능과 실제로 쓰는 장면을 보여 주고 시작 버튼도 넣어줘.
+
+- `ui-ux-design` — 앱 화면과 소개 페이지에 어울리는 스타일을 연결할 때
+- `critique` — 첫 화면의 가치 제안과 근거가 설득력 있는지 반박해 볼 때
 
 
 ---
@@ -455,7 +464,7 @@ Keep the tone conversational: plain verbs, sentence case, no filler, with tone m
 
 # 포함된 자료의 출처와 라이선스
 
-- songpro-munche.md: epoko77-ai/im-not-ai v2.3.2를 채팅용으로 옮긴 것. MIT License, Copyright (c) 2026 epoko77-ai (MIT-humanize-korean.txt 참고)
+- humanize-korean.md: epoko77-ai/im-not-ai v2.3.2를 채팅용으로 옮긴 것. MIT License, Copyright (c) 2026 epoko77-ai (MIT-humanize-korean.txt 참고)
 - frontend-design.md, theme-factory.md, themes/: Anthropic 예제 스킬. Apache License 2.0 (Apache-2.0.txt 참고)
 - security-check.md, SKILL.md: 송동석(Songpro)
 
@@ -885,10 +894,13 @@ Tech startups, software launches, innovation showcases, AI/ML presentations, dig
 # 저작권 및 이용 약관: songpro-landing
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
 
-이 스킬은 epoko77-ai/im-not-ai 의 저작물을 포함·재구성했으며, 해당 부분에는 아래 라이선스가 적용됩니다.
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
+
+epoko77-ai/im-not-ai에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 
 ```text
 MIT License
@@ -914,7 +926,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-이 스킬은 Anthropic 예제 스킬(frontend-design, theme-factory) 의 저작물을 포함·재구성했으며, 해당 부분에는 아래 라이선스가 적용됩니다.
+Anthropic 예제 스킬(frontend-design, theme-factory)에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 
 ```text
 Apache License

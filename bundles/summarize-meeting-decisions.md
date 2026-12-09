@@ -1,4 +1,4 @@
-<!-- 스킬 번들: summarize-meeting-decisions | 원본: https://github.com/codersongpro/skill/tree/main/skills/summarize-meeting-decisions -->
+<!-- 스킬 번들: summarize-meeting-decisions | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/summarize-meeting-decisions/SKILL.md -->
 ---
 name: "summarize-meeting-decisions"
 description: "회의결정정리: 회의 메모·녹취에서 실제 결정과 미결 안건·담당 업무를 구분할 때 사용합니다. 간편 호출어: 회의결정정리."
@@ -10,6 +10,8 @@ metadata:
 ---
 
 # 회의결정정리
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=summarize-meeting-decisions#skills)
 
 ## 간편 한국어 호출
 
@@ -94,6 +96,13 @@ metadata:
 ## 참고 파일
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+
+## 사용 예시와 연결 스킬
+
+> 이 회의 메모에서 확정한 일과 미결 사항을 나누고 담당자와 기한을 표시해줘.
+
+- `build-work-checklist` — 확정한 일을 실행 순서와 완료 기준으로 옮길 때
+- `songpro-maengnak` — 새 대화나 다음 담당자에게 결정 배경을 넘길 때
 
 
 ---
@@ -221,5 +230,8 @@ policy:
 # 저작권 및 이용 약관: summarize-meeting-decisions
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

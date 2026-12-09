@@ -1,0 +1,7 @@
+interface:
+  display_name: "예약전략"
+  short_description: "예약전략: 여행·식당·공연·진료 등의 예약 오픈 시점·자격·준비·대안을 정리할 때 사용합니다. 간편 호출어: 예약전략."
+  default_prompt: "예약전략 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true

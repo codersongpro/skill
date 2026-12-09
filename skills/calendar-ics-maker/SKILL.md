@@ -5,6 +5,8 @@ description: "학사일정표·가정통신문 일정·학원/가족 일정·연
 
 # 캘린더변환
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=calendar-ics-maker#skills)
+
 ## 목적
 일정을 하나씩 캘린더 앱에 입력하는 대신, **파일 하나를 가져오기로 한 번에 등록**한다.
 
@@ -51,3 +53,10 @@ python scripts/make_ics.py 가족일정.csv --split 대상 --alarm 60 --outdir �
 - 학생 이름·연락처를 일정 제목에 넣지 않는다(공유 캘린더에 노출될 수 있음).
 
 예시: `examples/sample_schedule.csv`
+
+## 사용 예시와 연결 스킬
+
+> 첨부한 학원 시간표를 아이폰 캘린더에 넣을 수 있는 파일로 만들어줘. 매주 같은 수업은 반복 일정으로 등록되게 해줘.
+
+- `coordinate-family-schedule` — 파일을 만들기 전에 가족 일정 충돌을 해결할 때
+- `plan-trip` — 여행에서 확정해둔 일정만 캘린더로 정리할 때

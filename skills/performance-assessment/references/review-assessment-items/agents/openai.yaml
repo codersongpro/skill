@@ -1,0 +1,7 @@
+interface:
+  display_name: "평가문항검수"
+  short_description: "평가문항검수: 이미 만든 평가문항의 정답·표현·조건·채점 기준을 검토할 때 사용합니다. 간편 호출어: 평가문항검수."
+  default_prompt: "평가문항검수 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true

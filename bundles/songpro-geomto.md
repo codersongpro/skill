@@ -1,10 +1,12 @@
-<!-- 스킬 번들: songpro-geomto | 원본: https://github.com/codersongpro/skill/tree/main/skills/songpro-geomto -->
+<!-- 스킬 번들: songpro-geomto | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-geomto/SKILL.md -->
 ---
 name: songpro-geomto
 description: "교육 자료·보고서·상담자료·입시/진로 자료·안내문·연수자료를 사실성, 논리, 누락, 위험 표현 기준으로 검토하고 위치별 수정안을 제시한다. '검토해줘', '틀린 데 없나 봐줘', '할루시네이션 찾아줘', '제출 전 점검', '팩트체크'처럼 호출어가 없어도 완성된 초안의 오류·빈틈 점검 요청이면 이 스킬을 쓴다. 문장 표현만 다듬는 요청은 songpro-munche를 쓴다. 호출어: 검토, 자료검토, 팩트체크, /검토."
 ---
 
 # 검토 스킬
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-geomto#skills)
 
 ## 목적
 초안을 제출·배포하기 전에 **틀린 것, 빠진 것, 오해를 부를 것**을 찾아 위치와 대체 문장으로 알려 준다. 칭찬이나 총평보다 발견한 문제의 정확도가 핵심이다.
@@ -71,6 +73,13 @@ description: "교육 자료·보고서·상담자료·입시/진로 자료·안�
 ## 참고 파일
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+
+## 사용 예시와 연결 스킬
+
+> 이 안내문의 행사 날짜, 장소, 신청 방법이 원본 공문과 맞는지 확인해줘.
+
+- `songpro-munche` — 확인된 내용을 독자가 이해하기 쉬운 문장으로 고칠 때
+- `expert-mode` — 공식 근거와 적용 시점을 독립적으로 대조할 때
 
 
 ---
@@ -154,5 +163,8 @@ description: "교육 자료·보고서·상담자료·입시/진로 자료·안�
 # 저작권 및 이용 약관: songpro-geomto
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

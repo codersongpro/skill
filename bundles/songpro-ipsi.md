@@ -1,10 +1,12 @@
-<!-- 스킬 번들: songpro-ipsi | 원본: https://github.com/codersongpro/skill/tree/main/skills/songpro-ipsi -->
+<!-- 스킬 번들: songpro-ipsi | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-ipsi/SKILL.md -->
 ---
 name: songpro-ipsi
 description: "학생의 성적·학생부·진로 희망을 바탕으로 고입·대입 지원 전략과 상담 자료를 만든다. 전형별 준비도, 강점·약점·위험 요소, 기간별 보완 전략, 대안 경로, 학부모 상담 문장을 정리한다. '어느 전형이 유리해', '이 성적으로 지원 전략', '특목고·자사고·일반고 고민', '학종 준비', '입시 상담자료'처럼 호출어가 없어도 진학 전략 요청이면 이 스킬을 쓴다. 호출어: 입시, /입시."
 ---
 
 # 입시 스킬
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-ipsi#skills)
 
 ## 목적
 "갈 수 있다/없다"를 판정하는 것이 아니라, **지금 위치에서 무엇을 보완하면 선택지가 넓어지는지**를 근거와 함께 보여 준다.
@@ -68,6 +70,13 @@ description: "학생의 성적·학생부·진로 희망을 바탕으로 고입�
 ## 참고 파일
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+
+## 사용 예시와 연결 스킬
+
+> 과학고와 일반고를 고민하는 학생의 선택 기준과 상담 질문을 정리해줘.
+
+- `songpro-jinro` — 학생의 흥미와 강점부터 탐색할 때
+- `expert-mode` — 최신 전형 요건을 학교의 공식 모집요강과 대조할 때
 
 
 ---
@@ -151,5 +160,8 @@ description: "학생의 성적·학생부·진로 희망을 바탕으로 고입�
 # 저작권 및 이용 약관: songpro-ipsi
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

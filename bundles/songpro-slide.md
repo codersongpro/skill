@@ -1,10 +1,12 @@
-<!-- 스킬 번들: songpro-slide | 원본: https://github.com/codersongpro/skill/tree/main/skills/songpro-slide -->
+<!-- 스킬 번들: songpro-slide | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-slide/SKILL.md -->
 ---
 name: "songpro-slide"
 description: "슬라이드제작: 원고·메모, 주제와 연수 조건, 기존 슬라이드 캡처를 반복 없이 간결하고 AI 문체 없는 Claude 슬라이드로 만들 때 사용합니다. Canva 제작 요청은 canva-create를 씁니다."
 ---
 
 # 슬라이드제작
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-slide#skills)
 
 호출어: `슬라이드제작`, `/슬라이드`. 연수·수업·발표용 슬라이드를 Claude 슬라이드(Slides 아티팩트)로 바로 만듭니다. Canva로 만들어 달라는 요청이면 canva-create(강의원고제작)를 씁니다.
 
@@ -28,7 +30,7 @@ description: "슬라이드제작: 원고·메모, 주제와 연수 조건, 기�
 
 ## 3. 디자인
 
-사용자가 `디자인`을 함께 지정하면 [디자인 스킬](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/ui-ux-design.md)의 슬라이드 절차로 테마, 마스터와 시각 위계를 정한다.
+사용자가 `디자인`을 함께 지정하면 [디자인 스킬](https://raw.githubusercontent.com/codersongpro/skill/main/skills/ui-ux-design/SKILL.md)의 슬라이드 절차로 테마, 마스터와 시각 위계를 정한다.
 
 주제에 맞춰 매번 고릅니다. 6장 이상이면 목차와 함께 한 줄로 제안하고, 5장 이하면 고른 방향을 결과 안내에 한 줄로 밝힙니다.
 
@@ -125,6 +127,13 @@ description: "슬라이드제작: 원고·메모, 주제와 연수 조건, 기�
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
 
+## 사용 예시와 연결 스킬
+
+> 이 연수 원고를 발표 자료 5장으로 만들어줘. 한 장에는 핵심 메시지 하나만 담아줘.
+
+- `ui-ux-design` — 제목, 차트, 본문의 시각적 위계를 잡을 때
+- `canva-create` — 발표 파일을 Canva에서 만들거나 다듬어야 할 때
+
 
 ---
 
@@ -202,5 +211,8 @@ Slides 아티팩트가 없는 ChatGPT·Gemini에서는 아래 순서로 대체�
 # 저작권 및 이용 약관: songpro-slide
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

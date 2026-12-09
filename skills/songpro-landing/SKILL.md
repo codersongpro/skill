@@ -5,6 +5,8 @@ description: "랜딩페이지 제작: 직접 만든 앱·도구, 연수·행사�
 
 # 송프로 랜딩페이지 제작
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-landing#skills)
+
 송프로가 만든 앱이나 기획한 행사를 한 페이지로 소개한다. 페이지 디자인은 정해진 틀 하나로 찍어내지 않는다. 소개하는 대상, 보는 사람, 실제 앱 화면을 보고 가장 어울리는 디자인을 매번 새로 정한다. 예시는 참고만 하고 그대로 따르지 않는다.
 
 ## 글씨·문체 원칙 (모든 단계에 적용)
@@ -73,7 +75,7 @@ description: "랜딩페이지 제작: 직접 만든 앱·도구, 연수·행사�
 
 ## 2. 디자인 고르기
 
-사용자가 `디자인`을 함께 지정하면 [디자인 스킬](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/ui-ux-design.md)에서 테마를 고르고 아래 랜딩 제작 절차에 적용한다.
+사용자가 `디자인`을 함께 지정하면 [디자인 스킬](https://raw.githubusercontent.com/codersongpro/skill/main/skills/ui-ux-design/SKILL.md)에서 테마를 고르고 아래 랜딩 제작 절차에 적용한다.
 
 테마를 미리 정해 두지 않는다. 아래 순서로 이 프로젝트에 가장 어울리는 디자인을 에이전트가 직접 정한다.
 
@@ -130,7 +132,7 @@ description: "랜딩페이지 제작: 직접 만든 앱·도구, 연수·행사�
 송동석 (Songpro / Dustin)
 AI Product Builder · Educator · Data Analyst
 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro). CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요
+© 2026 송동석 (Songpro). 원본·수정본 공유 및 유료 연수 이용은 제작자 사전 허락 필요. 문의 diungst.me@gmail.com
 ```
 
 ## 5. 확인
@@ -159,3 +161,10 @@ Playwright가 없으면 `npm i -D playwright && npx playwright install chromium`
 - 자기 도메인에 올린다고 하면 index.html 파일로 준다. 폰트를 내려받아 썼으면 `fonts/` 폴더까지 zip으로 묶는다. Vercel 배포를 원하면 그 순서까지 안내한다
 - 수정 요청이 오면 해당 섹션만 고친다. 전체를 다시 쓰지 않는다
 - 사용자가 결과 디자인이 마음에 든다고 하면 `references/design-examples.md`에 예시로 추가하자고 제안한다
+
+## 사용 예시와 연결 스킬
+
+> 독서기록 앱을 소개하는 랜딩페이지를 만들어줘. 앱의 기능과 실제로 쓰는 장면을 보여 주고 시작 버튼도 넣어줘.
+
+- `ui-ux-design` — 앱 화면과 소개 페이지에 어울리는 스타일을 연결할 때
+- `critique` — 첫 화면의 가치 제안과 근거가 설득력 있는지 반박해 볼 때

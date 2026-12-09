@@ -1,4 +1,4 @@
-<!-- 스킬 번들: decide-purchase | 원본: https://github.com/codersongpro/skill/tree/main/skills/decide-purchase -->
+<!-- 스킬 번들: decide-purchase | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/decide-purchase/SKILL.md -->
 ---
 name: "decide-purchase"
 description: "구매판단: 살지·미룰지·빌릴지를 사용 빈도와 총비용으로 판단하고, 살 때는 쇼핑몰별 배송비·쿠폰·묶음 용량을 반영해 실제 결제액과 단가를 비교한다. '살까 말까', '사는 게 나아 빌리는 게 나아', '어디가 더 싸', '리터당 뭐가 싸' 요청이면 호출어가 없어도 이 스킬을 쓴다. 호출어: 구매결정, 최저가판단."
@@ -10,6 +10,8 @@ metadata:
 ---
 
 # 구매결정
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=decide-purchase#skills)
 
 ## 간편 한국어 호출
 
@@ -98,6 +100,13 @@ metadata:
 
 - **최저가 판단 (compare-total-prices):** 같은 제품 후보마다 결제액(가격+배송비−할인), 단위 가격(100g·1L·1개당), 조건(최소 금액·회원 전용)을 표로 비교한다. 자세히: `references/compare-total-prices/guide.md`
 
+## 사용 예시와 연결 스킬
+
+> 주말에만 쓸 카메라야. 배송비까지 포함해 사는 비용과 빌리는 비용을 비교하고 어느 쪽이 나은지 알려줘.
+
+- `loan-savings-calculator` — 할부나 대출의 실제 이자 비용을 비교할 때
+- `prepare-secondhand-sale` — 새 제품을 들이기 전 기존 제품을 판매할 때
+
 
 ---
 
@@ -155,6 +164,20 @@ policy:
 
 ---
 
+<!-- 참고 파일: references/compare-total-prices/agents/openai.yaml -->
+## 📎 참고 파일: `references/compare-total-prices/agents/openai.yaml`
+
+interface:
+  display_name: "최저가판단"
+  short_description: "최저가판단: 동일 제품 후보의 배송비·할인 조건·용량을 반영해 결제액과 단가를 비교할 때 사용합니다. 간편 호출어: 최저가판단."
+  default_prompt: "최저가판단 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true
+
+
+---
+
 <!-- 참고 파일: references/compare-total-prices/examples.md -->
 ## 📎 참고 파일: `references/compare-total-prices/examples.md`
 
@@ -198,9 +221,19 @@ policy:
 <!-- 참고 파일: references/compare-total-prices/guide.md -->
 ## 📎 참고 파일: `references/compare-total-prices/guide.md`
 
-<!-- 원래 `compare-total-prices` 스킬의 본문. 병합되어 `decide-purchase`의 참고 파일이 됨 -->
+---
+name: "compare-total-prices"
+description: "최저가판단: 동일 제품 후보의 배송비·할인 조건·용량을 반영해 결제액과 단가를 비교할 때 사용합니다. 간편 호출어: 최저가판단."
+metadata:
+  display-name: "최저가판단"
+  category: "daily"
+  version: "1.0.0"
+  language: "ko"
+---
 
 # 최저가판단
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=compare-total-prices#skills)
 
 ## 간편 한국어 호출
 
@@ -215,7 +248,7 @@ policy:
 ## 트리거·호출 예시
 
 - 자연어: “최저가판단 스킬을 적용해 주세요.”
-- 등록된 스킬 선택이 가능한 환경: `$decide-purchase`를 선택하고 자료를 입력합니다.
+- 등록된 스킬 선택이 가능한 환경: `$compare-total-prices`를 선택하고 자료를 입력합니다.
 - 연수용 별칭: `@최저가판단`. 한글 별칭만 입력해 자동 등록되는 것은 아닙니다. 파일을 읽히거나 등록된 목록에서 실제 스킬을 선택해야 합니다.
 - 설치 없이: 이 `SKILL.md` 전체를 첨부·붙여넣고 “이 지침을 적용해 아래 요청을 처리해 주세요”라고 요청합니다.
 
@@ -279,17 +312,17 @@ policy:
 검색 없이 아래 가상 가격을 비교해 주세요. 동일 일반 세제입니다. A: 1L 2개, 상품 합계 18000원, 배송 3000원, 사용 가능한 즉시쿠폰 2000원. B: 1.5L 2개, 상품 합계 24900원, 무료배송, 특정 카드 사후환급 3000원인데 저는 그 카드가 없습니다. 100mL 단가도 알려 주세요.
 ```
 
-다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/compare-total-prices/examples.md)를 참조합니다.
+다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/decide-purchase/references/compare-total-prices/examples.md)를 참조합니다.
 
 ## 참고 파일
 
-- `references/compare-total-prices/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+- `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
 
 
 ---
 
-<!-- 참고 파일: references/compare-total-prices/templates.md -->
-## 📎 참고 파일: `references/compare-total-prices/templates.md`
+<!-- 참고 파일: references/compare-total-prices/references/templates.md -->
+## 📎 참고 파일: `references/compare-total-prices/references/templates.md`
 
 # 최저가판단 참고 자료: 템플릿 · 계산식 · 예시
 
@@ -408,5 +441,8 @@ A몰 실결제액: 27,000 + 3,000 − 2,000 = 28,000
 # 저작권 및 이용 약관: decide-purchase
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

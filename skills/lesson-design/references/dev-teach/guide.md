@@ -1,31 +1,42 @@
-<!-- 원래 `dev-teach` 스킬의 본문. 병합되어 `lesson-design`의 참고 파일이 됨 -->
+---
+name: "dev-teach"
+description: "수업학습설계: 학습자의 현재 수준에서 실제 수행까지 연결되는 수업·실습·피드백 구조를 설계합니다. 한국어 요청 “수업학습설계”, “수업학습설계 스킬”, “@수업학습설계”에 적용합니다. 이런 말에도 씁니다: 이 개념 가르쳐줘, 학습 계획 세워줘, 단계별로 배우고 싶어."
+metadata:
+  display-name: "수업학습설계"
+  category: "development"
+  language: "ko"
+  source-skill: "teach"
+  source-license: "MIT"
+---
 
 # 수업학습설계
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-teach#skills)
 
 ## 역할
 
 학습자의 현재 수준에서 실제 수행까지 연결되는 수업·실습·피드백 구조를 설계합니다.
 
-이 스킬은 첨부된 Matt Pocock Skills의 `teach`을 한국어 사용 흐름으로 재구성한 버전입니다. 원문은 `references/dev-teach/original-en.md`에 보관하며, 출처와 사용 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
+이 스킬은 첨부된 Matt Pocock Skills의 `teach`을 한국어 사용 흐름으로 재구성한 버전입니다. 원문은 `references/original-en.md`에 보관하며, 출처와 사용 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
 
 ## 한국어 호출
 
 - 간편 호출: `수업학습설계`만 입력합니다.
 - 자연어: “수업학습설계 스킬을 적용해 주세요.”
 - 선택형 화면: **수업학습설계**를 선택합니다.
-- 기술 식별자: `$lesson-design`(Codex), `/dev-teach`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
+- 기술 식별자: `$dev-teach`(Codex), `/dev-teach`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
 - 한국어 간편 호출어 `수업학습설계`는 공백과 특수문자가 없습니다. 해당 단어만 입력하거나 문장 안에 넣어 요청합니다.
 
 ## 원문 절차 따르기
 
-이 스킬의 실제 절차는 `references/dev-teach/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
+이 스킬의 실제 절차는 `references/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
 
 이 스킬의 영어 원문과 같은 커밋에서 보조 자료를 확인했습니다.
 
-- [`references/dev-teach/MISSION-FORMAT.md`](MISSION-FORMAT.md)
-- [`references/dev-teach/RESOURCES-FORMAT.md`](RESOURCES-FORMAT.md)
-- [`references/dev-teach/LEARNING-RECORD-FORMAT.md`](LEARNING-RECORD-FORMAT.md)
-- [`references/dev-teach/GLOSSARY-FORMAT.md`](GLOSSARY-FORMAT.md)
+- [`references/MISSION-FORMAT.md`](references/MISSION-FORMAT.md)
+- [`references/RESOURCES-FORMAT.md`](references/RESOURCES-FORMAT.md)
+- [`references/LEARNING-RECORD-FORMAT.md`](references/LEARNING-RECORD-FORMAT.md)
+- [`references/GLOSSARY-FORMAT.md`](references/GLOSSARY-FORMAT.md)
 
 프로젝트에 이미 정한 용어집 파일명이 있으면 그 이름을 우선합니다.
 

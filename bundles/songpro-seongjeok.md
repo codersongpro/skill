@@ -1,10 +1,12 @@
-<!-- 스킬 번들: songpro-seongjeok | 원본: https://github.com/codersongpro/skill/tree/main/skills/songpro-seongjeok -->
+<!-- 스킬 번들: songpro-seongjeok | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-seongjeok/SKILL.md -->
 ---
 name: songpro-seongjeok
 description: "성적·평가 결과(단원평가, 성취기준 도달도, 수행평가, 지필고사, 성취도, 등급, 모의고사, 성적 엑셀·CSV)를 해석해 원인을 진단하고 과목별 우선순위, 학습 계획, 시험 대비 루틴, 학부모 안내 문장으로 바꾼다. 학급 전체 결과 분석(부진 학생 파악, 문항별 오답률)도 포함한다. '성적 떨어졌어', '공부 계획 짜줘', '단원평가 결과 분석', '반 평균 분석'처럼 호출어가 없어도 성적 해석·학습 처방 요청이면 이 스킬을 쓴다. 호출어: 성적, /성적."
 ---
 
 # 성적 스킬
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-seongjeok#skills)
 
 ## 목적
 점수를 평가로 끝내지 않고 **다음 2주 동안 할 구체 학습 행동**으로 번역한다.
@@ -82,6 +84,13 @@ python scripts/grade_tool.py 성적.csv --cutoffs "A:90,B:80,C:70,D:60" --flag 6
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
 
+## 사용 예시와 연결 스킬
+
+> 이 성적표에서 반 전체가 어려워한 영역을 찾아 2주 보충 계획을 짜줘.
+
+- `item-analysis` — 문항별 오답과 변별도를 더 자세히 살필 때
+- `lesson-design` — 오답 유형에 맞춰 보충 수업을 설계할 때
+
 
 ---
 
@@ -128,8 +137,8 @@ python scripts/grade_tool.py 성적.csv --cutoffs "A:90,B:80,C:70,D:60" --flag 6
 ```text
 | 문항(단원) | 정답률 | 주요 오답 유형 | 재지도 방법 |
 |---|---|---|---|
-추가 지도 필요 학생 번호: 
-다음 차시 보충 활동 1개: 
+추가 지도 필요 학생 번호:
+다음 차시 보충 활동 1개:
 ```
 
 ## 3. CSV 분석 코드 (학생 이름은 번호로 바꿔 출력)
@@ -196,5 +205,8 @@ print("하위 20% 번호:", df.loc[df["합계"] <= cut, "번호"].tolist())
 # 저작권 및 이용 약관: songpro-seongjeok
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

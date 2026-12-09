@@ -1,10 +1,12 @@
-<!-- 스킬 번들: insurance-organizer | 원본: https://github.com/codersongpro/skill/tree/main/skills/insurance-organizer -->
+<!-- 스킬 번들: insurance-organizer | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/insurance-organizer/SKILL.md -->
 ---
 name: insurance-organizer
 description: "보험정리: 가족이 든 보험증권(PDF·사진·표)을 보장 내역 표로 옮기고, 사람별 보장 지도, 겹치는 보장(실손·일상생활배상책임은 중복 보상 안 됨), 점검 항목에서 비어 있는 곳, 월 보험료·갱신형 비중·만기를 코드로 정리한다. 상품 추천·해지 권유는 하지 않는다. '보험 정리해줘', '보험 겹치는 거 있어?', '실비 두 개야', '보험료 너무 많이 내나?', '보장 분석'처럼 호출어가 없어도 가족 보험 정리면 이 스킬을 쓴다. 호출어: 보험정리."
 ---
 
 # 보험정리
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=insurance-organizer#skills)
 
 여기저기 흩어진 가족 보험을 한 장의 보장 지도로 만든다.
 목적은 **무엇이 겹치고 무엇이 비었는지 아는 것**이다. 가입·해지 결정은 사용자가 한다.
@@ -61,6 +63,13 @@ python scripts/insurance.py 보장내역.xlsx --income 6500000 --out 보험정�
 - 보장 금액이 "충분하다/부족하다"고 단정하지 않는다.
 - 건강 정보(병력·진단명)를 결과에 옮겨 적지 않는다.
 
+## 사용 예시와 연결 스킬
+
+> 가족 보험 요약표에서 겹치는 보장과 월 보험료를 정리해줘.
+
+- `find-spending-leaks` — 보험료를 월별 가계 지출과 함께 볼 때
+- `expert-mode` — 겹침이나 제외 조건을 보험 약관 원문과 대조할 때
+
 
 ---
 
@@ -83,5 +92,8 @@ python scripts/insurance.py 보장내역.xlsx --income 6500000 --out 보험정�
 # 저작권 및 이용 약관: insurance-organizer
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

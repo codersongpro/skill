@@ -1,32 +1,43 @@
-<!-- 원래 `dev-setup-matt-pocock-skills` 스킬의 본문. 병합되어 `dev-flow`의 참고 파일이 됨 -->
+---
+name: "dev-setup-matt-pocock-skills"
+description: "개발스킬설정안내: 프로젝트에 개발 스킬을 안전하게 설치·연결하기 위한 현재 상태 점검과 설정 절차를 안내합니다. 한국어 요청 “개발스킬설정안내”, “개발스킬설정안내 스킬”, “@개발스킬설정안내”에 적용합니다. 이런 말에도 씁니다: 개발 스킬 설정, 이슈 트래커 연결, 스킬 초기 세팅."
+metadata:
+  display-name: "개발스킬설정안내"
+  category: "development"
+  language: "ko"
+  source-skill: "setup-matt-pocock-skills"
+  source-license: "MIT"
+---
 
 # 개발스킬설정안내
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-setup-matt-pocock-skills#skills)
 
 ## 역할
 
 프로젝트에 개발 스킬을 안전하게 설치·연결하기 위한 현재 상태 점검과 설정 절차를 안내합니다.
 
-이 스킬은 첨부된 Matt Pocock Skills의 `setup-matt-pocock-skills`을 한국어 사용 흐름으로 재구성한 버전입니다. 원문은 `references/dev-setup-matt-pocock-skills/original-en.md`에 보관하며, 출처와 사용 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
+이 스킬은 첨부된 Matt Pocock Skills의 `setup-matt-pocock-skills`을 한국어 사용 흐름으로 재구성한 버전입니다. 원문은 `references/original-en.md`에 보관하며, 출처와 사용 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
 
 ## 한국어 호출
 
 - 간편 호출: `개발스킬설정안내`만 입력합니다.
 - 자연어: “개발스킬설정안내 스킬을 적용해 주세요.”
 - 선택형 화면: **개발스킬설정안내**를 선택합니다.
-- 기술 식별자: `$dev-flow`(Codex), `/dev-setup-matt-pocock-skills`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
+- 기술 식별자: `$dev-setup-matt-pocock-skills`(Codex), `/dev-setup-matt-pocock-skills`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
 - 한국어 간편 호출어 `개발스킬설정안내`는 공백과 특수문자가 없습니다. 해당 단어만 입력하거나 문장 안에 넣어 요청합니다.
 
 ## 원문 절차 따르기
 
-이 스킬의 실제 절차는 `references/dev-setup-matt-pocock-skills/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
+이 스킬의 실제 절차는 `references/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
 
 이 스킬의 영어 원문과 같은 커밋에서 보조 자료를 확인했습니다.
 
-- [`references/dev-setup-matt-pocock-skills/domain.md`](domain.md)
-- [`references/dev-setup-matt-pocock-skills/issue-tracker-github.md`](issue-tracker-github.md)
-- [`references/dev-setup-matt-pocock-skills/issue-tracker-gitlab.md`](issue-tracker-gitlab.md)
-- [`references/dev-setup-matt-pocock-skills/issue-tracker-local.md`](issue-tracker-local.md)
-- [`references/dev-setup-matt-pocock-skills/triage-labels.md`](triage-labels.md)
+- [`references/domain.md`](references/domain.md)
+- [`references/issue-tracker-github.md`](references/issue-tracker-github.md)
+- [`references/issue-tracker-gitlab.md`](references/issue-tracker-gitlab.md)
+- [`references/issue-tracker-local.md`](references/issue-tracker-local.md)
+- [`references/triage-labels.md`](references/triage-labels.md)
 
 [같은 버전의 원본 디렉터리](https://github.com/mattpocock/skills/tree/5c89081d4bbeb3d039a42093653f90bb698d780e/skills/engineering/setup-matt-pocock-skills) · [라이선스](https://github.com/mattpocock/skills/blob/5c89081d4bbeb3d039a42093653f90bb698d780e/LICENSE)
 

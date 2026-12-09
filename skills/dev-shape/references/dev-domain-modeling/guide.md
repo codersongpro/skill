@@ -1,29 +1,40 @@
-<!-- 원래 `dev-domain-modeling` 스킬의 본문. 병합되어 `dev-shape`의 참고 파일이 됨 -->
+---
+name: "dev-domain-modeling"
+description: "도메인모델링: 업무 언어와 실제 상황을 바탕으로 핵심 개념·관계·규칙을 명확히 정의합니다. 한국어 요청 “도메인모델링”, “도메인모델링 스킬”, “@도메인모델링”에 적용합니다. 이런 말에도 씁니다: 용어 정리해줘, 개념 모델 만들어줘, 데이터 구조 정의, ADR 작성."
+metadata:
+  display-name: "도메인모델링"
+  category: "development"
+  language: "ko"
+  source-skill: "domain-modeling"
+  source-license: "MIT"
+---
 
 # 도메인모델링
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-domain-modeling#skills)
 
 ## 역할
 
 업무 언어와 실제 상황을 바탕으로 핵심 개념·관계·규칙을 명확히 정의합니다.
 
-이 스킬은 첨부된 Matt Pocock Skills의 `domain-modeling`을 한국어 사용 흐름으로 재구성한 버전입니다. 원문은 `references/dev-domain-modeling/original-en.md`에 보관하며, 출처와 사용 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
+이 스킬은 첨부된 Matt Pocock Skills의 `domain-modeling`을 한국어 사용 흐름으로 재구성한 버전입니다. 원문은 `references/original-en.md`에 보관하며, 출처와 사용 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
 
 ## 한국어 호출
 
 - 간편 호출: `도메인모델링`만 입력합니다.
 - 자연어: “도메인모델링 스킬을 적용해 주세요.”
 - 선택형 화면: **도메인모델링**를 선택합니다.
-- 기술 식별자: `$dev-shape`(Codex), `/dev-domain-modeling`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
+- 기술 식별자: `$dev-domain-modeling`(Codex), `/dev-domain-modeling`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
 - 한국어 간편 호출어 `도메인모델링`는 공백과 특수문자가 없습니다. 해당 단어만 입력하거나 문장 안에 넣어 요청합니다.
 
 ## 원문 절차 따르기
 
-이 스킬의 실제 절차는 `references/dev-domain-modeling/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
+이 스킬의 실제 절차는 `references/original-en.md`(영어 원문)에 있습니다. **작업을 시작하기 전에 원문을 끝까지 읽고 그 순서·형식·금지 사항을 그대로 따릅니다.** 아래 '실행 절차'와 '출력 형식'은 한국어 요약이며, 원문과 다르면 원문이 우선입니다. 답변은 한국어로 하되 원문에 나오는 고정 형식(질문 번호, 표, 체크리스트)은 유지합니다.
 
 이 스킬의 영어 원문과 같은 커밋에서 보조 자료를 확인했습니다.
 
-- [`references/dev-domain-modeling/ADR-FORMAT.md`](ADR-FORMAT.md)
-- [`references/dev-domain-modeling/CONTEXT-FORMAT.md`](CONTEXT-FORMAT.md)
+- [`references/ADR-FORMAT.md`](references/ADR-FORMAT.md)
+- [`references/CONTEXT-FORMAT.md`](references/CONTEXT-FORMAT.md)
 
 [같은 버전의 원본 디렉터리](https://github.com/mattpocock/skills/tree/321658273cb1d20b76026717d027d505790106d4/skills/engineering/domain-modeling) · [라이선스](https://github.com/mattpocock/skills/blob/321658273cb1d20b76026717d027d505790106d4/LICENSE)
 

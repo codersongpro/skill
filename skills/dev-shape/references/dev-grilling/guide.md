@@ -1,19 +1,30 @@
-<!-- 원래 `dev-grilling` 스킬의 본문. 병합되어 `dev-shape`의 참고 파일이 됨 -->
+---
+name: "dev-grilling"
+description: "결정인터뷰: 중요한 결정을 성급히 확정하지 않도록 지금 답할 수 있는 질문을 한 라운드에 모아 묻고, 답을 받아 다음 라운드로 넘어가며 인터뷰합니다. 한국어 요청 “결정인터뷰”, “결정인터뷰 스킬”, “@결정인터뷰”에 적용합니다. 이런 말에도 씁니다: 질문으로 결정 정리해줘, 인터뷰해서 계획 다듬어줘, 꼬치꼬치 물어봐줘."
+metadata:
+  display-name: "결정인터뷰"
+  category: "development"
+  language: "ko"
+  source-skill: "grilling"
+  source-license: "MIT"
+---
 
 # 결정인터뷰
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-grilling#skills)
 
 ## 역할
 
 중요한 결정을 성급히 확정하지 않도록 한 번에 한 질문씩 깊게 인터뷰합니다.
 
-이 스킬은 첨부된 Matt Pocock Skills의 `grilling`을 한국어 사용 흐름으로 재구성한 버전입니다. 원문은 `references/dev-grilling/original-en.md`에 보관하며, 출처와 사용 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
+이 스킬은 첨부된 Matt Pocock Skills의 `grilling`을 한국어 사용 흐름으로 재구성한 버전입니다. 원문은 `references/original-en.md`에 보관하며, 출처와 사용 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
 
 ## 한국어 호출
 
 - 간편 호출: `결정인터뷰`만 입력합니다.
 - 자연어: “결정인터뷰 스킬을 적용해 주세요.”
 - 선택형 화면: **결정인터뷰**를 선택합니다.
-- 기술 식별자: `$dev-shape`(Codex), `/dev-grilling`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
+- 기술 식별자: `$dev-grilling`(Codex), `/dev-grilling`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
 - 한국어 간편 호출어 `결정인터뷰`는 공백과 특수문자가 없습니다. 해당 단어만 입력하거나 문장 안에 넣어 요청합니다.
 
 ## 개요
@@ -64,4 +75,4 @@
 
 ## 원문
 
-영어 원문은 `references/dev-grilling/original-en.md`에 있습니다. 이 한국어 본문은 원문을 충실히 옮긴 것이며, 뜻이 애매하면 원문을 확인합니다.
+영어 원문은 `references/original-en.md`에 있습니다. 이 한국어 본문은 원문을 충실히 옮긴 것이며, 뜻이 애매하면 원문을 확인합니다.

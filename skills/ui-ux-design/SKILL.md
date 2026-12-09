@@ -7,6 +7,8 @@ metadata:
 
 # 디자인
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=ui-ux-design#skills)
+
 앱·웹앱·랜딩페이지에서는 핵심 과업과 화면 흐름을 설계하고 어울리는 UI를 적용한다. 슬라이드·문서에서는 독자가 내용을 읽고 이해하는 순서에 맞춰 시각 위계를 잡는다. 테마를 고르기 전에 사용자, 콘텐츠와 사용 환경을 파악한다.
 
 ## 1. 요청과 현재 결과물 확인
@@ -37,6 +39,13 @@ metadata:
 
 ## 함께 쓰는 스킬
 
-- 랜딩 제작은 [송프로 랜딩페이지 제작](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-landing.md)의 콘텐츠 흐름, 가독성, 제품 연속성, 화면 검증을 참고한다. 앱이나 문서는 기존 기술 스택과 형식을 유지한다.
-- 슬라이드는 [슬라이드 제작](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-slide.md)과 함께 쓸 수 있다. 문서는 해당 출력 도구나 서식 스킬과 함께 사용한다. 콘텐츠 제작 절차는 해당 스킬에서 따르고, 시각 체계는 이 스킬에서 정한다.
+- 랜딩 제작은 [송프로 랜딩페이지 제작](https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-landing/SKILL.md)의 콘텐츠 흐름, 가독성, 제품 연속성, 화면 검증을 참고한다. 앱이나 문서는 기존 기술 스택과 형식을 유지한다.
+- 슬라이드는 [슬라이드 제작](https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-slide/SKILL.md)과 함께 쓸 수 있다. 문서는 해당 출력 도구나 서식 스킬과 함께 사용한다. 콘텐츠 제작 절차는 해당 스킬에서 따르고, 시각 체계는 이 스킬에서 정한다.
 - 호출 예시로는 `디자인 이 앱의 모바일 가입 흐름을 정리하고 어울리는 UI를 적용해줘`, `슬라이드제작 + 디자인 이 연수자료를 스위스 스타일 중심으로 만들어줘`, `디자인 이 보고서의 표와 제목 스타일을 인쇄용으로 정리해줘`가 있다.
+
+## 사용 예시와 연결 스킬
+
+> 모바일 가입 흐름을 단순하게 정리하고 화면 테마를 골라 적용해줘.
+
+- `component-builder` — 선택한 디자인을 공통 입력·버튼·오류 요소로 구현할 때
+- `songpro-landing` — 같은 시각 언어로 앱 소개 페이지를 만들 때

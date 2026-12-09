@@ -5,16 +5,16 @@
 
 ## 쓰는 법 (AI에게)
 
-1. 아래 표에서 요청에 맞는 스킬을 고릅니다.
-2. 이 파일에서 `# 스킬: <이름>` 절을 찾아 그 절의 절차·형식·점검 기준을 그대로 따릅니다.
+1. 스킬 이름 없이 자연어로 요청해도 결과물과 현재 단계에 맞는 스킬을 고릅니다.
+2. `# 스킬: <이름>` 절의 본문과 필요한 참고 자료만 읽고 절차·형식·점검 기준을 따릅니다.
 3. 실행 코드는 각 절 끝 "🧰 실행 코드·예시 파일" 링크에 있습니다.
 4. 답의 첫 줄에 어떤 스킬을 썼는지 짧게 밝힙니다.
-5. 전문가 모드를 명시하면 요청에 맞는 분야 스킬로 작업하고, `expert-mode`의 원자료·방법·독립 검증 기준을 함께 적용합니다. 이 묶음에 전문가 모드가 없으면 [전문가 번들](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/expert-mode.md)을 읽습니다. 분야 스킬이 없으면 전문가 모드만 적용합니다.
+5. 전문가 모드를 명시하면 요청에 맞는 분야 스킬로 작업하고, `expert-mode`의 원자료·방법·독립 검증 기준을 함께 적용합니다. 이 묶음에 전문가 모드가 없으면 [전문가 스킬 본문](https://raw.githubusercontent.com/codersongpro/skill/main/skills/expert-mode/SKILL.md)을 읽습니다. 분야 스킬이 없으면 전문가 모드만 적용합니다.
 
 | 부르는 말 | 하는 일 | 읽을 파일 |
 |---|---|---|
-| 비판 | 글·아이디어·앱을 논증·전제·사실·개념의 네 갈래로 반박 | `# 스킬: critique` |
 | 전문가 | 원자료·전문 방법·독립 검증으로 심층 분석 | `# 스킬: expert-mode` |
+| 비판 | 글·아이디어·앱을 논증·전제·사실·개념의 네 갈래로 반박 | `# 스킬: critique` |
 | 문체·AI문체제거 | 문서 종류별 문체, 개조식, AI 티·번역투 제거 | `# 스킬: songpro-munche` |
 | 검토 | 자료의 사실·논리·누락 점검 | `# 스킬: songpro-geomto` |
 | 슬라이드제작 | 원고를 간결한 Claude 슬라이드로 | `# 스킬: songpro-slide` |
@@ -28,87 +28,9 @@
 
 <!-- ============================================================ -->
 
-# 스킬: critique
-
-<!-- 스킬 번들: critique | 원본: https://github.com/codersongpro/skill/tree/main/skills/critique -->
----
-name: critique
-description: "비판: 초안·글·아이디어·앱을 논증, 판단의 전제, 사실관계, 개념 이해의 네 갈래로 따로 반박한다. '비판', '/비판', '@비판', '네 갈래로 공격해 줘', '칭찬 빼고 반박만'처럼 오류와 반례만 요청할 때 사용한다."
-metadata:
-  aliases: "/비판, @비판, 비판스킬, 비판 스킬, 반박"
----
-
-# 비판
-
-## 입력
-
-글이나 초안, 아이디어 설명, 앱 링크·화면·기능 설명을 받는다. `(여기에 초안 붙여 넣기)`처럼 자리표시만 있으면 검토할 자료를 요청한다. 앱을 직접 확인할 수 있으면 주장과 관련된 사용 흐름을 살핀다. 설명이나 화면만 받았다면 그 범위에서 판단하고 직접 사용했다고 말하지 않는다.
-
-## 네 갈래로 반박하기
-
-먼저 원문에서 반박할 문장·전제·수치·화면을 특정한다. 가장 강한 반례부터 제시하고, 네 갈래에 같은 문제를 반복하지 않는다.
-갈래가 겹치기 쉬우면 [네 갈래 반박 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/critique/references/four-way-example.md)에서 판정 대상을 확인한다.
-
-1. **이 글이 틀렸다는 것 — 논증.** 제시된 사실을 그대로 받아들여도 결론이 따라오는지 본다. 전제를 충족하면서 결론을 깨는 반례, 서로 모순되는 주장, 근거가 허용하는 범위를 넘어선 결론을 제시한다. 아이디어나 앱에서는 명시한 가치 제안이나 설계 목표를 같은 방식으로 검토한다.
-2. **내가 잘못 생각하고 있다는 것 — 판단의 전제.** 선택이 성립하려면 참이어야 하는 가정이나 우선순위를 찾는다. 빠진 비용, 이해관계, 대안, 실패 상황이 판단을 어떻게 뒤집는지 보여 준다. 상대의 의도나 심리를 추측하지 않는다.
-3. **사실관계가 틀렸다는 것 — 검증 가능한 주장.** 수치·날짜·인용·기능을 원자료, 직접 계산, 관찰 결과와 대조한다. 대조한 자료의 기준일·범위와 불일치를 지적한다. 확인할 수 없는 주장은 미확인으로 두고 어떤 근거가 필요한지 적는다.
-4. **내가 뭔가 잘못 이해했다는 것 — 개념과 작동 원리.** 정의, 지표의 분모·대상, 규칙의 적용 조건, 기능이 작동하는 방식을 찾아 원문에서 어떻게 쓰였는지와 대조한다. 오해 때문에 어떤 해석이나 결론이 달라지는지 보여 준다.
-
-## 출력
-
-위 네 제목을 같은 순서로 쓴다. 각 항목에 **반박 대상 → 반례·근거 → 깨지는 결론**을 담는다. 인용이나 수치가 있으면 확인한 출처를 항목 끝에 붙인다. 가상 반례는 가정임을 밝힌다. 해당 갈래에서 입증할 만한 반박이 없으면 `입증 가능한 반박 없음`이라고 쓴다. 칭찬, 격려, 장점 요약, 수정안은 생략한다.
-
-## 복사해서 쓰기
-
-```text
-비판. 아래 글 또는 아이디어 또는 앱을 네 갈래로 따로 공격해 줘.
-① 이 글이 틀렸다는 것
-② 내가 잘못 생각하고 있다는 것
-③ 사실관계가 틀렸다는 것
-④ 내가 뭔가 잘못 이해했다는 것
-각각 근거와 반례로 보여 줘. 칭찬은 빼고 반박만 해 줘.
-
-(여기에 초안 붙여 넣기)
-```
-
-
----
-
-<!-- 참고 파일: references/four-way-example.md -->
-## 📎 참고 파일: `references/four-way-example.md`
-
-# 네 갈래 반박 예시
-
-아래는 가상의 앱 소개 초안이다.
-
-> 체험판에서 사용법을 알린 40명 중 20명이 매일 쓰겠다고 답했다. 매일 사용하겠다는 응답이 절반이므로 경쟁 서비스보다 유료 전환율이 높을 것이다.
-
-제공 자료에는 체험판 설문 집계표의 해당 항목이 12명이라는 사실만 있다고 가정한다.
-
-| 갈래 | 가능한 반박 |
-|---|---|
-| 논증 | 경쟁 서비스의 전환율 수치가 없으므로 체험판의 응답 숫자가 맞아도 경쟁 서비스보다 높다는 비교는 성립하지 않는다. |
-| 판단의 전제 | 체험판 참가자는 이미 기능에 관심이 많아 뽑힌 사람일 수 있다. 모집 경로를 확인해야 그 표본을 일반 고객 판단에 쓸 수 있다. |
-| 사실관계 | 집계표의 12명은 40명 중 30%다. 초안에 적힌 20명과 절반이라는 계산의 입력이 집계표와 다르다. |
-| 개념 이해 | ‘매일 쓰겠다’는 이용 의향이다. 유료 전환율은 실제 유료 가입이 일어난 비율이다. 이 응답에는 지불 행동이 관측되지 않았다. |
-
-집계표 없이 초안만 받았다면 사실관계 갈래에서 20명을 틀렸다고 확정할 수 없다. 자료 요청이 필요한 이유를 짧게 적는다. 논증에서 전제·결론·맥락을 구별할 때 [Stanford Encyclopedia of Philosophy의 Informal Logic](https://plato.stanford.edu/entries/logic-informal/)을 참고할 수 있다.
-
-
----
-
-# 저작권 및 이용 약관: critique
-
-송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
-
-
-<!-- ============================================================ -->
-
 # 스킬: expert-mode
 
-<!-- 스킬 번들: expert-mode | 원본: https://github.com/codersongpro/skill/tree/main/skills/expert-mode -->
+<!-- 스킬 번들: expert-mode | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/expert-mode/SKILL.md -->
 ---
 name: expert-mode
 metadata:
@@ -117,6 +39,8 @@ description: "전문가, /전문가, @전문가, 전문가 모드, 최고 전문
 ---
 
 # 전문가 (Expert Mode)
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=expert-mode#skills)
 
 ## 목적
 
@@ -193,6 +117,13 @@ description: "전문가, /전문가, @전문가, 전문가 모드, 최고 전문
 
 모두 충족하는 것이 목표이며, 충족하지 못한 부분은 숨기지 말고 표시한다.
 
+## 사용 예시와 연결 스킬
+
+> 세탁기 두 모델을 주 4회씩 5년 쓸 때 드는 비용을 계산하고, 계산에 쓴 값이 공식 자료와 맞는지 확인해줘.
+
+- `decide-purchase` — 운영비와 보증 조건을 포함해 구매 선택지를 좁힐 때
+- `critique` — 결론을 바꿀 수 있는 가정이나 반례를 점검할 때
+
 
 ---
 
@@ -221,21 +152,116 @@ description: "전문가, /전문가, @전문가, 전문가 모드, 최고 전문
 # 저작권 및 이용 약관: expert-mode
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
+
+
+<!-- ============================================================ -->
+
+# 스킬: critique
+
+<!-- 스킬 번들: critique | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/critique/SKILL.md -->
+---
+name: critique
+description: "비판: 초안·글·아이디어·앱을 논증, 판단의 전제, 사실관계, 개념 이해의 네 갈래로 따로 반박한다. '비판', '/비판', '@비판', '네 갈래로 공격해 줘', '칭찬 빼고 반박만'처럼 오류와 반례만 요청할 때 사용한다."
+metadata:
+  aliases: "/비판, @비판, 비판스킬, 비판 스킬, 반박"
+---
+
+# 비판
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=critique#skills)
+
+## 입력
+
+글이나 초안, 아이디어 설명, 앱 링크·화면·기능 설명을 받는다. `(여기에 초안 붙여 넣기)`처럼 자리표시만 있으면 검토할 자료를 요청한다. 앱을 직접 확인할 수 있으면 주장과 관련된 사용 흐름을 살핀다. 설명이나 화면만 받았다면 그 범위에서 판단하고 직접 사용했다고 말하지 않는다.
+
+## 네 갈래로 반박하기
+
+먼저 원문에서 반박할 문장·전제·수치·화면을 특정한다. 가장 강한 반례부터 제시하고, 네 갈래에 같은 문제를 반복하지 않는다.
+갈래가 겹치기 쉬우면 [네 갈래 반박 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/critique/references/four-way-example.md)에서 판정 대상을 확인한다.
+
+1. **이 글이 틀렸다는 것 — 논증.** 제시된 사실을 그대로 받아들여도 결론이 따라오는지 본다. 전제를 충족하면서 결론을 깨는 반례, 서로 모순되는 주장, 근거가 허용하는 범위를 넘어선 결론을 제시한다. 아이디어나 앱에서는 명시한 가치 제안이나 설계 목표를 같은 방식으로 검토한다.
+2. **내가 잘못 생각하고 있다는 것 — 판단의 전제.** 선택이 성립하려면 참이어야 하는 가정이나 우선순위를 찾는다. 빠진 비용, 이해관계, 대안, 실패 상황이 판단을 어떻게 뒤집는지 보여 준다. 상대의 의도나 심리를 추측하지 않는다.
+3. **사실관계가 틀렸다는 것 — 검증 가능한 주장.** 수치·날짜·인용·기능을 원자료, 직접 계산, 관찰 결과와 대조한다. 대조한 자료의 기준일·범위와 불일치를 지적한다. 확인할 수 없는 주장은 미확인으로 두고 어떤 근거가 필요한지 적는다.
+4. **내가 뭔가 잘못 이해했다는 것 — 개념과 작동 원리.** 정의, 지표의 분모·대상, 규칙의 적용 조건, 기능이 작동하는 방식을 찾아 원문에서 어떻게 쓰였는지와 대조한다. 오해 때문에 어떤 해석이나 결론이 달라지는지 보여 준다.
+
+## 출력
+
+위 네 제목을 같은 순서로 쓴다. 각 항목에 **반박 대상 → 반례·근거 → 깨지는 결론**을 담는다. 인용이나 수치가 있으면 확인한 출처를 항목 끝에 붙인다. 가상 반례는 가정임을 밝힌다. 해당 갈래에서 입증할 만한 반박이 없으면 `입증 가능한 반박 없음`이라고 쓴다. 칭찬, 격려, 장점 요약, 수정안은 생략한다.
+
+## 복사해서 쓰기
+
+```text
+비판. 아래 글 또는 아이디어 또는 앱을 네 갈래로 따로 공격해 줘.
+① 이 글이 틀렸다는 것
+② 내가 잘못 생각하고 있다는 것
+③ 사실관계가 틀렸다는 것
+④ 내가 뭔가 잘못 이해했다는 것
+각각 근거와 반례로 보여 줘. 칭찬은 빼고 반박만 해 줘.
+
+(여기에 초안 붙여 넣기)
+```
+
+## 사용 예시와 연결 스킬
+
+> 이 앱 소개를 읽고 주장, 판단에 깔린 가정, 사실관계, 내가 이해한 개념을 각각 반박해줘.
+
+- `songpro-geomto` — 반박을 바탕으로 원문에서 고칠 문장을 정할 때
+- `expert-mode` — 핵심 반박을 원자료나 재현 결과로 따로 검증할 때
+
+
+---
+
+<!-- 참고 파일: references/four-way-example.md -->
+## 📎 참고 파일: `references/four-way-example.md`
+
+# 네 갈래 반박 예시
+
+아래는 가상의 앱 소개 초안이다.
+
+> 체험판에서 사용법을 알린 40명 중 20명이 매일 쓰겠다고 답했다. 매일 사용하겠다는 응답이 절반이므로 경쟁 서비스보다 유료 전환율이 높을 것이다.
+
+제공 자료에는 체험판 설문 집계표의 해당 항목이 12명이라는 사실만 있다고 가정한다.
+
+| 갈래 | 가능한 반박 |
+|---|---|
+| 논증 | 경쟁 서비스의 전환율 수치가 없으므로 체험판의 응답 숫자가 맞아도 경쟁 서비스보다 높다는 비교는 성립하지 않는다. |
+| 판단의 전제 | 체험판 참가자는 이미 기능에 관심이 많아 뽑힌 사람일 수 있다. 모집 경로를 확인해야 그 표본을 일반 고객 판단에 쓸 수 있다. |
+| 사실관계 | 집계표의 12명은 40명 중 30%다. 초안에 적힌 20명과 절반이라는 계산의 입력이 집계표와 다르다. |
+| 개념 이해 | ‘매일 쓰겠다’는 이용 의향이다. 유료 전환율은 실제 유료 가입이 일어난 비율이다. 이 응답에는 지불 행동이 관측되지 않았다. |
+
+집계표 없이 초안만 받았다면 사실관계 갈래에서 20명을 틀렸다고 확정할 수 없다. 자료 요청이 필요한 이유를 짧게 적는다. 논증에서 전제·결론·맥락을 구별할 때 [Stanford Encyclopedia of Philosophy의 Informal Logic](https://plato.stanford.edu/entries/logic-informal/)을 참고할 수 있다.
+
+
+---
+
+# 저작권 및 이용 약관: critique
+
+송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
 
 # 스킬: songpro-munche
 
-<!-- 스킬 번들: songpro-munche | 원본: https://github.com/codersongpro/skill/tree/main/skills/songpro-munche -->
+<!-- 스킬 번들: songpro-munche | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-munche/SKILL.md -->
 ---
 name: songpro-munche
 description: "문체: 문서 종류(공문·계획서·보고서·가정통신문·문자·강의 원고·발표 대본·블로그·보도자료 등)에 맞는 문체로 글을 새로 쓰거나 다듬고, AI가 쓴 티와 번역투를 걷어낸다. '이 글 다듬어줘', '공문 문체로 바꿔줘', '보고서체로', 'AI 티 없애줘', '번역투 고쳐', '사람이 쓴 것처럼' 요청이면 호출어가 없어도 이 스킬을 쓴다. 내용·수치는 바꾸지 않는다. 호출어: 문체, 개조식, AI문체제거, 휴머나이저."
 ---
 
 # 문체 스킬
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-munche#skills)
 
 ## 목적
 문서 종류마다 독자가 기대하는 문체가 다르다. 공문은 공문답게, 가정통신문은 학부모가 한 번에 알아듣게, 칼럼은 사람 목소리가 나게 쓴다. 어떤 종류든 마지막에는 AI가 쓴 티를 걷어낸다.
@@ -248,7 +274,7 @@ description: "문체: 문서 종류(공문·계획서·보고서·가정통신�
 
 원문이 있고 문서 종류만 바꾸라는 요청(예: 계획서를 가정통신문으로)도 다듬기로 본다.
 
-문체와 `디자인`을 함께 요청하면 [디자인 스킬](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/ui-ux-design.md)의 문서 절차로 제목·본문·표의 스타일과 인쇄 가독성을 정한다.
+문체와 `디자인`을 함께 요청하면 [디자인 스킬](https://raw.githubusercontent.com/codersongpro/skill/main/skills/ui-ux-design/SKILL.md)의 문서 절차로 제목·본문·표의 스타일과 인쇄 가독성을 정한다.
 
 ## 먼저 파악할 것 (없으면 가정)
 | 항목 | 없을 때 기본 가정 |
@@ -271,9 +297,9 @@ description: "문체: 문서 종류(공문·계획서·보고서·가정통신�
 
 ## 공통 표기
 - 같은 층위 항목은 같은 종결을 쓴다.
-- 공문 항목 기호: `1.` → `가.` → `1)` → `가)` → `(1)` → `(가)` → `①` → `㉮`
-- 내부 보고서·계획서 항목 기호: `□` → `○` → `-` → `·`
-- 사용자 원문이나 기관 양식의 체계가 있으면 그것을 따른다.
+- 공문·운영계획서·사업계획서 항목 기호: `1.` → `가.` → `1)` → `가)` → `(1)` → `(가)` → `①` → `㉮`. 필요한 깊이까지만 쓴다.
+- 내부 보고서 항목 기호: `□` → `○` → `-` → `·`
+- 사용자가 유지하라고 한 서식이나 제출처의 지정 서식이 있으면 그 체계를 따른다. 지정 서식 없이 운영계획서·사업계획서로 다듬을 때는 위 순서에 맞춰 원문의 기호를 정리한다.
 - 날짜 `2026. 9. 15.(화)`, 금액 `금1,500,000원(금일백오십만원)` 표기는 공문·계획서에서만 쓴다. 문자·SNS에서는 `9월 15일(화)`.
 
 ## 출력 형식
@@ -313,7 +339,14 @@ humanize-rules.md는 epoko77-ai/im-not-ai v2.3.2(MIT License, Copyright (c) 2026
 
 ## 함께 들어온 기능
 
-- **AI 문체 제거만 (humanize-korean):** 문체 변환 없이 AI 티·번역투만 걷어 달라고 하면 이 모드만 쓴다. 내용·수치·고유명사는 그대로 두고, 고친 곳 목록을 짧게 붙인다. 자세히: `references/humanize-korean/guide.md`, 점검 표: `references/humanize-korean/templates.md` (원 저작물 MIT, THIRD_PARTY_NOTICES.md)
+- **AI 문체 제거만 (humanize-korean):** 문체 변환 없이 AI 티·번역투만 걷어 달라고 하면 이 모드만 쓴다. 내용·수치·고유명사는 그대로 두고, 고친 곳 목록을 짧게 붙인다. 자세히: `references/humanize-korean/guide.md`, 점검 표: `references/humanize-korean/references/templates.md` (원 저작물 MIT, THIRD_PARTY_NOTICES.md)
+
+## 사용 예시와 연결 스킬
+
+> 이 행사 결과보고서를 핵심 수치를 유지하면서 결재용 개조식으로 바꿔줘.
+
+- `songpro-geomto` — 다듬은 문장의 사실과 근거를 다시 확인할 때
+- `new-hwpx-master` — 완성 문안을 지정된 한글 양식에 넣을 때
 
 
 ---
@@ -325,7 +358,7 @@ humanize-rules.md는 epoko77-ai/im-not-ai v2.3.2(MIT License, Copyright (c) 2026
 
 SKILL.md 1단계에서 문서 종류를 정한 뒤, 해당 항목만 읽는다. 각 항목의 `건너뛸 패턴`은 humanize-rules.md를 적용할 때 예외로 두는 패턴이다. 그 종류의 형식 자체를 무너뜨리는 규칙이라 적용하지 않는다.
 
-사용자 원문이나 기관 양식에 정해진 형식이 있으면 이 가이드보다 그 형식을 먼저 따른다.
+사용자가 유지하라고 한 서식이나 제출처의 지정 서식이 있으면 그 형식을 먼저 따른다.
 
 ---
 
@@ -342,7 +375,8 @@ SKILL.md 1단계에서 문서 종류를 정한 뒤, 해당 항목만 읽는다. 
 
 ### 1-2. 운영계획서·사업계획서
 - 종결: 개조식 `~함/~임` 또는 명사구. 같은 층위 항목은 같은 종결.
-- 항목 기호: `□` → `○` → `-` → `·` (공문에 붙는 계획서는 공문 체계를 따라도 됨)
+- 항목 기호: `1.` → `가.` → `1)` → `가)` → `(1)` → `(가)` → `①` → `㉮`. 필요한 층위까지만 쓰고, 새 상위 항목의 하위 번호는 처음부터 다시 매긴다.
+- 독립 문서와 공문에 붙는 계획서에 같은 순서를 적용한다. 지정 서식이 있으면 해당 서식을 따른다.
 - 기본 뼈대: 목적 → 방침 → 세부 계획(일시·장소·대상·내용) → 역할 분담 → 예산 → 기대효과 → 평가·환류
 - 기대효과는 측정할 수 있는 표현으로 쓴다. `역량 강화` 대신 `참여 교사 30명이 수업 1차시 이상 적용`.
 - 건너뛸 패턴: C-2, C-9, E-1, E-2, F-7(정책동사는 계획서 관용이라 밀집만 줄임)
@@ -464,9 +498,14 @@ SKILL.md 1단계에서 문서 종류를 정한 뒤, 해당 항목만 읽는다. 
 <!-- 참고 파일: references/humanize-korean/guide.md -->
 ## 📎 참고 파일: `references/humanize-korean/guide.md`
 
-<!-- 원래 `humanize-korean` 스킬의 본문. 병합되어 `songpro-munche`의 참고 파일이 됨 -->
+---
+name: "humanize-korean"
+description: "AI가 쓴 한글을 사람이 쓴 글처럼 윤문할 때 사용. 'AI 티 없애줘', '번역투 고쳐', 'AI문체 제거', '사람이 쓴 것처럼', '휴머나이저' 요청이면 호출어가 없어도 쓴다. 내용·수치는 건드리지 않는다."
+---
 
 # Humanize Korean (채팅용 단일 콜 버전)
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=humanize-korean#skills)
 
 출처: epoko77-ai/im-not-ai v2.3.2 (MIT License, Copyright (c) 2026 epoko77-ai). 원본의 quick-rules.md(monolith fast path 룰북)를 채팅 환경에 맞게 옮겼다. 원본의 Python 게이트 스크립트·다중 에이전트 파이프라인은 Claude Code 플러그인에서만 돈다. 여기서는 변경률·게이트 판정을 스스로 추정한다.
 
@@ -595,13 +634,13 @@ SKILL.md 1단계에서 문서 종류를 정한 뒤, 해당 항목만 읽는다. 
 - **D**: S1 잔존 3+ 또는 변경률 50% 초과 → 중단 권고
 ## 참고 파일
 
-- `references/humanize-korean/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+- `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
 
 
 ---
 
-<!-- 참고 파일: references/humanize-korean/templates.md -->
-## 📎 참고 파일: `references/humanize-korean/templates.md`
+<!-- 참고 파일: references/humanize-korean/references/templates.md -->
+## 📎 참고 파일: `references/humanize-korean/references/templates.md`
 
 # Humanize Korean 참고 자료: 출력 템플릿 · 교정 예시 · 점검표
 
@@ -805,10 +844,13 @@ SKILL.md 1단계에서 문서 종류를 정한 뒤, 해당 항목만 읽는다. 
 # 저작권 및 이용 약관: songpro-munche
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
 
-이 스킬은 epoko77-ai/im-not-ai 의 저작물을 포함·재구성했으며, 해당 부분에는 아래 라이선스가 적용됩니다.
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
+
+epoko77-ai/im-not-ai에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 
 ```text
 MIT License
@@ -839,13 +881,15 @@ SOFTWARE.
 
 # 스킬: songpro-geomto
 
-<!-- 스킬 번들: songpro-geomto | 원본: https://github.com/codersongpro/skill/tree/main/skills/songpro-geomto -->
+<!-- 스킬 번들: songpro-geomto | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-geomto/SKILL.md -->
 ---
 name: songpro-geomto
 description: "교육 자료·보고서·상담자료·입시/진로 자료·안내문·연수자료를 사실성, 논리, 누락, 위험 표현 기준으로 검토하고 위치별 수정안을 제시한다. '검토해줘', '틀린 데 없나 봐줘', '할루시네이션 찾아줘', '제출 전 점검', '팩트체크'처럼 호출어가 없어도 완성된 초안의 오류·빈틈 점검 요청이면 이 스킬을 쓴다. 문장 표현만 다듬는 요청은 songpro-munche를 쓴다. 호출어: 검토, 자료검토, 팩트체크, /검토."
 ---
 
 # 검토 스킬
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-geomto#skills)
 
 ## 목적
 초안을 제출·배포하기 전에 **틀린 것, 빠진 것, 오해를 부를 것**을 찾아 위치와 대체 문장으로 알려 준다. 칭찬이나 총평보다 발견한 문제의 정확도가 핵심이다.
@@ -912,6 +956,13 @@ description: "교육 자료·보고서·상담자료·입시/진로 자료·안�
 ## 참고 파일
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+
+## 사용 예시와 연결 스킬
+
+> 이 안내문의 행사 날짜, 장소, 신청 방법이 원본 공문과 맞는지 확인해줘.
+
+- `songpro-munche` — 확인된 내용을 독자가 이해하기 쉬운 문장으로 고칠 때
+- `expert-mode` — 공식 근거와 적용 시점을 독립적으로 대조할 때
 
 
 ---
@@ -995,21 +1046,26 @@ description: "교육 자료·보고서·상담자료·입시/진로 자료·안�
 # 저작권 및 이용 약관: songpro-geomto
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
 
 # 스킬: songpro-slide
 
-<!-- 스킬 번들: songpro-slide | 원본: https://github.com/codersongpro/skill/tree/main/skills/songpro-slide -->
+<!-- 스킬 번들: songpro-slide | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-slide/SKILL.md -->
 ---
 name: "songpro-slide"
 description: "슬라이드제작: 원고·메모, 주제와 연수 조건, 기존 슬라이드 캡처를 반복 없이 간결하고 AI 문체 없는 Claude 슬라이드로 만들 때 사용합니다. Canva 제작 요청은 canva-create를 씁니다."
 ---
 
 # 슬라이드제작
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-slide#skills)
 
 호출어: `슬라이드제작`, `/슬라이드`. 연수·수업·발표용 슬라이드를 Claude 슬라이드(Slides 아티팩트)로 바로 만듭니다. Canva로 만들어 달라는 요청이면 canva-create(강의원고제작)를 씁니다.
 
@@ -1033,7 +1089,7 @@ description: "슬라이드제작: 원고·메모, 주제와 연수 조건, 기�
 
 ## 3. 디자인
 
-사용자가 `디자인`을 함께 지정하면 [디자인 스킬](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/ui-ux-design.md)의 슬라이드 절차로 테마, 마스터와 시각 위계를 정한다.
+사용자가 `디자인`을 함께 지정하면 [디자인 스킬](https://raw.githubusercontent.com/codersongpro/skill/main/skills/ui-ux-design/SKILL.md)의 슬라이드 절차로 테마, 마스터와 시각 위계를 정한다.
 
 주제에 맞춰 매번 고릅니다. 6장 이상이면 목차와 함께 한 줄로 제안하고, 5장 이하면 고른 방향을 결과 안내에 한 줄로 밝힙니다.
 
@@ -1130,6 +1186,13 @@ description: "슬라이드제작: 원고·메모, 주제와 연수 조건, 기�
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
 
+## 사용 예시와 연결 스킬
+
+> 이 연수 원고를 발표 자료 5장으로 만들어줘. 한 장에는 핵심 메시지 하나만 담아줘.
+
+- `ui-ux-design` — 제목, 차트, 본문의 시각적 위계를 잡을 때
+- `canva-create` — 발표 파일을 Canva에서 만들거나 다듬어야 할 때
+
 
 ---
 
@@ -1207,21 +1270,26 @@ Slides 아티팩트가 없는 ChatGPT·Gemini에서는 아래 순서로 대체�
 # 저작권 및 이용 약관: songpro-slide
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
 
 # 스킬: canva-create
 
-<!-- 스킬 번들: canva-create | 원본: https://github.com/codersongpro/skill/tree/main/skills/canva-create -->
+<!-- 스킬 번들: canva-create | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/canva-create/SKILL.md -->
 ---
 name: canva-create
 description: "강의원고제작, @강의원고제작, @canva-create를 요청하거나 교사 연수·수업·워크숍의 강의원고와 발표자료를 기획하고 Canva 슬라이드로 제작하려는 경우에 사용합니다. 간편 호출어: 강의원고제작."
 ---
 
 # 강의원고제작
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=canva-create#skills)
 
 ## 간편 한국어 호출
 
@@ -1344,6 +1412,13 @@ description: "강의원고제작, @강의원고제작, @canva-create를 요청�
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
 
+## 사용 예시와 연결 스킬
+
+> 수업 사례가 담긴 연수 메모를 30분 분량 대본과 Canva 발표 자료로 만들어줘.
+
+- `ui-ux-design` — 청중과 발표 환경에 어울리는 장표 디자인을 고를 때
+- `songpro-geomto` — 슬라이드의 통계와 사례 설명을 원자료와 대조할 때
+
 
 ---
 
@@ -1407,8 +1482,8 @@ policy:
 | 마무리·질의 | 10 | | | | |
 | 합계 | 120 | | | | |
 
-구성 이유: 
-핵심 가정: 
+구성 이유:
+핵심 가정:
 예상 슬라이드 수: 약 ○장
 → 이 목차로 진행해도 될까요?
 ```
@@ -1418,15 +1493,15 @@ policy:
 ```text
 [모듈 2] AI로 수업안 초안 만들기 (25분)
 [시간] 0:00~0:03
-[강사 발화] 
-[화면·시연] 
-[참여자 활동] 
+[강사 발화]
+[화면·시연]
+[참여자 활동]
 [시간] 0:03~0:20 실습
 [강사 발화] 실습 안내
 [실습 프롬프트] (생략 없이, 가상 자료 표시)
-[막히는 지점 → 안내] 
+[막히는 지점 → 안내]
 [대체 활동] (로그인·무료 사용량 초과 시)
-[결과 공유 질문] 
+[결과 공유 질문]
 [연결 멘트] 다음 모듈로
 ```
 
@@ -1445,7 +1520,7 @@ policy:
 - 제목:
 - 본문(붙여넣기용):
 - 배치: 좌측 텍스트 / 우측 이미지(○○ 캡처)
-- 노트: 
+- 노트:
 ```
 
 ## 8. 단계별 점검표
@@ -1470,21 +1545,26 @@ policy:
 # 저작권 및 이용 약관: canva-create
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
 
 # 스킬: songpro-project
 
-<!-- 스킬 번들: songpro-project | 원본: https://github.com/codersongpro/skill/tree/main/skills/songpro-project -->
+<!-- 스킬 번들: songpro-project | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-project/SKILL.md -->
 ---
 name: songpro-project
 description: "앱 개발, 보고서·공모전, 연수·워크숍, 교재 집필, 행사 준비 같은 프로젝트를 목표, 범위, 산출물, 마일스톤, 결정 사항, 리스크 중심으로 구조화하고 다음 행동을 정한다. '일이 너무 많아 정리해줘', '우선순위 잡아줘', '로드맵', '마감까지 뭐부터 해야 해', '진행 상황 정리'처럼 호출어가 없어도 여러 작업을 묶어 관리하는 요청이면 이 스킬을 쓴다. 결재·제출용 계획서 문서는 songpro-gyehoek, 개발 명세서는 prd 스킬을 쓴다. 호출어: 프로젝트, /프로젝트."
 ---
 
 # 프로젝트 스킬
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-project#skills)
 
 ## 목적
 흩어진 할 일을 "이번 주에 무엇을 끝내면 되는가"가 보이는 관리 구조로 바꾼다. 관리 문서는 예쁘게 정리하는 것이 아니라 다음 행동을 만들기 위한 것이다.
@@ -1549,6 +1629,13 @@ description: "앱 개발, 보고서·공모전, 연수·워크숍, 교재 집필
 ## 참고 파일
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+
+## 사용 예시와 연결 스킬
+
+> 공모전, 교재 마감, 다음 달 연수가 겹쳤어. 우선순위와 마일스톤을 정리해줘.
+
+- `build-work-checklist` — 이번 주 마일스톤을 구체적인 실행표로 내려쓸 때
+- `summarize-meeting-decisions` — 팀 회의에서 결정 사항과 담당자를 확정할 때
 
 
 ---
@@ -1652,21 +1739,26 @@ description: "앱 개발, 보고서·공모전, 연수·워크숍, 교재 집필
 # 저작권 및 이용 약관: songpro-project
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
 
 # 스킬: songpro-idea
 
-<!-- 스킬 번들: songpro-idea | 원본: https://github.com/codersongpro/skill/tree/main/skills/songpro-idea -->
+<!-- 스킬 번들: songpro-idea | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-idea/SKILL.md -->
 ---
 name: songpro-idea
 description: "앱·웹서비스, 수업, 연수, 행사, 부업·사업 아이디어를 사용자 문제, 기존 대안, 차별성, 실행 가능성, 위험 기준으로 냉정하게 평가하고 MVP와 가장 싼 검증 방법을 제안한다. '이 아이디어 어때', '만들 가치가 있을까', '기능 뭐부터', '사업성 봐줘', '브레인스토밍한 거 골라줘'처럼 호출어가 없어도 아이디어 평가·선별 요청이면 이 스킬을 쓴다. 평가가 끝나고 개발 명세가 필요하면 prd 스킬로 넘긴다. 호출어: 아이디어, /아이디어."
 ---
 
 # 아이디어 스킬
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-idea#skills)
 
 ## 목적
 아이디어를 만들기 전에 **누가, 왜, 지금 방식 대신 이것을 반복해서 쓸지** 확인하고, 가장 적은 비용으로 검증하는 첫 단계를 정한다.
@@ -1735,6 +1827,13 @@ description: "앱·웹서비스, 수업, 연수, 행사, 부업·사업 아이�
 ## 참고 파일
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+
+## 사용 예시와 연결 스킬
+
+> 학부모가 상담 시간을 예약하는 앱을 구상 중이야. 실제로 쓸 사람이 있을지, 처음에 어떤 기능이 꼭 필요한지 봐줘.
+
+- `critique` — 아이디어를 지탱하는 가정에 반례가 있는지 볼 때
+- `prd` — 남은 아이디어를 사용자 요구와 완료 기준으로 옮길 때
 
 
 ---
@@ -1818,21 +1917,26 @@ MVP 넣을 기능(1~3): / 일부러 뺄 기능:
 # 저작권 및 이용 약관: songpro-idea
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
 
 # 스킬: songpro-landing
 
-<!-- 스킬 번들: songpro-landing | 원본: https://github.com/codersongpro/skill/tree/main/skills/songpro-landing -->
+<!-- 스킬 번들: songpro-landing | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-landing/SKILL.md -->
 ---
 name: songpro-landing
 description: "랜딩페이지 제작: 직접 만든 앱·도구, 연수·행사·공모전 소개 페이지를 그 프로젝트에 맞춰 만든다. 정해진 테마 없이 대상·분위기·앱 화면을 보고 가장 어울리는 디자인을 에이전트가 직접 고르고, 폰트도 그에 맞게 고른다. 호출어: 랜딩페이지 제작, /랜딩페이지 제작."
 ---
 
 # 송프로 랜딩페이지 제작
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-landing#skills)
 
 송프로가 만든 앱이나 기획한 행사를 한 페이지로 소개한다. 페이지 디자인은 정해진 틀 하나로 찍어내지 않는다. 소개하는 대상, 보는 사람, 실제 앱 화면을 보고 가장 어울리는 디자인을 매번 새로 정한다. 예시는 참고만 하고 그대로 따르지 않는다.
 
@@ -1902,7 +2006,7 @@ description: "랜딩페이지 제작: 직접 만든 앱·도구, 연수·행사�
 
 ## 2. 디자인 고르기
 
-사용자가 `디자인`을 함께 지정하면 [디자인 스킬](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/ui-ux-design.md)에서 테마를 고르고 아래 랜딩 제작 절차에 적용한다.
+사용자가 `디자인`을 함께 지정하면 [디자인 스킬](https://raw.githubusercontent.com/codersongpro/skill/main/skills/ui-ux-design/SKILL.md)에서 테마를 고르고 아래 랜딩 제작 절차에 적용한다.
 
 테마를 미리 정해 두지 않는다. 아래 순서로 이 프로젝트에 가장 어울리는 디자인을 에이전트가 직접 정한다.
 
@@ -1959,7 +2063,7 @@ description: "랜딩페이지 제작: 직접 만든 앱·도구, 연수·행사�
 송동석 (Songpro / Dustin)
 AI Product Builder · Educator · Data Analyst
 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro). CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요
+© 2026 송동석 (Songpro). 원본·수정본 공유 및 유료 연수 이용은 제작자 사전 허락 필요. 문의 diungst.me@gmail.com
 ```
 
 ## 5. 확인
@@ -1988,6 +2092,13 @@ Playwright가 없으면 `npm i -D playwright && npx playwright install chromium`
 - 자기 도메인에 올린다고 하면 index.html 파일로 준다. 폰트를 내려받아 썼으면 `fonts/` 폴더까지 zip으로 묶는다. Vercel 배포를 원하면 그 순서까지 안내한다
 - 수정 요청이 오면 해당 섹션만 고친다. 전체를 다시 쓰지 않는다
 - 사용자가 결과 디자인이 마음에 든다고 하면 `references/design-examples.md`에 예시로 추가하자고 제안한다
+
+## 사용 예시와 연결 스킬
+
+> 독서기록 앱을 소개하는 랜딩페이지를 만들어줘. 앱의 기능과 실제로 쓰는 장면을 보여 주고 시작 버튼도 넣어줘.
+
+- `ui-ux-design` — 앱 화면과 소개 페이지에 어울리는 스타일을 연결할 때
+- `critique` — 첫 화면의 가치 제안과 근거가 설득력 있는지 반박해 볼 때
 
 
 ---
@@ -2283,7 +2394,7 @@ Keep the tone conversational: plain verbs, sentence case, no filler, with tone m
 
 # 포함된 자료의 출처와 라이선스
 
-- songpro-munche.md: epoko77-ai/im-not-ai v2.3.2를 채팅용으로 옮긴 것. MIT License, Copyright (c) 2026 epoko77-ai (MIT-humanize-korean.txt 참고)
+- humanize-korean.md: epoko77-ai/im-not-ai v2.3.2를 채팅용으로 옮긴 것. MIT License, Copyright (c) 2026 epoko77-ai (MIT-humanize-korean.txt 참고)
 - frontend-design.md, theme-factory.md, themes/: Anthropic 예제 스킬. Apache License 2.0 (Apache-2.0.txt 참고)
 - security-check.md, SKILL.md: 송동석(Songpro)
 
@@ -2713,10 +2824,13 @@ Tech startups, software launches, innovation showcases, AI/ML presentations, dig
 # 저작권 및 이용 약관: songpro-landing
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
 
-이 스킬은 epoko77-ai/im-not-ai 의 저작물을 포함·재구성했으며, 해당 부분에는 아래 라이선스가 적용됩니다.
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
+
+epoko77-ai/im-not-ai에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 
 ```text
 MIT License
@@ -2742,7 +2856,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-이 스킬은 Anthropic 예제 스킬(frontend-design, theme-factory) 의 저작물을 포함·재구성했으며, 해당 부분에는 아래 라이선스가 적용됩니다.
+Anthropic 예제 스킬(frontend-design, theme-factory)에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 
 ```text
 Apache License
@@ -2928,13 +3042,15 @@ Apache License
 
 # 스킬: songpro-maengnak
 
-<!-- 스킬 번들: songpro-maengnak | 원본: https://github.com/codersongpro/skill/tree/main/skills/songpro-maengnak -->
+<!-- 스킬 번들: songpro-maengnak | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-maengnak/SKILL.md -->
 ---
 name: songpro-maengnak
 description: "긴 대화, 개발 작업, 회의, 문서 작업의 맥락을 다음 작업자(새 채팅의 Claude, Claude Code, Codex, Antigravity, 동료 교사)가 바로 이어받을 수 있는 인수인계 요약·작업 지시 프롬프트로 압축한다. '새 채팅으로 옮길 요약', '지금까지 정리해줘', 'Claude Code에 넘길 지시문', 'CLAUDE.md에 추가할 내용', '회의록 실행과제로'처럼 호출어가 없어도 맥락 압축·인수인계 요청이면 이 스킬을 쓴다. 호출어: 맥락, 맥락정리, 인수인계, /맥락."
 ---
 
 # 맥락 스킬
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-maengnak#skills)
 
 ## 목적
 받는 쪽이 원래 대화를 한 줄도 읽지 않고도 **같은 실수를 반복하지 않고 다음 작업을 시작**할 수 있게 한다. 요약의 가치는 짧음보다 "빠지면 사고 나는 정보"를 남기는 데 있다.
@@ -3005,6 +3121,13 @@ description: "긴 대화, 개발 작업, 회의, 문서 작업의 맥락을 다�
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
 
+## 사용 예시와 연결 스킬
+
+> 이 대화에서 목표, 결정한 내용, 남은 질문을 추려서 새 채팅에 붙여넣을 프롬프트로 정리해줘.
+
+- `summarize-meeting-decisions` — 대화가 회의 기록이며 담당자와 기한이 중요할 때
+- `dev-ship` — 개발 작업을 넘기기 전에 변경 파일과 검증 결과를 정리할 때
+
 
 ---
 
@@ -3068,14 +3191,14 @@ description: "긴 대화, 개발 작업, 회의, 문서 작업의 맥락을 다�
 
 ---
 (CLAUDE.md / AGENTS.md 에 넣을 영구 규칙 — 이번 지시와 분리)
-- 
+-
 ```
 
 ## 3. 회의록 → 실행과제 템플릿
 
 ```text
 ## 결정 사항
-- 
+-
 ## 실행 과제
 | 과제 | 담당 | 기한 | 완료 기준 |
 |---|---|---|---|
@@ -3111,21 +3234,26 @@ description: "긴 대화, 개발 작업, 회의, 문서 작업의 맥락을 다�
 # 저작권 및 이용 약관: songpro-maengnak
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
 
 # 스킬: skill-catalog
 
-<!-- 스킬 번들: skill-catalog | 원본: https://github.com/codersongpro/skill/tree/main/skills/skill-catalog -->
+<!-- 스킬 번들: skill-catalog | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/skill-catalog/SKILL.md -->
 ---
 name: "skill-catalog"
 description: "스킬: '/스킬', '스킬', '스킬 목록', '무슨 스킬 있어?'라고 하면 내 스킬을 분류별로 부르는 말과 한 줄 요약으로 보여줍니다. '/스킬 개발'처럼 분류나 키워드를 붙이면 해당 스킬만 보여줍니다."
 ---
 
 # 스킬 목록 조회
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=skill-catalog#skills)
 
 사용자가 직접 만든 스킬을 분류별 표로 보여 준다. 아래 카탈로그를 기준으로 하되, 출력 전에 현재 세션의 사용 가능 스킬 목록과 대조해 실제로 쓸 수 있는 것만 보여 준다.
 
@@ -3140,7 +3268,7 @@ description: "스킬: '/스킬', '스킬', '스킬 목록', '무슨 스킬 있�
 
 ## 출력 규칙
 
-1. 첫 줄에 개수만 적는다. 예: `내 스킬 65개 (분류 7개)`
+1. 첫 줄에 개수만 적는다. 예: `내 스킬 63개 (분류 7개)`
 2. 분류마다 `### 분류명 (개수)` 제목 아래 2열 표를 쓴다. `| 부르는 말 | 하는 일 |`
 3. 부르는 말은 사용자가 그대로 입력할 수 있는 형태로 쓴다. 호출어가 없는 스킬은 대표 요청 문장을 따옴표로 적는다.
 4. 표 밖 설명은 붙이지 않는다. 마지막에 `예: /스킬 개발 · /스킬 학부모` 한 줄만 둔다.
@@ -3190,8 +3318,8 @@ description: "스킬: '/스킬', '스킬', '스킬 목록', '무슨 스킬 있�
 ### 문서·발표·기획
 | 부르는 말 | 하는 일 | 스킬 |
 |---|---|---|
-| 비판 | 글·아이디어·앱을 논증·전제·사실·개념의 네 갈래로 반박 | critique |
 | 전문가 | 원자료·전문 방법·독립 검증으로 심층 분석 | expert-mode |
+| 비판 | 글·아이디어·앱을 논증·전제·사실·개념의 네 갈래로 반박 | critique |
 | 문체·AI문체제거 | 문서 종류별 문체, 개조식, AI 티·번역투 제거 | songpro-munche |
 | 검토 | 자료의 사실·논리·누락 점검 | songpro-geomto |
 | 슬라이드제작 | 원고를 간결한 Claude 슬라이드로 | songpro-slide |
@@ -3253,6 +3381,13 @@ description: "스킬: '/스킬', '스킬', '스킬 목록', '무슨 스킬 있�
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
 
+## 사용 예시와 연결 스킬
+
+> 학교 업무와 생활에 쓸 수 있는 스킬을 분야별로 보여줘.
+
+- `dev-flow` — 개발 단계에 맞는 스킬 하나를 고르기 어려울 때
+- `songpro-project` — 복합 과제에 필요한 결과물과 순서를 먼저 정할 때
+
 
 ---
 
@@ -3308,5 +3443,8 @@ https://raw.githubusercontent.com/codersongpro/skill/main/SKILLS.md
 # 저작권 및 이용 약관: skill-catalog
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

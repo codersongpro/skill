@@ -10,11 +10,13 @@ metadata:
 
 # 수업설계
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=lesson-design#skills)
+
 ## 모드
 
 | 상황 | 모드 | 상세 |
 |---|---|---|
-| 이미 하는 수업이 잘 안 됨 | **재설계** | `references/redesign-lesson/guide.md`, 양식 `references/redesign-lesson/templates.md`, 예시 `references/redesign-lesson/examples.md` |
+| 이미 하는 수업이 잘 안 됨 | **재설계** | `references/redesign-lesson/guide.md`, 양식 `references/redesign-lesson/references/templates.md`, 예시 `references/redesign-lesson/examples.md` |
 | 새 수업·연수·실습 과정 | **새 설계** (현재 수준→실제 수행까지 단계) | `references/dev-teach/guide.md` (영어 원문 `original-en.md`, MIT) |
 
 ## 공통 절차
@@ -35,3 +37,10 @@ metadata:
 ```
 
 학생 정보는 A학생처럼 가명으로 쓴다.
+
+## 사용 예시와 연결 스킬
+
+> 40분 토론 수업에서 모둠마다 몇 명만 발표해. 모든 학생에게 말할 기회가 돌아가도록 수업을 다시 짜줘.
+
+- `transform-learning-material` — 새 수업 흐름에 맞는 활동지와 토론 질문을 만들 때
+- `performance-assessment` — 수업에서 볼 수행 기준과 루브릭을 정할 때

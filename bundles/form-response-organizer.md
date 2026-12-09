@@ -1,10 +1,12 @@
-<!-- 스킬 번들: form-response-organizer | 원본: https://github.com/codersongpro/skill/tree/main/skills/form-response-organizer -->
+<!-- 스킬 번들: form-response-organizer | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/form-response-organizer/SKILL.md -->
 ---
 name: form-response-organizer
 description: "구글폼·네이버폼·학교 설문 응답 파일(CSV·XLSX)을 코드로 정리한다. 중복 제출 정리, 명단 대조로 미제출자·오타·번호 착오 찾기, 문항별 집계(복수 선택 포함), 서술형 응답 요약, 학급별 시트 분리까지 한 번에 한다. '구글폼 결과 정리해줘', '안 낸 사람 누구야', '미제출자 명단 뽑아줘', '설문 집계', '동의서 회수 확인', '체험학습 신청 결과 정리'처럼 호출어가 없어도 설문·신청·동의서 응답 처리 요청이면 이 스킬을 쓴다. 반복 업무 자체를 자동화하는 설계는 automation-advisor를 쓴다. 호출어: 설문정리, 폼정리, /설문정리."
 ---
 
 # 설문정리
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=form-response-organizer#skills)
 
 ## 목적
 교사가 매번 손으로 하는 **응답 회수 확인 → 중복 정리 → 집계 → 미제출자 안내**를 몇 분 안에 끝낸다. 숫자와 명단은 코드가 만들고, AI는 서술형 요약과 안내 문구를 맡는다.
@@ -55,6 +57,13 @@ python scripts/form_tool.py 응답.xlsx --keep first                            
 
 예시: `examples/sample_responses.csv`, `examples/sample_roster.csv`
 
+## 사용 예시와 연결 스킬
+
+> 응답 CSV와 참가 명단을 대조해 중복 응답을 정리하고 미응답자 표를 만들어줘.
+
+- `questionnaire` — 다음 설문에서 응답을 구분할 항목을 설계할 때
+- `automation-advisor` — 매번 반복하는 정리 절차를 자동화할 때
+
 
 ---
 
@@ -78,5 +87,8 @@ python scripts/form_tool.py 응답.xlsx --keep first                            
 # 저작권 및 이용 약관: form-response-organizer
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

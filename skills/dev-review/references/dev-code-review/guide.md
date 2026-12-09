@@ -1,19 +1,30 @@
-<!-- 원래 `dev-code-review` 스킬의 본문. 병합되어 `dev-review`의 참고 파일이 됨 -->
+---
+name: "dev-code-review"
+description: "코드검토: 명세와 품질 기준 두 축으로 변경 코드를 검토하고 근거 있는 수정 의견을 만듭니다. 한국어 요청 “코드검토”, “코드검토 스킬”, “@코드검토”에 적용합니다. 이런 말에도 씁니다: 코드 리뷰해줘, 이 변경 검토해줘, PR 봐줘, diff 확인해줘."
+metadata:
+  display-name: "코드검토"
+  category: "development"
+  language: "ko"
+  source-skill: "code-review"
+  source-license: "MIT"
+---
 
 # 코드검토
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-code-review#skills)
 
 ## 역할
 
 명세와 품질 기준 두 축으로 변경 코드를 검토하고 근거 있는 수정 의견을 만듭니다.
 
-이 스킬은 첨부된 Matt Pocock Skills의 `code-review`을 한국어 사용 흐름으로 재구성한 버전입니다. 원문은 `references/dev-code-review/original-en.md`에 보관하며, 출처와 사용 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
+이 스킬은 첨부된 Matt Pocock Skills의 `code-review`을 한국어 사용 흐름으로 재구성한 버전입니다. 원문은 `references/original-en.md`에 보관하며, 출처와 사용 조건은 `THIRD_PARTY_NOTICES.md`에서 확인합니다.
 
 ## 한국어 호출
 
 - 간편 호출: `코드검토`만 입력합니다.
 - 자연어: “코드검토 스킬을 적용해 주세요.”
 - 선택형 화면: **코드검토**를 선택합니다.
-- 기술 식별자: `$dev-review`(Codex), `/dev-code-review`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
+- 기술 식별자: `$dev-code-review`(Codex), `/dev-code-review`(Claude Code처럼 슬래시 호출을 지원하는 환경)입니다.
 - 한국어 간편 호출어 `코드검토`는 공백과 특수문자가 없습니다. 해당 단어만 입력하거나 문장 안에 넣어 요청합니다.
 
 ## 개요
@@ -25,7 +36,7 @@
 
 두 축은 서로의 맥락을 오염시키지 않도록 **병렬 하위 에이전트**로 돌리고, 이 스킬이 결과를 모은다.
 
-이슈 트래커 정보가 주어져 있어야 한다. `docs/agents/issue-tracker.md`가 없으면 사용자에게 `개발스킬설정안내`(dev-flow)를 먼저 실행하라고 알린다.
+이슈 트래커 정보가 주어져 있어야 한다. `docs/agents/issue-tracker.md`가 없으면 사용자에게 `개발스킬설정안내`(dev-setup-matt-pocock-skills)를 먼저 실행하라고 알린다.
 
 ## 절차
 
@@ -108,4 +119,4 @@ diff 명령을 한 번 정해 둔다: `git diff <기준점>...HEAD` (점 세 개
 
 ## 원문
 
-영어 원문은 `references/dev-code-review/original-en.md`에 있습니다. 이 한국어 본문은 원문을 충실히 옮긴 것이며, 뜻이 애매하면 원문을 확인합니다.
+영어 원문은 `references/original-en.md`에 있습니다. 이 한국어 본문은 원문을 충실히 옮긴 것이며, 뜻이 애매하면 원문을 확인합니다.

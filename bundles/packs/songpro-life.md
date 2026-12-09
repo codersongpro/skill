@@ -5,11 +5,11 @@
 
 ## 쓰는 법 (AI에게)
 
-1. 아래 표에서 요청에 맞는 스킬을 고릅니다.
-2. 이 파일에서 `# 스킬: <이름>` 절을 찾아 그 절의 절차·형식·점검 기준을 그대로 따릅니다.
+1. 스킬 이름 없이 자연어로 요청해도 결과물과 현재 단계에 맞는 스킬을 고릅니다.
+2. `# 스킬: <이름>` 절의 본문과 필요한 참고 자료만 읽고 절차·형식·점검 기준을 따릅니다.
 3. 실행 코드는 각 절 끝 "🧰 실행 코드·예시 파일" 링크에 있습니다.
 4. 답의 첫 줄에 어떤 스킬을 썼는지 짧게 밝힙니다.
-5. 전문가 모드를 명시하면 요청에 맞는 분야 스킬로 작업하고, `expert-mode`의 원자료·방법·독립 검증 기준을 함께 적용합니다. 이 묶음에 전문가 모드가 없으면 [전문가 번들](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/expert-mode.md)을 읽습니다. 분야 스킬이 없으면 전문가 모드만 적용합니다.
+5. 전문가 모드를 명시하면 요청에 맞는 분야 스킬로 작업하고, `expert-mode`의 원자료·방법·독립 검증 기준을 함께 적용합니다. 이 묶음에 전문가 모드가 없으면 [전문가 스킬 본문](https://raw.githubusercontent.com/codersongpro/skill/main/skills/expert-mode/SKILL.md)을 읽습니다. 분야 스킬이 없으면 전문가 모드만 적용합니다.
 
 | 부르는 말 | 하는 일 | 읽을 파일 |
 |---|---|---|
@@ -32,7 +32,7 @@
 
 # 스킬: choose
 
-<!-- 스킬 번들: choose | 원본: https://github.com/codersongpro/skill/tree/main/skills/choose -->
+<!-- 스킬 번들: choose | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/choose/SKILL.md -->
 ---
 name: choose
 description: "선택: 여러 대안(제품, 숙소, 여행지, 학교·전형, 일정, 진로, 서비스 등) 중 무엇을 고를지 고민될 때 정보 제공과 질문을 통해 사용자가 스스로 결정할 때까지 돕습니다. 간편 호출어: 선택, /선택."
@@ -44,6 +44,8 @@ metadata:
 ---
 
 # 선택
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=choose#skills)
 
 ## 간편 호출
 
@@ -139,6 +141,13 @@ A호텔과 B호텔 중 어디서 묵을지 골라 주세요.
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
 
+## 사용 예시와 연결 스킬
+
+> 평일 저녁 1시간씩만 쓸 수 있어. 온라인 강의와 스터디 중 하나를 골라줘.
+
+- `expert-mode` — 중요한 선택의 전제와 비교 기준을 더 깊게 검증할 때
+- `songpro-project` — 정한 선택을 일정과 마일스톤으로 옮길 때
+
 
 ---
 
@@ -225,7 +234,7 @@ policy:
 상황별 추천
 - ○○가 가장 중요하면 → A
 - ○○가 중요하면 → B
-- 결론이 바뀌는 조건: 
+- 결론이 바뀌는 조건:
 
 다음 질문 (최대 3개)
 1.
@@ -272,15 +281,18 @@ policy:
 # 저작권 및 이용 약관: choose
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
 
 # 스킬: plan-trip
 
-<!-- 스킬 번들: plan-trip | 원본: https://github.com/codersongpro/skill/tree/main/skills/plan-trip -->
+<!-- 스킬 번들: plan-trip | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/plan-trip/SKILL.md -->
 ---
 name: "plan-trip"
 description: "여행: 여행 예산 안에서 숙소·맛집·관광지를 비교해 일정과 동선을 짜고, 예약 오픈 시점·준비물·대안을 정리하고, 개인·공용 짐 목록과 분담까지 만든다. 일정표 파일로 시간·예산을 코드로 점검한다. '부산 2박 3일 일정 짜줘', '동선 효율적으로', '캠핑장 예약 언제 열려', '뭐 챙겨야 해', '짐 목록' 요청이면 호출어가 없어도 이 스킬을 쓴다. 다녀온 뒤 경비 나누기는 trip-expense-settlement. 호출어: 여행계획, 예약전략, 짐싸기자동화."
@@ -293,6 +305,8 @@ metadata:
 
 # 여행계획
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=plan-trip#skills)
+
 ## 간편 한국어 호출
 
 `여행계획`만 입력하면 됩니다. 공백, `@`, `$`, `/` 같은 특수문자는 필요하지 않습니다. 환경이 스킬을 자동 선택하지 못할 때만 목록에서 **여행계획**를 선택합니다.
@@ -301,7 +315,7 @@ metadata:
 
 여행 예산 안에서 청결하고 평이 좋은 숙소·맛집·관광지를 비교하고 일정과 이동 동선을 함께 설계할 때 사용합니다.
 
-여행 전체의 후보 탐색·비교·선택·일정 확정을 담당합니다. 특정 예약의 오픈 시점과 신청 준비는 예약전략, 여러 가족의 일상 일정 충돌은 가족일정조정, 준비물은 짐싸기자동화에 속합니다.
+여행 전체의 후보 탐색·비교·선택·일정 확정을 담당합니다. 예약 오픈 시점·신청 준비만 요청하면 아래 예약 전략 단계로, 준비물만 요청하면 짐 목록 단계로 바로 진행합니다. 여러 가족의 일상 일정 충돌은 가족일정조정으로 처리합니다.
 
 ## 트리거·호출 예시
 
@@ -402,6 +416,13 @@ python scripts/trip_check.py 일정.csv --people 4 --budget 150만 --date 2026-1
 - **짐 목록 (build-packing-list):** 여행 조건(기간·날씨·인원·아이 나이)에 맞춘 개인별·공용 준비물, 수량, 분담. 자세히: `references/build-packing-list/guide.md`
 - 순서대로 쓰면 하나의 여행 워크플로가 된다: 일정 → 예약 → 짐 → (다녀와서) 정산.
 
+## 사용 예시와 연결 스킬
+
+> 초등학생과 부산으로 1박 2일 여행을 가. 60만 원 안에서 일정을 짜고 비 오는 날 갈 곳도 골라줘.
+
+- `calendar-ics-maker` — 확정한 이동·예약 일정을 캘린더에 넣을 때
+- `trip-expense-settlement` — 여행 뒤 각자 낸 경비를 정산할 때
+
 
 ---
 
@@ -459,6 +480,20 @@ policy:
 
 ---
 
+<!-- 참고 파일: references/build-packing-list/agents/openai.yaml -->
+## 📎 참고 파일: `references/build-packing-list/agents/openai.yaml`
+
+interface:
+  display_name: "짐싸기자동화"
+  short_description: "짐싸기자동화: 여행 조건에 맞춰 개인별·공용 준비물과 수량·분담을 정리할 때 사용합니다. 간편 호출어: 짐싸기자동화."
+  default_prompt: "짐싸기자동화 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true
+
+
+---
+
 <!-- 참고 파일: references/build-packing-list/examples.md -->
 ## 📎 참고 파일: `references/build-packing-list/examples.md`
 
@@ -502,9 +537,19 @@ policy:
 <!-- 참고 파일: references/build-packing-list/guide.md -->
 ## 📎 참고 파일: `references/build-packing-list/guide.md`
 
-<!-- 원래 `build-packing-list` 스킬의 본문. 병합되어 `plan-trip`의 참고 파일이 됨 -->
+---
+name: "build-packing-list"
+description: "짐싸기자동화: 여행 조건에 맞춰 개인별·공용 준비물과 수량·분담을 정리할 때 사용합니다. 간편 호출어: 짐싸기자동화."
+metadata:
+  display-name: "짐싸기자동화"
+  category: "daily"
+  version: "1.0.0"
+  language: "ko"
+---
 
 # 짐싸기자동화
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=build-packing-list#skills)
 
 ## 간편 한국어 호출
 
@@ -519,7 +564,7 @@ policy:
 ## 트리거·호출 예시
 
 - 자연어: “짐싸기자동화 스킬을 적용해 주세요.”
-- 등록된 스킬 선택이 가능한 환경: `$plan-trip`를 선택하고 자료를 입력합니다.
+- 등록된 스킬 선택이 가능한 환경: `$build-packing-list`를 선택하고 자료를 입력합니다.
 - 연수용 별칭: `@짐싸기자동화`. 한글 별칭만 입력해 자동 등록되는 것은 아닙니다. 파일을 읽히거나 등록된 목록에서 실제 스킬을 선택해야 합니다.
 - 설치 없이: 이 `SKILL.md` 전체를 첨부·붙여넣고 “이 지침을 적용해 아래 요청을 처리해 주세요”라고 요청합니다.
 
@@ -584,17 +629,17 @@ policy:
 2026-10-10 출발, 10-12 귀가하는 국내 2박 3일 자동차 여행입니다. 성인 A·B, 아동 C 한 명. 세탁 없음, 출발 때 입은 옷 1벌씩, 하루 한 벌 기준으로 남은 이틀 옷과 C 여벌 1벌을 챙기겠습니다. 숙소 수건·드라이어 있음. 휴대폰 2대는 같은 충전기 사용 가능, 충전기는 공용 1개만. 실시간 날씨는 미확인입니다.
 ```
 
-다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/build-packing-list/examples.md)를 참조합니다.
+다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/plan-trip/references/build-packing-list/examples.md)를 참조합니다.
 
 ## 참고 파일
 
-- `references/build-packing-list/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+- `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
 
 
 ---
 
-<!-- 참고 파일: references/build-packing-list/templates.md -->
-## 📎 참고 파일: `references/build-packing-list/templates.md`
+<!-- 참고 파일: references/build-packing-list/references/templates.md -->
+## 📎 참고 파일: `references/build-packing-list/references/templates.md`
 
 # 짐싸기자동화 참고 자료: 템플릿 · 점검표 · 예시
 
@@ -653,6 +698,20 @@ policy:
 
 ---
 
+<!-- 참고 파일: references/plan-booking/agents/openai.yaml -->
+## 📎 참고 파일: `references/plan-booking/agents/openai.yaml`
+
+interface:
+  display_name: "예약전략"
+  short_description: "예약전략: 여행·식당·공연·진료 등의 예약 오픈 시점·자격·준비·대안을 정리할 때 사용합니다. 간편 호출어: 예약전략."
+  default_prompt: "예약전략 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true
+
+
+---
+
 <!-- 참고 파일: references/plan-booking/examples.md -->
 ## 📎 참고 파일: `references/plan-booking/examples.md`
 
@@ -696,9 +755,19 @@ policy:
 <!-- 참고 파일: references/plan-booking/guide.md -->
 ## 📎 참고 파일: `references/plan-booking/guide.md`
 
-<!-- 원래 `plan-booking` 스킬의 본문. 병합되어 `plan-trip`의 참고 파일이 됨 -->
+---
+name: "plan-booking"
+description: "예약전략: 여행·식당·공연·진료 등의 예약 오픈 시점·자격·준비·대안을 정리할 때 사용합니다. 간편 호출어: 예약전략."
+metadata:
+  display-name: "예약전략"
+  category: "daily"
+  version: "1.0.0"
+  language: "ko"
+---
 
 # 예약전략
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=plan-booking#skills)
 
 ## 간편 한국어 호출
 
@@ -713,7 +782,7 @@ policy:
 ## 트리거·호출 예시
 
 - 자연어: “예약전략 스킬을 적용해 주세요.”
-- 등록된 스킬 선택이 가능한 환경: `$plan-trip`를 선택하고 자료를 입력합니다.
+- 등록된 스킬 선택이 가능한 환경: `$plan-booking`를 선택하고 자료를 입력합니다.
 - 연수용 별칭: `@예약전략`. 한글 별칭만 입력해 자동 등록되는 것은 아닙니다. 파일을 읽히거나 등록된 목록에서 실제 스킬을 선택해야 합니다.
 - 설치 없이: 이 `SKILL.md` 전체를 첨부·붙여넣고 “이 지침을 적용해 아래 요청을 처리해 주세요”라고 요청합니다.
 
@@ -778,17 +847,17 @@ policy:
 가상 체험관 예약 전략입니다. 공식 안내로 제공된 조건: 이용일 30일 전 오전 10시 Asia/Seoul에 오픈, 달력일 기준. 이용일 2026-11-15, 성인 2명, 1인 12000원, 결제 후 이용일 2일 전 18시까지 무료취소. 그 뒤 환불 조건은 미기재. 이 자료만 사용해 주세요.
 ```
 
-다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/plan-booking/examples.md)를 참조합니다.
+다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/plan-trip/references/plan-booking/examples.md)를 참조합니다.
 
 ## 참고 파일
 
-- `references/plan-booking/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+- `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
 
 
 ---
 
-<!-- 참고 파일: references/plan-booking/templates.md -->
-## 📎 참고 파일: `references/plan-booking/templates.md`
+<!-- 참고 파일: references/plan-booking/references/templates.md -->
+## 📎 참고 파일: `references/plan-booking/references/templates.md`
 
 # 예약전략 참고 자료: 템플릿 · 점검표 · 예시
 
@@ -935,21 +1004,26 @@ policy:
 # 저작권 및 이용 약관: plan-trip
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
 
 # 스킬: trip-expense-settlement
 
-<!-- 스킬 번들: trip-expense-settlement | 원본: https://github.com/codersongpro/skill/tree/main/skills/trip-expense-settlement -->
+<!-- 스킬 번들: trip-expense-settlement | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/trip-expense-settlement/SKILL.md -->
 ---
 name: trip-expense-settlement
 description: "여행·모임·동호회·학년 협의회 경비를 코드로 정산한다. 누가 얼마를 냈는지와 항목별로 누가 함께 썼는지(일부만 참여, 어른·아이 가중치, 특정인 제외, 환불), 외화 환율을 반영해 1인 부담액과 잔액을 정리하는 추천 송금 목록, 단톡방 공유 문구, 정산표 엑셀을 만든다. '여행 경비 정산해줘', 'N빵 계산', '누가 누구한테 얼마 보내야 해?', '회비 정산', '엔화로 쓴 것도 같이 나눠줘'처럼 호출어가 없어도 여러 사람 비용 나누기면 이 스킬을 쓴다. 호출어: 경비정산, 정산, /정산."
 ---
 
 # 경비정산
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=trip-expense-settlement#skills)
 
 ## 목적
 영수증 메모만 있으면 **누가 누구에게 얼마를 보내면 끝나는지**를 정확히 계산해 바로 단톡방에 붙여 넣을 수 있게 한다.
@@ -994,6 +1068,13 @@ python scripts/settle.py 경비.xlsx --people "민수,지영,현우,서연"    #
 - 환율을 추측해 넣지 않는다. 모르면 사용자에게 묻거나, 카드 청구 원화 금액을 쓰자고 제안한다.
 - 계좌번호를 결과에 넣지 않는다.
 
+## 사용 예시와 연결 스킬
+
+> 넷이 여행을 갔어. 숙소는 넷이 함께 썼고 택시는 두 명만 탔어. 누가 누구에게 얼마를 보내야 하는지 표로 정리해줘.
+
+- `plan-trip` — 예상 예산과 실제 지출을 비교할 때
+- `find-spending-leaks` — 정산 뒤 개인 지출에서 반복 결제를 확인할 때
+
 
 ---
 
@@ -1016,15 +1097,18 @@ python scripts/settle.py 경비.xlsx --people "민수,지영,현우,서연"    #
 # 저작권 및 이용 약관: trip-expense-settlement
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
 
 # 스킬: cook-from-fridge
 
-<!-- 스킬 번들: cook-from-fridge | 원본: https://github.com/codersongpro/skill/tree/main/skills/cook-from-fridge -->
+<!-- 스킬 번들: cook-from-fridge | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/cook-from-fridge/SKILL.md -->
 ---
 name: "cook-from-fridge"
 description: "냉장고털기: 보유 식재료를 먼저 활용해 짧은 식사 계획과 최소 추가 구매 목록을 만들 때 사용합니다. 간편 호출어: 냉장고털기."
@@ -1036,6 +1120,8 @@ metadata:
 ---
 
 # 냉장고털기
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=cook-from-fridge#skills)
 
 ## 간편 한국어 호출
 
@@ -1120,6 +1206,13 @@ metadata:
 ## 참고 파일
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+
+## 사용 예시와 연결 스킬
+
+> 두부, 달걀, 애호박이 남았어. 이 재료부터 써서 사흘 치 저녁 메뉴를 짜줘.
+
+- `decide-purchase` — 부족한 장보기 품목의 단위 가격을 비교할 때
+- `find-spending-leaks` — 식비에서 자주 반복되는 지출을 줄이고 싶을 때
 
 
 ---
@@ -1239,15 +1332,18 @@ policy:
 # 저작권 및 이용 약관: cook-from-fridge
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
 
 # 스킬: coordinate-family-schedule
 
-<!-- 스킬 번들: coordinate-family-schedule | 원본: https://github.com/codersongpro/skill/tree/main/skills/coordinate-family-schedule -->
+<!-- 스킬 번들: coordinate-family-schedule | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/coordinate-family-schedule/SKILL.md -->
 ---
 name: "coordinate-family-schedule"
 description: "가족일정조정: 여러 가족 구성원의 고정 일정·이동·차량·돌봄 충돌을 해결할 때 사용합니다. 간편 호출어: 가족일정조정."
@@ -1259,6 +1355,8 @@ metadata:
 ---
 
 # 가족일정조정
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=coordinate-family-schedule#skills)
 
 ## 간편 한국어 호출
 
@@ -1343,6 +1441,13 @@ metadata:
 ## 참고 파일
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+
+## 사용 예시와 연결 스킬
+
+> 화요일 병원 예약과 학원 시간이 겹쳐. 가족끼리 누가 데려다주고 데리러 갈지 정리해줘.
+
+- `calendar-ics-maker` — 정한 일정을 가족 캘린더로 가져올 파일로 만들 때
+- `coach-message-reply` — 변경된 픽업 일정을 상대에게 알릴 문구를 쓸 때
 
 
 ---
@@ -1467,21 +1572,26 @@ policy:
 # 저작권 및 이용 약관: coordinate-family-schedule
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
 
 # 스킬: calendar-ics-maker
 
-<!-- 스킬 번들: calendar-ics-maker | 원본: https://github.com/codersongpro/skill/tree/main/skills/calendar-ics-maker -->
+<!-- 스킬 번들: calendar-ics-maker | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/calendar-ics-maker/SKILL.md -->
 ---
 name: calendar-ics-maker
 description: "학사일정표·가정통신문 일정·학원/가족 일정·연수 일정을 캘린더 파일(.ics)로 바꿔 구글·애플·아웃룩·삼성 캘린더에 한 번에 등록하게 한다. '2026. 3. 2.(월)', '3/16~3/20', '오후 2시~4시'처럼 제각각인 날짜·시간을 코드로 해석하고, 알림(하루 전 등), 기간 일정, 대상별(엄마·아빠·첫째, 학년별) 파일 나누기를 지원한다. '이 일정 캘린더에 넣어줘', '학사일정 구글캘린더로', '가정통신문 일정 등록', '한꺼번에 캘린더 등록', 'ics 만들어줘'처럼 호출어가 없어도 일정을 캘린더로 옮기는 요청이면 이 스킬을 쓴다. 일정 충돌 조정은 coordinate-family-schedule을 쓴다. 호출어: 캘린더변환, /캘린더변환."
 ---
 
 # 캘린더변환
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=calendar-ics-maker#skills)
 
 ## 목적
 일정을 하나씩 캘린더 앱에 입력하는 대신, **파일 하나를 가져오기로 한 번에 등록**한다.
@@ -1530,6 +1640,13 @@ python scripts/make_ics.py 가족일정.csv --split 대상 --alarm 60 --outdir �
 
 예시: `examples/sample_schedule.csv`
 
+## 사용 예시와 연결 스킬
+
+> 첨부한 학원 시간표를 아이폰 캘린더에 넣을 수 있는 파일로 만들어줘. 매주 같은 수업은 반복 일정으로 등록되게 해줘.
+
+- `coordinate-family-schedule` — 파일을 만들기 전에 가족 일정 충돌을 해결할 때
+- `plan-trip` — 여행에서 확정해둔 일정만 캘린더로 정리할 때
+
 
 ---
 
@@ -1552,15 +1669,18 @@ python scripts/make_ics.py 가족일정.csv --split 대상 --alarm 60 --outdir �
 # 저작권 및 이용 약관: calendar-ics-maker
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
 
 # 스킬: decide-purchase
 
-<!-- 스킬 번들: decide-purchase | 원본: https://github.com/codersongpro/skill/tree/main/skills/decide-purchase -->
+<!-- 스킬 번들: decide-purchase | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/decide-purchase/SKILL.md -->
 ---
 name: "decide-purchase"
 description: "구매판단: 살지·미룰지·빌릴지를 사용 빈도와 총비용으로 판단하고, 살 때는 쇼핑몰별 배송비·쿠폰·묶음 용량을 반영해 실제 결제액과 단가를 비교한다. '살까 말까', '사는 게 나아 빌리는 게 나아', '어디가 더 싸', '리터당 뭐가 싸' 요청이면 호출어가 없어도 이 스킬을 쓴다. 호출어: 구매결정, 최저가판단."
@@ -1572,6 +1692,8 @@ metadata:
 ---
 
 # 구매결정
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=decide-purchase#skills)
 
 ## 간편 한국어 호출
 
@@ -1660,6 +1782,13 @@ metadata:
 
 - **최저가 판단 (compare-total-prices):** 같은 제품 후보마다 결제액(가격+배송비−할인), 단위 가격(100g·1L·1개당), 조건(최소 금액·회원 전용)을 표로 비교한다. 자세히: `references/compare-total-prices/guide.md`
 
+## 사용 예시와 연결 스킬
+
+> 주말에만 쓸 카메라야. 배송비까지 포함해 사는 비용과 빌리는 비용을 비교하고 어느 쪽이 나은지 알려줘.
+
+- `loan-savings-calculator` — 할부나 대출의 실제 이자 비용을 비교할 때
+- `prepare-secondhand-sale` — 새 제품을 들이기 전 기존 제품을 판매할 때
+
 
 ---
 
@@ -1717,6 +1846,20 @@ policy:
 
 ---
 
+<!-- 참고 파일: references/compare-total-prices/agents/openai.yaml -->
+## 📎 참고 파일: `references/compare-total-prices/agents/openai.yaml`
+
+interface:
+  display_name: "최저가판단"
+  short_description: "최저가판단: 동일 제품 후보의 배송비·할인 조건·용량을 반영해 결제액과 단가를 비교할 때 사용합니다. 간편 호출어: 최저가판단."
+  default_prompt: "최저가판단 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true
+
+
+---
+
 <!-- 참고 파일: references/compare-total-prices/examples.md -->
 ## 📎 참고 파일: `references/compare-total-prices/examples.md`
 
@@ -1760,9 +1903,19 @@ policy:
 <!-- 참고 파일: references/compare-total-prices/guide.md -->
 ## 📎 참고 파일: `references/compare-total-prices/guide.md`
 
-<!-- 원래 `compare-total-prices` 스킬의 본문. 병합되어 `decide-purchase`의 참고 파일이 됨 -->
+---
+name: "compare-total-prices"
+description: "최저가판단: 동일 제품 후보의 배송비·할인 조건·용량을 반영해 결제액과 단가를 비교할 때 사용합니다. 간편 호출어: 최저가판단."
+metadata:
+  display-name: "최저가판단"
+  category: "daily"
+  version: "1.0.0"
+  language: "ko"
+---
 
 # 최저가판단
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=compare-total-prices#skills)
 
 ## 간편 한국어 호출
 
@@ -1777,7 +1930,7 @@ policy:
 ## 트리거·호출 예시
 
 - 자연어: “최저가판단 스킬을 적용해 주세요.”
-- 등록된 스킬 선택이 가능한 환경: `$decide-purchase`를 선택하고 자료를 입력합니다.
+- 등록된 스킬 선택이 가능한 환경: `$compare-total-prices`를 선택하고 자료를 입력합니다.
 - 연수용 별칭: `@최저가판단`. 한글 별칭만 입력해 자동 등록되는 것은 아닙니다. 파일을 읽히거나 등록된 목록에서 실제 스킬을 선택해야 합니다.
 - 설치 없이: 이 `SKILL.md` 전체를 첨부·붙여넣고 “이 지침을 적용해 아래 요청을 처리해 주세요”라고 요청합니다.
 
@@ -1841,17 +1994,17 @@ policy:
 검색 없이 아래 가상 가격을 비교해 주세요. 동일 일반 세제입니다. A: 1L 2개, 상품 합계 18000원, 배송 3000원, 사용 가능한 즉시쿠폰 2000원. B: 1.5L 2개, 상품 합계 24900원, 무료배송, 특정 카드 사후환급 3000원인데 저는 그 카드가 없습니다. 100mL 단가도 알려 주세요.
 ```
 
-다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/compare-total-prices/examples.md)를 참조합니다.
+다른 요청을 처리할 때 예시 데이터를 실제 사용자 데이터로 섞지 않습니다. 시연 결과와 예외 검증 기준은 [검증 예시](https://raw.githubusercontent.com/codersongpro/skill/main/skills/decide-purchase/references/compare-total-prices/examples.md)를 참조합니다.
 
 ## 참고 파일
 
-- `references/compare-total-prices/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+- `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
 
 
 ---
 
-<!-- 참고 파일: references/compare-total-prices/templates.md -->
-## 📎 참고 파일: `references/compare-total-prices/templates.md`
+<!-- 참고 파일: references/compare-total-prices/references/templates.md -->
+## 📎 참고 파일: `references/compare-total-prices/references/templates.md`
 
 # 최저가판단 참고 자료: 템플릿 · 계산식 · 예시
 
@@ -1970,15 +2123,18 @@ A몰 실결제액: 27,000 + 3,000 − 2,000 = 28,000
 # 저작권 및 이용 약관: decide-purchase
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
 
 # 스킬: find-spending-leaks
 
-<!-- 스킬 번들: find-spending-leaks | 원본: https://github.com/codersongpro/skill/tree/main/skills/find-spending-leaks -->
+<!-- 스킬 번들: find-spending-leaks | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/find-spending-leaks/SKILL.md -->
 ---
 name: "find-spending-leaks"
 description: "생활비새는곳찾기: 카드·계좌 지출 내역에서 중복 집계·반복 비용·조정 가능한 생활비를 찾을 때 사용합니다. 간편 호출어: 생활비새는곳찾기."
@@ -1990,6 +2146,8 @@ metadata:
 ---
 
 # 생활비새는곳찾기
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=find-spending-leaks#skills)
 
 ## 간편 한국어 호출
 
@@ -2092,6 +2250,13 @@ python scripts/spending_tool.py 내역.csv --rules 내분류.csv --months 2026-0
 ## 참고 파일
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+
+## 사용 예시와 연결 스킬
+
+> 최근 석 달 카드 내역에서 중복 구독과 줄이기 쉬운 반복 지출을 찾아줘.
+
+- `decide-purchase` — 찾은 지출을 유지할지 대체할지 판단할 때
+- `loan-savings-calculator` — 절약액을 매달 저축했을 때의 결과를 계산할 때
 
 
 ---
@@ -2236,15 +2401,18 @@ policy:
 # 저작권 및 이용 약관: find-spending-leaks
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
 
 # 스킬: prepare-secondhand-sale
 
-<!-- 스킬 번들: prepare-secondhand-sale | 원본: https://github.com/codersongpro/skill/tree/main/skills/prepare-secondhand-sale -->
+<!-- 스킬 번들: prepare-secondhand-sale | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/prepare-secondhand-sale/SKILL.md -->
 ---
 name: "prepare-secondhand-sale"
 description: "중고판매도우미: 중고 물품의 상태·시장 근거를 정리해 판매가격 범위와 게시글 초안을 만들 때 사용합니다. 간편 호출어: 중고판매도우미."
@@ -2256,6 +2424,8 @@ metadata:
 ---
 
 # 중고판매도우미
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=prepare-secondhand-sale#skills)
 
 ## 간편 한국어 호출
 
@@ -2340,6 +2510,13 @@ metadata:
 ## 참고 파일
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+
+## 사용 예시와 연결 스킬
+
+> 태블릿 상태와 구성품을 적어 뒀어. 중고로 얼마에 올리면 좋을지 가격대를 알려주고 판매 글도 써줘.
+
+- `file-organizer` — 판매 사진을 따로 모으고 중복을 확인할 때
+- `coach-message-reply` — 구매자의 가격 제안에 답장을 쓸 때
 
 
 ---
@@ -2433,7 +2610,7 @@ policy:
 - 구성: 본체, 충전기, 박스 (없는 것: ○○)
 - 상태: 작동 정상 / 생활 기스 ○곳(사진 3)
 - 하자: (있는 그대로, 없으면 "알려진 하자 없음")
-- 구매 시기·보증: 
+- 구매 시기·보증:
 - 거래: 직거래 ○○역 / 택배(비용 부담 ○○)
 - 가격: ○원 (네고 가능 범위 명시 여부)
 ```
@@ -2472,15 +2649,18 @@ policy:
 # 저작권 및 이용 약관: prepare-secondhand-sale
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
 
 # 스킬: coach-message-reply
 
-<!-- 스킬 번들: coach-message-reply | 원본: https://github.com/codersongpro/skill/tree/main/skills/coach-message-reply -->
+<!-- 스킬 번들: coach-message-reply | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/coach-message-reply/SKILL.md -->
 ---
 name: "coach-message-reply"
 description: "문자답장코치: 부담스럽거나 애매한 메시지에 관계·목적·경계를 반영한 답장을 쓸 때 사용합니다. 간편 호출어: 문자답장코치."
@@ -2492,6 +2672,8 @@ metadata:
 ---
 
 # 문자답장코치
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=coach-message-reply#skills)
 
 ## 간편 한국어 호출
 
@@ -2576,6 +2758,13 @@ metadata:
 ## 참고 파일
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+
+## 사용 예시와 연결 스킬
+
+> 동료가 주말 근무를 대신해 달래. 어렵다는 뜻을 친절하고 짧게 답장해줘.
+
+- `coordinate-family-schedule` — 답하기 전에 실제로 시간을 바꿀 수 있는지 확인할 때
+- `songpro-munche` — 비슷한 내용을 공식 이메일이나 업무 문서로 쓸 때
 
 
 ---
@@ -2662,7 +2851,7 @@ policy:
 - 부드러운 안:
 - 단호한 안:
 
-표현 선택 이유: 
+표현 선택 이유:
 ```
 
 ## 3. 거절 문장 조각
@@ -2704,21 +2893,26 @@ policy:
 # 저작권 및 이용 약관: coach-message-reply
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
 
 # 스킬: loan-savings-calculator
 
-<!-- 스킬 번들: loan-savings-calculator | 원본: https://github.com/codersongpro/skill/tree/main/skills/loan-savings-calculator -->
+<!-- 스킬 번들: loan-savings-calculator | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/loan-savings-calculator/SKILL.md -->
 ---
 name: loan-savings-calculator
 description: "대출 상환표(원리금균등·원금균등·만기일시, 거치), 중도상환 이득과 수수료, 상환 방식 비교, 예금·적금 세후 이자, 목표 금액 월 납입액, DSR 간이 계산을 코드로 정확히 계산한다. '주담대 월 얼마 내?', '대출 갚는 게 나아 예금이 나아?', '중도상환하면 얼마 아껴?', '적금 이자 계산', '3년에 3천만원 모으려면 한 달에 얼마', '원리금균등이랑 원금균등 비교', 'DSR 몇 %야'처럼 호출어가 없어도 대출·예적금 숫자 계산이면 이 스킬을 쓴다. 상품 추천·가입 권유는 하지 않는다. 호출어: 대출계산, 적금계산, /대출계산."
 ---
 
 # 대출·적금 계산
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=loan-savings-calculator#skills)
 
 ## 목적
 금리·기간·상환 방식에 따른 **실제 금액**을 코드로 계산해, 사용자가 대출·저축 결정을 숫자로 비교하게 돕는다. 암산이나 어림 계산을 쓰지 않는다.
@@ -2767,6 +2961,13 @@ python scripts/fin_calc.py dsr --income 6000만 --payment 120만 --payment 30만
 - DSR·LTV 같은 규제 한도를 확정적으로 말하지 않는다. 스트레스 금리 등 실제 규제 계산은 금융기관 확인이 필요하다고 적는다.
 - 은행 앱 금액과 몇 원 차이가 나면 일 단위 이자 계산·원 단위 절사 차이일 수 있다고 설명한다.
 
+## 사용 예시와 연결 스킬
+
+> 3억 원 30년 대출에서 금리 4.2%와 4.5%의 월 상환액과 총이자를 비교해줘.
+
+- `find-spending-leaks` — 상환액을 현재 월 지출에 넣을 수 있을지 확인할 때
+- `decide-purchase` — 금융 비용을 포함해 구입 또는 대여를 비교할 때
+
 
 ---
 
@@ -2788,21 +2989,26 @@ python scripts/fin_calc.py dsr --income 6000만 --payment 120만 --payment 30만
 # 저작권 및 이용 약관: loan-savings-calculator
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
 
 # 스킬: file-organizer
 
-<!-- 스킬 번들: file-organizer | 원본: https://github.com/codersongpro/skill/tree/main/skills/file-organizer -->
+<!-- 스킬 번들: file-organizer | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/file-organizer/SKILL.md -->
 ---
 name: file-organizer
 description: "내 컴퓨터의 폴더를 코드로 안전하게 정리한다. 사진·영상을 촬영일(EXIF) 기준 연/월 폴더로 나누고 날짜 이름으로 바꾸기, 다운로드 폴더를 문서·이미지·영상·압축·설치파일로 분류, 내용이 같은 중복 파일 찾기, 규칙대로 이름 일괄 변경, 정리 되돌리기. 기본은 미리보기이고 삭제는 하지 않는다. '사진 날짜별로 정리해줘', '다운로드 폴더 정리', '중복 사진 찾아줘', '파일 이름 한꺼번에 바꿔줘', '폰 백업 사진 정리'처럼 호출어가 없어도 로컬 파일 정리 요청이면 이 스킬을 쓴다. 호출어: 파일정리, /파일정리."
 ---
 
 # 파일정리
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=file-organizer#skills)
 
 ## 목적
 수백~수천 개 파일을 손으로 옮기지 않고, **미리보기 → 확인 → 실행 → 필요하면 되돌리기** 순서로 안전하게 정리한다.
@@ -2844,6 +3050,13 @@ python scripts/organize_files.py undo   "D:/사진/정리/정리기록_20260308_
 - `rm`, `del` 같은 삭제 명령을 대신 제안하지 않는다. 지우는 것은 사용자가 직접 확인하고 한다.
 - 파일 내용(문서 본문, 사진)을 열어 보거나 외부로 보내지 않는다. 이름·크기·날짜·해시만 쓴다.
 
+## 사용 예시와 연결 스킬
+
+> 이 사진 폴더를 날짜별로 나눌 계획과 중복 후보만 먼저 보여줘.
+
+- `automation-advisor` — 새 파일을 넣을 때마다 같은 분류를 반복하고 싶을 때
+- `prepare-secondhand-sale` — 정리한 상품 사진으로 판매 자료를 만들 때
+
 
 ---
 
@@ -2865,21 +3078,26 @@ python scripts/organize_files.py undo   "D:/사진/정리/정리기록_20260308_
 # 저작권 및 이용 약관: file-organizer
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
 
 # 스킬: insurance-organizer
 
-<!-- 스킬 번들: insurance-organizer | 원본: https://github.com/codersongpro/skill/tree/main/skills/insurance-organizer -->
+<!-- 스킬 번들: insurance-organizer | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/insurance-organizer/SKILL.md -->
 ---
 name: insurance-organizer
 description: "보험정리: 가족이 든 보험증권(PDF·사진·표)을 보장 내역 표로 옮기고, 사람별 보장 지도, 겹치는 보장(실손·일상생활배상책임은 중복 보상 안 됨), 점검 항목에서 비어 있는 곳, 월 보험료·갱신형 비중·만기를 코드로 정리한다. 상품 추천·해지 권유는 하지 않는다. '보험 정리해줘', '보험 겹치는 거 있어?', '실비 두 개야', '보험료 너무 많이 내나?', '보장 분석'처럼 호출어가 없어도 가족 보험 정리면 이 스킬을 쓴다. 호출어: 보험정리."
 ---
 
 # 보험정리
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=insurance-organizer#skills)
 
 여기저기 흩어진 가족 보험을 한 장의 보장 지도로 만든다.
 목적은 **무엇이 겹치고 무엇이 비었는지 아는 것**이다. 가입·해지 결정은 사용자가 한다.
@@ -2936,6 +3154,13 @@ python scripts/insurance.py 보장내역.xlsx --income 6500000 --out 보험정�
 - 보장 금액이 "충분하다/부족하다"고 단정하지 않는다.
 - 건강 정보(병력·진단명)를 결과에 옮겨 적지 않는다.
 
+## 사용 예시와 연결 스킬
+
+> 가족 보험 요약표에서 겹치는 보장과 월 보험료를 정리해줘.
+
+- `find-spending-leaks` — 보험료를 월별 가계 지출과 함께 볼 때
+- `expert-mode` — 겹침이나 제외 조건을 보험 약관 원문과 대조할 때
+
 
 ---
 
@@ -2958,5 +3183,8 @@ python scripts/insurance.py 보장내역.xlsx --income 6500000 --out 보험정�
 # 저작권 및 이용 약관: insurance-organizer
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

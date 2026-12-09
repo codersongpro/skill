@@ -1,0 +1,7 @@
+interface:
+  display_name: "질문지제작"
+  short_description: "결정에 필요한 답을 얻을 수 있도록 부담이 적고 분석 가능한 질문지를 작성합니다."
+  default_prompt: "질문지제작 스킬을 적용해 필요한 정보를 확인한 뒤 한국어로 진행해 주세요."
+
+policy:
+  allow_implicit_invocation: true

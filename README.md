@@ -20,13 +20,15 @@ Claude·ChatGPT·Gemini 어디서든 **이 저장소 링크만 주면** 바로 �
 ```text
 https://raw.githubusercontent.com/codersongpro/skill/main/AGENTS.md 를 읽고 그 규칙대로 해줘.
 그다음 https://raw.githubusercontent.com/codersongpro/skill/main/SKILLS.md 에서 알맞은 스킬을 골라
-그 스킬의 bundle 링크를 읽고 적용해서 ○○○ 해줘.
+스킬 본문과 해당 단계에서 필요한 자료만 읽고 ○○○ 해줘.
 ```
+
+설치했거나 아래 시작 문장을 공유한 상태라면 스킬 이름 없이 평소 말투로 요청하세요. 요청에 맞는 스킬과 단계만 읽습니다. 통합 전 이름으로 공유한 개별 링크와 설치 ZIP도 열 수 있습니다.
 
 특정 스킬을 바로 지정할 때:
 
 ```text
-https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-munche.md 를 읽고 이 스킬대로 아래 글을 공문체로 바꿔줘.
+https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-munche/SKILL.md 를 읽고 아래 글을 공문체로 바꿔줘.
 ```
 
 > 링크를 못 읽는 환경(웹 검색 꺼짐, 일부 모바일 앱)이면 → 아래 **3. 파일로 넣기**를 쓰세요.
@@ -46,11 +48,11 @@ https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-munche
 | 문서·발표 | 보고서·슬라이드·문체·전문가 분석·비판 11개 | [받기](https://skill.songpro.app/dl/songpro-docs.zip) | [받기](https://skill.songpro.app/dl/songpro-docs.md) | `songpro-docs` |
 | 생활 | 여행·보험·장보기·가계부·일정 13개 | [받기](https://skill.songpro.app/dl/songpro-life.zip) | [받기](https://skill.songpro.app/dl/songpro-life.md) | `songpro-life` |
 | 투자·재무 | 포트폴리오·세금·연말정산 7개 | [받기](https://skill.songpro.app/dl/songpro-invest.zip) | [받기](https://skill.songpro.app/dl/songpro-invest.md) | `songpro-invest` |
-| 개발 | 아이디어→명세→계획→구현→검토→마무리·디자인 13개 | [받기](https://skill.songpro.app/dl/songpro-dev.zip) | [받기](https://skill.songpro.app/dl/songpro-dev.md) | `songpro-dev` |
+| 개발 | 기획 검토·설계·UX/UI 디자인·TDD·디버깅 13개 | [받기](https://skill.songpro.app/dl/songpro-dev.zip) | [받기](https://skill.songpro.app/dl/songpro-dev.md) | `songpro-dev` |
 | 전체 | 위 묶음 모두 65개 | [받기](https://skill.songpro.app/dl/songpro-all.zip) | [받기](https://skill.songpro.app/dl/songpro-all.md) | `songpro-all` |
 
 - **Claude 웹·앱:** 설정 → 기능에서 **코드 실행 및 파일 생성**을 켜고, 스킬 → 스킬 업로드로 zip 하나를 올립니다. 묶음은 스킬 하나로 올라가고, 안의 스킬을 알아서 골라 씁니다.
-- **ChatGPT·Gemini:** 묶음 파일 하나를 GPT 지식·프로젝트 파일·Gem 지식에 올립니다. 지침에 `올린 송프로 스킬 묶음 파일에서 요청에 맞는 스킬을 골라 그 절차와 형식을 그대로 따른다`를 적습니다.
+- **ChatGPT·Gemini:** 홈페이지에서 짧은 링크 목록을 내려받아 GPT 지식·프로젝트 파일·Gem 지식에 올립니다. 지침에 `스킬 이름 없이도 요청에 맞는 스킬과 필요한 단계를 골라 적용한다`를 적습니다. 외부 링크를 열 수 없는 환경에서는 표의 전체 Markdown 묶음을 사용합니다.
 - **Claude Code:** 대화창에 두 줄을 입력합니다. 업데이트는 `/plugin marketplace update songpro`.
 
 ```text
@@ -212,22 +214,9 @@ python3 -m unittest discover -s tests
 송동석 (Songpro / Dustin)
 AI Product Builder · Educator · Data Analyst
 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro). CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요
+© 2026 송동석 (Songpro). 원본·수정본 공유 및 유료 연수 이용은 제작자 사전 허락 필요. 문의 diungst.me@gmail.com
 ```
 
-제작자 스킬은 **CC BY-NC 4.0**(저작자표시-비영리)으로 공개합니다. 전문과 표준 제작자 표기: [LICENSE.md](LICENSE.md)
-
-| 구분 | 내용 |
-|---|---|
-| ✅ 자유롭게 | 개인 업무·수업·학교 업무·교사 연수에서 사용, 수정·번역, 비영리 공유 |
-| ✍️ 원제작자 표기 필수 | 다른 곳에 공유하거나 변형해서 쓰거나 변형본을 공유할 때는 **원제작자 `송동석 (Songpro)`** 이름을 반드시 넣고, 고쳤다면 고친 사람과 내용을 함께 적기 |
-| ⚠️ 사전 동의 | 스킬(또는 수정본)의 판매·유료 상품 포함, 영리 서비스 탑재, 제작자 표시 삭제 |
-| 📎 외부 저작물 | `dev-*` 개발 스킬, `songpro-munche`의 AI 문체 규칙 등 외부 저작물을 포함한 부분은 원 저작물의 MIT License 적용 → [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) |
-| ⚖️ 면책 | 결과물은 AI 초안입니다. 공문·평가·생활기록부 등 공식 문서는 사용자가 최종 검토하고 책임집니다. 결과물의 권리는 사용자에게 있습니다. |
-
-표기 예시 (자세한 방법: [LICENSE.md 5항](LICENSE.md#5-원제작자-표기-필수)):
-
-```text
-원제작자: 송동석 (Songpro) · 출처: 송프로 스킬 모음 https://github.com/codersongpro/skill (CC BY-NC 4.0)
-수정: ○○○ · 수정 내용: ○○○   ← 변형했을 때만
-```
+- 제작자 스킬의 원본이나 수정본을 공유하거나 유료 연수에서 스킬을 도구로 쓰려면 먼저 제작자의 허락을 받아 주세요. 허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 남기고 수정 여부를 밝혀 주세요. 문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 표기 예시](LICENSE.md)
+- 외부 자료에는 원 저작자의 MIT 또는 Apache 2.0 라이선스가 적용됩니다. 배포본에도 해당 고지와 라이선스를 넣었습니다. [외부 저작물 고지](THIRD_PARTY_NOTICES.md)
+- AI 결과물은 초안입니다. 공문·평가·생활기록부 등 공식 문서는 사용자가 최종 검토합니다. 결과물의 권리와 이용 조건은 관련 법령, AI 서비스 약관, 포함된 자료에 따라 달라집니다.

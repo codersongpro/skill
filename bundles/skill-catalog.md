@@ -1,10 +1,12 @@
-<!-- 스킬 번들: skill-catalog | 원본: https://github.com/codersongpro/skill/tree/main/skills/skill-catalog -->
+<!-- 스킬 번들: skill-catalog | 원본: https://raw.githubusercontent.com/codersongpro/skill/main/skills/skill-catalog/SKILL.md -->
 ---
 name: "skill-catalog"
 description: "스킬: '/스킬', '스킬', '스킬 목록', '무슨 스킬 있어?'라고 하면 내 스킬을 분류별로 부르는 말과 한 줄 요약으로 보여줍니다. '/스킬 개발'처럼 분류나 키워드를 붙이면 해당 스킬만 보여줍니다."
 ---
 
 # 스킬 목록 조회
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=skill-catalog#skills)
 
 사용자가 직접 만든 스킬을 분류별 표로 보여 준다. 아래 카탈로그를 기준으로 하되, 출력 전에 현재 세션의 사용 가능 스킬 목록과 대조해 실제로 쓸 수 있는 것만 보여 준다.
 
@@ -19,7 +21,7 @@ description: "스킬: '/스킬', '스킬', '스킬 목록', '무슨 스킬 있�
 
 ## 출력 규칙
 
-1. 첫 줄에 개수만 적는다. 예: `내 스킬 65개 (분류 7개)`
+1. 첫 줄에 개수만 적는다. 예: `내 스킬 63개 (분류 7개)`
 2. 분류마다 `### 분류명 (개수)` 제목 아래 2열 표를 쓴다. `| 부르는 말 | 하는 일 |`
 3. 부르는 말은 사용자가 그대로 입력할 수 있는 형태로 쓴다. 호출어가 없는 스킬은 대표 요청 문장을 따옴표로 적는다.
 4. 표 밖 설명은 붙이지 않는다. 마지막에 `예: /스킬 개발 · /스킬 학부모` 한 줄만 둔다.
@@ -69,8 +71,8 @@ description: "스킬: '/스킬', '스킬', '스킬 목록', '무슨 스킬 있�
 ### 문서·발표·기획
 | 부르는 말 | 하는 일 | 스킬 |
 |---|---|---|
-| 비판 | 글·아이디어·앱을 논증·전제·사실·개념의 네 갈래로 반박 | critique |
 | 전문가 | 원자료·전문 방법·독립 검증으로 심층 분석 | expert-mode |
+| 비판 | 글·아이디어·앱을 논증·전제·사실·개념의 네 갈래로 반박 | critique |
 | 문체·AI문체제거 | 문서 종류별 문체, 개조식, AI 티·번역투 제거 | songpro-munche |
 | 검토 | 자료의 사실·논리·누락 점검 | songpro-geomto |
 | 슬라이드제작 | 원고를 간결한 Claude 슬라이드로 | songpro-slide |
@@ -132,6 +134,13 @@ description: "스킬: '/스킬', '스킬', '스킬 목록', '무슨 스킬 있�
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
 
+## 사용 예시와 연결 스킬
+
+> 학교 업무와 생활에 쓸 수 있는 스킬을 분야별로 보여줘.
+
+- `dev-flow` — 개발 단계에 맞는 스킬 하나를 고르기 어려울 때
+- `songpro-project` — 복합 과제에 필요한 결과물과 순서를 먼저 정할 때
+
 
 ---
 
@@ -187,5 +196,8 @@ https://raw.githubusercontent.com/codersongpro/skill/main/SKILLS.md
 # 저작권 및 이용 약관: skill-catalog
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
