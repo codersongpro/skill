@@ -154,6 +154,13 @@ python scripts/check_records.py 문장.txt --limit 1500 --words 학교추가금�
 
 - **관찰 메모 → 기록 초안 (write-student-observations):** 메모에 없는 사실을 만들지 않고, 메모 한 줄마다 근거가 되는 문장으로 옮긴다. 근거가 약한 부분은 교사에게 추가 관찰을 질문한다. 자세히: `references/write-student-observations/guide.md`, 양식 `references/write-student-observations/references/templates.md`
 
+## 사용 예시와 연결 스킬
+
+> 이 과학 탐구 관찰 메모로 학생마다 500바이트 이내의 세특 초안을 써줘.
+
+- `performance-assessment` — 루브릭과 수행 기록에서 관찰 근거를 정리할 때
+- `songpro-geomto` — 기재 기준과 과장 표현을 점검할 때
+
 
 ---
 
@@ -563,6 +570,13 @@ description: "상담: 학생·학부모 상담(대면·전화·상담주간, 진
 
 - **학부모 상담 준비 코치 (prepare-parent-meeting):** 학생 상황을 사실·해석·요청으로 나누고, 전달 순서(강점→관찰 사실→함께 할 일), 예상 반응별 답, 합의안과 후속 확인 날짜를 정한다. 자세히: `references/prepare-parent-meeting/guide.md`, 양식 `references/prepare-parent-meeting/references/templates.md`
 
+## 사용 예시와 연결 스킬
+
+> 수업 중 자리를 자주 뜨는 학생과 학부모를 만날 때 물어볼 질문과 합의안을 준비해줘.
+
+- `songpro-hakbumo` — 상담 일정을 알리거나 합의 내용을 문자로 전달할 때
+- `summarize-meeting-decisions` — 상담 뒤 결정 사항과 다음 확인 일정을 정리할 때
+
 
 ---
 
@@ -964,6 +978,13 @@ description: "학부모 글: 학부모에게 보낼 문자·알림장·학교앱
 ## 함께 들어온 기능
 
 - **계획서 → 안내문 변환 (convert-school-notice):** 계획서·확정 메모를 받으면 날짜·시간·장소·준비물·비용·회신 기한을 빠짐없이 뽑아 가정통신문 / 문자(90자 안팎) / 학교앱 공지 / 학생 안내 네 가지로 한 번에 만든다. 원문에 없는 정보는 `확인 필요`로 둔다. 자세히: `references/convert-school-notice/guide.md`, 양식 `references/convert-school-notice/references/templates.md`
+
+## 사용 예시와 연결 스킬
+
+> 금요일 현장체험학습 준비물인 물과 모자를 알리는 짧은 문자를 써줘.
+
+- `songpro-gyehoek` — 안내에 필요한 일정과 준비물부터 확정할 때
+- `songpro-geomto` — 발송 전 날짜와 안내 문구를 확인할 때
 
 
 ---
@@ -1388,6 +1409,13 @@ python scripts/grade_tool.py 성적.csv --cutoffs "A:90,B:80,C:70,D:60" --flag 6
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
 
+## 사용 예시와 연결 스킬
+
+> 이 성적표에서 반 전체가 취약한 영역을 찾고 2주 보충 계획을 제안해줘.
+
+- `item-analysis` — 문항별 오답과 변별도를 더 자세히 살필 때
+- `lesson-design` — 오답 유형에 맞춰 보충 수업을 설계할 때
+
 
 ---
 
@@ -1581,6 +1609,13 @@ description: "학생의 흥미, 강점, 좋아하는 과목, 활동 경험을 �
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
 
+## 사용 예시와 연결 스킬
+
+> 그림 그리기와 과학을 좋아하는 6학년이 해볼 진로 탐색 활동 세 가지를 짜줘.
+
+- `questionnaire` — 활동 전에 학생들의 관심사를 설문으로 확인할 때
+- `songpro-ipsi` — 탐색 결과를 학교 선택 상담으로 이어갈 때
+
 
 ---
 
@@ -1743,6 +1778,13 @@ description: "학생의 성적·학생부·진로 희망을 바탕으로 고입�
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
 
+## 사용 예시와 연결 스킬
+
+> 과학고와 일반고를 고민하는 학생의 선택 기준과 상담 질문을 정리해줘.
+
+- `songpro-jinro` — 학생의 흥미와 강점부터 탐색할 때
+- `expert-mode` — 최신 전형 요건을 학교의 공식 모집요강과 대조할 때
+
 
 ---
 
@@ -1871,6 +1913,13 @@ metadata:
 ```
 
 학생 정보는 A학생처럼 가명으로 쓴다.
+
+## 사용 예시와 연결 스킬
+
+> 모둠에서 몇 명만 발표하는 40분 토론 수업을 학생 모두가 말해보도록 다시 짜줘.
+
+- `transform-learning-material` — 새 수업 흐름에 맞는 활동지와 토론 질문을 만들 때
+- `performance-assessment` — 수업에서 볼 수행 기준과 루브릭을 정할 때
 
 
 ---
@@ -2633,6 +2682,13 @@ metadata:
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
 
+## 사용 예시와 연결 스킬
+
+> 이 기사로 초등 5학년 활동지와 확인 퀴즈 네 문항을 만들어줘.
+
+- `lesson-design` — 활동지를 쓰는 수업의 진행 순서를 짤 때
+- `performance-assessment` — 만든 문항의 답과 채점 기준을 점검할 때
+
 
 ---
 
@@ -2826,6 +2882,13 @@ python scripts/assess_tool.py feedback 점수.csv --rubric 채점기준.csv --ou
 ## 함께 들어온 기능
 
 - **평가문항 검수 (review-assessment-items):** 문항마다 정답 유일성, 발문의 모호함, 조건 누락, 선택지 겹침, 채점 기준과의 일치를 표로 점검하고 고친 문항을 제시한다. 자세히: `references/review-assessment-items/guide.md`, 점검표 `references/review-assessment-items/references/templates.md`
+
+## 사용 예시와 연결 스킬
+
+> 과학 발표 과제의 근거·설명·협업을 20점 루브릭으로 만들고 채점 예시를 붙여줘.
+
+- `lesson-design` — 평가 과제를 수업 활동과 연결할 때
+- `songpro-haksaengbu` — 수행 과정의 관찰 기록을 학생부 초안으로 옮길 때
 
 
 ---
@@ -3210,6 +3273,13 @@ python scripts/item_analysis.py 채점표.csv --scored               # O/X, 1/0 
 
 예시 입력: `examples/sample_responses.csv` (25명, 10문항, 8번은 일부러 정답 키를 어긋나게 만든 문항).
 
+## 사용 예시와 연결 스킬
+
+> 응답표와 정답표로 정답률과 변별도를 구하고, 오답 선택이 몰린 문항을 찾아줘.
+
+- `performance-assessment` — 문제 문구와 채점 기준을 고칠 때
+- `songpro-seongjeok` — 문항 결과를 학급의 보충 지도 계획으로 이어갈 때
+
 
 ---
 
@@ -3324,6 +3394,13 @@ description: "계획서: 학교 제출·결재용 계획서(행사·교육활동
 
 - **빠른 초안 (draft-school-plan):** 행사·교육활동 하나의 운영계획서와 예산 초안을 짧은 메모만으로 빨리 만들 때. 자세히: `references/draft-school-plan/guide.md`, 양식 `references/draft-school-plan/references/templates.md`
 - 계획이 확정된 뒤 학부모 안내는 `songpro-hakbumo`, 할 일 체크리스트는 `build-work-checklist`로 이어진다.
+
+## 사용 예시와 연결 스킬
+
+> 예산 40만 원으로 학급 독서 행사 결재용 계획서를 써줘.
+
+- `school-budget` — 사업에 남은 예산과 집행 내역을 확인할 때
+- `build-work-checklist` — 결재 후 준비할 일과 담당자를 정할 때
 
 
 ---
@@ -3789,6 +3866,13 @@ metadata:
 
 - **공문 업무 추출 (extract-official-tasks):** 공문을 받으면 먼저 '누가(대상) / 무엇을(제출물·행동) / 언제까지 / 어디로' 표를 만들고, 그 표를 바로 체크리스트로 이어 쓴다. 자세히: `references/extract-official-tasks/guide.md`, 양식 `references/extract-official-tasks/references/templates.md`
 
+## 사용 예시와 연결 스킬
+
+> 이 공문을 읽고 우리 학교가 할 일, 담당자, 제출물, 기한을 표로 만들어줘.
+
+- `summarize-meeting-decisions` — 업무 배정 회의에서 확정한 내용을 기록할 때
+- `calendar-ics-maker` — 최종 마감일을 캘린더 파일로 만들 때
+
 
 ---
 
@@ -4230,6 +4314,13 @@ metadata:
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
 
+## 사용 예시와 연결 스킬
+
+> 이 회의 메모에서 확정한 일과 미결 사항을 나누고 담당자와 기한을 표시해줘.
+
+- `build-work-checklist` — 확정한 일을 실행 순서와 완료 기준으로 옮길 때
+- `songpro-maengnak` — 새 대화나 다음 담당자에게 결정 배경을 넘길 때
+
 
 ---
 
@@ -4397,6 +4488,13 @@ metadata:
 ```
 
 원래 절차: `references/dev-to-questionnaire/guide.md` (영어 원문 `original-en.md`, MIT). 응답이 모이면 `form-response-organizer`로 정리한다.
+
+## 사용 예시와 연결 스킬
+
+> 학부모 공개수업 만족도에서 다음에 바꿀 점을 알 수 있는 문항 다섯 개를 짜줘.
+
+- `form-response-organizer` — 응답이 모인 뒤 중복·미제출자를 정리할 때
+- `expert-mode` — 표본과 문항 구조가 결론을 뒷받침하는지 확인할 때
 
 
 ---
@@ -4632,6 +4730,13 @@ python scripts/form_tool.py 응답.xlsx --keep first                            
 
 예시: `examples/sample_responses.csv`, `examples/sample_roster.csv`
 
+## 사용 예시와 연결 스킬
+
+> 응답 CSV와 참가 명단을 대조해 중복 응답을 정리하고 미응답자 표를 만들어줘.
+
+- `questionnaire` — 다음 설문에서 응답을 구분할 항목을 설계할 때
+- `automation-advisor` — 매번 반복하는 정리 절차를 자동화할 때
+
 
 ---
 
@@ -4735,6 +4840,13 @@ description: "반복 업무를 찾아 자동화 방안을 설계한다. 학교 �
 ## 참고 파일
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
+
+## 사용 예시와 연결 스킬
+
+> 매주 제출 명단을 스프레드시트에 옮겨 적는데, 손이 덜 가는 방법을 비교해줘.
+
+- `build-work-checklist` — 정한 자동화 방법을 실행 순서로 바꿀 때
+- `form-response-organizer` — 설문 응답 자체의 중복과 누락부터 정리할 때
 
 
 ---
@@ -4918,6 +5030,13 @@ python .../hwpx_tool.py batch 양식.hwpx 명단.csv 출력폴더 edits.json --n
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
 
+## 사용 예시와 연결 스킬
+
+> 첨부한 HWPX 양식의 표 구조와 글꼴을 유지하면서 행사 계획 항목만 채워줘.
+
+- `songpro-gyehoek` — 양식에 들어갈 행사 계획을 먼저 작성할 때
+- `songpro-munche` — 채우기 전에 문구를 결재용 문체로 다듬을 때
+
 
 ---
 
@@ -5070,6 +5189,13 @@ python scripts/timetable_check.py 시간표.csv --ignore-teacher "담임,협력�
 
 예시: `examples/sample_timetable.xlsx`(학급별 시트 2개), `examples/sample_hours.csv`
 
+## 사용 예시와 연결 스킬
+
+> 첨부한 시간표에서 교사 겹침, 특별실 중복, 부족한 시수를 찾아줘.
+
+- `build-work-checklist` — 발견한 시간표 오류를 담당자별 수정 목록으로 넘길 때
+- `calendar-ics-maker` — 확정한 일정만 캘린더 파일로 저장할 때
+
 
 ---
 
@@ -5163,6 +5289,13 @@ python scripts/seats.py 명렬.csv --groups 6 --mix --balance 수준 --apart 3-7
 - 성적 순위로 자리를 정하지 않는다. 수준 열은 모둠 균형용으로만 쓴다.
 - 실명이 든 자리표를 게시용으로 만들지 않는다. 게시용은 번호만, 이름은 교사가 직접 적는다.
 
+## 사용 예시와 연결 스킬
+
+> 24명을 4인 모둠으로 나누고, 3번과 7번은 다른 모둠에 배정해줘.
+
+- `lesson-design` — 모둠 편성에 맞춰 역할과 활동 순서를 정할 때
+- `performance-assessment` — 모둠 과제의 참여와 기여를 확인할 기준을 만들 때
+
 
 ---
 
@@ -5255,6 +5388,13 @@ python scripts/fieldtrip.py 신청현황.xlsx --limit 20 --apply-before 3 --repo
 - 신청 승인·불승인을 대신 결정하지 않는다. 규정 위반 가능성만 알린다.
 - 가정 사정(여행지·사유)을 결과에 옮겨 적지 않는다.
 
+## 사용 예시와 연결 스킬
+
+> 이 신청표에서 학생별 남은 체험학습 일수와 기한이 지난 보고서를 찾아줘.
+
+- `songpro-hakbumo` — 보고서 기한이나 남은 일수를 보호자에게 안내할 때
+- `build-work-checklist` — 누락 서류와 후속 출결 확인을 목록으로 정리할 때
+
 
 ---
 
@@ -5340,6 +5480,13 @@ python scripts/budget.py 예산.xlsx 집행.xlsx --today 2026-11-20 --deadline 2
 
 - 특정 업체·쇼핑몰을 추천하지 않는다.
 - 예산 규정·계약 방법(수의계약 한도 등)을 단정하지 않는다. 금액 기준은 "확인 필요"로 둔다.
+
+## 사용 예시와 연결 스킬
+
+> 이 예산·집행표를 비교해 사업별 잔액과 마감 전 월별 집행액을 보여줘.
+
+- `songpro-gyehoek` — 예산을 확인한 뒤 집행 계획서를 만들 때
+- `songpro-slide` — 사업별 집행률과 잔액을 보고용 장표로 만들 때
 
 
 ---

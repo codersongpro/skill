@@ -92,6 +92,13 @@ python .../hwpx_tool.py batch 양식.hwpx 명단.csv 출력폴더 edits.json --n
 
 - `references/templates.md`: 바로 채워 쓰는 출력 템플릿, 품질 점검표, 예시. 결과를 만들기 전에 해당 템플릿을 확인하고, 마지막에 점검표로 검토한다.
 
+## 사용 예시와 연결 스킬
+
+> 첨부한 HWPX 양식의 표 구조와 글꼴을 유지하면서 행사 계획 항목만 채워줘.
+
+- `songpro-gyehoek` — 양식에 들어갈 행사 계획을 먼저 작성할 때
+- `songpro-munche` — 채우기 전에 문구를 결재용 문체로 다듬을 때
+
 
 ---
 

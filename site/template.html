@@ -217,6 +217,9 @@ section{padding:88px 0}
 .ref-all{width:100%;min-height:44px;margin:2px 0 8px;border-radius:10px;border:1.5px dashed var(--ink);background:var(--hl-soft);font:inherit;font-size:15px;font-weight:700;color:var(--ink);cursor:pointer}
 .refs li a{font-weight:600;padding:3px 0}
 .refs li span{font-family:var(--mono);font-size:14px;color:var(--text-3)}
+.skill-usage blockquote{margin:0 0 10px;padding:10px 12px;border-left:3px solid var(--line-2);font-size:16px;color:var(--ink);overflow-wrap:anywhere}
+.skill-usage .ref-copy{margin-bottom:10px;min-height:44px}
+.skill-usage li{display:block;padding:6px 0;overflow-wrap:anywhere}
 .empty{padding:40px;text-align:center;color:var(--text-3);background:var(--surface);border:1px dashed var(--line-2);border-radius:var(--r)}
 
 /* 스마트폰 */
@@ -854,9 +857,10 @@ else {
 
 /* 스킬 찾기: 데이터는 textContent 로만 넣는다 */
 let group = "전체", showAll = false;
+const skillsById = new Map(DATA.skills.map(skill => [skill.id, skill]));
 const requestedSkill = new URLSearchParams(location.search).get("skill");
 let sharedLegacy = Object.hasOwn(DATA.legacy, requestedSkill) ? requestedSkill : null;
-let sharedSkill = DATA.skills.find(s => s.id === (sharedLegacy ? DATA.legacy[sharedLegacy] : requestedSkill));
+let sharedSkill = skillsById.get(sharedLegacy ? DATA.legacy[sharedLegacy] : requestedSkill);
 const LIMIT = 12;
 const grid = $("#grid"), chips = $("#chips"), q = $("#q"), count = $("#count");
 function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
@@ -885,6 +889,30 @@ function renderChips() {
     chips.appendChild(b);
   });
 }
+
+function renderUsage(skill) {
+  const usage = el("details", "refs skill-usage");
+  usage.open = Boolean(sharedSkill);
+  const copy = el("button", "ref-copy", "예시 복사");
+  copy.type = "button";
+  copy.setAttribute("aria-label", skill.call + " 예시 복사");
+  copy.addEventListener("click", async () => {
+    const prompt = skillPrompt(skill.id + "/SKILL.md") + skill.example;
+    toast(await copyText(prompt) ? "예시를 복사했습니다." : "예시를 복사하지 못했습니다.");
+  });
+  const related = el("ul");
+  for (const item of skill.related) {
+    const row = el("li");
+    const link = el("a", null, skillsById.get(item.id).call);
+    link.href = "?skill=" + encodeURIComponent(item.id) + "#skills";
+    row.append(link, document.createTextNode(" — " + item.reason));
+    related.appendChild(row);
+  }
+  usage.append(el("summary", null, "사용 예시와 연결 스킬"),
+    el("blockquote", null, skill.example), copy, related);
+  return usage;
+}
+
 function render() {
   const term = q.value.trim().toLowerCase();
   const list = sharedSkill ? [sharedSkill] : DATA.skills.filter(s =>
@@ -903,6 +931,7 @@ function render() {
     const download = stage || s.id;
     const c = el("article", "card");
     c.append(el("p", "g", s.group), el("h3", null, s.call), el("p", null, s.what), el("p", "id", s.id));
+    if (!stage) c.appendChild(renderUsage(s));
     if (s.refs && s.refs.length) {
       const d = el("details", "refs"), sm = el("summary", null, "참고 자료");
       const ul = el("ul");

@@ -46,6 +46,13 @@ metadata:
 
 자세히: `references/dev-handoff/guide.md`. 개발이 아닌 대화·문서 작업의 인계는 `songpro-maengnak`.
 
+## 사용 예시와 연결 스킬
+
+> 검토를 마친 변경의 테스트 상태와 배포 시 주의점을 정리해 PR 설명 초안을 써줘.
+
+- `dev-review` — 완료 전에 변경과 테스트 결과를 다시 대조할 때
+- `songpro-maengnak` — 다음 세션에 결정 배경과 남은 작업을 넘길 때
+
 
 ---
 

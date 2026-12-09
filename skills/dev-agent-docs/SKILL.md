@@ -31,3 +31,10 @@ metadata:
 - 폴더 `skills/<영문-소문자-하이픈>/`, 프런트매터 `name`, `description`.
 - 카탈로그 `skills/skill-catalog/SKILL.md` 표에 한 줄 추가 후 `python3 scripts/build.py`.
 - 기존 스킬과 겹치면 새로 만들지 말고 기존 스킬에 모드로 넣는다.
+
+## 사용 예시와 연결 스킬
+
+> 이 저장소의 테스트와 빌드 명령을 확인하고 AGENTS.md로 일하는 규칙을 정리해줘.
+
+- `dev-research` — 스킬 명세나 사용하는 도구의 공식 문서를 확인할 때
+- `dev-review` — 작성한 지침이 실제 파일과 실행 흐름에 맞는지 대조할 때

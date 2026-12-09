@@ -159,3 +159,10 @@ Playwright가 없으면 `npm i -D playwright && npx playwright install chromium`
 - 자기 도메인에 올린다고 하면 index.html 파일로 준다. 폰트를 내려받아 썼으면 `fonts/` 폴더까지 zip으로 묶는다. Vercel 배포를 원하면 그 순서까지 안내한다
 - 수정 요청이 오면 해당 섹션만 고친다. 전체를 다시 쓰지 않는다
 - 사용자가 결과 디자인이 마음에 든다고 하면 `references/design-examples.md`에 예시로 추가하자고 제안한다
+
+## 사용 예시와 연결 스킬
+
+> 독서기록 앱의 기능과 사용 장면을 소개하고 시작 버튼이 있는 랜딩페이지를 만들어줘.
+
+- `ui-ux-design` — 앱 화면과 소개 페이지에 어울리는 스타일을 연결할 때
+- `critique` — 첫 화면의 가치 제안과 근거가 설득력 있는지 반박해 볼 때

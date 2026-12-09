@@ -52,3 +52,10 @@ python scripts/timetable_check.py 시간표.csv --ignore-teacher "담임,협력�
 - 기준 시수를 추측해 채우지 않는다. 학교 교육과정 편제표 값을 받는다.
 
 예시: `examples/sample_timetable.xlsx`(학급별 시트 2개), `examples/sample_hours.csv`
+
+## 사용 예시와 연결 스킬
+
+> 첨부한 시간표에서 교사 겹침, 특별실 중복, 부족한 시수를 찾아줘.
+
+- `build-work-checklist` — 발견한 시간표 오류를 담당자별 수정 목록으로 넘길 때
+- `calendar-ics-maker` — 확정한 일정만 캘린더 파일로 저장할 때

@@ -58,6 +58,13 @@ python scripts/assess_tool.py feedback 점수.csv --rubric 채점기준.csv --ou
 
 - **평가문항 검수 (review-assessment-items):** 문항마다 정답 유일성, 발문의 모호함, 조건 누락, 선택지 겹침, 채점 기준과의 일치를 표로 점검하고 고친 문항을 제시한다. 자세히: `references/review-assessment-items/guide.md`, 점검표 `references/review-assessment-items/references/templates.md`
 
+## 사용 예시와 연결 스킬
+
+> 과학 발표 과제의 근거·설명·협업을 20점 루브릭으로 만들고 채점 예시를 붙여줘.
+
+- `lesson-design` — 평가 과제를 수업 활동과 연결할 때
+- `songpro-haksaengbu` — 수행 과정의 관찰 기록을 학생부 초안으로 옮길 때
+
 
 ---
 
