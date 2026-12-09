@@ -481,9 +481,10 @@ A학생, 초등 5학년 수업 관찰 기록 초안입니다. 9/3 두 자료의 
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
 
-© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
-공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
-[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
@@ -897,9 +898,10 @@ metadata:
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
 
-© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
-공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
-[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
@@ -1322,9 +1324,10 @@ metadata:
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
 
-© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
-공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
-[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
@@ -1537,9 +1540,10 @@ print("하위 20% 번호:", df.loc[df["합계"] <= cut, "번호"].tolist())
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
 
-© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
-공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
-[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
@@ -1708,9 +1712,10 @@ description: "학생의 흥미, 강점, 좋아하는 과목, 활동 경험을 �
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
 
-© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
-공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
-[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
@@ -1878,9 +1883,10 @@ description: "학생의 성적·학생부·진로 희망을 바탕으로 고입�
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
 
-© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
-공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
-[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
@@ -2564,9 +2570,10 @@ metadata:
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
 
-© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
-공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
-[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 mattpocock/skills에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 
@@ -2830,9 +2837,10 @@ policy:
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
 
-© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
-공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
-[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
@@ -3219,9 +3227,10 @@ metadata:
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
 
-© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
-공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
-[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
@@ -3321,9 +3330,10 @@ python scripts/item_analysis.py 채점표.csv --scored               # O/X, 1/0 
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
 
-© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
-공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
-[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
@@ -3794,9 +3804,10 @@ metadata:
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
 
-© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
-공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
-[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
@@ -4247,9 +4258,10 @@ metadata:
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
 
-© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
-공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
-[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
@@ -4487,9 +4499,10 @@ policy:
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
 
-© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
-공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
-[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
@@ -4681,9 +4694,10 @@ A closing catch-all: anything we didn't ask that we should know?
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
 
-© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
-공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
-[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 mattpocock/skills에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 
@@ -4804,9 +4818,10 @@ python scripts/form_tool.py 응답.xlsx --keep first                            
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
 
-© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
-공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
-[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
@@ -4974,9 +4989,10 @@ function onFormSubmit(e) {
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
 
-© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
-공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
-[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
@@ -5173,9 +5189,10 @@ Claude 이외 환경(ChatGPT 코드 실행 등)에서도 Python 3 + lxml이 있�
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
 
-© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
-공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
-[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
@@ -5269,9 +5286,10 @@ python scripts/timetable_check.py 시간표.csv --ignore-teacher "담임,협력�
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
 
-© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
-공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
-[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
@@ -5371,9 +5389,10 @@ python scripts/seats.py 명렬.csv --groups 6 --mix --balance 수준 --apart 3-7
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
 
-© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
-공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
-[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
@@ -5472,9 +5491,10 @@ python scripts/fieldtrip.py 신청현황.xlsx --limit 20 --apply-before 3 --repo
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
 
-© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
-공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
-[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 
 <!-- ============================================================ -->
@@ -5568,6 +5588,7 @@ python scripts/budget.py 예산.xlsx 집행.xlsx --today 2026-11-20 --deadline 2
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
 
-© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
-공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
-[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.

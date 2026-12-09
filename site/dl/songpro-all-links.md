@@ -73,4 +73,4 @@
 | 해외주식세금 | 양도세, 환차익 분리, 연말 공제 활용(코드) | [overseas-stock-tax](https://raw.githubusercontent.com/codersongpro/skill/main/skills/overseas-stock-tax/SKILL.md) |
 | 연말정산 | 환급·추가납부 예상과 공제 시나리오(코드) | [year-end-tax](https://raw.githubusercontent.com/codersongpro/skill/main/skills/year-end-tax/SKILL.md) |
 
-원제작자 송동석 (Songpro) · [송프로 스킬 모음](https://github.com/codersongpro/skill) · CC BY-NC 4.0
+원제작자 송동석 (Songpro) · [송프로 스킬 모음](https://github.com/codersongpro/skill) · [이용 약관](https://github.com/codersongpro/skill/blob/main/LICENSE.md)

@@ -130,11 +130,18 @@ THIRD_PARTY = [
     (lambda n: n == "songpro-landing", "Apache-2.0-anthropic-skills.txt", "Anthropic 예제 스킬(frontend-design, theme-factory)"),
     (lambda n: n in {"karpathy-guidelines", MERGED["karpathy-guidelines"]}, "MIT-andrej-karpathy-skills.txt", "forrestchang/andrej-karpathy-skills"),
 ]
-OWN_NOTICE = ("송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.\n"
-              "\n© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 "
-              "[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.\n"
-              "공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.\n"
-              f"[이용 약관과 면책](https://github.com/{REPO}/blob/{BRANCH}/LICENSE.md)")
+TERMS_URL = f"https://github.com/{REPO}/blob/{BRANCH}/LICENSE.md"
+PERMISSION_NOTICE = (
+    "제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.\n"
+    "문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · "
+    f"[이용 약관과 이전 버전 안내]({TERMS_URL})"
+)
+OWN_NOTICE = (
+    "송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.\n"
+    "\n© 2026 송동석 (Songpro).\n"
+    f"{PERMISSION_NOTICE}\n"
+    "허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요."
+)
 
 
 def license_notice(name):

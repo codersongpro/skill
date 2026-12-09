@@ -183,9 +183,10 @@ A closing catch-all: anything we didn't ask that we should know?
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
 
-© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
-공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
-[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+© 2026 송동석 (Songpro).
+제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.
+문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [이용 약관과 이전 버전 안내](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+허락을 받아 공유할 때는 저작권 표시와 출처, 이용약관 링크를 유지하고 수정 여부를 밝혀 주세요.
 
 mattpocock/skills에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 

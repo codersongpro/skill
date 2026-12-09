@@ -21,4 +21,4 @@
 | 파일정리 | 사진 날짜별·종류별 정리, 중복 찾기, 되돌리기(코드) | [file-organizer](https://raw.githubusercontent.com/codersongpro/skill/main/skills/file-organizer/SKILL.md) |
 | 보험정리 | 가족 보험 보장 지도, 겹침·빈 곳·보험료(코드) | [insurance-organizer](https://raw.githubusercontent.com/codersongpro/skill/main/skills/insurance-organizer/SKILL.md) |
 
-원제작자 송동석 (Songpro) · [송프로 스킬 모음](https://github.com/codersongpro/skill) · CC BY-NC 4.0
+원제작자 송동석 (Songpro) · [송프로 스킬 모음](https://github.com/codersongpro/skill) · [이용 약관](https://github.com/codersongpro/skill/blob/main/LICENSE.md)

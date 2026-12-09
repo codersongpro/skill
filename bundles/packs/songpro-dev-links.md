@@ -21,4 +21,4 @@
 | 보안 | API 키·권한·개인정보 위험 점검 | [songpro-boan](https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-boan/SKILL.md) |
 | 에이전트문서·스킬작성 | AGENTS.md·작업 지침·새 스킬 작성 | [dev-agent-docs](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-agent-docs/SKILL.md) |
 
-원제작자 송동석 (Songpro) · [송프로 스킬 모음](https://github.com/codersongpro/skill) · CC BY-NC 4.0
+원제작자 송동석 (Songpro) · [송프로 스킬 모음](https://github.com/codersongpro/skill) · [이용 약관](https://github.com/codersongpro/skill/blob/main/LICENSE.md)

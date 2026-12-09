@@ -174,10 +174,9 @@ https://raw.githubusercontent.com/codersongpro/skill/main/bundles/[스킬이름]
 송동석 (Songpro / Dustin)
 AI Product Builder · Educator · Data Analyst
 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro). CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요
+© 2026 송동석 (Songpro). 원본·수정본 공유 및 유료 연수 이용은 제작자 사전 허락 필요. 문의 diungst.me@gmail.com
 ```
 
-공유하거나 고쳐 쓸 때는 원제작자 `송동석 (Songpro)`을 꼭 적습니다.
-자세한 방법은 [LICENSE.md 5항](LICENSE.md#5-원제작자-표기-필수)에 있습니다.
+스킬의 원본이나 수정본을 공유하거나 유료 연수에서 도구로 쓰려면 먼저 제작자의 허락을 받아 주세요. 문의 [diungst.me@gmail.com](mailto:diungst.me@gmail.com) · [공유할 때 필요한 표기](LICENSE.md#5-원제작자-표기-필수)
 
 전문: [LICENSE.md](LICENSE.md) · 외부 저작물: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
