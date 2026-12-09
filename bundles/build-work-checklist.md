@@ -98,6 +98,13 @@ metadata:
 
 - **공문 업무 추출 (extract-official-tasks):** 공문을 받으면 먼저 '누가(대상) / 무엇을(제출물·행동) / 언제까지 / 어디로' 표를 만들고, 그 표를 바로 체크리스트로 이어 쓴다. 자세히: `references/extract-official-tasks/guide.md`, 양식 `references/extract-official-tasks/references/templates.md`
 
+## 사용 예시와 연결 스킬
+
+> 이 공문을 읽고 우리 학교가 할 일, 담당자, 제출물, 기한을 표로 만들어줘.
+
+- `summarize-meeting-decisions` — 업무 배정 회의에서 확정한 내용을 기록할 때
+- `calendar-ics-maker` — 최종 마감일을 캘린더 파일로 만들 때
+
 
 ---
 

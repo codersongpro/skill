@@ -59,3 +59,10 @@ python scripts/item_analysis.py 채점표.csv --scored               # O/X, 1/0 
 - 문항 원문 없이 오개념을 확정하지 않는다.
 
 예시 입력: `examples/sample_responses.csv` (25명, 10문항, 8번은 일부러 정답 키를 어긋나게 만든 문항).
+
+## 사용 예시와 연결 스킬
+
+> 응답표와 정답표로 정답률과 변별도를 구하고, 오답 선택이 몰린 문항을 찾아줘.
+
+- `performance-assessment` — 문제 문구와 채점 기준을 고칠 때
+- `songpro-seongjeok` — 문항 결과를 학급의 보충 지도 계획으로 이어갈 때

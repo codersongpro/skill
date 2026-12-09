@@ -53,6 +53,13 @@ python scripts/make_ics.py 가족일정.csv --split 대상 --alarm 60 --outdir �
 
 예시: `examples/sample_schedule.csv`
 
+## 사용 예시와 연결 스킬
+
+> 첨부한 학원 시간표를 반복 일정이 든 아이폰 캘린더 파일로 바꿔줘.
+
+- `coordinate-family-schedule` — 파일을 만들기 전에 가족 일정 충돌을 해결할 때
+- `plan-trip` — 여행에서 확정해둔 일정만 캘린더로 정리할 때
+
 
 ---
 

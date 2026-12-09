@@ -47,3 +47,10 @@ python scripts/dca.py 가격.csv --monthly 30만 --initial 1000만 --day 25 --fe
 - 가격 데이터 없이 기억으로 수익률을 말하지 않는다.
 
 예시(무작위로 만든 **가상 가격**, 실제 지수 아님): `examples/sample_index_global.csv`(야후 형식), `examples/sample_index_kr.csv`(인베스팅닷컴 한국어 형식)
+
+## 사용 예시와 연결 스킬
+
+> 이 월간 가격 CSV로 월 30만 원씩 투자했을 때 시작 시점별 수익률을 비교해줘.
+
+- `portfolio-check` — 백테스트 이후 실제 포트폴리오의 구성을 점검할 때
+- `expert-mode` — 기간·비용·재투자 가정에 따라 결론이 바뀌는지 확인할 때

@@ -82,3 +82,10 @@ humanize-rules.md는 epoko77-ai/im-not-ai v2.3.2(MIT License, Copyright (c) 2026
 ## 함께 들어온 기능
 
 - **AI 문체 제거만 (humanize-korean):** 문체 변환 없이 AI 티·번역투만 걷어 달라고 하면 이 모드만 쓴다. 내용·수치·고유명사는 그대로 두고, 고친 곳 목록을 짧게 붙인다. 자세히: `references/humanize-korean/guide.md`, 점검 표: `references/humanize-korean/references/templates.md` (원 저작물 MIT, THIRD_PARTY_NOTICES.md)
+
+## 사용 예시와 연결 스킬
+
+> 이 행사 결과보고서를 핵심 수치를 유지하면서 결재용 개조식으로 바꿔줘.
+
+- `songpro-geomto` — 다듬은 문장의 사실과 근거를 다시 확인할 때
+- `new-hwpx-master` — 완성 문안을 지정된 한글 양식에 넣을 때

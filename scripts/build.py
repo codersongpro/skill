@@ -88,6 +88,26 @@ def aliases(meta):
     return [alias.strip() for alias in raw.split(",") if alias.strip()]
 
 
+def usage_details(source, active_names):
+    """Read the short example and related skills from the skill's usage section."""
+    _, heading, section = source.read_text(encoding="utf-8").partition("\n## 사용 예시와 연결 스킬\n")
+    lines = re.split(r"^#{1,2} ", section, maxsplit=1, flags=re.M)[0].strip().splitlines()
+    if not heading or not lines or not lines[0].startswith("> ") or not lines[0][2:].strip():
+        raise ValueError(f"{source}: '사용 예시와 연결 스킬' 아래에 인용문 예시가 필요합니다.")
+
+    related = []
+    seen = {source.parent.name}
+    for line in filter(str.strip, lines[1:]):
+        match = re.fullmatch(r"- `([a-z0-9-]+)` — (\S.*)", line)
+        if not match or match[1] not in active_names or match[1] in seen:
+            raise ValueError(f"{source}: 잘못된 연결 스킬 항목: {line}")
+        related.append({"id": match[1], "reason": match[2]})
+        seen.add(match[1])
+    if not related:
+        raise ValueError(f"{source}: 연결할 스킬과 사용 상황을 하나 이상 적어 주세요.")
+    return {"example": lines[0][2:], "related": related}
+
+
 def write_zip_entry(archive, name, data, executable=False):
     info = zipfile.ZipInfo(name)
     info.compress_type = zipfile.ZIP_DEFLATED
@@ -228,10 +248,12 @@ def publish_skill(name, directory, entry):
 def main():
     (ROOT / "bundles").mkdir(exist_ok=True)
     (ROOT / "dist").mkdir(exist_ok=True)
+    sources = sorted(SKILLS.glob("*/SKILL.md"))
+    active_names = {source.parent.name for source in sources}
+    usage = {source: usage_details(source, active_names) for source in sources}
     index = [
-        publish_skill(directory.name, directory, directory / "SKILL.md")
-        for directory in sorted(SKILLS.iterdir())
-        if (directory / "SKILL.md").is_file()
+        {**publish_skill(source.parent.name, source.parent, source), **usage[source]}
+        for source in sources
     ]
     legacy = {}
     for old, current in sorted(MERGED.items()):

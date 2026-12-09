@@ -61,3 +61,10 @@ python scripts/portfolio.py 보유.csv --target 목표비중.csv --limit-one 15 
   python3 scripts/overlap.py examples/sample_etf_holdings.csv --constituents examples/sample_constituents.csv
   ```
   자세히: `references/etf-overlap/guide.md`
+
+## 사용 예시와 연결 스킬
+
+> 내 보유표의 종목 집중도와 QQQ·SPY 겹침을 구성종목 자료 기준으로 계산해줘.
+
+- `dividend-calendar` — 확인된 보유량으로 월별 배당 흐름을 볼 때
+- `overseas-stock-tax` — 실제로 매도한 거래와 취득가·환율을 확인할 때

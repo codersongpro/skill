@@ -118,3 +118,10 @@ python scripts/trip_check.py 일정.csv --people 4 --budget 150만 --date 2026-1
 - **예약 전략 (plan-booking):** 숙소·식당·공연·캠핑장·진료 예약의 오픈 시점, 자격, 준비물, 실패 시 대안을 시간표로. 자세히: `references/plan-booking/guide.md`
 - **짐 목록 (build-packing-list):** 여행 조건(기간·날씨·인원·아이 나이)에 맞춘 개인별·공용 준비물, 수량, 분담. 자세히: `references/build-packing-list/guide.md`
 - 순서대로 쓰면 하나의 여행 워크플로가 된다: 일정 → 예약 → 짐 → (다녀와서) 정산.
+
+## 사용 예시와 연결 스킬
+
+> 초등학생과 부산 1박 2일을 60만 원 안에서 짜고 비 오는 날 대안도 넣어줘.
+
+- `calendar-ics-maker` — 확정한 이동·예약 일정을 캘린더에 넣을 때
+- `trip-expense-settlement` — 여행 뒤 각자 낸 경비를 정산할 때

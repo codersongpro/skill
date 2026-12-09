@@ -30,3 +30,10 @@ metadata:
 ```
 
 원래 절차: `references/dev-to-questionnaire/guide.md` (영어 원문 `original-en.md`, MIT). 응답이 모이면 `form-response-organizer`로 정리한다.
+
+## 사용 예시와 연결 스킬
+
+> 학부모 공개수업 만족도에서 다음에 바꿀 점을 알 수 있는 문항 다섯 개를 짜줘.
+
+- `form-response-organizer` — 응답이 모인 뒤 중복·미제출자를 정리할 때
+- `expert-mode` — 표본과 문항 구조가 결론을 뒷받침하는지 확인할 때

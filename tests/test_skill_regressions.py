@@ -19,6 +19,26 @@ from merge_map import MERGED
 
 
 class PublishedSkillsTests(unittest.TestCase):
+    def test_catalog_examples_and_related_skills_match_each_active_skill(self):
+        index = json.loads((ROOT / "skills.json").read_text())
+        website = (ROOT / "site/index.html").read_text()
+        data = json.loads(re.search(r"^const DATA = (.+);$", website, re.M)[1])
+        active = {skill["name"]: skill for skill in index["skills"]}
+        self.assertEqual({card["id"] for card in data["skills"]}, set(active))
+        for card in data["skills"]:
+            name = card["id"]
+            with self.subTest(skill=name):
+                self.assertEqual(card["example"], active[name]["example"])
+                self.assertEqual(card["related"], active[name]["related"])
+                self.assertTrue(card["example"].strip())
+                self.assertTrue(card["related"])
+                for item in card["related"]:
+                    self.assertIn(item["id"], active)
+                    self.assertNotEqual(item["id"], name)
+                    self.assertTrue(item["reason"].strip())
+                bundle = (ROOT / "bundles" / f"{name}.md").read_text()
+                self.assertIn(card["example"], bundle)
+
     def test_link_pack_lists_active_skill_entries_without_embedded_guides(self):
         index = json.loads((ROOT / "skills.json").read_text())
         link_pack = ROOT / "bundles/packs/songpro-all-links.md"

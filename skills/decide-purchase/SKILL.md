@@ -96,3 +96,10 @@ metadata:
 ## 함께 들어온 기능
 
 - **최저가 판단 (compare-total-prices):** 같은 제품 후보마다 결제액(가격+배송비−할인), 단위 가격(100g·1L·1개당), 조건(최소 금액·회원 전용)을 표로 비교한다. 자세히: `references/compare-total-prices/guide.md`
+
+## 사용 예시와 연결 스킬
+
+> 주말에만 쓰는 카메라를 살지 빌릴지 정하고 배송비까지 포함해 비교해줘.
+
+- `loan-savings-calculator` — 할부나 대출의 실제 이자 비용을 비교할 때
+- `prepare-secondhand-sale` — 새 제품을 들이기 전 기존 제품을 판매할 때

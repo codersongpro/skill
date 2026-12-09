@@ -81,3 +81,10 @@ description: "계획서: 학교 제출·결재용 계획서(행사·교육활동
 
 - **빠른 초안 (draft-school-plan):** 행사·교육활동 하나의 운영계획서와 예산 초안을 짧은 메모만으로 빨리 만들 때. 자세히: `references/draft-school-plan/guide.md`, 양식 `references/draft-school-plan/references/templates.md`
 - 계획이 확정된 뒤 학부모 안내는 `songpro-hakbumo`, 할 일 체크리스트는 `build-work-checklist`로 이어진다.
+
+## 사용 예시와 연결 스킬
+
+> 예산 40만 원으로 학급 독서 행사 결재용 계획서를 써줘.
+
+- `school-budget` — 사업에 남은 예산과 집행 내역을 확인할 때
+- `build-work-checklist` — 결재 후 준비할 일과 담당자를 정할 때
