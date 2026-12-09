@@ -12,6 +12,8 @@ metadata:
 
 # 개발스킬설정안내
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-setup-matt-pocock-skills#skills)
+
 ## 역할
 
 프로젝트에 개발 스킬을 안전하게 설치·연결하기 위한 현재 상태 점검과 설정 절차를 안내합니다.

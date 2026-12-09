@@ -11,6 +11,8 @@ metadata:
 
 # 구현명세작성
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-to-spec#skills)
+
 ## 역할
 
 모호한 요청을 개발 가능한 문제 정의·해결안·사용자 이야기·검증 기준으로 정리합니다.

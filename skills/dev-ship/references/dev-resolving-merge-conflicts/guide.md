@@ -11,6 +11,8 @@ metadata:
 
 # 병합충돌해결
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-resolving-merge-conflicts#skills)
+
 ## 역할
 
 양쪽 변경의 의도를 비교해 충돌을 안전하게 해결하고 결과를 검증합니다.

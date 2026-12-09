@@ -11,6 +11,8 @@ metadata:
 
 # 수업설계
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=lesson-design#skills)
+
 ## 모드
 
 | 상황 | 모드 | 상세 |
@@ -76,6 +78,8 @@ metadata:
 ---
 
 # 수업학습설계
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-teach#skills)
 
 ## 역할
 
@@ -521,6 +525,8 @@ metadata:
 ---
 
 # 수업재설계
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=redesign-lesson#skills)
 
 ## 간편 한국어 호출
 

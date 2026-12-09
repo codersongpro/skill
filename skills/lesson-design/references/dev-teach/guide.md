@@ -11,6 +11,8 @@ metadata:
 
 # 수업학습설계
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-teach#skills)
+
 ## 역할
 
 학습자의 현재 수준에서 실제 수행까지 연결되는 수업·실습·피드백 구조를 설계합니다.

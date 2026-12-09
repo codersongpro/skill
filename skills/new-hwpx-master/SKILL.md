@@ -5,6 +5,8 @@ description: "사용자가 첨부한 한글(HWPX) 공문·기안문·계획서·
 
 # HWPX 공문/기안문 자동 채우기 스킬
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=new-hwpx-master#skills)
+
 ## 전체 흐름
 `파일 확인 → 문단 목록 추출 → 필드 매핑 → 내용 작성 → edits.json → 채우기·재패키징 → 텍스트 검증 → 전달`
 

@@ -45,6 +45,8 @@ metadata:
 
 # 선택
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=choose#skills)
+
 ## 간편 호출
 
 `선택` 또는 `/선택`만 입력하면 됩니다. 공백, `@`, `$` 같은 특수문자는 필요하지 않습니다. 환경이 스킬을 자동 선택하지 못할 때만 목록에서 **선택**을 선택합니다.
@@ -303,6 +305,8 @@ metadata:
 
 # 여행계획
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=plan-trip#skills)
+
 ## 간편 한국어 호출
 
 `여행계획`만 입력하면 됩니다. 공백, `@`, `$`, `/` 같은 특수문자는 필요하지 않습니다. 환경이 스킬을 자동 선택하지 못할 때만 목록에서 **여행계획**를 선택합니다.
@@ -545,6 +549,8 @@ metadata:
 
 # 짐싸기자동화
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=build-packing-list#skills)
+
 ## 간편 한국어 호출
 
 `짐싸기자동화`만 입력하면 됩니다. 공백, `@`, `$`, `/` 같은 특수문자는 필요하지 않습니다. 환경이 스킬을 자동 선택하지 못할 때만 목록에서 **짐싸기자동화**를 선택합니다.
@@ -760,6 +766,8 @@ metadata:
 ---
 
 # 예약전략
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=plan-booking#skills)
 
 ## 간편 한국어 호출
 
@@ -1015,6 +1023,8 @@ description: "여행·모임·동호회·학년 협의회 경비를 코드로 �
 
 # 경비정산
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=trip-expense-settlement#skills)
+
 ## 목적
 영수증 메모만 있으면 **누가 누구에게 얼마를 보내면 끝나는지**를 정확히 계산해 바로 단톡방에 붙여 넣을 수 있게 한다.
 
@@ -1110,6 +1120,8 @@ metadata:
 ---
 
 # 냉장고털기
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=cook-from-fridge#skills)
 
 ## 간편 한국어 호출
 
@@ -1344,6 +1356,8 @@ metadata:
 
 # 가족일정조정
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=coordinate-family-schedule#skills)
+
 ## 간편 한국어 호출
 
 `가족일정조정`만 입력하면 됩니다. 공백, `@`, `$`, `/` 같은 특수문자는 필요하지 않습니다. 환경이 스킬을 자동 선택하지 못할 때만 목록에서 **가족일정조정**를 선택합니다.
@@ -1577,6 +1591,8 @@ description: "학사일정표·가정통신문 일정·학원/가족 일정·연
 
 # 캘린더변환
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=calendar-ics-maker#skills)
+
 ## 목적
 일정을 하나씩 캘린더 앱에 입력하는 대신, **파일 하나를 가져오기로 한 번에 등록**한다.
 
@@ -1676,6 +1692,8 @@ metadata:
 ---
 
 # 구매결정
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=decide-purchase#skills)
 
 ## 간편 한국어 호출
 
@@ -1896,6 +1914,8 @@ metadata:
 ---
 
 # 최저가판단
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=compare-total-prices#skills)
 
 ## 간편 한국어 호출
 
@@ -2126,6 +2146,8 @@ metadata:
 ---
 
 # 생활비새는곳찾기
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=find-spending-leaks#skills)
 
 ## 간편 한국어 호출
 
@@ -2403,6 +2425,8 @@ metadata:
 
 # 중고판매도우미
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=prepare-secondhand-sale#skills)
+
 ## 간편 한국어 호출
 
 `중고판매도우미`만 입력하면 됩니다. 공백, `@`, `$`, `/` 같은 특수문자는 필요하지 않습니다. 환경이 스킬을 자동 선택하지 못할 때만 목록에서 **중고판매도우미**를 선택합니다.
@@ -2649,6 +2673,8 @@ metadata:
 
 # 문자답장코치
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=coach-message-reply#skills)
+
 ## 간편 한국어 호출
 
 `문자답장코치`만 입력하면 됩니다. 공백, `@`, `$`, `/` 같은 특수문자는 필요하지 않습니다. 환경이 스킬을 자동 선택하지 못할 때만 목록에서 **문자답장코치**를 선택합니다.
@@ -2886,6 +2912,8 @@ description: "대출 상환표(원리금균등·원금균등·만기일시, 거�
 
 # 대출·적금 계산
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=loan-savings-calculator#skills)
+
 ## 목적
 금리·기간·상환 방식에 따른 **실제 금액**을 코드로 계산해, 사용자가 대출·저축 결정을 숫자로 비교하게 돕는다. 암산이나 어림 계산을 쓰지 않는다.
 
@@ -2980,6 +3008,8 @@ description: "내 컴퓨터의 폴더를 코드로 안전하게 정리한다. �
 
 # 파일정리
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=file-organizer#skills)
+
 ## 목적
 수백~수천 개 파일을 손으로 옮기지 않고, **미리보기 → 확인 → 실행 → 필요하면 되돌리기** 순서로 안전하게 정리한다.
 
@@ -3066,6 +3096,8 @@ description: "보험정리: 가족이 든 보험증권(PDF·사진·표)을 보�
 ---
 
 # 보험정리
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=insurance-organizer#skills)
 
 여기저기 흩어진 가족 보험을 한 장의 보장 지도로 만든다.
 목적은 **무엇이 겹치고 무엇이 비었는지 아는 것**이다. 가입·해지 결정은 사용자가 한다.

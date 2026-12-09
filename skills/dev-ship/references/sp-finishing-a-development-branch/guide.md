@@ -12,6 +12,8 @@ metadata:
 
 # 개발마무리
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-finishing-a-development-branch#skills)
+
 ## 역할
 
 개발이 끝난 뒤 테스트·변경 상태를 확인하고 병합·PR·보관 중 다음 행동을 정합니다.

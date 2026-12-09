@@ -11,6 +11,8 @@ metadata:
 
 # 구현계획지도
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-wayfinder#skills)
+
 ## 역할
 
 코드를 바꾸기 전에 현재 구조·목적지·결정·검증 방법을 한 장의 구현 계획으로 만듭니다.

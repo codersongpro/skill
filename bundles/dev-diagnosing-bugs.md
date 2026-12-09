@@ -12,6 +12,8 @@ metadata:
 
 # 버그원인진단
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-diagnosing-bugs#skills)
+
 ## 역할
 
 재현 가능한 증거를 바탕으로 버그의 원인을 좁히고 안전한 수정안을 만듭니다.

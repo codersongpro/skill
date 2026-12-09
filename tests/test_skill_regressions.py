@@ -19,6 +19,24 @@ from merge_map import MERGED
 
 
 class PublishedSkillsTests(unittest.TestCase):
+    def test_every_skill_entry_and_download_carries_its_official_credit(self):
+        entries = {path.parent.name: path for path in (ROOT / "skills").glob("*/SKILL.md")}
+        entries.update({
+            old: ROOT / "skills" / current / "references" / old / "guide.md"
+            for old, current in MERGED.items()
+        })
+        for name, entry in entries.items():
+            with self.subTest(skill=name):
+                url = f"https://skill.songpro.app/?skill={name}#skills"
+                credit = f"송프로판 제작·편집: 송동석 (Songpro) · [공식 출처]({url})"
+                source = entry.read_text(encoding="utf-8")
+                heading = re.search(r"^# .+$", source, re.M)
+                self.assertIsNotNone(heading)
+                self.assertTrue(source[heading.end():].startswith(f"\n\n{credit}\n"))
+                self.assertIn(credit, (ROOT / "bundles" / f"{name}.md").read_text())
+                with ZipFile(ROOT / "dist" / f"{name}.zip") as archive:
+                    self.assertIn(credit, archive.read(f"{name}/SKILL.md").decode())
+
     def test_mixed_license_notices_limit_permissions_to_creator_material(self):
         examples = {
             "dev-build": ("MIT-superpowers.txt", "MIT-mattpocock-skills.txt", "MIT-andrej-karpathy-skills.txt"),

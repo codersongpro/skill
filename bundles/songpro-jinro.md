@@ -6,6 +6,8 @@ description: "학생의 흥미, 강점, 좋아하는 과목, 활동 경험을 �
 
 # 진로 스킬
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-jinro#skills)
+
 ## 목적
 진로를 "직업 맞히기"가 아니라 **관심의 방향을 확인하고 넓혀 가는 과정**으로 설계한다.
 

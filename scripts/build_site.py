@@ -195,7 +195,7 @@ def build_docs():
         for _, n, *_ in DOCS:
             page = page.replace(f"__CUR_{n}__", ' aria-current="page"' if n == name else "")
         page = (page.replace("__TITLE__", title).replace("__EYEBROW__", eyebrow).replace("__DESC__", desc)
-                .replace("__SRC__", src).replace("__TOC__", toc_html).replace("__BODY__", body))
+                .replace("__ROUTE__", name).replace("__SRC__", src).replace("__TOC__", toc_html).replace("__BODY__", body))
         (ROOT / f"site/{name}.html").write_text(page, encoding="utf-8")
     print("문서 페이지: " + ", ".join(f"site/{n}.html" for _, n, *_ in DOCS))
 

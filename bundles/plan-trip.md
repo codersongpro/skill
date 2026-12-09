@@ -11,6 +11,8 @@ metadata:
 
 # 여행계획
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=plan-trip#skills)
+
 ## 간편 한국어 호출
 
 `여행계획`만 입력하면 됩니다. 공백, `@`, `$`, `/` 같은 특수문자는 필요하지 않습니다. 환경이 스킬을 자동 선택하지 못할 때만 목록에서 **여행계획**를 선택합니다.
@@ -253,6 +255,8 @@ metadata:
 
 # 짐싸기자동화
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=build-packing-list#skills)
+
 ## 간편 한국어 호출
 
 `짐싸기자동화`만 입력하면 됩니다. 공백, `@`, `$`, `/` 같은 특수문자는 필요하지 않습니다. 환경이 스킬을 자동 선택하지 못할 때만 목록에서 **짐싸기자동화**를 선택합니다.
@@ -468,6 +472,8 @@ metadata:
 ---
 
 # 예약전략
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=plan-booking#skills)
 
 ## 간편 한국어 호출
 

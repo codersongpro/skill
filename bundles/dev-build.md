@@ -12,6 +12,8 @@ metadata:
 
 # 구현 (개발 4단계)
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-build#skills)
+
 `docs/plan.md`의 작업을 하나씩 테스트로 고정하고 구현한다. 계획이 없고 일이 작으면 완료 기준 한 줄을 먼저 합의하고 시작한다.
 
 ## 코딩 원칙 (항상)
@@ -89,6 +91,8 @@ metadata:
 ---
 
 # 검증구현
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-implement#skills)
 
 ## 역할
 
@@ -187,6 +191,8 @@ metadata:
 ---
 
 # 테스트주도개발
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-tdd#skills)
 
 ## 역할
 
@@ -447,6 +453,8 @@ license: MIT
 
 # Karpathy Guidelines
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=karpathy-guidelines#skills)
+
 Behavioral guidelines to reduce common LLM coding mistakes, derived from [Andrej Karpathy's observations](https://x.com/karpathy/status/2015883857489522876) on LLM coding pitfalls.
 
 **Tradeoff:** These guidelines bias toward caution over speed. For trivial tasks, use judgment.
@@ -618,6 +626,8 @@ metadata:
 ---
 
 # 병렬작업배정
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-dispatching-parallel-agents#skills)
 
 ## 역할
 
@@ -869,6 +879,8 @@ metadata:
 
 # 계획실행
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-executing-plans#skills)
+
 ## 역할
 
 승인된 구현 계획을 작은 작업 단위로 실행하고 단계별 확인을 남깁니다.
@@ -1015,6 +1027,8 @@ metadata:
 ---
 
 # 에이전트협업개발
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-subagent-driven-development#skills)
 
 ## 역할
 
@@ -2368,6 +2382,8 @@ metadata:
 
 # 검증우선개발
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-test-driven-development#skills)
+
 ## 역할
 
 실패하는 테스트를 먼저 만든 뒤 최소 구현과 정리를 반복하는 개발 방식을 적용합니다.
@@ -3256,6 +3272,8 @@ metadata:
 ---
 
 # 작업공간분리
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-using-git-worktrees#skills)
 
 ## 역할
 

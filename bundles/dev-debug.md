@@ -12,6 +12,8 @@ metadata:
 
 # 디버깅 (개발 ↺단계)
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-debug#skills)
+
 원인을 확인하기 전에는 고치지 않는다. 세 번 고쳐도 안 되면 멈추고 구조 문제를 의심한다.
 
 ## 4단계
@@ -79,6 +81,8 @@ metadata:
 ---
 
 # 버그원인진단
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-diagnosing-bugs#skills)
 
 ## 역할
 
@@ -309,6 +313,8 @@ metadata:
 ---
 
 # 체계적디버깅
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-systematic-debugging#skills)
 
 ## 역할
 

@@ -6,6 +6,8 @@ description: "여행·모임·동호회·학년 협의회 경비를 코드로 �
 
 # 경비정산
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=trip-expense-settlement#skills)
+
 ## 목적
 영수증 메모만 있으면 **누가 누구에게 얼마를 보내면 끝나는지**를 정확히 계산해 바로 단톡방에 붙여 넣을 수 있게 한다.
 

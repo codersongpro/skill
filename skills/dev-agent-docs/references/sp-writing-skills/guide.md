@@ -12,6 +12,8 @@ metadata:
 
 # 스킬작성
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-writing-skills#skills)
+
 ## 역할
 
 반복 업무를 안정적으로 처리하는 새 Agent Skill을 설계·작성·검증합니다.

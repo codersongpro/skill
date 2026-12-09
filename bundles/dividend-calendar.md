@@ -6,6 +6,8 @@ description: "보유 배당주·배당 ETF의 월별 배당 현금흐름(세전�
 
 # 배당캘린더
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dividend-calendar#skills)
+
 ## 목적
 "배당으로 한 달에 얼마 들어오나"를 **월별·세후 기준으로 정확히** 보여 주고, 비는 달과 세금 기준을 함께 점검한다.
 

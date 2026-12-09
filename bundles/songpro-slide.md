@@ -6,6 +6,8 @@ description: "슬라이드제작: 원고·메모, 주제와 연수 조건, 기�
 
 # 슬라이드제작
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-slide#skills)
+
 호출어: `슬라이드제작`, `/슬라이드`. 연수·수업·발표용 슬라이드를 Claude 슬라이드(Slides 아티팩트)로 바로 만듭니다. Canva로 만들어 달라는 요청이면 canva-create(강의원고제작)를 씁니다.
 
 ## 1. 입력 확인

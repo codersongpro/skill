@@ -12,6 +12,8 @@ metadata:
 
 # 구현계획 (개발 3단계)
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-plan#skills)
+
 명세(`docs/spec.md`, PRD)나 결정 기록을 받아, 다른 사람이나 에이전트가 그대로 따라 구현할 수 있는 계획을 만든다.
 
 ## 절차
@@ -91,6 +93,8 @@ metadata:
 ---
 
 # 코드베이스설계
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-codebase-design#skills)
 
 ## 역할
 
@@ -391,6 +395,8 @@ metadata:
 
 # 코드구조개선
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-improve-codebase-architecture#skills)
+
 ## 역할
 
 현재 코드베이스의 구조 문제를 근거와 함께 찾고 단계적 개선안을 비교합니다.
@@ -681,6 +687,8 @@ metadata:
 
 # 개발티켓분할
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-to-tickets#skills)
+
 ## 역할
 
 요구사항을 독립적으로 검증 가능한 작은 개발 티켓으로 나눕니다.
@@ -868,6 +876,8 @@ metadata:
 ---
 
 # 구현계획지도
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-wayfinder#skills)
 
 ## 역할
 
@@ -1080,6 +1090,8 @@ metadata:
 ---
 
 # 구현계획작성
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-writing-plans#skills)
 
 ## 역할
 

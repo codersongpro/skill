@@ -6,6 +6,8 @@ description: "대출 상환표(원리금균등·원금균등·만기일시, 거�
 
 # 대출·적금 계산
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=loan-savings-calculator#skills)
+
 ## 목적
 금리·기간·상환 방식에 따른 **실제 금액**을 코드로 계산해, 사용자가 대출·저축 결정을 숫자로 비교하게 돕는다. 암산이나 어림 계산을 쓰지 않는다.
 

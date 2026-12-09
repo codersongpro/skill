@@ -12,6 +12,8 @@ metadata:
 
 # 리뷰반영
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-receiving-code-review#skills)
+
 ## 역할
 
 코드 리뷰 의견을 근거로 검토하고 타당한 항목을 안전하게 반영합니다.

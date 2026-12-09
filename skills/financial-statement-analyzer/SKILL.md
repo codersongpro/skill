@@ -5,6 +5,8 @@ description: "상장사 재무제표를 OpenDART(전자공시)에서 연도별�
 
 # 재무분석
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=financial-statement-analyzer#skills)
+
 ## 목적
 재무 수치를 기억이나 기사에서 옮겨 쓰지 않고 **공시 원자료로 계산**한다. 숫자는 코드가, 해석(왜 그런지, 무엇을 더 확인할지)은 AI가 맡는다.
 

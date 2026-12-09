@@ -11,6 +11,8 @@ metadata:
 
 # 코드검토 (개발 5단계)
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-review#skills)
+
 ## 모드 고르기
 
 | 상황 | 모드 | 상세 |

@@ -12,6 +12,8 @@ metadata:
 
 # 에이전트문서작성
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-writing-for-agents#skills)
+
 ## 역할
 
 사람과 AI 에이전트가 같은 방식으로 실행할 수 있는 명확한 작업 문서를 작성합니다.

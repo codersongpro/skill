@@ -6,6 +6,8 @@ description: "계획서: 학교 제출·결재용 계획서(행사·교육활동
 
 # 계획 스킬
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-gyehoek#skills)
+
 ## 목적
 아이디어를 결재권자와 심사자가 "실행 가능하다"고 판단할 수 있는 공식 계획서로 바꾼다.
 
@@ -163,6 +165,8 @@ metadata:
 ---
 
 # 학교계획서
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=draft-school-plan#skills)
 
 ## 간편 한국어 호출
 

@@ -46,6 +46,8 @@ metadata:
 
 # 개발길잡이 (개발 워크플로 입구)
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-flow#skills)
+
 현재 단계가 모호한 개발 작업의 다음 행동을 고른다. 요청과 결과물이 정해진 작은 일은 해당 단계 스킬로 직행한다.
 
 ## 전체 흐름
@@ -126,6 +128,8 @@ metadata:
 ---
 
 # 개발작업길잡이
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-ask-matt#skills)
 
 ## 역할
 
@@ -367,6 +371,8 @@ metadata:
 ---
 
 # 개발스킬설정안내
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-setup-matt-pocock-skills#skills)
 
 ## 역할
 
@@ -798,6 +804,8 @@ metadata:
 ---
 
 # 이슈우선순위분류
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-triage#skills)
 
 ## 역할
 
@@ -1327,6 +1335,8 @@ metadata:
 
 # 맥락점검
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-wait-what#skills)
+
 ## 역할
 
 복잡하거나 어긋난 대화·작업에서 현재 목표와 결정 상태를 짧게 재정렬합니다.
@@ -1417,6 +1427,8 @@ metadata:
 ---
 
 # 개발흐름시작
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-using-superpowers#skills)
 
 ## 역할
 
@@ -1926,6 +1938,8 @@ metadata:
 
 # 아이디어검토 (개발 1단계)
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-shape#skills)
+
 무엇을 왜 만들지 확정한다. 답을 대신 정해 주지 않고, 사용자가 결정하도록 질문한다. 개발이 아닌 계획(사업·행사·진로 결정)에도 쓸 수 있다.
 
 ## 모드 고르기
@@ -2008,6 +2022,8 @@ metadata:
 ---
 
 # 도메인모델링
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-domain-modeling#skills)
 
 ## 역할
 
@@ -2294,6 +2310,8 @@ metadata:
 
 # 아이디어검토
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-grill-me#skills)
+
 ## 역할
 
 아이디어·계획·문서를 가정과 위험 중심으로 검토해 더 단단하게 만듭니다.
@@ -2409,6 +2427,8 @@ metadata:
 
 # 문서기반기획검토
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-grill-with-docs#skills)
+
 ## 역할
 
 기존 문서를 근거로 아이디어·명세·계획의 빈틈을 날카롭게 검토합니다.
@@ -2498,6 +2518,8 @@ metadata:
 ---
 
 # 결정인터뷰
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-grilling#skills)
 
 ## 역할
 
@@ -2630,6 +2652,8 @@ metadata:
 ---
 
 # 프로토타입설계
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-prototype#skills)
 
 ## 역할
 
@@ -2940,6 +2964,8 @@ metadata:
 ---
 
 # 아이디어구체화
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-brainstorming#skills)
 
 ## 역할
 
@@ -3530,6 +3556,8 @@ description: "명세(PRD): 앱·웹서비스 아이디어나 막연한 요청을
 
 # PRD 제작
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=prd#skills)
+
 아이디어를 실제 개발에 필요한 결정과 검증 가능한 요구사항으로 바꿉니다. PRD는 제품 요구사항 문서이며, 이 스킬의 기본 결과물은 개발 도구에 전달할 수 있는 `PRD.md`입니다. 제품을 직접 구현하거나 배포하는 요청으로 확대하지 않습니다.
 
 ## 호출과 기본 원칙
@@ -3712,6 +3740,8 @@ metadata:
 ---
 
 # 구현명세작성
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-to-spec#skills)
 
 ## 역할
 
@@ -4050,6 +4080,8 @@ metadata:
 
 # 구현계획 (개발 3단계)
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-plan#skills)
+
 명세(`docs/spec.md`, PRD)나 결정 기록을 받아, 다른 사람이나 에이전트가 그대로 따라 구현할 수 있는 계획을 만든다.
 
 ## 절차
@@ -4129,6 +4161,8 @@ metadata:
 ---
 
 # 코드베이스설계
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-codebase-design#skills)
 
 ## 역할
 
@@ -4429,6 +4463,8 @@ metadata:
 
 # 코드구조개선
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-improve-codebase-architecture#skills)
+
 ## 역할
 
 현재 코드베이스의 구조 문제를 근거와 함께 찾고 단계적 개선안을 비교합니다.
@@ -4719,6 +4755,8 @@ metadata:
 
 # 개발티켓분할
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-to-tickets#skills)
+
 ## 역할
 
 요구사항을 독립적으로 검증 가능한 작은 개발 티켓으로 나눕니다.
@@ -4906,6 +4944,8 @@ metadata:
 ---
 
 # 구현계획지도
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-wayfinder#skills)
 
 ## 역할
 
@@ -5118,6 +5158,8 @@ metadata:
 ---
 
 # 구현계획작성
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-writing-plans#skills)
 
 ## 역할
 
@@ -5556,6 +5598,8 @@ metadata:
 
 # 구현 (개발 4단계)
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-build#skills)
+
 `docs/plan.md`의 작업을 하나씩 테스트로 고정하고 구현한다. 계획이 없고 일이 작으면 완료 기준 한 줄을 먼저 합의하고 시작한다.
 
 ## 코딩 원칙 (항상)
@@ -5633,6 +5677,8 @@ metadata:
 ---
 
 # 검증구현
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-implement#skills)
 
 ## 역할
 
@@ -5731,6 +5777,8 @@ metadata:
 ---
 
 # 테스트주도개발
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-tdd#skills)
 
 ## 역할
 
@@ -5991,6 +6039,8 @@ license: MIT
 
 # Karpathy Guidelines
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=karpathy-guidelines#skills)
+
 Behavioral guidelines to reduce common LLM coding mistakes, derived from [Andrej Karpathy's observations](https://x.com/karpathy/status/2015883857489522876) on LLM coding pitfalls.
 
 **Tradeoff:** These guidelines bias toward caution over speed. For trivial tasks, use judgment.
@@ -6162,6 +6212,8 @@ metadata:
 ---
 
 # 병렬작업배정
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-dispatching-parallel-agents#skills)
 
 ## 역할
 
@@ -6413,6 +6465,8 @@ metadata:
 
 # 계획실행
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-executing-plans#skills)
+
 ## 역할
 
 승인된 구현 계획을 작은 작업 단위로 실행하고 단계별 확인을 남깁니다.
@@ -6559,6 +6613,8 @@ metadata:
 ---
 
 # 에이전트협업개발
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-subagent-driven-development#skills)
 
 ## 역할
 
@@ -7912,6 +7968,8 @@ metadata:
 
 # 검증우선개발
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-test-driven-development#skills)
+
 ## 역할
 
 실패하는 테스트를 먼저 만든 뒤 최소 구현과 정리를 반복하는 개발 방식을 적용합니다.
@@ -8801,6 +8859,8 @@ metadata:
 
 # 작업공간분리
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-using-git-worktrees#skills)
+
 ## 역할
 
 기존 작업을 건드리지 않고 별도 Git 작업공간에서 기능 개발·검증을 시작합니다.
@@ -9143,6 +9203,8 @@ metadata:
 
 # 디버깅 (개발 ↺단계)
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-debug#skills)
+
 원인을 확인하기 전에는 고치지 않는다. 세 번 고쳐도 안 되면 멈추고 구조 문제를 의심한다.
 
 ## 4단계
@@ -9210,6 +9272,8 @@ metadata:
 ---
 
 # 버그원인진단
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-diagnosing-bugs#skills)
 
 ## 역할
 
@@ -9440,6 +9504,8 @@ metadata:
 ---
 
 # 체계적디버깅
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-systematic-debugging#skills)
 
 ## 역할
 
@@ -10653,6 +10719,8 @@ metadata:
 
 # 코드검토 (개발 5단계)
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-review#skills)
+
 ## 모드 고르기
 
 | 상황 | 모드 | 상세 |
@@ -10731,6 +10799,8 @@ metadata:
 ---
 
 # 코드검토
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-code-review#skills)
 
 ## 역할
 
@@ -10967,6 +11037,8 @@ metadata:
 ---
 
 # 리뷰반영
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-receiving-code-review#skills)
 
 ## 역할
 
@@ -11255,6 +11327,8 @@ metadata:
 ---
 
 # 코드리뷰요청
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-requesting-code-review#skills)
 
 ## 역할
 
@@ -11619,6 +11693,8 @@ metadata:
 
 # 완료전검증
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-verification-before-completion#skills)
+
 ## 역할
 
 완료 선언 전에 실제 명령·결과·변경 내용을 확인해 근거 있는 마무리를 합니다.
@@ -11965,6 +12041,8 @@ metadata:
 
 # 개발마무리 (개발 6단계)
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-ship#skills)
+
 ## 절차
 
 1. **검증:** 테스트 전체를 실제로 돌린다. 실패가 있으면 마무리하지 않고 `dev-debug`로 돌아간다.
@@ -12038,6 +12116,8 @@ metadata:
 ---
 
 # 작업인수인계
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-handoff#skills)
 
 ## 역할
 
@@ -12138,6 +12218,8 @@ metadata:
 
 # 병합충돌해결
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-resolving-merge-conflicts#skills)
+
 ## 역할
 
 양쪽 변경의 의도를 비교해 충돌을 안전하게 해결하고 결과를 검증합니다.
@@ -12235,6 +12317,8 @@ metadata:
 ---
 
 # 개발마무리
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-finishing-a-development-branch#skills)
 
 ## 역할
 
@@ -12593,6 +12677,8 @@ metadata:
 
 # 기술조사
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-research#skills)
+
 ## 역할
 
 결정에 필요한 최신 근거를 신뢰할 수 있는 출처로 조사하고 선택지를 비교합니다.
@@ -12727,6 +12813,8 @@ description: "프론트엔드 컴포넌트(버튼·카드·모달·폼·표·탭
 
 # 컴포넌트 빌더 스킬
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=component-builder#skills)
+
 ## 목적
 기존 프로젝트의 규칙에 맞는, 접근성 있고 재사용 가능한 컴포넌트를 **최소 변경으로** 만든다.
 
@@ -12838,6 +12926,8 @@ metadata:
 ---
 
 # 절차안내
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-wizard#skills)
 
 ## 역할
 
@@ -13096,6 +13186,8 @@ metadata:
 
 # 디자인
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=ui-ux-design#skills)
+
 앱·웹앱·랜딩페이지에서는 핵심 과업과 화면 흐름을 설계하고 어울리는 UI를 적용한다. 슬라이드·문서에서는 독자가 내용을 읽고 이해하는 순서에 맞춰 시각 위계를 잡는다. 테마를 고르기 전에 사용자, 콘텐츠와 사용 환경을 파악한다.
 
 ## 1. 요청과 현재 결과물 확인
@@ -13229,6 +13321,8 @@ description: "웹앱·바이브코딩 앱의 보안과 개인정보 위험을 �
 ---
 
 # 보안 스킬
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-boan#skills)
 
 ## 목적
 비개발자가 만든 앱이 배포 후 **키 도용, 데이터 유출, 과금 폭탄, 학생 개인정보 노출**로 이어지지 않도록, 실제 코드와 설정에서 위험을 찾아 우선순위대로 고친다.
@@ -13463,6 +13557,8 @@ metadata:
 
 # 에이전트문서·스킬 작성
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-agent-docs#skills)
+
 ## 모드
 
 | 만들 것 | 상세 |
@@ -13523,6 +13619,8 @@ metadata:
 ---
 
 # 에이전트문서작성
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-writing-for-agents#skills)
 
 ## 역할
 
@@ -13723,6 +13821,8 @@ metadata:
 ---
 
 # 스킬작성
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-writing-skills#skills)
 
 ## 역할
 

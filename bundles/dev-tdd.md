@@ -12,6 +12,8 @@ metadata:
 
 # 테스트주도개발
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-tdd#skills)
+
 ## 역할
 
 행동을 먼저 검증하는 작은 테스트를 작성하고 구현을 단계적으로 진행합니다.

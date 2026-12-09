@@ -12,6 +12,8 @@ metadata:
 
 # 구현계획작성
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-writing-plans#skills)
+
 ## 역할
 
 승인된 설계를 실제 파일·작업·검증 단위로 나눈 실행 계획으로 만듭니다.

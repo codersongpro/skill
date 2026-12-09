@@ -6,6 +6,8 @@ description: "구글폼·네이버폼·학교 설문 응답 파일(CSV·XLSX)을
 
 # 설문정리
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=form-response-organizer#skills)
+
 ## 목적
 교사가 매번 손으로 하는 **응답 회수 확인 → 중복 정리 → 집계 → 미제출자 안내**를 몇 분 안에 끝낸다. 숫자와 명단은 코드가 만들고, AI는 서술형 요약과 안내 문구를 맡는다.
 

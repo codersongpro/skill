@@ -13,6 +13,8 @@ metadata:
 
 # 완료전검증
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-verification-before-completion#skills)
+
 ## 역할
 
 완료 선언 전에 실제 명령·결과·변경 내용을 확인해 근거 있는 마무리를 합니다.

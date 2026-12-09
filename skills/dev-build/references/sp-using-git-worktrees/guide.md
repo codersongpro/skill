@@ -12,6 +12,8 @@ metadata:
 
 # 작업공간분리
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-using-git-worktrees#skills)
+
 ## 역할
 
 기존 작업을 건드리지 않고 별도 Git 작업공간에서 기능 개발·검증을 시작합니다.

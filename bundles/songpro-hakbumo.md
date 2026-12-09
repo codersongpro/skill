@@ -6,6 +6,8 @@ description: "학부모 글: 학부모에게 보낼 문자·알림장·학교앱
 
 # 학부모 스킬
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-hakbumo#skills)
+
 ## 목적
 학부모가 한 번 읽고 **무엇이 사실이고 무엇을 해야 하는지** 알 수 있으면서, 기록으로 남아도 교사에게 부담이 없는 문안을 만든다.
 
@@ -153,6 +155,8 @@ metadata:
 ---
 
 # 가정통신문변환
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=convert-school-notice#skills)
 
 ## 간편 한국어 호출
 

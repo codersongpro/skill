@@ -11,6 +11,8 @@ metadata:
 
 # 절차안내
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-wizard#skills)
+
 ## 역할
 
 복잡한 절차를 사용자가 한 단계씩 완료할 수 있는 질문형 안내로 설계합니다.

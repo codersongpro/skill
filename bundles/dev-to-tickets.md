@@ -12,6 +12,8 @@ metadata:
 
 # 개발티켓분할
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-to-tickets#skills)
+
 ## 역할
 
 요구사항을 독립적으로 검증 가능한 작은 개발 티켓으로 나눕니다.

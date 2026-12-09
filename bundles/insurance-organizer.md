@@ -6,6 +6,8 @@ description: "보험정리: 가족이 든 보험증권(PDF·사진·표)을 보�
 
 # 보험정리
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=insurance-organizer#skills)
+
 여기저기 흩어진 가족 보험을 한 장의 보장 지도로 만든다.
 목적은 **무엇이 겹치고 무엇이 비었는지 아는 것**이다. 가입·해지 결정은 사용자가 한다.
 

@@ -5,6 +5,8 @@ description: "내 컴퓨터의 폴더를 코드로 안전하게 정리한다. �
 
 # 파일정리
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=file-organizer#skills)
+
 ## 목적
 수백~수천 개 파일을 손으로 옮기지 않고, **미리보기 → 확인 → 실행 → 필요하면 되돌리기** 순서로 안전하게 정리한다.
 

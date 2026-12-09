@@ -6,6 +6,8 @@ description: "포트폴리오: 보유 종목표(증권사 엑셀·CSV)로 평가
 
 # 포트폴리오점검
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=portfolio-check#skills)
+
 ## 목적
 "느낌상 괜찮은" 포트폴리오를 **숫자로 확인**하고, 목표 비중이 있으면 **몇 주를 사고팔면 되는지**까지 계산한다. 계산은 코드가, 해석과 질문은 AI가 맡는다.
 
@@ -82,6 +84,8 @@ description: "ETF·종목 겹침 분석: 보유한 ETF의 구성종목 파일을
 ---
 
 # ETF·종목 겹침 분석
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=etf-overlap#skills)
 
 ## 목적
 "ETF를 여러 개 샀는데 사실은 같은 종목을 여러 번 산 게 아닐까?"에 숫자로 답한다. 구성종목을 펼쳐 **실질 보유 비중**과 **ETF 간 겹침**을 계산한다. 매수·매도를 권하지 않는다.

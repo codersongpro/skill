@@ -5,6 +5,8 @@ description: "프론트엔드 컴포넌트(버튼·카드·모달·폼·표·탭
 
 # 컴포넌트 빌더 스킬
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=component-builder#skills)
+
 ## 목적
 기존 프로젝트의 규칙에 맞는, 접근성 있고 재사용 가능한 컴포넌트를 **최소 변경으로** 만든다.
 

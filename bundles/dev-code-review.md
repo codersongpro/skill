@@ -12,6 +12,8 @@ metadata:
 
 # 코드검토
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-code-review#skills)
+
 ## 역할
 
 명세와 품질 기준 두 축으로 변경 코드를 검토하고 근거 있는 수정 의견을 만듭니다.

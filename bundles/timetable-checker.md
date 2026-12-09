@@ -6,6 +6,8 @@ description: "학교 시간표(엑셀·CSV)를 코드로 검사해 교사 중복
 
 # 시간표검사
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=timetable-checker#skills)
+
 ## 목적
 시간표 편성·변경 뒤 사람이 눈으로 찾기 어려운 **겹침과 시수 오류**를 코드로 전수 검사하고, 고칠 수 있는 대안을 제안한다.
 

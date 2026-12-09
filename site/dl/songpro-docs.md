@@ -40,6 +40,8 @@ description: "전문가, /전문가, @전문가, 전문가 모드, 최고 전문
 
 # 전문가 (Expert Mode)
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=expert-mode#skills)
+
 ## 목적
 
 더 크게 하지 말고 더 깊게 하라. 전문가인 척하거나 전문용어와 분량을 늘리는 것이 아니라 해당 분야 최고 실무자가 같은 과제를 처리할 때 사용하는 원자료, 방법론, 도구와 독립적인 검증 기준을 적용한다. 사용자 목표와 결과물 범위는 유지한다. 이 스킬은 분야별 스킬 위에 적용하는 품질 관리 계층이다. 관련 전문 스킬이 있으면 함께 사용한다.
@@ -171,6 +173,8 @@ metadata:
 
 # 비판
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=critique#skills)
+
 ## 입력
 
 글이나 초안, 아이디어 설명, 앱 링크·화면·기능 설명을 받는다. `(여기에 초안 붙여 넣기)`처럼 자리표시만 있으면 검토할 자료를 요청한다. 앱을 직접 확인할 수 있으면 주장과 관련된 사용 흐름을 살핀다. 설명이나 화면만 받았다면 그 범위에서 판단하고 직접 사용했다고 말하지 않는다.
@@ -256,6 +260,8 @@ description: "문체: 문서 종류(공문·계획서·보고서·가정통신�
 ---
 
 # 문체 스킬
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-munche#skills)
 
 ## 목적
 문서 종류마다 독자가 기대하는 문체가 다르다. 공문은 공문답게, 가정통신문은 학부모가 한 번에 알아듣게, 칼럼은 사람 목소리가 나게 쓴다. 어떤 종류든 마지막에는 AI가 쓴 티를 걷어낸다.
@@ -498,6 +504,8 @@ description: "AI가 쓴 한글을 사람이 쓴 글처럼 윤문할 때 사용. 
 ---
 
 # Humanize Korean (채팅용 단일 콜 버전)
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=humanize-korean#skills)
 
 출처: epoko77-ai/im-not-ai v2.3.2 (MIT License, Copyright (c) 2026 epoko77-ai). 원본의 quick-rules.md(monolith fast path 룰북)를 채팅 환경에 맞게 옮겼다. 원본의 Python 게이트 스크립트·다중 에이전트 파이프라인은 Claude Code 플러그인에서만 돈다. 여기서는 변경률·게이트 판정을 스스로 추정한다.
 
@@ -881,6 +889,8 @@ description: "교육 자료·보고서·상담자료·입시/진로 자료·안�
 
 # 검토 스킬
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-geomto#skills)
+
 ## 목적
 초안을 제출·배포하기 전에 **틀린 것, 빠진 것, 오해를 부를 것**을 찾아 위치와 대체 문장으로 알려 준다. 칭찬이나 총평보다 발견한 문제의 정확도가 핵심이다.
 
@@ -1054,6 +1064,8 @@ description: "슬라이드제작: 원고·메모, 주제와 연수 조건, 기�
 ---
 
 # 슬라이드제작
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-slide#skills)
 
 호출어: `슬라이드제작`, `/슬라이드`. 연수·수업·발표용 슬라이드를 Claude 슬라이드(Slides 아티팩트)로 바로 만듭니다. Canva로 만들어 달라는 요청이면 canva-create(강의원고제작)를 씁니다.
 
@@ -1276,6 +1288,8 @@ description: "강의원고제작, @강의원고제작, @canva-create를 요청�
 ---
 
 # 강의원고제작
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=canva-create#skills)
 
 ## 간편 한국어 호출
 
@@ -1550,6 +1564,8 @@ description: "앱 개발, 보고서·공모전, 연수·워크숍, 교재 집필
 
 # 프로젝트 스킬
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-project#skills)
+
 ## 목적
 흩어진 할 일을 "이번 주에 무엇을 끝내면 되는가"가 보이는 관리 구조로 바꾼다. 관리 문서는 예쁘게 정리하는 것이 아니라 다음 행동을 만들기 위한 것이다.
 
@@ -1742,6 +1758,8 @@ description: "앱·웹서비스, 수업, 연수, 행사, 부업·사업 아이�
 
 # 아이디어 스킬
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-idea#skills)
+
 ## 목적
 아이디어를 만들기 전에 **누가, 왜, 지금 방식 대신 이것을 반복해서 쓸지** 확인하고, 가장 적은 비용으로 검증하는 첫 단계를 정한다.
 
@@ -1917,6 +1935,8 @@ description: "랜딩페이지 제작: 직접 만든 앱·도구, 연수·행사�
 ---
 
 # 송프로 랜딩페이지 제작
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-landing#skills)
 
 송프로가 만든 앱이나 기획한 행사를 한 페이지로 소개한다. 페이지 디자인은 정해진 틀 하나로 찍어내지 않는다. 소개하는 대상, 보는 사람, 실제 앱 화면을 보고 가장 어울리는 디자인을 매번 새로 정한다. 예시는 참고만 하고 그대로 따르지 않는다.
 
@@ -3030,6 +3050,8 @@ description: "긴 대화, 개발 작업, 회의, 문서 작업의 맥락을 다�
 
 # 맥락 스킬
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-maengnak#skills)
+
 ## 목적
 받는 쪽이 원래 대화를 한 줄도 읽지 않고도 **같은 실수를 반복하지 않고 다음 작업을 시작**할 수 있게 한다. 요약의 가치는 짧음보다 "빠지면 사고 나는 정보"를 남기는 데 있다.
 
@@ -3230,6 +3252,8 @@ description: "스킬: '/스킬', '스킬', '스킬 목록', '무슨 스킬 있�
 ---
 
 # 스킬 목록 조회
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=skill-catalog#skills)
 
 사용자가 직접 만든 스킬을 분류별 표로 보여 준다. 아래 카탈로그를 기준으로 하되, 출력 전에 현재 세션의 사용 가능 스킬 목록과 대조해 실제로 쓸 수 있는 것만 보여 준다.
 

@@ -12,6 +12,8 @@ metadata:
 
 # 에이전트협업개발
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-subagent-driven-development#skills)
+
 ## 역할
 
 큰 구현 계획을 독립 에이전트 작업과 두 단계 검토 흐름으로 운영합니다.

@@ -11,6 +11,8 @@ metadata:
 
 # 도메인모델링
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-domain-modeling#skills)
+
 ## 역할
 
 업무 언어와 실제 상황을 바탕으로 핵심 개념·관계·규칙을 명확히 정의합니다.

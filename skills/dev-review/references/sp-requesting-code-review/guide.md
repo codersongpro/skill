@@ -12,6 +12,8 @@ metadata:
 
 # 코드리뷰요청
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-requesting-code-review#skills)
+
 ## 역할
 
 완료 전 코드 변경을 명세·테스트·위험 중심으로 검토받기 좋게 정리합니다.

@@ -12,6 +12,8 @@ metadata:
 
 # 기술조사
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-research#skills)
+
 ## 역할
 
 결정에 필요한 최신 근거를 신뢰할 수 있는 출처로 조사하고 선택지를 비교합니다.

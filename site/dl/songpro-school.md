@@ -48,6 +48,8 @@ description: "학생부: 교사의 관찰·활동 메모를 근거에 충실한 
 
 # 학생부 스킬
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-haksaengbu#skills)
+
 ## 목적
 교사의 관찰 사실을 근거로, 학생의 구체적 행동과 성장이 드러나는 학생부 문장을 만든다. 학생부는 공식 기록이므로 "잘 쓴 문장"보다 "사실에 근거하고 기재요령에 맞는 문장"이 우선이다.
 
@@ -298,6 +300,8 @@ metadata:
 
 # 생활기록부문장
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=write-student-observations#skills)
+
 ## 간편 한국어 호출
 
 `생활기록부문장`만 입력하면 됩니다. 공백, `@`, `$`, `/` 같은 특수문자는 필요하지 않습니다. 환경이 스킬을 자동 선택하지 못할 때만 목록에서 **생활기록부문장**를 선택합니다.
@@ -499,6 +503,8 @@ description: "상담: 학생·학부모 상담(대면·전화·상담주간, 진
 
 # 상담 스킬
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-sangdam#skills)
+
 ## 목적
 상담이 평가나 통보가 아니라 **가정과 학교가 함께 다음 행동을 정하는 자리**가 되도록 준비물(대본·질문·기록)을 만든다.
 
@@ -651,6 +657,8 @@ metadata:
 ---
 
 # 학부모상담코치
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=prepare-parent-meeting#skills)
 
 ## 간편 한국어 호출
 
@@ -916,6 +924,8 @@ description: "학부모 글: 학부모에게 보낼 문자·알림장·학교앱
 
 # 학부모 스킬
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-hakbumo#skills)
+
 ## 목적
 학부모가 한 번 읽고 **무엇이 사실이고 무엇을 해야 하는지** 알 수 있으면서, 기록으로 남아도 교사에게 부담이 없는 문안을 만든다.
 
@@ -1063,6 +1073,8 @@ metadata:
 ---
 
 # 가정통신문변환
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=convert-school-notice#skills)
 
 ## 간편 한국어 호출
 
@@ -1342,6 +1354,8 @@ description: "성적·평가 결과(단원평가, 성취기준 도달도, 수행
 
 # 성적 스킬
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-seongjeok#skills)
+
 ## 목적
 점수를 평가로 끝내지 않고 **다음 2주 동안 할 구체 학습 행동**으로 번역한다.
 
@@ -1558,6 +1572,8 @@ description: "학생의 흥미, 강점, 좋아하는 과목, 활동 경험을 �
 
 # 진로 스킬
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-jinro#skills)
+
 ## 목적
 진로를 "직업 맞히기"가 아니라 **관심의 방향을 확인하고 넓혀 가는 과정**으로 설계한다.
 
@@ -1729,6 +1745,8 @@ description: "학생의 성적·학생부·진로 희망을 바탕으로 고입�
 ---
 
 # 입시 스킬
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-ipsi#skills)
 
 ## 목적
 "갈 수 있다/없다"를 판정하는 것이 아니라, **지금 위치에서 무엇을 보완하면 선택지가 넓어지는지**를 근거와 함께 보여 준다.
@@ -1906,6 +1924,8 @@ metadata:
 
 # 수업설계
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=lesson-design#skills)
+
 ## 모드
 
 | 상황 | 모드 | 상세 |
@@ -1971,6 +1991,8 @@ metadata:
 ---
 
 # 수업학습설계
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-teach#skills)
 
 ## 역할
 
@@ -2417,6 +2439,8 @@ metadata:
 
 # 수업재설계
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=redesign-lesson#skills)
+
 ## 간편 한국어 호출
 
 `수업재설계`만 입력하면 됩니다. 공백, `@`, `$`, `/` 같은 특수문자는 필요하지 않습니다. 환경이 스킬을 자동 선택하지 못할 때만 목록에서 **수업재설계**를 선택합니다.
@@ -2618,6 +2642,8 @@ metadata:
 ---
 
 # 수업자료변환
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=transform-learning-material#skills)
 
 ## 간편 한국어 호출
 
@@ -2855,6 +2881,8 @@ description: "평가: 성취기준으로 수행평가 과제·평가요소·채�
 
 # 수행평가 생성·점검
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=performance-assessment#skills)
+
 ## 목적
 수행평가를 **설계 → 채점기준 점검 → 채점 결과 분석 → 피드백**까지 한 흐름으로 돕는다. 숫자와 형식 점검은 코드로 하고, 과제 설계와 문장 다듬기는 교사와 함께 한다.
 
@@ -3047,6 +3075,8 @@ metadata:
 ---
 
 # 평가문항검수
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=review-assessment-items#skills)
 
 ## 간편 한국어 호출
 
@@ -3245,6 +3275,8 @@ description: "학생 응답표(엑셀·CSV·구글폼 퀴즈 결과)로 문항�
 
 # 문항분석
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=item-analysis#skills)
+
 ## 목적
 채점이 끝난 응답표에서 **다시 가르칠 문항, 오해의 정체(매력 오답), 정답 키·문항 오류**를 찾아 다음 차시 지도로 연결한다. 수치는 반드시 코드로 계산한다.
 
@@ -3347,6 +3379,8 @@ description: "계획서: 학교 제출·결재용 계획서(행사·교육활동
 ---
 
 # 계획 스킬
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=songpro-gyehoek#skills)
 
 ## 목적
 아이디어를 결재권자와 심사자가 "실행 가능하다"고 판단할 수 있는 공식 계획서로 바꾼다.
@@ -3505,6 +3539,8 @@ metadata:
 ---
 
 # 학교계획서
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=draft-school-plan#skills)
 
 ## 간편 한국어 호출
 
@@ -3827,6 +3863,8 @@ metadata:
 
 # 업무체크리스트
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=build-work-checklist#skills)
+
 ## 간편 한국어 호출
 
 `업무체크리스트`만 입력하면 됩니다. 공백, `@`, `$`, `/` 같은 특수문자는 필요하지 않습니다. 환경이 스킬을 자동 선택하지 못할 때만 목록에서 **업무체크리스트**를 선택합니다.
@@ -4046,6 +4084,8 @@ metadata:
 ---
 
 # 공문업무추출
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=extract-official-tasks#skills)
 
 ## 간편 한국어 호출
 
@@ -4280,6 +4320,8 @@ metadata:
 ---
 
 # 회의결정정리
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=summarize-meeting-decisions#skills)
 
 ## 간편 한국어 호출
 
@@ -4523,6 +4565,8 @@ metadata:
 
 # 질문지제작
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=questionnaire#skills)
+
 ## 절차
 
 1. **결정 먼저:** 이 설문으로 무엇을 결정하는지, 응답자는 누구인지 한 문장씩. 결정에 쓰이지 않을 문항은 넣지 않는다.
@@ -4582,6 +4626,8 @@ metadata:
 ---
 
 # 질문지제작
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-to-questionnaire#skills)
 
 ## 역할
 
@@ -4738,6 +4784,8 @@ description: "구글폼·네이버폼·학교 설문 응답 파일(CSV·XLSX)을
 
 # 설문정리
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=form-response-organizer#skills)
+
 ## 목적
 교사가 매번 손으로 하는 **응답 회수 확인 → 중복 정리 → 집계 → 미제출자 안내**를 몇 분 안에 끝낸다. 숫자와 명단은 코드가 만들고, AI는 서술형 요약과 안내 문구를 맡는다.
 
@@ -4835,6 +4883,8 @@ description: "반복 업무를 찾아 자동화 방안을 설계한다. 학교 �
 ---
 
 # 자동화 어드바이저 스킬
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=automation-advisor#skills)
 
 ## 목적
 시간을 실제로 줄이면서 오류·보안 위험·유지보수 부담을 늘리지 않는 **가장 단순한 자동화 수준**을 고른다.
@@ -5006,6 +5056,8 @@ description: "사용자가 첨부한 한글(HWPX) 공문·기안문·계획서·
 ---
 
 # HWPX 공문/기안문 자동 채우기 스킬
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=new-hwpx-master#skills)
 
 ## 전체 흐름
 `파일 확인 → 문단 목록 추출 → 필드 매핑 → 내용 작성 → edits.json → 채우기·재패키징 → 텍스트 검증 → 전달`
@@ -5207,6 +5259,8 @@ description: "학교 시간표(엑셀·CSV)를 코드로 검사해 교사 중복
 
 # 시간표검사
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=timetable-checker#skills)
+
 ## 목적
 시간표 편성·변경 뒤 사람이 눈으로 찾기 어려운 **겹침과 시수 오류**를 코드로 전수 검사하고, 고칠 수 있는 대안을 제안한다.
 
@@ -5303,6 +5357,8 @@ description: "자리배치: 학급 명렬표와 조건(떨어뜨릴 학생, 앞�
 ---
 
 # 자리배치·모둠 편성
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=seat-planner#skills)
 
 조건이 많을수록 손으로 하면 하나씩 놓친다. 배치는 반드시 스크립트로 만들고, 결과마다 "조건 확인"을 함께 보여 준다.
 
@@ -5407,6 +5463,8 @@ description: "체험학습관리: 교외체험학습 신청 현황으로 학생�
 
 # 교외체험학습 관리
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=field-trip-manager#skills)
+
 담임이 학기 말·학년 말에 손으로 세던 체험학습 일수와 보고서 제출을 한 번에 점검한다.
 일수 계산은 반드시 스크립트로 한다. 주말과 공휴일을 빼먹기 쉽기 때문이다.
 
@@ -5508,6 +5566,8 @@ description: "학교예산: 세부사업별 예산과 에듀파인 집행 내역
 ---
 
 # 학교예산 집행 점검
+
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=school-budget#skills)
 
 부서·학년 예산을 맡은 교사가 "얼마 남았고, 언제까지 무엇을 사야 하는지"를 바로 알게 한다.
 숫자는 스크립트로 계산하고, 공식 수치는 에듀파인·행정실 장부로 확인하라고 안내한다.

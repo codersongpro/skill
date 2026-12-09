@@ -12,6 +12,8 @@ metadata:
 
 # 병렬작업배정
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=sp-dispatching-parallel-agents#skills)
+
 ## 역할
 
 서로 의존하지 않는 조사·검토·구현 작업을 나눠 동시에 진행할 수 있게 설계합니다.

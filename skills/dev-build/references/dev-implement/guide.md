@@ -11,6 +11,8 @@ metadata:
 
 # 검증구현
 
+송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=dev-implement#skills)
+
 ## 역할
 
 승인된 명세와 계획에 맞춰 최소 범위로 구현하고 관련 검증을 실행합니다.
