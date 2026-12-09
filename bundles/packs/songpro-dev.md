@@ -1849,10 +1849,12 @@ Pi core does not ship a standard task-list tool. If a todo/task extension is ins
 # 저작권 및 이용 약관: dev-flow
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
 
-이 스킬은 obra/superpowers 의 저작물을 포함·재구성했으며, 해당 부분에는 아래 라이선스가 적용됩니다.
+© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
+공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
+[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+
+obra/superpowers에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 
 ```text
 MIT License
@@ -1878,7 +1880,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-이 스킬은 mattpocock/skills 의 저작물을 포함·재구성했으며, 해당 부분에는 아래 라이선스가 적용됩니다.
+mattpocock/skills에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 
 ```text
 MIT License
@@ -1968,7 +1970,7 @@ metadata:
 
 ## 사용 예시와 연결 스킬
 
-> 급식 메뉴 앱을 만들기 전에 사용자와 꼭 필요한 기능을 질문으로 좁혀줘.
+> 급식 메뉴 앱을 만들고 싶어. 누가 쓸지, 어떤 기능이 꼭 필요할지 질문하면서 좁혀줘.
 
 - `songpro-idea` — 초기 가설과 최소 기능의 가치부터 따져볼 때
 - `prd` — 확정한 선택을 요구사항과 완료 기준으로 기록할 때
@@ -3456,10 +3458,12 @@ Subagent (general-purpose):
 # 저작권 및 이용 약관: dev-shape
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
 
-이 스킬은 obra/superpowers 의 저작물을 포함·재구성했으며, 해당 부분에는 아래 라이선스가 적용됩니다.
+© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
+공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
+[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+
+obra/superpowers에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 
 ```text
 MIT License
@@ -3485,7 +3489,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-이 스킬은 mattpocock/skills 의 저작물을 포함·재구성했으며, 해당 부분에는 아래 라이선스가 적용됩니다.
+mattpocock/skills에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 
 ```text
 MIT License
@@ -3669,7 +3673,7 @@ description: "명세(PRD): 앱·웹서비스 아이디어나 막연한 요청을
 
 ## 사용 예시와 연결 스킬
 
-> 정한 앱 기능을 사용자 이야기, 예외 상황, 완료 기준이 있는 명세로 써줘.
+> 합의한 앱 기능을 사용자 스토리, 예외 상황, 완료 기준이 들어간 명세로 정리해줘.
 
 - `dev-shape` — 핵심 범위나 대상 사용자가 아직 정해지지 않았을 때
 - `dev-plan` — 확정된 명세를 파일과 구현 순서로 나눌 때
@@ -3993,10 +3997,12 @@ Then 해당 시간은 다른 보호자에게 '마감'으로 보이고, 교사 �
 # 저작권 및 이용 약관: prd
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
 
-이 스킬은 mattpocock/skills 의 저작물을 포함·재구성했으며, 해당 부분에는 아래 라이선스가 적용됩니다.
+© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
+공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
+[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+
+mattpocock/skills에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 
 ```text
 MIT License
@@ -5470,10 +5476,12 @@ After saving the plan, offer execution choice:
 # 저작권 및 이용 약관: dev-plan
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
 
-이 스킬은 obra/superpowers 의 저작물을 포함·재구성했으며, 해당 부분에는 아래 라이선스가 적용됩니다.
+© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
+공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
+[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+
+obra/superpowers에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 
 ```text
 MIT License
@@ -5499,7 +5507,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-이 스킬은 mattpocock/skills 의 저작물을 포함·재구성했으며, 해당 부분에는 아래 라이선스가 적용됩니다.
+mattpocock/skills에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 
 ```text
 MIT License
@@ -9028,10 +9036,12 @@ Ready to implement <feature-name>
 # 저작권 및 이용 약관: dev-build
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
 
-이 스킬은 obra/superpowers 의 저작물을 포함·재구성했으며, 해당 부분에는 아래 라이선스가 적용됩니다.
+© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
+공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
+[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+
+obra/superpowers에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 
 ```text
 MIT License
@@ -9057,7 +9067,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-이 스킬은 mattpocock/skills 의 저작물을 포함·재구성했으며, 해당 부분에는 아래 라이선스가 적용됩니다.
+mattpocock/skills에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 
 ```text
 MIT License
@@ -9083,7 +9093,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-이 스킬은 forrestchang/andrej-karpathy-skills 의 저작물을 포함·재구성했으며, 해당 부분에는 아래 라이선스가 적용됩니다.
+forrestchang/andrej-karpathy-skills에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 
 ```text
 MIT License
@@ -10561,10 +10571,12 @@ From debugging session (2025-10-03):
 # 저작권 및 이용 약관: dev-debug
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
 
-이 스킬은 obra/superpowers 의 저작물을 포함·재구성했으며, 해당 부분에는 아래 라이선스가 적용됩니다.
+© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
+공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
+[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+
+obra/superpowers에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 
 ```text
 MIT License
@@ -10590,7 +10602,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-이 스킬은 mattpocock/skills 의 저작물을 포함·재구성했으며, 해당 부분에는 아래 라이선스가 적용됩니다.
+mattpocock/skills에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 
 ```text
 MIT License
@@ -10676,7 +10688,7 @@ metadata:
 
 ## 사용 예시와 연결 스킬
 
-> 이 PR이 요청한 동작을 충족하는지 보고 깨질 수 있는 경우와 검증 근거를 알려줘.
+> 이 PR이 요청대로 동작하는지 검토해줘. 문제가 생길 수 있는 경우와 판단 근거도 알려줘.
 
 - `songpro-boan` — 비밀값 노출이나 개인정보·권한 처리가 검토에 포함될 때
 - `dev-ship` — 검토와 수정이 끝나 병합 준비나 인수인계가 필요할 때
@@ -11870,10 +11882,12 @@ Skip any step = lying, not verifying
 # 저작권 및 이용 약관: dev-review
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
 
-이 스킬은 obra/superpowers 의 저작물을 포함·재구성했으며, 해당 부분에는 아래 라이선스가 적용됩니다.
+© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
+공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
+[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+
+obra/superpowers에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 
 ```text
 MIT License
@@ -11899,7 +11913,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-이 스킬은 mattpocock/skills 의 저작물을 포함·재구성했으며, 해당 부분에는 아래 라이선스가 적용됩니다.
+mattpocock/skills에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 
 ```text
 MIT License
@@ -12495,10 +12509,12 @@ place. If your platform provides a workspace-exit tool, use it.
 # 저작권 및 이용 약관: dev-ship
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
 
-이 스킬은 obra/superpowers 의 저작물을 포함·재구성했으며, 해당 부분에는 아래 라이선스가 적용됩니다.
+© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
+공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
+[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+
+obra/superpowers에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 
 ```text
 MIT License
@@ -12524,7 +12540,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-이 스킬은 mattpocock/skills 의 저작물을 포함·재구성했으며, 해당 부분에는 아래 라이선스가 적용됩니다.
+mattpocock/skills에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 
 ```text
 MIT License
@@ -12614,7 +12630,7 @@ metadata:
 
 ## 사용 예시와 연결 스킬
 
-> 이 앱에 맞는 로컬 저장 방안 두 가지를 공식 문서와 지원 브라우저 기준으로 비교해줘.
+> 이 앱에서 데이터를 로컬에 저장하는 방법 두 가지를 골라줘. 공식 문서를 보고 지원 브라우저와 제약을 비교해줘.
 
 - `dev-plan` — 선택한 저장 방안을 파일 단위 구현 계획으로 바꿀 때
 - `expert-mode` — 선택의 결정적 조건을 작은 실험으로 재확인할 때
@@ -12658,10 +12674,12 @@ Its job:
 # 저작권 및 이용 약관: dev-research
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
 
-이 스킬은 mattpocock/skills 의 저작물을 포함·재구성했으며, 해당 부분에는 아래 라이선스가 적용됩니다.
+© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
+공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
+[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+
+mattpocock/skills에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 
 ```text
 MIT License
@@ -13022,10 +13040,12 @@ body { word-break: keep-all; overflow-wrap: anywhere; }                 /* 한�
 # 저작권 및 이용 약관: component-builder
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
 
-이 스킬은 mattpocock/skills 의 저작물을 포함·재구성했으며, 해당 부분에는 아래 라이선스가 적용됩니다.
+© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
+공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
+[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+
+mattpocock/skills에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 
 ```text
 MIT License
@@ -13181,8 +13201,10 @@ metadata:
 # 저작권 및 이용 약관: ui-ux-design
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
+공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
+[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
 
 
 <!-- ============================================================ -->
@@ -13405,8 +13427,10 @@ match /teachers/{uid}/{document=**} {
 # 저작권 및 이용 약관: songpro-boan
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
+공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
+[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
 
 
 <!-- ============================================================ -->
@@ -13450,7 +13474,7 @@ metadata:
 
 ## 사용 예시와 연결 스킬
 
-> 이 저장소의 테스트와 빌드 명령을 확인하고 AGENTS.md로 일하는 규칙을 정리해줘.
+> 이 저장소의 테스트와 빌드 명령을 확인해서 작업 규칙을 AGENTS.md에 정리해줘.
 
 - `dev-research` — 스킬 명세나 사용하는 도구의 공식 문서를 확인할 때
 - `dev-review` — 작성한 지침이 실제 파일과 실행 흐름에 맞는지 대조할 때
@@ -15034,10 +15058,12 @@ From applying TDD to TDD skill itself (2025-10-03):
 # 저작권 및 이용 약관: dev-agent-docs
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
 
-이 스킬은 obra/superpowers 의 저작물을 포함·재구성했으며, 해당 부분에는 아래 라이선스가 적용됩니다.
+© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
+공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
+[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+
+obra/superpowers에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 
 ```text
 MIT License
@@ -15063,7 +15089,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-이 스킬은 mattpocock/skills 의 저작물을 포함·재구성했으며, 해당 부분에는 아래 라이선스가 적용됩니다.
+mattpocock/skills에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 
 ```text
 MIT License

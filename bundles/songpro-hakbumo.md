@@ -77,7 +77,7 @@ description: "학부모 글: 학부모에게 보낼 문자·알림장·학교앱
 
 ## 사용 예시와 연결 스킬
 
-> 금요일 현장체험학습 준비물인 물과 모자를 알리는 짧은 문자를 써줘.
+> 금요일 현장체험학습에 물과 모자를 챙겨 오라는 문자를 짧게 써줘.
 
 - `songpro-gyehoek` — 안내에 필요한 일정과 준비물부터 확정할 때
 - `songpro-geomto` — 발송 전 날짜와 안내 문구를 확인할 때
@@ -413,5 +413,7 @@ metadata:
 # 저작권 및 이용 약관: songpro-hakbumo
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
+공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
+[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)

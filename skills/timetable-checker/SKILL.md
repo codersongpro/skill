@@ -55,7 +55,7 @@ python scripts/timetable_check.py 시간표.csv --ignore-teacher "담임,협력�
 
 ## 사용 예시와 연결 스킬
 
-> 첨부한 시간표에서 교사 겹침, 특별실 중복, 부족한 시수를 찾아줘.
+> 첨부한 시간표에서 교사나 특별실이 같은 시간에 중복 배정된 곳과 시수가 부족한 과목을 찾아줘.
 
 - `build-work-checklist` — 발견한 시간표 오류를 담당자별 수정 목록으로 넘길 때
 - `calendar-ics-maker` — 확정한 일정만 캘린더 파일로 저장할 때

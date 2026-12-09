@@ -1,26 +1,26 @@
 # 외부 저작물 고지 (Third-Party Notices)
 
-아래 스킬은 외부 오픈소스를 포함하거나 한국어로 번역·재구성했습니다.
-원 저작물은 MIT License 또는 Apache License 2.0으로 공개되어 있습니다.
-해당 부분에는 CC BY-NC 4.0이 아니라 **원 저작물의 라이선스**가 적용됩니다.
-원 저작권자의 표시와 허가 문구도 그대로 유지합니다.
+아래 자료는 외부 오픈소스에서 가져왔거나 한국어로 번역·재구성했습니다.
+해당 부분에는 표에 적힌 **원 저작물의 라이선스**가 적용됩니다. 각 배포본에는 원 저작자의 표시와 라이선스 원문을 함께 넣었습니다.
 
 라이선스 원문은 [licenses/](licenses) 폴더에 있습니다.
 
 | 스킬 | 원 저작물 | 저작권자 | 라이선스 원문 |
 |---|---|---|---|
-| `sp-*` (14개) | [obra/superpowers](https://github.com/obra/superpowers) | Copyright (c) 2025 Jesse Vincent | [MIT-superpowers.txt](licenses/MIT-superpowers.txt) |
-| `dev-*` (25개) | [mattpocock/skills](https://github.com/mattpocock/skills) | Copyright (c) 2026 Matt Pocock | [MIT-mattpocock-skills.txt](licenses/MIT-mattpocock-skills.txt) |
+| 이전 `sp-*` 스킬과 이를 통합한 개발 스킬의 해당 부분 | [obra/superpowers](https://github.com/obra/superpowers) | Copyright (c) 2025 Jesse Vincent | [MIT-superpowers.txt](licenses/MIT-superpowers.txt) |
+| Matt Pocock Skills에서 가져온 이전 `dev-*` 스킬과 현재 스킬의 해당 부분 | [mattpocock/skills](https://github.com/mattpocock/skills) | Copyright (c) 2026 Matt Pocock | [MIT-mattpocock-skills.txt](licenses/MIT-mattpocock-skills.txt) |
 | `humanize-korean`, `songpro-munche`의 `references/humanize-rules.md` | [epoko77-ai/im-not-ai](https://github.com/epoko77-ai/im-not-ai) v2.3.2 | Copyright (c) 2026 epoko77-ai | [MIT-im-not-ai.txt](licenses/MIT-im-not-ai.txt) |
 | `songpro-landing`의 `references/humanize-korean.md` | [epoko77-ai/im-not-ai](https://github.com/epoko77-ai/im-not-ai) v2.3.2 | Copyright (c) 2026 epoko77-ai | [MIT-im-not-ai.txt](licenses/MIT-im-not-ai.txt) |
 | `songpro-landing`의 `references/frontend-design.md`, `theme-factory.md`, `themes/` | Anthropic 예제 스킬 (frontend-design, theme-factory) | Anthropic, PBC | [Apache-2.0-anthropic-skills.txt](licenses/Apache-2.0-anthropic-skills.txt) |
-| `karpathy-guidelines` | [forrestchang/andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills) | forrestchang (원 저장소 README에 MIT 표기) | [MIT-andrej-karpathy-skills.txt](licenses/MIT-andrej-karpathy-skills.txt) |
+| 이전 `karpathy-guidelines`와 이를 통합한 `dev-build`의 해당 부분 | [forrestchang/andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills) | forrestchang (원 저장소 README에 MIT 표기) | [MIT-andrej-karpathy-skills.txt](licenses/MIT-andrej-karpathy-skills.txt) |
 
-- 통합한 스킬의 원문은 새 스킬의 `references/<옛 ID>/references/original-en.md`에 있습니다. 이전 ID의 배포본에도 원문과 라이선스가 포함됩니다.
+홈페이지는 [Pretendard Variable](https://github.com/orioncactus/pretendard/tree/v1.3.9) 글꼴을 웹에서 불러옵니다. 글꼴 저작권은 길형진(Copyright (c) 2021, Kil Hyung-jin)에게 있으며 [SIL Open Font License 1.1](https://github.com/orioncactus/pretendard/blob/v1.3.9/LICENSE)이 적용됩니다.
+
+- 보존한 영어 원문은 통합 스킬의 `references/<옛 ID>/references/original-en.md`에서 볼 수 있습니다. 이전 ID로 받을 수 있는 배포본에도 관련 파일과 라이선스가 들어 있습니다.
 - 복원한 보조 문서·예제는 각 스킬의 영어 원문과 일치하는 상위 저장소 커밋에서 가져왔습니다. 해당 스킬에 커밋별 원본과 MIT 라이선스 링크를 기록했습니다.
 - 일부 문서의 내부 링크를 현재 폴더에 맞췄습니다.
 - 작업 추출 스크립트는 한국어 계획서의 제목도 읽습니다.
 - 각 스킬의 단일 파일 번들(`bundles/`)과 zip(`dist/`)에도 해당 고지가 자동으로 포함됩니다.
-- 위 저작물을 다시 배포할 때는 이 고지와 해당 라이선스 원문을 함께 포함해야 합니다.
+- 외부 자료를 다시 배포할 때는 해당 라이선스에 따라 저작권 표시, 라이선스 원문, 해당하는 경우 변경 표시와 고지를 유지하세요.
 - `songpro-landing`은 [codersongpro/landingpage](https://github.com/codersongpro/landingpage) 저장소에서 가져왔습니다.
   스킬 폴더 안 `references/licenses/`에도 고지가 들어 있습니다.
