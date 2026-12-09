@@ -86,8 +86,8 @@ def refs(name):
 # ── 문서 페이지: 외부 라이브러리 없이 쓰는 작은 마크다운 변환기 ──
 DOCS = [  # (원본, 출력, 제목, 머리 꼬리표, 설명)
     ("GUIDE.md", "guide", "상황별 안내", "안내", "어떤 상황에 어떤 스킬을 부르면 되는지 한 장으로 정리했습니다."),
-    ("LICENSE.md", "license", "저작권 및 이용 약관", "이용 약관", "비영리라면 자유롭게 쓰고 고칠 수 있습니다. 공유할 때는 원제작자 이름을 적어 주세요."),
-    ("THIRD_PARTY_NOTICES.md", "notices", "외부 저작물 고지", "고지", "일부 개발 스킬은 MIT·Apache 2.0 오픈소스를 바탕으로 합니다."),
+    ("LICENSE.md", "license", "저작권 및 이용 약관", "이용 약관", "제작자 스킬의 이용 조건과 공유할 때 필요한 표기를 안내합니다."),
+    ("THIRD_PARTY_NOTICES.md", "notices", "외부 저작물 고지", "고지", "스킬에 포함된 외부 자료의 출처와 라이선스를 확인할 수 있습니다."),
 ]
 GH = "https://github.com/codersongpro/skill/blob/main/"
 PAGE_OF = {src: "/" + out for src, out, *_ in DOCS}

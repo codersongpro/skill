@@ -51,7 +51,7 @@ python scripts/settle.py 경비.xlsx --people "민수,지영,현우,서연"    #
 
 ## 사용 예시와 연결 스킬
 
-> 넷이 간 여행에서 숙소는 전원이, 택시는 두 명만 썼어. 송금표를 만들어줘.
+> 넷이 여행을 갔어. 숙소는 넷이 함께 썼고 택시는 두 명만 탔어. 누가 누구에게 얼마를 보내야 하는지 표로 정리해줘.
 
 - `plan-trip` — 예상 예산과 실제 지출을 비교할 때
 - `find-spending-leaks` — 정산 뒤 개인 지출에서 반복 결제를 확인할 때
@@ -78,5 +78,7 @@ python scripts/settle.py 경비.xlsx --people "민수,지영,현우,서연"    #
 # 저작권 및 이용 약관: trip-expense-settlement
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
+공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
+[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)

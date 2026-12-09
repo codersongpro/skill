@@ -53,7 +53,7 @@ metadata:
 
 ## 사용 예시와 연결 스킬
 
-> 이 PR이 요청한 동작을 충족하는지 보고 깨질 수 있는 경우와 검증 근거를 알려줘.
+> 이 PR이 요청대로 동작하는지 검토해줘. 문제가 생길 수 있는 경우와 판단 근거도 알려줘.
 
 - `songpro-boan` — 비밀값 노출이나 개인정보·권한 처리가 검토에 포함될 때
 - `dev-ship` — 검토와 수정이 끝나 병합 준비나 인수인계가 필요할 때
@@ -1247,10 +1247,12 @@ Skip any step = lying, not verifying
 # 저작권 및 이용 약관: dev-review
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
 
-이 스킬은 obra/superpowers 의 저작물을 포함·재구성했으며, 해당 부분에는 아래 라이선스가 적용됩니다.
+© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
+공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
+[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+
+obra/superpowers에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 
 ```text
 MIT License
@@ -1276,7 +1278,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-이 스킬은 mattpocock/skills 의 저작물을 포함·재구성했으며, 해당 부분에는 아래 라이선스가 적용됩니다.
+mattpocock/skills에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 
 ```text
 MIT License

@@ -156,7 +156,7 @@ python scripts/check_records.py 문장.txt --limit 1500 --words 학교추가금�
 
 ## 사용 예시와 연결 스킬
 
-> 이 과학 탐구 관찰 메모로 학생마다 500바이트 이내의 세특 초안을 써줘.
+> 이 과학 탐구 관찰 메모를 보고 학생별 세특 초안을 500바이트 이내로 써줘.
 
 - `performance-assessment` — 루브릭과 수행 기록에서 관찰 근거를 정리할 때
 - `songpro-geomto` — 기재 기준과 과장 표현을 점검할 때
@@ -480,8 +480,10 @@ A학생, 초등 5학년 수업 관찰 기록 초안입니다. 9/3 두 자료의 
 # 저작권 및 이용 약관: songpro-haksaengbu
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
+공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
+[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
 
 
 <!-- ============================================================ -->
@@ -572,7 +574,7 @@ description: "상담: 학생·학부모 상담(대면·전화·상담주간, 진
 
 ## 사용 예시와 연결 스킬
 
-> 수업 중 자리를 자주 뜨는 학생과 학부모를 만날 때 물어볼 질문과 합의안을 준비해줘.
+> 수업 중 자리를 자주 뜨는 학생과 학부모를 만날 예정이야. 상담에서 물어볼 질문과 함께 정할 약속을 준비해줘.
 
 - `songpro-hakbumo` — 상담 일정을 알리거나 합의 내용을 문자로 전달할 때
 - `summarize-meeting-decisions` — 상담 뒤 결정 사항과 다음 확인 일정을 정리할 때
@@ -894,8 +896,10 @@ metadata:
 # 저작권 및 이용 약관: songpro-sangdam
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
+공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
+[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
 
 
 <!-- ============================================================ -->
@@ -981,7 +985,7 @@ description: "학부모 글: 학부모에게 보낼 문자·알림장·학교앱
 
 ## 사용 예시와 연결 스킬
 
-> 금요일 현장체험학습 준비물인 물과 모자를 알리는 짧은 문자를 써줘.
+> 금요일 현장체험학습에 물과 모자를 챙겨 오라는 문자를 짧게 써줘.
 
 - `songpro-gyehoek` — 안내에 필요한 일정과 준비물부터 확정할 때
 - `songpro-geomto` — 발송 전 날짜와 안내 문구를 확인할 때
@@ -1317,8 +1321,10 @@ metadata:
 # 저작권 및 이용 약관: songpro-hakbumo
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
+공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
+[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
 
 
 <!-- ============================================================ -->
@@ -1411,7 +1417,7 @@ python scripts/grade_tool.py 성적.csv --cutoffs "A:90,B:80,C:70,D:60" --flag 6
 
 ## 사용 예시와 연결 스킬
 
-> 이 성적표에서 반 전체가 취약한 영역을 찾고 2주 보충 계획을 제안해줘.
+> 이 성적표에서 반 전체가 어려워한 영역을 찾아 2주 보충 계획을 짜줘.
 
 - `item-analysis` — 문항별 오답과 변별도를 더 자세히 살필 때
 - `lesson-design` — 오답 유형에 맞춰 보충 수업을 설계할 때
@@ -1530,8 +1536,10 @@ print("하위 20% 번호:", df.loc[df["합계"] <= cut, "번호"].tolist())
 # 저작권 및 이용 약관: songpro-seongjeok
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
+공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
+[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
 
 
 <!-- ============================================================ -->
@@ -1611,7 +1619,7 @@ description: "학생의 흥미, 강점, 좋아하는 과목, 활동 경험을 �
 
 ## 사용 예시와 연결 스킬
 
-> 그림 그리기와 과학을 좋아하는 6학년이 해볼 진로 탐색 활동 세 가지를 짜줘.
+> 그림 그리기와 과학을 좋아하는 6학년 학생이 해 볼 만한 진로 탐색 활동을 세 가지 추천해줘.
 
 - `questionnaire` — 활동 전에 학생들의 관심사를 설문으로 확인할 때
 - `songpro-ipsi` — 탐색 결과를 학교 선택 상담으로 이어갈 때
@@ -1699,8 +1707,10 @@ description: "학생의 흥미, 강점, 좋아하는 과목, 활동 경험을 �
 # 저작권 및 이용 약관: songpro-jinro
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
+공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
+[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
 
 
 <!-- ============================================================ -->
@@ -1867,8 +1877,10 @@ description: "학생의 성적·학생부·진로 희망을 바탕으로 고입�
 # 저작권 및 이용 약관: songpro-ipsi
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
+공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
+[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
 
 
 <!-- ============================================================ -->
@@ -1916,7 +1928,7 @@ metadata:
 
 ## 사용 예시와 연결 스킬
 
-> 모둠에서 몇 명만 발표하는 40분 토론 수업을 학생 모두가 말해보도록 다시 짜줘.
+> 40분 토론 수업에서 모둠마다 몇 명만 발표해. 모든 학생에게 말할 기회가 돌아가도록 수업을 다시 짜줘.
 
 - `transform-learning-material` — 새 수업 흐름에 맞는 활동지와 토론 질문을 만들 때
 - `performance-assessment` — 수업에서 볼 수행 기준과 루브릭을 정할 때
@@ -2551,10 +2563,12 @@ metadata:
 # 저작권 및 이용 약관: lesson-design
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
 
-이 스킬은 mattpocock/skills 의 저작물을 포함·재구성했으며, 해당 부분에는 아래 라이선스가 적용됩니다.
+© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
+공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
+[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+
+mattpocock/skills에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 
 ```text
 MIT License
@@ -2815,8 +2829,10 @@ policy:
 # 저작권 및 이용 약관: transform-learning-material
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
+공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
+[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
 
 
 <!-- ============================================================ -->
@@ -2885,7 +2901,7 @@ python scripts/assess_tool.py feedback 점수.csv --rubric 채점기준.csv --ou
 
 ## 사용 예시와 연결 스킬
 
-> 과학 발표 과제의 근거·설명·협업을 20점 루브릭으로 만들고 채점 예시를 붙여줘.
+> 과학 발표의 근거, 설명, 협업을 평가하는 20점짜리 루브릭을 만들고 채점 예시도 넣어줘.
 
 - `lesson-design` — 평가 과제를 수업 활동과 연결할 때
 - `songpro-haksaengbu` — 수행 과정의 관찰 기록을 학생부 초안으로 옮길 때
@@ -3202,8 +3218,10 @@ metadata:
 # 저작권 및 이용 약관: performance-assessment
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
+공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
+[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
 
 
 <!-- ============================================================ -->
@@ -3275,7 +3293,7 @@ python scripts/item_analysis.py 채점표.csv --scored               # O/X, 1/0 
 
 ## 사용 예시와 연결 스킬
 
-> 응답표와 정답표로 정답률과 변별도를 구하고, 오답 선택이 몰린 문항을 찾아줘.
+> 응답표와 정답표로 정답률과 변별도를 계산해줘. 특정 오답에 응답이 몰린 문항도 찾아줘.
 
 - `performance-assessment` — 문제 문구와 채점 기준을 고칠 때
 - `songpro-seongjeok` — 문항 결과를 학급의 보충 지도 계획으로 이어갈 때
@@ -3302,8 +3320,10 @@ python scripts/item_analysis.py 채점표.csv --scored               # O/X, 1/0 
 # 저작권 및 이용 약관: item-analysis
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
+공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
+[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
 
 
 <!-- ============================================================ -->
@@ -3758,8 +3778,10 @@ metadata:
 # 저작권 및 이용 약관: songpro-gyehoek
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
+공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
+[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
 
 
 <!-- ============================================================ -->
@@ -3868,7 +3890,7 @@ metadata:
 
 ## 사용 예시와 연결 스킬
 
-> 이 공문을 읽고 우리 학교가 할 일, 담당자, 제출물, 기한을 표로 만들어줘.
+> 이 공문을 읽고 우리 학교가 할 일과 담당자, 제출물, 기한을 표로 정리해줘.
 
 - `summarize-meeting-decisions` — 업무 배정 회의에서 확정한 내용을 기록할 때
 - `calendar-ics-maker` — 최종 마감일을 캘린더 파일로 만들 때
@@ -4209,8 +4231,10 @@ metadata:
 # 저작권 및 이용 약관: build-work-checklist
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
+공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
+[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
 
 
 <!-- ============================================================ -->
@@ -4447,8 +4471,10 @@ policy:
 # 저작권 및 이용 약관: summarize-meeting-decisions
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
+공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
+[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
 
 
 <!-- ============================================================ -->
@@ -4491,7 +4517,7 @@ metadata:
 
 ## 사용 예시와 연결 스킬
 
-> 학부모 공개수업 만족도에서 다음에 바꿀 점을 알 수 있는 문항 다섯 개를 짜줘.
+> 학부모 공개수업에서 좋았던 점과 다음에 바꿀 점을 알 수 있게 만족도 설문 문항 다섯 개를 만들어줘.
 
 - `form-response-organizer` — 응답이 모인 뒤 중복·미제출자를 정리할 때
 - `expert-mode` — 표본과 문항 구조가 결론을 뒷받침하는지 확인할 때
@@ -4639,10 +4665,12 @@ A closing catch-all: anything we didn't ask that we should know?
 # 저작권 및 이용 약관: questionnaire
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
 
-이 스킬은 mattpocock/skills 의 저작물을 포함·재구성했으며, 해당 부분에는 아래 라이선스가 적용됩니다.
+© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
+공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
+[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
+
+mattpocock/skills에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.
 
 ```text
 MIT License
@@ -4760,8 +4788,10 @@ python scripts/form_tool.py 응답.xlsx --keep first                            
 # 저작권 및 이용 약관: form-response-organizer
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
+공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
+[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
 
 
 <!-- ============================================================ -->
@@ -4928,8 +4958,10 @@ function onFormSubmit(e) {
 # 저작권 및 이용 약관: automation-advisor
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
+공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
+[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
 
 
 <!-- ============================================================ -->
@@ -5125,8 +5157,10 @@ Claude 이외 환경(ChatGPT 코드 실행 등)에서도 Python 3 + lxml이 있�
 # 저작권 및 이용 약관: new-hwpx-master
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
+공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
+[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
 
 
 <!-- ============================================================ -->
@@ -5191,7 +5225,7 @@ python scripts/timetable_check.py 시간표.csv --ignore-teacher "담임,협력�
 
 ## 사용 예시와 연결 스킬
 
-> 첨부한 시간표에서 교사 겹침, 특별실 중복, 부족한 시수를 찾아줘.
+> 첨부한 시간표에서 교사나 특별실이 같은 시간에 중복 배정된 곳과 시수가 부족한 과목을 찾아줘.
 
 - `build-work-checklist` — 발견한 시간표 오류를 담당자별 수정 목록으로 넘길 때
 - `calendar-ics-maker` — 확정한 일정만 캘린더 파일로 저장할 때
@@ -5219,8 +5253,10 @@ python scripts/timetable_check.py 시간표.csv --ignore-teacher "담임,협력�
 # 저작권 및 이용 약관: timetable-checker
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
+공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
+[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
 
 
 <!-- ============================================================ -->
@@ -5319,8 +5355,10 @@ python scripts/seats.py 명렬.csv --groups 6 --mix --balance 수준 --apart 3-7
 # 저작권 및 이용 약관: seat-planner
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
+공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
+[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
 
 
 <!-- ============================================================ -->
@@ -5418,8 +5456,10 @@ python scripts/fieldtrip.py 신청현황.xlsx --limit 20 --apply-before 3 --repo
 # 저작권 및 이용 약관: field-trip-manager
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
+공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
+[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
 
 
 <!-- ============================================================ -->
@@ -5512,5 +5552,7 @@ python scripts/budget.py 예산.xlsx 집행.xlsx --today 2026-11-20 --deadline 2
 # 저작권 및 이용 약관: school-budget
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
+공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
+[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)

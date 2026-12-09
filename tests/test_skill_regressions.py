@@ -19,6 +19,22 @@ from merge_map import MERGED
 
 
 class PublishedSkillsTests(unittest.TestCase):
+    def test_mixed_license_notices_do_not_apply_cc_to_upstream_material(self):
+        examples = {
+            "dev-build": ("MIT-superpowers.txt", "MIT-mattpocock-skills.txt", "MIT-andrej-karpathy-skills.txt"),
+            "sp-test-driven-development": ("MIT-superpowers.txt",),
+            "songpro-landing": ("MIT-im-not-ai.txt", "Apache-2.0-anthropic-skills.txt"),
+        }
+        for name, licenses in examples.items():
+            with self.subTest(skill=name):
+                with ZipFile(ROOT / "dist" / f"{name}.zip") as archive:
+                    notice = archive.read(f"{name}/LICENSE.md").decode()
+                self.assertIn("제작자가 권리를 보유한 부분은 [CC BY-NC 4.0]", notice)
+                self.assertIn(notice.strip(), (ROOT / "bundles" / f"{name}.md").read_text())
+                for filename in licenses:
+                    license_text = (ROOT / "licenses" / filename).read_text().strip()
+                    self.assertIn(license_text, notice)
+
     def test_catalog_examples_and_related_skills_match_each_active_skill(self):
         index = json.loads((ROOT / "skills.json").read_text())
         website = (ROOT / "site/index.html").read_text()

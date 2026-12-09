@@ -71,7 +71,7 @@ description: "학생의 흥미, 강점, 좋아하는 과목, 활동 경험을 �
 
 ## 사용 예시와 연결 스킬
 
-> 그림 그리기와 과학을 좋아하는 6학년이 해볼 진로 탐색 활동 세 가지를 짜줘.
+> 그림 그리기와 과학을 좋아하는 6학년 학생이 해 볼 만한 진로 탐색 활동을 세 가지 추천해줘.
 
 - `questionnaire` — 활동 전에 학생들의 관심사를 설문으로 확인할 때
 - `songpro-ipsi` — 탐색 결과를 학교 선택 상담으로 이어갈 때
@@ -159,5 +159,7 @@ description: "학생의 흥미, 강점, 좋아하는 과목, 활동 경험을 �
 # 저작권 및 이용 약관: songpro-jinro
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
+공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
+[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)

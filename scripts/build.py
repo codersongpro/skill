@@ -121,7 +121,7 @@ def skill_files(directory):
                   if path.is_file() and "__pycache__" not in path.parts)
 
 
-# 외부 MIT 저작물 기반 스킬 → licenses/ 의 원문 파일
+# 외부 저작물을 포함한 스킬과 licenses/의 원문 파일
 THIRD_PARTY = [
     (lambda n: n.startswith("sp-") or any(old.startswith("sp-") and new == n for old, new in MERGED.items()), "MIT-superpowers.txt", "obra/superpowers"),
     (lambda n: n == "dev-research" or (n.startswith("dev-") and n not in MERGED.values())
@@ -131,9 +131,10 @@ THIRD_PARTY = [
     (lambda n: n in {"karpathy-guidelines", MERGED["karpathy-guidelines"]}, "MIT-andrej-karpathy-skills.txt", "forrestchang/andrej-karpathy-skills"),
 ]
 OWN_NOTICE = ("송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.\n"
-              "© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요"
-              f" · 전문: https://github.com/{REPO}/blob/{BRANCH}/LICENSE.md\n"
-              "다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.")
+              "\n© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 "
+              "[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.\n"
+              "공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.\n"
+              f"[이용 약관과 면책](https://github.com/{REPO}/blob/{BRANCH}/LICENSE.md)")
 
 
 def license_notice(name):
@@ -141,9 +142,9 @@ def license_notice(name):
     text = f"# 저작권 및 이용 약관: {name}\n\n{OWN_NOTICE}\n"
     for match, fname, src in THIRD_PARTY:
         if match(name):
-            mit = (ROOT / "licenses" / fname).read_text(encoding="utf-8")
-            text += (f"\n이 스킬은 {src} 의 저작물을 포함·재구성했으며, 해당 부분에는 아래 라이선스가 적용됩니다.\n\n"
-                     f"```text\n{mit.strip()}\n```\n")
+            license_text = (ROOT / "licenses" / fname).read_text(encoding="utf-8")
+            text += (f"\n{src}에서 가져오거나 재구성한 부분에는 아래 라이선스가 적용됩니다.\n\n"
+                     f"```text\n{license_text.strip()}\n```\n")
     return text
 
 

@@ -121,7 +121,7 @@ python scripts/trip_check.py 일정.csv --people 4 --budget 150만 --date 2026-1
 
 ## 사용 예시와 연결 스킬
 
-> 초등학생과 부산 1박 2일을 60만 원 안에서 짜고 비 오는 날 대안도 넣어줘.
+> 초등학생과 부산으로 1박 2일 여행을 가. 60만 원 안에서 일정을 짜고 비 오는 날 갈 곳도 골라줘.
 
 - `calendar-ics-maker` — 확정한 이동·예약 일정을 캘린더에 넣을 때
 - `trip-expense-settlement` — 여행 뒤 각자 낸 경비를 정산할 때

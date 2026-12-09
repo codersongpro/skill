@@ -76,7 +76,7 @@ description: "앱·웹서비스, 수업, 연수, 행사, 부업·사업 아이�
 
 ## 사용 예시와 연결 스킬
 
-> 학부모 상담 예약 앱 아이디어가 실사용될 가능성과 최소 기능 범위를 평가해줘.
+> 학부모가 상담 시간을 예약하는 앱을 구상 중이야. 실제로 쓸 사람이 있을지, 처음에 어떤 기능이 꼭 필요한지 봐줘.
 
 - `critique` — 아이디어를 지탱하는 가정에 반례가 있는지 볼 때
 - `prd` — 남은 아이디어를 사용자 요구와 완료 기준으로 옮길 때
@@ -163,5 +163,7 @@ MVP 넣을 기능(1~3): / 일부러 뺄 기능:
 # 저작권 및 이용 약관: songpro-idea
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
+공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
+[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)

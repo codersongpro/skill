@@ -57,7 +57,7 @@ python scripts/dividend.py 배당.csv --tax "KR=15.4,US=15"          # 세율 �
 
 ## 사용 예시와 연결 스킬
 
-> 이 보유표의 예상 지급일과 배당을 월별로 정리하고 출처가 없는 금액은 표시해줘.
+> 이 보유 내역을 바탕으로 예상 배당금과 지급일을 월별로 정리해줘. 출처를 확인하지 못한 금액은 표시해줘.
 
 - `portfolio-check` — 배당 집중이 보유 종목의 쏠림과 이어지는지 살필 때
 - `calendar-ics-maker` — 확인한 지급 예정일을 캘린더로 가져올 때
@@ -84,5 +84,7 @@ python scripts/dividend.py 배당.csv --tax "KR=15.4,US=15"          # 세율 �
 # 저작권 및 이용 약관: dividend-calendar
 
 송동석 (Songpro / Dustin) · AI Product Builder · Educator · Data Analyst · 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro) · CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요 · 전문: https://github.com/codersongpro/skill/blob/main/LICENSE.md
-다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 '송동석 (Songpro)'을 반드시 표기하고, 고쳤다면 고친 사람과 내용을 함께 적습니다. 이 문구는 지우지 마세요.
+
+© 2026 송동석 (Songpro). 제작자가 권리를 보유한 부분은 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)으로 공개합니다.
+공유할 때는 저작권 표시와 출처, 라이선스를 유지하고 수정 여부를 밝혀 주세요.
+[이용 약관과 면책](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
