@@ -19,4 +19,4 @@
 | 맥락 | 긴 대화를 인수인계·지시 프롬프트로 압축 | [songpro-maengnak](https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-maengnak/SKILL.md) |
 | 스킬 | 내 스킬을 분류별 목록으로 보기 | [skill-catalog](https://raw.githubusercontent.com/codersongpro/skill/main/skills/skill-catalog/SKILL.md) |
 
-원제작자 송동석 (Songpro) · [송프로 스킬 모음](https://github.com/codersongpro/skill) · CC BY-NC 4.0
+원제작자 송동석 (Songpro) · [송프로 스킬 모음](https://github.com/codersongpro/skill) · [이용 약관](https://github.com/codersongpro/skill/blob/main/LICENSE.md)

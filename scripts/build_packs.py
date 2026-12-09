@@ -87,7 +87,10 @@ description: "{desc.replace('"', "'")}"
 
 ---
 
-원제작자: 송동석 (Songpro) · 출처: 송프로 스킬 모음 https://github.com/{REPO} (CC BY-NC 4.0)
+원제작자 송동석 (Songpro) · [송프로 스킬 모음](https://github.com/{REPO})
+
+{build.PERMISSION_NOTICE}
+
 각 스킬의 저작권·외부 저작물 고지는 `skills/<이름>/LICENSE.md`에 있습니다.
 """
 
@@ -145,7 +148,7 @@ def write_link_bundle(pack, label, items):
         "|---|---|---|",
         *(f"| {r['call']} | {r['what']} | [{r['id']}]({build.RAW}/skills/{r['id']}/SKILL.md) |" for r in items),
         "",
-        f"원제작자 송동석 (Songpro) · [송프로 스킬 모음](https://github.com/{REPO}) · CC BY-NC 4.0",
+        f"원제작자 송동석 (Songpro) · [송프로 스킬 모음](https://github.com/{REPO}) · [이용 약관]({build.TERMS_URL})",
     ]
     out.write_text("\n".join(lines) + "\n", encoding="utf-8")
     return out
@@ -160,7 +163,7 @@ def write_marketplace(packs):
     }
     for pack, label, summary, items, groups in packs:
         e = {"name": pack, "source": "./", "description": f"{summary} 스킬 {len(items)}개",
-             "version": "2.0.0", "author": {"name": "송동석 (Songpro)"}, "license": "CC-BY-NC-4.0",
+             "version": "2.0.0", "author": {"name": "송동석 (Songpro)"},
              "homepage": f"https://github.com/{REPO}", "strict": False}
         if groups is not None:
             e["skills"] = [f"./skills/{r['id']}" for r in items]

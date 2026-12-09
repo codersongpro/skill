@@ -19,7 +19,7 @@ from merge_map import MERGED
 
 
 class PublishedSkillsTests(unittest.TestCase):
-    def test_mixed_license_notices_do_not_apply_cc_to_upstream_material(self):
+    def test_mixed_license_notices_limit_permissions_to_creator_material(self):
         examples = {
             "dev-build": ("MIT-superpowers.txt", "MIT-mattpocock-skills.txt", "MIT-andrej-karpathy-skills.txt"),
             "sp-test-driven-development": ("MIT-superpowers.txt",),
@@ -29,11 +29,30 @@ class PublishedSkillsTests(unittest.TestCase):
             with self.subTest(skill=name):
                 with ZipFile(ROOT / "dist" / f"{name}.zip") as archive:
                     notice = archive.read(f"{name}/LICENSE.md").decode()
-                self.assertIn("제작자가 권리를 보유한 부분은 [CC BY-NC 4.0]", notice)
+                self.assertIn("제작자가 권리를 보유한 부분", notice)
+                self.assertIn("사전 허락이 필요합니다", notice)
+                self.assertIn("mailto:diungst.me@gmail.com", notice)
+                self.assertNotIn("CC BY-NC 4.0", notice)
                 self.assertIn(notice.strip(), (ROOT / "bundles" / f"{name}.md").read_text())
                 for filename in licenses:
                     license_text = (ROOT / "licenses" / filename).read_text().strip()
                     self.assertIn(license_text, notice)
+
+    def test_current_downloads_and_site_list_creator_permission_terms(self):
+        for page in ("index", "license", "guide", "notices"):
+            with self.subTest(page=page):
+                content = (ROOT / f"site/{page}.html").read_text()
+                self.assertIn('href="mailto:diungst.me@gmail.com"', content)
+                self.assertNotIn("비영리 사용·수정·공유 가능", content)
+        terms = (ROOT / "site/license.html").read_text()
+        self.assertIn("CC BY-NC 4.0", terms)
+        self.assertIn("당시 라이선스 조건에 따라 계속 이용할 수 있습니다", terms)
+        marketplace = json.loads((ROOT / ".claude-plugin/marketplace.json").read_text())
+        for plugin in marketplace["plugins"]:
+            self.assertNotEqual(plugin.get("license"), "CC-BY-NC-4.0")
+        with ZipFile(ROOT / "dist/packs/songpro-all.zip") as archive:
+            router = archive.read("songpro-all/SKILL.md").decode()
+        self.assertIn(build.PERMISSION_NOTICE, router)
 
     def test_catalog_examples_and_related_skills_match_each_active_skill(self):
         index = json.loads((ROOT / "skills.json").read_text())

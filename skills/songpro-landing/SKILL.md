@@ -130,7 +130,7 @@ description: "랜딩페이지 제작: 직접 만든 앱·도구, 연수·행사�
 송동석 (Songpro / Dustin)
 AI Product Builder · Educator · Data Analyst
 즐거움은 더하고, 불편함은 덜고.
-© 2026 송동석 (Songpro). CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요
+© 2026 송동석 (Songpro). 원본·수정본 공유 및 유료 연수 이용은 제작자 사전 허락 필요. 문의 diungst.me@gmail.com
 ```
 
 ## 5. 확인

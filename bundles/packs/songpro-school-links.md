@@ -29,4 +29,4 @@
 | 체험학습관리 | 교외체험학습 사용·남은 일수, 보고서 점검(코드) | [field-trip-manager](https://raw.githubusercontent.com/codersongpro/skill/main/skills/field-trip-manager/SKILL.md) |
 | 학교예산 | 사업별 집행률·잔액, 마감까지 월 집행액(코드) | [school-budget](https://raw.githubusercontent.com/codersongpro/skill/main/skills/school-budget/SKILL.md) |
 
-원제작자 송동석 (Songpro) · [송프로 스킬 모음](https://github.com/codersongpro/skill) · CC BY-NC 4.0
+원제작자 송동석 (Songpro) · [송프로 스킬 모음](https://github.com/codersongpro/skill) · [이용 약관](https://github.com/codersongpro/skill/blob/main/LICENSE.md)
