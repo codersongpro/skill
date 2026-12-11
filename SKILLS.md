@@ -1,6 +1,6 @@
 # 스킬 목록
 
-총 65개. 요청과 가장 가까운 스킬의 **본문**을 먼저 열고, 선택한 단계에 필요한 자료를 이어서 읽으세요. 번들은 오프라인에서 본문과 참고 자료를 함께 쓸 때 받습니다.
+총 66개. 요청과 가장 가까운 스킬의 **본문**을 먼저 열고, 선택한 단계에 필요한 자료를 이어서 읽으세요. 번들은 오프라인에서 본문과 참고 자료를 함께 쓸 때 받습니다.
 
 > 이 파일은 `python3 scripts/build.py` 로 자동 생성됩니다. 직접 고치지 마세요.
 
@@ -13,6 +13,7 @@
 | [`dev-debug`](skills/dev-debug/SKILL.md) | 디버깅: 버그·에러·테스트 실패를 추측으로 고치지 않고 재현→증거 수집→원인 좁히기→수정→재발 방지 테스트 순서로 해결한다. '버그 고쳐줘', '에러 나', '왜 안 돼', '가끔 실패해', '500 에러', '빈 화면' 같은 요청이면 호출어가 없어도 이 스킬을 쓴다. 호출어: 디… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-debug.md) |
 | [`dev-flow`](skills/dev-flow/SKILL.md) | 개발길잡이: '앱을 만들려는데 뭐부터 할까?', '이슈가 쌓였어 뭐부터?', '지금 어디까지 했지?', '개발 스킬 설정해줘'처럼 다음 단계가 모호하거나 이슈 분류·맥락 확인·설정이 필요한 개발 요청에 자연스럽게 적용한다. 명세·계획·구현·디버깅·리뷰처럼 결과물이 이미 정해졌으면 … | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-flow.md) |
 | [`dev-plan`](skills/dev-plan/SKILL.md) | 구현계획: 코드를 바꾸기 전에 구조·경계·데이터 흐름을 설계하고, 파일별 작업과 검증 방법이 있는 실행 계획과 작은 티켓으로 나눈다. 기존 코드의 구조 문제 진단과 단계적 리팩터링 계획도 한다. '설계해줘', '구현 계획 써줘', '이슈로 쪼개줘', '리팩터링 어디부터', '모듈 … | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-plan.md) |
+| [`dev-relay`](skills/dev-relay/SKILL.md) | 릴레이: Claude Code, Codex, Antigravity 등 코딩 에이전트의 토큰·사용량 한도, 세션 종료, 스마트폰·PC 전환에도 같은 개발 작업을 이어갈 때 사용한다. '토큰 다 썼어', '코덱스로 넘겨', '안티그래비티에서 하던 작업 이어서', '체크포인트 저장', … | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-relay.md) |
 | [`dev-research`](skills/dev-research/SKILL.md) | 기술조사: 라이브러리·서비스·아키텍처 선택에 필요한 최신 근거를 공식 문서·릴리스 노트 같은 1차 출처로 조사하고 선택지를 표로 비교해 추천한다. 'A랑 B 중 뭐 쓸까', '최신 자료로 비교 조사', '요즘 추세', '이 라이브러리 아직 쓸 만해?' 요청이면 호출어가 없어도 이 … | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-research.md) |
 | [`dev-review`](skills/dev-review/SKILL.md) | 코드검토: 변경 코드를 명세 충족과 품질 두 축으로 검토하고, 받은 리뷰 의견을 근거로 따져 반영하고, 완료를 말하기 전에 실제 명령 결과로 검증한다. '코드 리뷰해줘', 'PR 검토', '리뷰 의견 반영해줘', '코멘트 처리', '리뷰 받기 전에 변경사항 정리', '리뷰 요청 준… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-review.md) |
 | [`dev-shape`](skills/dev-shape/SKILL.md) | 아이디어검토: 개발이나 제품 제작에 들어가기 전에 아이디어·기획·계획을 질문 라운드로 파고들어 결정을 하나씩 확정한다. '허점 찾아줘', '날카롭게 따져 물어줘', '질문으로 인터뷰해줘', '만들기 전에 같이 정리하자', '기존 문서 근거로 빈틈 검토', '용어·개념 정리', '프… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-shape.md) |
