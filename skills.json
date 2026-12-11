@@ -526,10 +526,9 @@
     {
       "name": "dev-relay",
       "category": "개발 워크플로",
-      "description": "이어달리기: Claude Code, Codex, Antigravity 등 코딩 에이전트의 토큰·사용량 한도, 세션 종료, 스마트폰·PC 전환에도 같은 개발 작업을 이어갈 때 사용한다. '토큰 다 썼어', '코덱스로 넘겨', '안티그래비티에서 하던 작업 이어서', '체크포인트 저장', '폰에서 이어서 개발'처럼 요청하면 호출어가 없어도 사용한다. 호출어: 이어달리기, AI릴레이.",
+      "description": "릴레이: Claude Code, Codex, Antigravity 등 코딩 에이전트의 토큰·사용량 한도, 세션 종료, 스마트폰·PC 전환에도 같은 개발 작업을 이어갈 때 사용한다. '토큰 다 썼어', '코덱스로 넘겨', '안티그래비티에서 하던 작업 이어서', '체크포인트 저장', '폰에서 이어서 개발'처럼 요청하면 호출어가 없어도 사용한다. 호출어: 릴레이.",
       "aliases": [
-        "이어달리기",
-        "AI릴레이"
+        "릴레이"
       ],
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-relay/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/dev-relay.md",
@@ -539,7 +538,7 @@
         "references/handoff-template.md",
         "references/setup-and-mobile.md"
       ],
-      "example": "클로드코드 사용량이 거의 끝났어. 이어달리기 넘겨 Codex. 나중에 스마트폰에서도 같은 브랜치로 계속할 수 있게 저장해줘.",
+      "example": "클로드코드 사용량이 거의 끝났어. 릴레이 넘겨 Codex. 나중에 스마트폰에서도 같은 브랜치로 계속할 수 있게 저장해줘.",
       "related": [
         {
           "id": "dev-build",
