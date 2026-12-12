@@ -10,7 +10,7 @@
     {
       "name": "songpro-all",
       "source": "./",
-      "description": "학교·문서·생활·투자·개발 스킬 모두 스킬 65개",
+      "description": "학교·문서·생활·투자·개발 스킬 모두 스킬 66개",
       "version": "2.0.0",
       "author": {
         "name": "송동석 (Songpro)"
@@ -21,7 +21,7 @@
     {
       "name": "songpro-school",
       "source": "./",
-      "description": "학생부·상담·학부모·수업·평가·공문 등 교사 업무 스킬 21개",
+      "description": "학생부·상담·학부모·수업·평가·공문 등 교사 업무 스킬 22개",
       "version": "2.0.0",
       "author": {
         "name": "송동석 (Songpro)"
@@ -39,6 +39,7 @@
         "./skills/transform-learning-material",
         "./skills/performance-assessment",
         "./skills/item-analysis",
+        "./skills/game-anything",
         "./skills/songpro-gyehoek",
         "./skills/build-work-checklist",
         "./skills/summarize-meeting-decisions",

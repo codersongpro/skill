@@ -38,7 +38,7 @@ SCHOOL = {"convert-school-notice", "draft-school-plan", "extract-official-tasks"
           "write-student-observations", "canva-create", "new-hwpx-master", "summarize-meeting-decisions",
           "build-work-checklist", "automation-advisor", "item-analysis", "form-response-organizer",
           "timetable-checker", "performance-assessment",
-          "seat-planner", "field-trip-manager", "school-budget"}
+          "seat-planner", "field-trip-manager", "school-budget", "game-anything"}
 LIFE = {"build-packing-list", "choose", "coach-message-reply", "compare-total-prices", "cook-from-fridge",
         "coordinate-family-schedule", "decide-purchase", "find-spending-leaks", "plan-booking", "plan-trip",
         "prepare-secondhand-sale", "loan-savings-calculator", "file-organizer", "trip-expense-settlement",
@@ -129,7 +129,10 @@ THIRD_PARTY = [
     (lambda n: n in {"humanize-korean", "songpro-munche", "songpro-landing"}, "MIT-im-not-ai.txt", "epoko77-ai/im-not-ai"),
     (lambda n: n == "songpro-landing", "Apache-2.0-anthropic-skills.txt", "Anthropic 예제 스킬(frontend-design, theme-factory)"),
     (lambda n: n in {"karpathy-guidelines", MERGED["karpathy-guidelines"]}, "MIT-andrej-karpathy-skills.txt", "forrestchang/andrej-karpathy-skills"),
+    (lambda n: n == "game-anything", "MIT-game-anything.txt", "HKUDS/Game-Anything"),
 ]
+# 외부 저장소를 통째로 담은 폴더: 번들에는 본문 대신 원본 링크만 둔다 (zip에는 모두 포함).
+UPSTREAM_DIR = "references/upstream/"
 TERMS_URL = f"https://github.com/{REPO}/blob/{BRANCH}/LICENSE.md"
 PERMISSION_NOTICE = (
     "제작자가 권리를 보유한 부분의 원본·수정본 공유 및 유료 연수에서의 도구 이용은 사전 허락이 필요합니다.\n"
@@ -176,6 +179,17 @@ def binary_reference_links(base, rels):
     return f"\n\n---\n\n## 📎 다운로드용 참고 파일\n\n{rows}\n"
 
 
+def upstream_links(base, rels):
+    """외부 저장소 원본 파일 목록. 번들이 너무 커지지 않도록 본문은 넣지 않는다."""
+    docs = [r for r in rels if r.endswith(".md")]
+    others = [r for r in rels if not r.endswith(".md")]
+    rows = "\n".join(f"- `{r}`: {base}/{quote(r)}" for r in docs + others)
+    return ("\n\n---\n\n## 🧩 원본 하위 스킬·자료 (링크)\n\n"
+            f"`{UPSTREAM_DIR}`의 원본 파일 {len(rels)}개는 번들에 넣지 않고 링크로 둡니다. "
+            "본문의 단계 표에서 필요한 문서만 열어 읽습니다. Claude에 zip으로 설치했다면 파일이 이미 들어 있습니다.\n\n"
+            f"{rows}\n")
+
+
 def bundle_links(text, source, skill_dir):
     """원본 파일 상대 링크를 이동 가능한 번들에서 열 수 있도록 변환한다."""
     def resolve(match):
@@ -209,9 +223,12 @@ def publish_skill(name, directory, entry):
     files = [p.relative_to(directory).as_posix() for p in assets]
     parts = [f"<!-- 스킬 번들: {name} | 원본: {base}/{entry.name} -->\n",
              bundle_links(source, entry, directory)]
-    linked, binary_refs = [], []
+    linked, binary_refs, upstream = [], [], []
     for file, relative in zip(assets, files):
         if file == entry:
+            continue
+        if relative.startswith(UPSTREAM_DIR):
+            upstream.append(relative)
             continue
         if {"scripts", "examples"} & set(file.relative_to(directory).parts[:-1]):
             linked.append(relative)
@@ -229,6 +246,8 @@ def publish_skill(name, directory, entry):
         parts.append(code_links(base, linked))
     if binary_refs:
         parts.append(binary_reference_links(base, binary_refs))
+    if upstream:
+        parts.append(upstream_links(base, upstream))
     notice = license_notice(name)
     parts.append(f"\n\n---\n\n{notice}")
     # Preserve Markdown hard breaks (two spaces); remove stray single trailing spaces.

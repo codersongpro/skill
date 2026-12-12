@@ -1,6 +1,6 @@
 # 스킬 목록
 
-총 65개. 요청과 가장 가까운 스킬의 **본문**을 먼저 열고, 선택한 단계에 필요한 자료를 이어서 읽으세요. 번들은 오프라인에서 본문과 참고 자료를 함께 쓸 때 받습니다.
+총 66개. 요청과 가장 가까운 스킬의 **본문**을 먼저 열고, 선택한 단계에 필요한 자료를 이어서 읽으세요. 번들은 오프라인에서 본문과 참고 자료를 함께 쓸 때 받습니다.
 
 > 이 파일은 `python3 scripts/build.py` 로 자동 생성됩니다. 직접 고치지 마세요.
 
@@ -90,6 +90,7 @@
 | [`canva-create`](skills/canva-create/SKILL.md) | 강의원고제작, @강의원고제작, @canva-create를 요청하거나 교사 연수·수업·워크숍의 강의원고와 발표자료를 기획하고 Canva 슬라이드로 제작하려는 경우에 사용합니다. 간편 호출어: 강의원고제작. | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/canva-create.md) |
 | [`field-trip-manager`](skills/field-trip-manager/SKILL.md) | 체험학습관리: 교외체험학습 신청 현황으로 학생별 사용 수업일수(주말·공휴일·휴업일 제외)와 남은 일수를 계산하고, 연간 한도 초과, 신청 기한 지남, 보고서 미제출·지연, 기간 겹침을 찾아 담임이 확인할 목록을 만든다. 학부모 안내 문자와 보고서 독촉 문구도 쓴다. '체험학습 며칠… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/field-trip-manager.md) |
 | [`form-response-organizer`](skills/form-response-organizer/SKILL.md) | 구글폼·네이버폼·학교 설문 응답 파일(CSV·XLSX)을 코드로 정리한다. 중복 제출 정리, 명단 대조로 미제출자·오타·번호 착오 찾기, 문항별 집계(복수 선택 포함), 서술형 응답 요약, 학급별 시트 분리까지 한 번에 한다. '구글폼 결과 정리해줘', '안 낸 사람 누구야', '… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/form-response-organizer.md) |
+| [`game-anything`](skills/game-anything/SKILL.md) | 게임제작: 배우려는 지식이 실제 규칙으로 작동하는 오리지널 브라우저 학습 게임을 기획·제작·검증해 플레이 가능한 파일이나 링크로 넘긴다. HKUDS Game-Anything의 36개 하위 스킬(기획·도메인 근거·아트·애니메이션·사운드·레벨·밸런스·접근성·QA·릴리스)을 `ga` 도… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/game-anything.md) |
 | [`item-analysis`](skills/item-analysis/SKILL.md) | 학생 응답표(엑셀·CSV·구글폼 퀴즈 결과)로 문항별 정답률·변별도·선택지 분포·매력 오답·정답 키 오류 의심 문항을 코드로 계산하고, 재지도 문항과 보충 지도 계획으로 바꾼다. 단원평가·지필평가·형성평가 채점 후 '문항 분석해줘', '어느 문제를 많이 틀렸어?', '정답률 뽑아줘… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/item-analysis.md) |
 | [`new-hwpx-master`](skills/new-hwpx-master/SKILL.md) | 사용자가 첨부한 한글(HWPX) 공문·기안문·계획서·안내문 양식에 주제에 맞는 내용을 채워 서식이 유지된 .hwpx 파일로 돌려준다. 'hwpx 양식 채워줘', '이 한글 파일에 공문 써줘', '기안문 작성해서 한글 파일로', '양식 그대로 내용만 바꿔줘'처럼 .hwpx 파일이 첨… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/new-hwpx-master.md) |
 | [`performance-assessment`](skills/performance-assessment/SKILL.md) | 평가: 성취기준으로 수행평가 과제·평가요소·채점기준표를 설계하고, 이미 만든 평가문항(지필·단원평가)의 정답·표현·조건·채점 기준을 검수하고, 채점기준표 오류와 채점 결과의 분포·미제출·채점자 간 일치도를 코드로 점검한다. '수행평가 계획 짜줘', '채점기준표 만들어줘', '시험 … | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/performance-assessment.md) |

@@ -13,6 +13,7 @@
 | `songpro-landing`의 `references/humanize-korean.md` | [epoko77-ai/im-not-ai](https://github.com/epoko77-ai/im-not-ai) v2.3.2 | Copyright (c) 2026 epoko77-ai | [MIT-im-not-ai.txt](licenses/MIT-im-not-ai.txt) |
 | `songpro-landing`의 `references/frontend-design.md`, `theme-factory.md`, `themes/` | Anthropic 예제 스킬 (frontend-design, theme-factory) | Anthropic, PBC | [Apache-2.0-anthropic-skills.txt](licenses/Apache-2.0-anthropic-skills.txt) |
 | 이전 `karpathy-guidelines`와 이를 통합한 `dev-build`의 해당 부분 | [forrestchang/andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills) | forrestchang (원 저장소 README에 MIT 표기) | [MIT-andrej-karpathy-skills.txt](licenses/MIT-andrej-karpathy-skills.txt) |
+| `game-anything`의 `references/upstream/` (원본 하위 스킬 36개, 하네스 README, 번들 자산) | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) 커밋 `3113b38` | Copyright (c) 2026 Game-Anything contributors. 번들 자산(Tone.js, inkjs, KayKit 모델 등)은 각 저작권자 | [MIT-game-anything.txt](licenses/MIT-game-anything.txt), 자산별 고지는 `skills/game-anything/references/upstream/THIRD_PARTY_NOTICES.md` |
 
 홈페이지는 [Pretendard Variable](https://github.com/orioncactus/pretendard/tree/v1.3.9) 글꼴을 웹에서 불러옵니다. 글꼴 저작권은 길형진(Copyright (c) 2021, Kil Hyung-jin)에게 있으며 [SIL Open Font License 1.1](https://github.com/orioncactus/pretendard/blob/v1.3.9/LICENSE)이 적용됩니다.
 
@@ -24,3 +25,5 @@
 - 외부 자료를 다시 배포할 때는 해당 라이선스에 따라 저작권 표시, 라이선스 원문, 해당하는 경우 변경 표시와 고지를 유지하세요.
 - `songpro-landing`은 [codersongpro/landingpage](https://github.com/codersongpro/landingpage) 저장소에서 가져왔습니다.
   스킬 폴더 안 `references/licenses/`에도 고지가 들어 있습니다.
+- `game-anything`은 [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) 커밋 `3113b38`의 `harness/skills/` 전체와 `harness/README.md`, `LICENSE`, `THIRD_PARTY_NOTICES.md`를 원래 폴더 구조대로 담았습니다.
+  복사본 밖을 가리키는 상대 링크만 같은 커밋의 GitHub 주소로 바꿨고, 그 밖의 내용은 고치지 않았습니다. 한국어 진입 본문(`SKILL.md`)은 송프로가 새로 썼습니다.
