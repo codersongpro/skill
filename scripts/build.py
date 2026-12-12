@@ -130,6 +130,7 @@ THIRD_PARTY = [
     (lambda n: n == "songpro-landing", "Apache-2.0-anthropic-skills.txt", "Anthropic 예제 스킬(frontend-design, theme-factory)"),
     (lambda n: n in {"karpathy-guidelines", MERGED["karpathy-guidelines"]}, "MIT-andrej-karpathy-skills.txt", "forrestchang/andrej-karpathy-skills"),
     (lambda n: n == "game-anything", "MIT-game-anything.txt", "HKUDS/Game-Anything"),
+    (lambda n: n == "bro", "MIT-pstack.txt", "cursor/plugins pstack (Lauren Tan)"),
 ]
 # 외부 저장소를 통째로 담은 폴더: 번들에는 본문 대신 원본 링크만 둔다 (zip에는 모두 포함).
 UPSTREAM_DIR = "references/upstream/"

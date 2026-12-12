@@ -31,6 +31,7 @@
 | 학교예산 | 사업별 집행률·잔액, 마감까지 월 집행액(코드) | [school-budget](https://raw.githubusercontent.com/codersongpro/skill/main/skills/school-budget/SKILL.md) |
 | 전문가 | 원자료·전문 방법·독립 검증으로 심층 분석 | [expert-mode](https://raw.githubusercontent.com/codersongpro/skill/main/skills/expert-mode/SKILL.md) |
 | 비판 | 글·아이디어·앱을 논증·전제·사실·개념의 네 갈래로 반박 | [critique](https://raw.githubusercontent.com/codersongpro/skill/main/skills/critique/SKILL.md) |
+| 쉽게말해 | 방금 한 답변을 용어 없이 쉽고 짧게 다시 말하기 | [bro](https://raw.githubusercontent.com/codersongpro/skill/main/skills/bro/SKILL.md) |
 | 문체·AI문체제거 | 문서 종류별 문체, 개조식, AI 티·번역투 제거 | [songpro-munche](https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-munche/SKILL.md) |
 | 검토 | 자료의 사실·논리·누락 점검 | [songpro-geomto](https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-geomto/SKILL.md) |
 | 슬라이드제작 | 원고를 간결한 Claude 슬라이드로 | [songpro-slide](https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-slide/SKILL.md) |
