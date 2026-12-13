@@ -226,7 +226,11 @@ def main():
     for r in rows:
         r["refs"] = refs(r["id"])
         source = ROOT / "skills" / r["id"] / "SKILL.md"
-        r["aliases"] = build.aliases(build.frontmatter(source.read_text(encoding="utf-8"), r["id"]))
+        meta = build.frontmatter(source.read_text(encoding="utf-8"), r["id"])
+        r["aliases"] = build.aliases(meta)
+        added = str((meta.get("metadata") or {}).get("added", ""))  # 새로 추가 표시 (YYYY-MM-DD)
+        if added:
+            r["added"] = added
         r.update(build.usage_details(source, names))
     groups = list(dict.fromkeys(r["group"] for r in rows))
     data = json.dumps({"groups": groups, "skills": rows, "legacy": MERGED}, ensure_ascii=False, separators=(",", ":"))

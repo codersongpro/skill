@@ -212,6 +212,7 @@ section{padding:88px 0}
 .card:hover{border-color:var(--line-2);box-shadow:var(--shadow)}
 .card .g{font-size:14px;font-weight:700;color:var(--text-3)}
 .card h3{font-size:19px;font-weight:800}
+.card .new{align-self:flex-start;padding:2px 10px;border-radius:999px;background:var(--hl);color:var(--ink);font-size:13px;font-weight:800}
 .card p{font-size:16px;color:var(--text-2)}
 .card .id{font-family:var(--mono);font-size:14px;color:var(--text-3)}
 .card-credit{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:2px 8px;font-size:14px;color:var(--text-3)}
@@ -894,6 +895,11 @@ const requestedSkill = new URLSearchParams(location.search).get("skill");
 let sharedLegacy = Object.hasOwn(DATA.legacy, requestedSkill) ? requestedSkill : null;
 let sharedSkill = skillsById.get(sharedLegacy ? DATA.legacy[sharedLegacy] : requestedSkill);
 const LIMIT = 12;
+/* 새로 추가: metadata.added 가 30일 이내인 스킬 (날짜가 지나면 저절로 빠진다) */
+const NEW_LABEL = "새로 추가", NEW_DAYS = 30;
+const isNew = s => Boolean(s.added) && (Date.now() - Date.parse(s.added + "T00:00:00+09:00")) / 864e5 <= NEW_DAYS;
+const RECENT = DATA.skills.filter(isNew).sort((a, b) => b.added.localeCompare(a.added));
+const RECENT_IDS = new Set(RECENT.map(s => s.id));
 const grid = $("#grid"), chips = $("#chips"), q = $("#q"), count = $("#count");
 function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
 
@@ -907,9 +913,10 @@ function clearSharedSkill() {
 }
 
 function renderChips() {
-  const groups = ["전체", ...DATA.groups];
+  const groups = ["전체", ...(RECENT.length ? [NEW_LABEL] : []), ...DATA.groups];
   groups.forEach(g => {
     const b = el("button", "chip", g); b.type = "button";
+    if (g === NEW_LABEL) b.appendChild(el("span", null, String(RECENT.length)));
     b.setAttribute("aria-pressed", g === group);
     b.addEventListener("click", () => {
       clearSharedSkill();
@@ -974,8 +981,9 @@ function renderCredit(title, url) {
 
 function render() {
   const term = q.value.trim().toLowerCase();
-  const list = sharedSkill ? [sharedSkill] : DATA.skills.filter(s =>
-    (group === "전체" || s.group === group) &&
+  const pool = group === NEW_LABEL ? RECENT : group === "전체" ? [...RECENT, ...DATA.skills.filter(s => !RECENT_IDS.has(s.id))] : DATA.skills;
+  const list = sharedSkill ? [sharedSkill] : pool.filter(s =>
+    (group === "전체" || s.group === group || (group === NEW_LABEL && RECENT_IDS.has(s.id))) &&
     (!term || DATA.legacy[term] === s.id || [s.call, s.what, s.id, s.group, ...s.aliases].some(value => value.toLowerCase().includes(term))));
   grid.toggleAttribute("data-shared", Boolean(sharedSkill));
   grid.replaceChildren();
@@ -991,6 +999,10 @@ function render() {
     const url = skillPageUrl(download);
     const title = stage ? s.call + " (" + stage + ")" : s.call;
     const c = el("article", "card");
+    if (RECENT_IDS.has(s.id)) {
+      const [, m, d] = s.added.split("-");
+      c.appendChild(el("span", "new", NEW_LABEL + " · " + Number(m) + "." + Number(d)));
+    }
     c.append(el("p", "g", s.group), el("h3", null, s.call), el("p", null, s.what), el("p", "id", s.id), renderCredit(title, url));
     if (!stage) c.appendChild(renderUsage(s));
     if (s.refs && s.refs.length) {

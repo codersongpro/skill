@@ -3,6 +3,7 @@
 name: "bro"
 description: "쉽게말해: 바로 앞 답변을 전문 용어 없이 사람끼리 말하듯 더 쉽고 짧게 다시 말한다. '쉽게 말해줘', '무슨 말이야?', '한 줄로', '용어 빼고 다시', '/bro', '/쉽게말해'처럼 방금 한 설명을 다시 풀어 달라는 요청에만 쓴다. 새 글을 문서 문체로 다듬는 일은 songpro-munche를 쓴다. 호출어: 쉽게말해, /쉽게말해, /bro."
 metadata:
+  added: "2026-12-12"
   display-name: "쉽게말해"
   category: "docs"
   language: "ko"

@@ -3,6 +3,7 @@
 name: "dev-relay"
 description: "릴레이: Claude Code, Codex, Antigravity 등 코딩 에이전트의 토큰·사용량 한도, 세션 종료, 스마트폰·PC 전환에도 같은 개발 작업을 이어갈 때 사용한다. '토큰 다 썼어', '코덱스로 넘겨', '안티그래비티에서 하던 작업 이어서', '체크포인트 저장', '폰에서 이어서 개발'처럼 요청하면 호출어가 없어도 사용한다. 호출어: 릴레이."
 metadata:
+  added: "2026-12-11"
   display-name: "릴레이"
   category: "development"
   language: "ko"

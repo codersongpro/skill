@@ -3446,6 +3446,7 @@ python scripts/item_analysis.py 채점표.csv --scored               # O/X, 1/0 
 name: "game-anything"
 description: "게임제작: 배우려는 지식이 실제 규칙으로 작동하는 오리지널 브라우저 학습 게임을 기획·제작·검증해 플레이 가능한 파일이나 링크로 넘긴다. HKUDS Game-Anything의 36개 하위 스킬(기획·도메인 근거·아트·애니메이션·사운드·레벨·밸런스·접근성·QA·릴리스)을 `ga` 도구 흐름대로 쓴다. '수업용 게임 만들어줘', '이 개념을 게임으로', '학습 게임 기획', '만든 게임 다듬어줘' 요청이면 호출어가 없어도 이 스킬을 쓴다. 퀴즈·활동지는 transform-learning-material, 기존 게임 복제는 하지 않는다. 호출어: 게임제작, 게임화, /게임제작, /게임화."
 metadata:
+  added: "2026-12-12"
   display-name: "게임제작"
   category: "school"
   language: "ko"
@@ -6660,6 +6661,7 @@ metadata:
 name: "bro"
 description: "쉽게말해: 바로 앞 답변을 전문 용어 없이 사람끼리 말하듯 더 쉽고 짧게 다시 말한다. '쉽게 말해줘', '무슨 말이야?', '한 줄로', '용어 빼고 다시', '/bro', '/쉽게말해'처럼 방금 한 설명을 다시 풀어 달라는 요청에만 쓴다. 새 글을 문서 문체로 다듬는 일은 songpro-munche를 쓴다. 호출어: 쉽게말해, /쉽게말해, /bro."
 metadata:
+  added: "2026-12-12"
   display-name: "쉽게말해"
   category: "docs"
   language: "ko"
@@ -7790,6 +7792,7 @@ Slides 아티팩트가 없는 ChatGPT·Gemini에서는 아래 순서로 대체�
 name: "cartoon-shorts"
 description: "만화쇼츠: 어떤 주제든(수업 개념, 역사·실화, 전설, '만약에' 이야기, 학교·행사·앱 홍보, AI·기술 해설) 60~90초 세로 손그림 만화 쇼츠로 만든다. 이야기 아이디어 → 대본·제목 → 인물·무대 디자인 시트 → 샷 리스트를 단계마다 승인받고, 클로드 코드에서는 파이썬·ffmpeg로 1080x1920 영상까지 렌더한다. 그림은 코드로 직접 그리거나, 그림 AI로 장면을 그려 받아 움직임만 코드로 입힌다. '만화 쇼츠 만들어줘', '이 개념을 애니메이션 쇼츠로', '유튜브 쇼츠 대본과 영상', '손그림 애니 영상'처럼 호출어가 없어도 짧은 만화 영상 제작 요청이면 이 스킬을 쓴다. 슬라이드는 songpro-slide, 게임은 game-anything. 호출어: 만화쇼츠, /만화쇼츠, 만화 쇼츠."
 metadata:
+  added: "2026-12-13"
   display-name: "만화쇼츠"
   category: "docs"
   language: "ko"
@@ -23035,6 +23038,7 @@ SOFTWARE.
 name: "dev-relay"
 description: "릴레이: Claude Code, Codex, Antigravity 등 코딩 에이전트의 토큰·사용량 한도, 세션 종료, 스마트폰·PC 전환에도 같은 개발 작업을 이어갈 때 사용한다. '토큰 다 썼어', '코덱스로 넘겨', '안티그래비티에서 하던 작업 이어서', '체크포인트 저장', '폰에서 이어서 개발'처럼 요청하면 호출어가 없어도 사용한다. 호출어: 릴레이."
 metadata:
+  added: "2026-12-11"
   display-name: "릴레이"
   category: "development"
   language: "ko"
@@ -23888,6 +23892,7 @@ metadata:
 name: "pixelcore"
 description: "픽셀아트: 빛과 그림자, 깊이감, 움직임이 살아 있는 픽셀아트 장면·포스터·반복 루프(GIF·MP4)·2D 게임·캐릭터 애니메이션·게임 UI를 만든다. 스프라이트 시트 없이 함께 담긴 WebGL2 엔진으로 평면·표면·재질·조명·움직임을 조합하고, 말로만 설명하거나 사진·그림·스케치·내 게임 화면을 주어도 된다. '픽셀아트 만들어줘', '레트로 16비트 느낌', '횡스크롤·플랫포머 게임', '걷는 캐릭터 애니메이션', '픽셀 배경화면 루프', '픽셀 메뉴·HUD'처럼 호출어가 없어도 픽셀 그래픽 요청이면 이 스킬을 쓴다. 벡터·3D·실사 그림은 대상이 아니다. 배우는 내용이 규칙이 되는 학습 게임 전체 제작은 game-anything. 호출어: 픽셀아트, /픽셀아트, pixelcore."
 metadata:
+  added: "2026-12-13"
   display-name: "픽셀아트"
   category: "development"
   language: "ko"

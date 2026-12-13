@@ -3398,6 +3398,7 @@ python scripts/item_analysis.py 채점표.csv --scored               # O/X, 1/0 
 name: "game-anything"
 description: "게임제작: 배우려는 지식이 실제 규칙으로 작동하는 오리지널 브라우저 학습 게임을 기획·제작·검증해 플레이 가능한 파일이나 링크로 넘긴다. HKUDS Game-Anything의 36개 하위 스킬(기획·도메인 근거·아트·애니메이션·사운드·레벨·밸런스·접근성·QA·릴리스)을 `ga` 도구 흐름대로 쓴다. '수업용 게임 만들어줘', '이 개념을 게임으로', '학습 게임 기획', '만든 게임 다듬어줘' 요청이면 호출어가 없어도 이 스킬을 쓴다. 퀴즈·활동지는 transform-learning-material, 기존 게임 복제는 하지 않는다. 호출어: 게임제작, 게임화, /게임제작, /게임화."
 metadata:
+  added: "2026-12-12"
   display-name: "게임제작"
   category: "school"
   language: "ko"

@@ -12686,6 +12686,7 @@ SOFTWARE.
 name: "dev-relay"
 description: "릴레이: Claude Code, Codex, Antigravity 등 코딩 에이전트의 토큰·사용량 한도, 세션 종료, 스마트폰·PC 전환에도 같은 개발 작업을 이어갈 때 사용한다. '토큰 다 썼어', '코덱스로 넘겨', '안티그래비티에서 하던 작업 이어서', '체크포인트 저장', '폰에서 이어서 개발'처럼 요청하면 호출어가 없어도 사용한다. 호출어: 릴레이."
 metadata:
+  added: "2026-12-11"
   display-name: "릴레이"
   category: "development"
   language: "ko"
@@ -13539,6 +13540,7 @@ metadata:
 name: "pixelcore"
 description: "픽셀아트: 빛과 그림자, 깊이감, 움직임이 살아 있는 픽셀아트 장면·포스터·반복 루프(GIF·MP4)·2D 게임·캐릭터 애니메이션·게임 UI를 만든다. 스프라이트 시트 없이 함께 담긴 WebGL2 엔진으로 평면·표면·재질·조명·움직임을 조합하고, 말로만 설명하거나 사진·그림·스케치·내 게임 화면을 주어도 된다. '픽셀아트 만들어줘', '레트로 16비트 느낌', '횡스크롤·플랫포머 게임', '걷는 캐릭터 애니메이션', '픽셀 배경화면 루프', '픽셀 메뉴·HUD'처럼 호출어가 없어도 픽셀 그래픽 요청이면 이 스킬을 쓴다. 벡터·3D·실사 그림은 대상이 아니다. 배우는 내용이 규칙이 되는 학습 게임 전체 제작은 game-anything. 호출어: 픽셀아트, /픽셀아트, pixelcore."
 metadata:
+  added: "2026-12-13"
   display-name: "픽셀아트"
   category: "development"
   language: "ko"
