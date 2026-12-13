@@ -35,6 +35,7 @@
 | 문체·AI문체제거 | 문서 종류별 문체, 개조식, AI 티·번역투 제거 | [songpro-munche](https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-munche/SKILL.md) |
 | 검토 | 자료의 사실·논리·누락 점검 | [songpro-geomto](https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-geomto/SKILL.md) |
 | 슬라이드제작 | 원고를 간결한 Claude 슬라이드로 | [songpro-slide](https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-slide/SKILL.md) |
+| 만화쇼츠 | 어떤 주제든 세로 손그림 만화 쇼츠 기획·영상 렌더 | [cartoon-shorts](https://raw.githubusercontent.com/codersongpro/skill/main/skills/cartoon-shorts/SKILL.md) |
 | 강의원고제작 | 연수 강의원고와 Canva 슬라이드 | [canva-create](https://raw.githubusercontent.com/codersongpro/skill/main/skills/canva-create/SKILL.md) |
 | 프로젝트 | 목표·범위·마일스톤·다음 행동 정리 | [songpro-project](https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-project/SKILL.md) |
 | 아이디어 | 아이디어 냉정 평가와 MVP 제안 | [songpro-idea](https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-idea/SKILL.md) |

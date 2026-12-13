@@ -1,6 +1,6 @@
 {
   "repo": "codersongpro/skill",
-  "count": 69,
+  "count": 70,
   "skills": [
     {
       "name": "automation-advisor",
@@ -150,6 +150,44 @@
         {
           "id": "songpro-geomto",
           "reason": "슬라이드의 통계와 사례 설명을 원자료와 대조할 때"
+        }
+      ]
+    },
+    {
+      "name": "cartoon-shorts",
+      "category": "글쓰기·기획·도구",
+      "description": "만화쇼츠: 어떤 주제든(수업 개념, 역사·실화, 전설, '만약에' 이야기, 학교·행사·앱 홍보, AI·기술 해설) 60~90초 세로 손그림 만화 쇼츠로 만든다. 이야기 아이디어 → 대본·제목 → 인물·무대 디자인 시트 → 샷 리스트를 단계마다 승인받고, 클로드 코드에서는 파이썬·ffmpeg로 1080x1920 영상까지 렌더한다. 그림은 코드로 직접 그리거나, 그림 AI로 장면을 그려 받아 움직임만 코드로 입힌다. '만화 쇼츠 만들어줘', '이 개념을 애니메이션 쇼츠로', '유튜브 쇼츠 대본과 영상', '손그림 애니 영상'처럼 호출어가 없어도 짧은 만화 영상 제작 요청이면 이 스킬을 쓴다. 슬라이드는 songpro-slide, 게임은 game-anything. 호출어: 만화쇼츠, /만화쇼츠, 만화 쇼츠.",
+      "aliases": [
+        "/만화쇼츠",
+        "@만화쇼츠",
+        "만화쇼츠",
+        "만화 쇼츠",
+        "/cartoon-shorts"
+      ],
+      "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/cartoon-shorts/SKILL.md",
+      "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/cartoon-shorts.md",
+      "zip": "https://github.com/codersongpro/skill/raw/main/dist/cartoon-shorts.zip",
+      "files": [
+        "SKILL.md",
+        "references/image-prompts.md",
+        "references/render.md",
+        "references/story-and-shots.md",
+        "references/styles.md",
+        "scripts/shorts_kit.py"
+      ],
+      "example": "초등 4학년 과학 '물의 상태 변화'를 60초 만화 쇼츠로 만들어줘. 목소리 없이 자막만, 그림체는 아이들이 좋아할 걸로 추천해 줘.",
+      "examples": [
+        "초등 4학년 과학 '물의 상태 변화'를 60초 만화 쇼츠로 만들어줘. 목소리 없이 자막만, 그림체는 아이들이 좋아할 걸로 추천해 줘.",
+        "우리 동네 빵집이 50년 동안 문을 연 이야기를 90초 손그림 만화로 만들고 싶어. 내레이션은 내가 녹음할 테니 대본부터 써 줘."
+      ],
+      "related": [
+        {
+          "id": "expert-mode",
+          "reason": "실화·과학 내용이 사실과 맞는지 원자료로 확인할 때"
+        },
+        {
+          "id": "songpro-munche",
+          "reason": "대본과 유튜브 설명 문안을 대상에 맞는 문체로 다듬을 때"
         }
       ]
     },
