@@ -1,6 +1,6 @@
 # 스킬 목록
 
-총 68개. 요청과 가장 가까운 스킬의 **본문**을 먼저 열고, 선택한 단계에 필요한 자료를 이어서 읽으세요. 번들은 오프라인에서 본문과 참고 자료를 함께 쓸 때 받습니다.
+총 69개. 요청과 가장 가까운 스킬의 **본문**을 먼저 열고, 선택한 단계에 필요한 자료를 이어서 읽으세요. 번들은 오프라인에서 본문과 참고 자료를 함께 쓸 때 받습니다.
 
 > 이 파일은 `python3 scripts/build.py` 로 자동 생성됩니다. 직접 고치지 마세요.
 
@@ -29,6 +29,7 @@
 | [`critique`](skills/critique/SKILL.md) | 비판: 초안·글·아이디어·앱을 논증, 판단의 전제, 사실관계, 개념 이해의 네 갈래로 따로 반박한다. '비판', '/비판', '@비판', '네 갈래로 공격해 줘', '칭찬 빼고 반박만'처럼 오류와 반례만 요청할 때 사용한다. | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/critique.md) |
 | [`expert-mode`](skills/expert-mode/SKILL.md) | 전문가, /전문가, @전문가, 전문가 모드, 최고 전문가처럼, 원자료 기반 심층 분석, 더 크게 말고 더 깊게, 철저하게 검증해 달라는 요청에 사용한다. 분야를 가리지 않고 조사·분석·기획·제작·검토·의사결정의 전문성과 검증 가능성을 높이고 싶을 때 적용한다. Use when th… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/expert-mode.md) |
 | [`lesson-design`](skills/lesson-design/SKILL.md) | 수업설계: 기존 수업의 참여 부족·시간 부족·도구 제약을 고치는 재설계와, 학습자가 실제로 할 수 있게 되는 데까지 이어지는 새 수업·실습·연수 과정 설계를 한다. '아이들이 참여를 안 해', '시간이 늘 모자라', '수업 흐름 고쳐줘', '실습 중심 수업 짜줘', '초보자가 할 … | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/lesson-design.md) |
+| [`pixelcore`](skills/pixelcore/SKILL.md) | 픽셀아트: 빛과 그림자, 깊이감, 움직임이 살아 있는 픽셀아트 장면·포스터·반복 루프(GIF·MP4)·2D 게임·캐릭터 애니메이션·게임 UI를 만든다. 스프라이트 시트 없이 함께 담긴 WebGL2 엔진으로 평면·표면·재질·조명·움직임을 조합하고, 말로만 설명하거나 사진·그림·스케치… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/pixelcore.md) |
 | [`prd`](skills/prd/SKILL.md) | 명세(PRD): 앱·웹서비스 아이디어나 막연한 요청을 한 번에 한 질문씩 인터뷰해 문제·사용자·MVP 범위·사용자 이야기·완료 기준이 있는 명세(PRD.md)로 만든다. Cursor·Claude Code·Codex에 넘길 명세, '제품 요구사항 문서', '기획서를 개발 명세로', … | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/prd.md) |
 | [`questionnaire`](skills/questionnaire/SKILL.md) | 질문지제작: 만족도 조사·수요 조사·사전 설문·사용자 의견 조사 문항을 결정에 필요한 답만 얻도록, 응답 부담이 적고 나중에 집계·분석하기 쉽게 만든다. '설문 문항 만들어줘', '만족도 조사지', '구글폼 질문 짜줘', '사용자 의견 받을 설문' 요청이면 호출어가 없어도 이 스킬… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/questionnaire.md) |
 | [`skill-catalog`](skills/skill-catalog/SKILL.md) | 스킬: '/스킬', '스킬', '스킬 목록', '무슨 스킬 있어?'라고 하면 내 스킬을 분류별로 부르는 말과 한 줄 요약으로 보여줍니다. '/스킬 개발'처럼 분류나 키워드를 붙이면 해당 스킬만 보여줍니다. | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/skill-catalog.md) |

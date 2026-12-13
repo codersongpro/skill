@@ -100,6 +100,7 @@ description: "스킬: '/스킬', '스킬', '스킬 목록', '무슨 스킬 있�
 | 기술조사 | 1차 출처로 기술 선택지 비교 | dev-research |
 | 컴포넌트제작 | 재사용 UI 컴포넌트·단계형 안내 화면 | component-builder |
 | 디자인 | 앱·랜딩 UX/UI와 슬라이드·문서 테마 추천·적용 | ui-ux-design |
+| 픽셀아트 | 조명·움직임이 살아 있는 픽셀아트 장면·루프·2D 게임·캐릭터 | pixelcore |
 | 보안 | API 키·권한·개인정보 위험 점검 | songpro-boan |
 | 에이전트문서·스킬작성 | AGENTS.md·작업 지침·새 스킬 작성 | dev-agent-docs |
 

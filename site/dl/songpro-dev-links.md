@@ -19,6 +19,7 @@
 | 기술조사 | 1차 출처로 기술 선택지 비교 | [dev-research](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-research/SKILL.md) |
 | 컴포넌트제작 | 재사용 UI 컴포넌트·단계형 안내 화면 | [component-builder](https://raw.githubusercontent.com/codersongpro/skill/main/skills/component-builder/SKILL.md) |
 | 디자인 | 앱·랜딩 UX/UI와 슬라이드·문서 테마 추천·적용 | [ui-ux-design](https://raw.githubusercontent.com/codersongpro/skill/main/skills/ui-ux-design/SKILL.md) |
+| 픽셀아트 | 조명·움직임이 살아 있는 픽셀아트 장면·루프·2D 게임·캐릭터 | [pixelcore](https://raw.githubusercontent.com/codersongpro/skill/main/skills/pixelcore/SKILL.md) |
 | 보안 | API 키·권한·개인정보 위험 점검 | [songpro-boan](https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-boan/SKILL.md) |
 | 에이전트문서·스킬작성 | AGENTS.md·작업 지침·새 스킬 작성 | [dev-agent-docs](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-agent-docs/SKILL.md) |
 

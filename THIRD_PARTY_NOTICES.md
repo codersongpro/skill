@@ -15,6 +15,7 @@
 | 이전 `karpathy-guidelines`와 이를 통합한 `dev-build`의 해당 부분 | [forrestchang/andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills) | forrestchang (원 저장소 README에 MIT 표기) | [MIT-andrej-karpathy-skills.txt](licenses/MIT-andrej-karpathy-skills.txt) |
 | `game-anything`의 `references/upstream/` (원본 하위 스킬 36개, 하네스 README, 번들 자산) | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) 커밋 `3113b38` | Copyright (c) 2026 Game-Anything contributors. 번들 자산(Tone.js, inkjs, KayKit 모델 등)은 각 저작권자 | [MIT-game-anything.txt](licenses/MIT-game-anything.txt), 자산별 고지는 `skills/game-anything/references/upstream/THIRD_PARTY_NOTICES.md` |
 | `bro`의 `references/upstream/` (영어 원문 SKILL.md, LICENSE)와 한국어 본문의 지시 | [cursor/plugins](https://github.com/cursor/plugins) `pstack/skills/bro`, 커밋 `c6a1d76` | Copyright (c) 2026 Lauren Tan | [MIT-pstack.txt](licenses/MIT-pstack.txt) |
+| `pixelcore`의 `references/upstream/` (영어 원문 본문, 참고 문서, WebGL2 엔진, 스크립트, 갤러리, LICENSE)와 한국어 본문의 요약 | [xikhar/pixelcore](https://github.com/xikhar/pixelcore) ([codersongpro/pixelcore](https://github.com/codersongpro/pixelcore) 포크), 커밋 `d6ed15e` | Copyright (c) 2026 Shikhar | [MIT-pixelcore.txt](licenses/MIT-pixelcore.txt) |
 
 홈페이지는 [Pretendard Variable](https://github.com/orioncactus/pretendard/tree/v1.3.9) 글꼴을 웹에서 불러옵니다. 글꼴 저작권은 길형진(Copyright (c) 2021, Kil Hyung-jin)에게 있으며 [SIL Open Font License 1.1](https://github.com/orioncactus/pretendard/blob/v1.3.9/LICENSE)이 적용됩니다.
 스킬별 공유 썸네일(`site/og/`)은 저장소에 담은 Pretendard 글꼴(`scripts/fonts/`, 같은 OFL 1.1, 원문 [OFL-Pretendard.txt](scripts/fonts/OFL-Pretendard.txt))로 그립니다.
@@ -31,3 +32,4 @@
   복사본 밖을 가리키는 상대 링크만 같은 커밋의 GitHub 주소로 바꿨고, 그 밖의 내용은 고치지 않았습니다. 한국어 진입 본문(`SKILL.md`)은 송프로가 새로 썼습니다.
 - `bro`는 [cursor/plugins](https://github.com/cursor/plugins) 커밋 `c6a1d76`의 `pstack/skills/bro/SKILL.md`와 `pstack/LICENSE`를 `references/upstream/`에 그대로 담았습니다.
   한국어 본문(`SKILL.md`)은 원문 지시를 옮기고 사용 조건을 덧붙인 수정본입니다. 원문의 `disable-model-invocation`(직접 호출 전용) 설정은 빼고, 설명의 호출 조건으로 대신했습니다.
+- `pixelcore`는 [codersongpro/pixelcore](https://github.com/codersongpro/pixelcore) 커밋 `d6ed15e`의 `skills/pixelcore/` 전체와 `LICENSE`를 `references/upstream/`에 고치지 않고 그대로 담았습니다. 원 저장소는 [xikhar/pixelcore](https://github.com/xikhar/pixelcore)입니다.
