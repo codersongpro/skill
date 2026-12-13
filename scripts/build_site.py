@@ -240,6 +240,8 @@ def main():
     print(f"site/index.html: 스킬 {len(rows)}개, 분류 {len(groups)}개")
     build_docs()
     copy_packs()
+    import build_share  # 스킬별 공유 페이지와 썸네일
+    build_share.build(rows)
 
 
 if __name__ == "__main__":

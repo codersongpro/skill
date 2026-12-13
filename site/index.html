@@ -944,6 +944,8 @@ function renderUsage(skill) {
 }
 
 function skillPageUrl(id) {
+  // 현재 스킬은 썸네일이 있는 공유 페이지(/s/<id>)로, 옛 단계 이름은 본 페이지 주소로
+  if (skillsById.has(id)) return new URL("s/" + encodeURIComponent(id), SITE_URL).href;
   const url = new URL(SITE_URL);
   url.searchParams.set("skill", id);
   url.hash = "skills";

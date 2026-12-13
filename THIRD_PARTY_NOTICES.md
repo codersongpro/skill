@@ -17,6 +17,7 @@
 | `bro`의 `references/upstream/` (영어 원문 SKILL.md, LICENSE)와 한국어 본문의 지시 | [cursor/plugins](https://github.com/cursor/plugins) `pstack/skills/bro`, 커밋 `c6a1d76` | Copyright (c) 2026 Lauren Tan | [MIT-pstack.txt](licenses/MIT-pstack.txt) |
 
 홈페이지는 [Pretendard Variable](https://github.com/orioncactus/pretendard/tree/v1.3.9) 글꼴을 웹에서 불러옵니다. 글꼴 저작권은 길형진(Copyright (c) 2021, Kil Hyung-jin)에게 있으며 [SIL Open Font License 1.1](https://github.com/orioncactus/pretendard/blob/v1.3.9/LICENSE)이 적용됩니다.
+스킬별 공유 썸네일(`site/og/`)은 저장소에 담은 Pretendard 글꼴(`scripts/fonts/`, 같은 OFL 1.1, 원문 [OFL-Pretendard.txt](scripts/fonts/OFL-Pretendard.txt))로 그립니다.
 
 - 보존한 영어 원문은 통합 스킬의 `references/<옛 ID>/references/original-en.md`에서 볼 수 있습니다. 이전 ID로 받을 수 있는 배포본에도 관련 파일과 라이선스가 들어 있습니다.
 - 복원한 보조 문서·예제는 각 스킬의 영어 원문과 일치하는 상위 저장소 커밋에서 가져왔습니다. 해당 스킬에 커밋별 원본과 MIT 라이선스 링크를 기록했습니다.
