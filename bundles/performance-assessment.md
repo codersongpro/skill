@@ -64,6 +64,8 @@ python scripts/assess_tool.py feedback 점수.csv --rubric 채점기준.csv --ou
 
 > 과학 발표의 근거, 설명, 협업을 평가하는 20점짜리 루브릭을 만들고 채점 예시도 넣어줘.
 
+> 동네 요리 동아리 경연 심사표를 만들어줘. 맛·창의성·위생을 공정하게 나누고, 심사위원끼리 점수가 크게 갈린 팀도 찾아줘.
+
 - `lesson-design` — 평가 과제를 수업 활동과 연결할 때
 - `songpro-haksaengbu` — 수행 과정의 관찰 기록을 학생부 초안으로 옮길 때
 

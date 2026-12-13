@@ -117,5 +117,7 @@ python scripts/check_records.py 문장.txt --limit 1500 --words 학교추가금�
 
 > 이 과학 탐구 관찰 메모를 보고 학생별 세특 초안을 500바이트 이내로 써줘.
 
+> 1년 동안 알림장에 남긴 칭찬 메모를 모았어. 학생별 행발 초안으로 써 주고, 학생마다 표현이 겹치지 않게 해줘.
+
 - `performance-assessment` — 루브릭과 수행 기록에서 관찰 근거를 정리할 때
 - `songpro-geomto` — 기재 기준과 과장 표현을 점검할 때

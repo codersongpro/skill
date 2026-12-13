@@ -60,6 +60,8 @@ python scripts/timetable_check.py 시간표.csv --ignore-teacher "담임,협력�
 
 > 첨부한 시간표에서 교사나 특별실이 같은 시간에 중복 배정된 곳과 시수가 부족한 과목을 찾아줘.
 
+> 세 아이 학원 시간표를 넣을게. 데려다줄 차가 한 대뿐인데 같은 시간에 겹치는 곳을 찾아줘.
+
 - `build-work-checklist` — 발견한 시간표 오류를 담당자별 수정 목록으로 넘길 때
 - `calendar-ics-maker` — 확정한 일정만 캘린더 파일로 저장할 때
 

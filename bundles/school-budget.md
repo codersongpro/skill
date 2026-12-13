@@ -59,6 +59,8 @@ python scripts/budget.py 예산.xlsx 집행.xlsx --today 2026-11-20 --deadline 2
 
 > 이 예산·집행표를 비교해 사업별 잔액과 마감 전 월별 집행액을 보여줘.
 
+> 동호회 1년 회비 장부야. 행사별로 얼마 남았는지, 연말까지 매달 얼마씩 쓸 수 있는지 보여줘.
+
 - `songpro-gyehoek` — 예산을 확인한 뒤 집행 계획서를 만들 때
 - `songpro-slide` — 사업별 집행률과 잔액을 보고용 장표로 만들 때
 

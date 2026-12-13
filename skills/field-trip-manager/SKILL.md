@@ -64,5 +64,7 @@ python scripts/fieldtrip.py 신청현황.xlsx --limit 20 --apply-before 3 --repo
 
 > 이 신청표에서 학생별 남은 체험학습 일수와 기한이 지난 보고서를 찾아줘.
 
+> 올해 가족여행으로 쓴 체험학습 날짜를 넣을게. 우리 아이 남은 일수와 겨울방학 전에 며칠 더 쓸 수 있는지 알려줘.
+
 - `songpro-hakbumo` — 보고서 기한이나 남은 일수를 보호자에게 안내할 때
 - `build-work-checklist` — 누락 서류와 후속 출결 확인을 목록으로 정리할 때

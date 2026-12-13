@@ -89,5 +89,7 @@ humanize-rules.md는 epoko77-ai/im-not-ai v2.3.2(MIT License, Copyright (c) 2026
 
 > 이 행사 결과보고서를 핵심 수치를 유지하면서 결재용 개조식으로 바꿔줘.
 
+> 어린이집 선생님께 드릴 감사 편지야. 너무 딱딱하지 않게, AI가 쓴 티 안 나게 다듬어줘.
+
 - `songpro-geomto` — 다듬은 문장의 사실과 근거를 다시 확인할 때
 - `new-hwpx-master` — 완성 문안을 지정된 한글 양식에 넣을 때

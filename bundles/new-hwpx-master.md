@@ -98,6 +98,8 @@ python .../hwpx_tool.py batch 양식.hwpx 명단.csv 출력폴더 edits.json --n
 
 > 첨부한 HWPX 양식의 표 구조와 글꼴을 유지하면서 행사 계획 항목만 채워줘.
 
+> 독서모임 회원 모집 공고를 첨부한 한글 양식에 채워줘. 표와 글꼴은 그대로 두고 내용만.
+
 - `songpro-gyehoek` — 양식에 들어갈 행사 계획을 먼저 작성할 때
 - `songpro-munche` — 채우기 전에 문구를 결재용 문체로 다듬을 때
 

@@ -67,6 +67,8 @@ python scripts/item_analysis.py 채점표.csv --scored               # O/X, 1/0 
 
 > 응답표와 정답표로 정답률과 변별도를 계산해줘. 특정 오답에 응답이 몰린 문항도 찾아줘.
 
+> 회사 송년회 퀴즈 대회 응답표야. 너무 쉬웠던 문제와 정답이 잘못 적힌 것 같은 문제를 찾아줘.
+
 - `performance-assessment` — 문제 문구와 채점 기준을 고칠 때
 - `songpro-seongjeok` — 문항 결과를 학급의 보충 지도 계획으로 이어갈 때
 

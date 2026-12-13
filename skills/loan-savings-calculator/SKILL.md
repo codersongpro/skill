@@ -58,5 +58,7 @@ python scripts/fin_calc.py dsr --income 6000만 --payment 120만 --payment 30만
 
 > 3억 원 30년 대출에서 금리 4.2%와 4.5%의 월 상환액과 총이자를 비교해줘.
 
+> 보너스 1천만 원이 생겼어. 전세대출을 일부 갚을지 적금에 넣을지 이자 차이로 비교해줘.
+
 - `find-spending-leaks` — 상환액을 현재 월 지출에 넣을 수 있을지 확인할 때
 - `decide-purchase` — 금융 비용을 포함해 구입 또는 대여를 비교할 때

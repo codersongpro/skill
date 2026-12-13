@@ -119,6 +119,8 @@ python scripts/spending_tool.py 내역.csv --rules 내분류.csv --months 2026-0
 
 > 최근 석 달 카드 내역에서 중복 구독과 줄이기 쉬운 반복 지출을 찾아줘.
 
+> 배달앱 주문 내역 1년 치야. 어느 요일, 몇 시에 시키는 습관이 돈을 가장 많이 쓰게 하는지 찾아줘.
+
 - `decide-purchase` — 찾은 지출을 유지할지 대체할지 판단할 때
 - `loan-savings-calculator` — 절약액을 매달 저축했을 때의 결과를 계산할 때
 

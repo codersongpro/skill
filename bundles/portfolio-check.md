@@ -69,6 +69,8 @@ python scripts/portfolio.py 보유.csv --target 목표비중.csv --limit-one 15 
 
 > 내 보유 내역을 보고 종목별 집중도를 계산해줘. QQQ와 SPY는 최신 구성종목 자료로 얼마나 겹치는지도 알려줘.
 
+> 부모님 퇴직연금에 든 ETF 다섯 개야. 사실상 같은 종목을 여러 번 사고 있는 건 아닌지 겹침을 보여줘.
+
 - `dividend-calendar` — 확인된 보유량으로 월별 배당 흐름을 볼 때
 - `overseas-stock-tax` — 실제로 매도한 거래와 취득가·환율을 확인할 때
 

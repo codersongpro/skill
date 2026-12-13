@@ -65,5 +65,7 @@ python scripts/seats.py 명렬.csv --groups 6 --mix --balance 수준 --apart 3-7
 
 > 24명을 4인 모둠으로 나누고, 3번과 7번은 다른 모둠에 배정해줘.
 
+> 결혼식 피로연 하객 40명을 8인 테이블에 앉혀줘. 서로 어색한 두 사람은 떨어뜨리고 친척끼리는 같은 테이블로.
+
 - `lesson-design` — 모둠 편성에 맞춰 역할과 활동 순서를 정할 때
 - `performance-assessment` — 모둠 과제의 참여와 기여를 확인할 기준을 만들 때
