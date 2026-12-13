@@ -14,6 +14,9 @@
         "references/templates.md"
       ],
       "example": "매주 제출 명단을 스프레드시트에 옮겨 적는데, 손이 덜 가는 방법을 비교해줘.",
+      "examples": [
+        "매주 제출 명단을 스프레드시트에 옮겨 적는데, 손이 덜 가는 방법을 비교해줘."
+      ],
       "related": [
         {
           "id": "build-work-checklist",
@@ -45,6 +48,9 @@
         "references/upstream/SKILL.md"
       ],
       "example": "방금 설명 너무 어려워. 쉽게 말해줘.",
+      "examples": [
+        "방금 설명 너무 어려워. 쉽게 말해줘."
+      ],
       "related": [
         {
           "id": "songpro-munche",
@@ -74,6 +80,9 @@
         "references/templates.md"
       ],
       "example": "이 공문을 읽고 우리 학교가 할 일과 담당자, 제출물, 기한을 표로 정리해줘.",
+      "examples": [
+        "이 공문을 읽고 우리 학교가 할 일과 담당자, 제출물, 기한을 표로 정리해줘."
+      ],
       "related": [
         {
           "id": "summarize-meeting-decisions",
@@ -98,6 +107,9 @@
         "scripts/make_ics.py"
       ],
       "example": "첨부한 학원 시간표를 아이폰 캘린더에 넣을 수 있는 파일로 만들어줘. 매주 같은 수업은 반복 일정으로 등록되게 해줘.",
+      "examples": [
+        "첨부한 학원 시간표를 아이폰 캘린더에 넣을 수 있는 파일로 만들어줘. 매주 같은 수업은 반복 일정으로 등록되게 해줘."
+      ],
       "related": [
         {
           "id": "coordinate-family-schedule",
@@ -122,6 +134,9 @@
         "references/templates.md"
       ],
       "example": "수업 사례가 담긴 연수 메모를 30분 분량 대본과 Canva 발표 자료로 만들어줘.",
+      "examples": [
+        "수업 사례가 담긴 연수 메모를 30분 분량 대본과 Canva 발표 자료로 만들어줘."
+      ],
       "related": [
         {
           "id": "ui-ux-design",
@@ -147,6 +162,9 @@
         "references/templates.md"
       ],
       "example": "평일 저녁 1시간씩만 쓸 수 있어. 온라인 강의와 스터디 중 하나를 골라줘.",
+      "examples": [
+        "평일 저녁 1시간씩만 쓸 수 있어. 온라인 강의와 스터디 중 하나를 골라줘."
+      ],
       "related": [
         {
           "id": "expert-mode",
@@ -172,6 +190,9 @@
         "references/templates.md"
       ],
       "example": "동료가 주말 근무를 대신해 달래. 어렵다는 뜻을 친절하고 짧게 답장해줘.",
+      "examples": [
+        "동료가 주말 근무를 대신해 달래. 어렵다는 뜻을 친절하고 짧게 답장해줘."
+      ],
       "related": [
         {
           "id": "coordinate-family-schedule",
@@ -198,6 +219,9 @@
         "references/templates.md"
       ],
       "example": "폼마다 다른 오류 표시를 공통 컴포넌트로 만들고 키보드 동작도 확인해줘.",
+      "examples": [
+        "폼마다 다른 오류 표시를 공통 컴포넌트로 만들고 키보드 동작도 확인해줘."
+      ],
       "related": [
         {
           "id": "ui-ux-design",
@@ -223,6 +247,9 @@
         "references/templates.md"
       ],
       "example": "두부, 달걀, 애호박이 남았어. 이 재료부터 써서 사흘 치 저녁 메뉴를 짜줘.",
+      "examples": [
+        "두부, 달걀, 애호박이 남았어. 이 재료부터 써서 사흘 치 저녁 메뉴를 짜줘."
+      ],
       "related": [
         {
           "id": "decide-purchase",
@@ -248,6 +275,9 @@
         "references/templates.md"
       ],
       "example": "화요일 병원 예약과 학원 시간이 겹쳐. 가족끼리 누가 데려다주고 데리러 갈지 정리해줘.",
+      "examples": [
+        "화요일 병원 예약과 학원 시간이 겹쳐. 가족끼리 누가 데려다주고 데리러 갈지 정리해줘."
+      ],
       "related": [
         {
           "id": "calendar-ics-maker",
@@ -278,6 +308,9 @@
         "references/four-way-example.md"
       ],
       "example": "이 앱 소개를 읽고 주장, 판단에 깔린 가정, 사실관계, 내가 이해한 개념을 각각 반박해줘.",
+      "examples": [
+        "이 앱 소개를 읽고 주장, 판단에 깔린 가정, 사실관계, 내가 이해한 개념을 각각 반박해줘."
+      ],
       "related": [
         {
           "id": "songpro-geomto",
@@ -303,6 +336,9 @@
         "scripts/dca.py"
       ],
       "example": "이 월간 가격 CSV로 월 30만 원씩 투자했을 때 시작 시점별 수익률을 비교해줘.",
+      "examples": [
+        "이 월간 가격 CSV로 월 30만 원씩 투자했을 때 시작 시점별 수익률을 비교해줘."
+      ],
       "related": [
         {
           "id": "portfolio-check",
@@ -332,6 +368,9 @@
         "references/templates.md"
       ],
       "example": "주말에만 쓸 카메라야. 배송비까지 포함해 사는 비용과 빌리는 비용을 비교하고 어느 쪽이 나은지 알려줘.",
+      "examples": [
+        "주말에만 쓸 카메라야. 배송비까지 포함해 사는 비용과 빌리는 비용을 비교하고 어느 쪽이 나은지 알려줘."
+      ],
       "related": [
         {
           "id": "loan-savings-calculator",
@@ -365,6 +404,9 @@
         "references/sp-writing-skills/scripts/render-graphs.js"
       ],
       "example": "이 저장소의 테스트와 빌드 명령을 확인해서 작업 규칙을 AGENTS.md에 정리해줘.",
+      "examples": [
+        "이 저장소의 테스트와 빌드 명령을 확인해서 작업 규칙을 AGENTS.md에 정리해줘."
+      ],
       "related": [
         {
           "id": "dev-research",
@@ -420,6 +462,9 @@
         "references/sp-using-git-worktrees/references/original-en.md"
       ],
       "example": "이 계획대로 빈 검색 결과를 표시하는 기능을 구현하고 회귀 테스트를 돌려줘.",
+      "examples": [
+        "이 계획대로 빈 검색 결과를 표시하는 기능을 구현하고 회귀 테스트를 돌려줘."
+      ],
       "related": [
         {
           "id": "dev-debug",
@@ -453,6 +498,9 @@
         "references/sp-systematic-debugging/references/root-cause-tracing.md"
       ],
       "example": "검색을 지운 뒤 목록이 비어 있어. 재현 조건부터 찾아 고치고 테스트해줘.",
+      "examples": [
+        "검색을 지운 뒤 목록이 비어 있어. 재현 조건부터 찾아 고치고 테스트해줘."
+      ],
       "related": [
         {
           "id": "dev-build",
@@ -503,6 +551,9 @@
         "references/sp-using-superpowers/references/pi-tools.md"
       ],
       "example": "학급 알림 앱 아이디어와 이슈가 뒤섞여 있어. 지금 무엇부터 할지 정리해줘.",
+      "examples": [
+        "학급 알림 앱 아이디어와 이슈가 뒤섞여 있어. 지금 무엇부터 할지 정리해줘."
+      ],
       "related": [
         {
           "id": "dev-shape",
@@ -543,6 +594,9 @@
         "references/sp-writing-plans/references/original-en.md"
       ],
       "example": "승인한 명세를 기준으로 이 저장소의 변경 위치와 테스트 순서를 정리해줘.",
+      "examples": [
+        "승인한 명세를 기준으로 이 저장소의 변경 위치와 테스트 순서를 정리해줘."
+      ],
       "related": [
         {
           "id": "dev-research",
@@ -570,6 +624,9 @@
         "references/setup-and-mobile.md"
       ],
       "example": "클로드코드 사용량이 거의 끝났어. 릴레이 넘겨 Codex. 나중에 스마트폰에서도 같은 브랜치로 계속할 수 있게 저장해줘.",
+      "examples": [
+        "클로드코드 사용량이 거의 끝났어. 릴레이 넘겨 Codex. 나중에 스마트폰에서도 같은 브랜치로 계속할 수 있게 저장해줘."
+      ],
       "related": [
         {
           "id": "dev-build",
@@ -598,6 +655,9 @@
         "references/original-en.md"
       ],
       "example": "이 앱에서 데이터를 로컬에 저장하는 방법 두 가지를 골라줘. 공식 문서를 보고 지원 브라우저와 제약을 비교해줘.",
+      "examples": [
+        "이 앱에서 데이터를 로컬에 저장하는 방법 두 가지를 골라줘. 공식 문서를 보고 지원 브라우저와 제약을 비교해줘."
+      ],
       "related": [
         {
           "id": "dev-plan",
@@ -633,6 +693,9 @@
         "references/sp-verification-before-completion/references/original-en.md"
       ],
       "example": "이 PR이 요청대로 동작하는지 검토해줘. 문제가 생길 수 있는 경우와 판단 근거도 알려줘.",
+      "examples": [
+        "이 PR이 요청대로 동작하는지 검토해줘. 문제가 생길 수 있는 경우와 판단 근거도 알려줘."
+      ],
       "related": [
         {
           "id": "songpro-boan",
@@ -678,6 +741,9 @@
         "references/sp-brainstorming/references/spec-document-reviewer-prompt.md"
       ],
       "example": "급식 메뉴 앱을 만들고 싶어. 누가 쓸지, 어떤 기능이 꼭 필요할지 질문하면서 좁혀줘.",
+      "examples": [
+        "급식 메뉴 앱을 만들고 싶어. 누가 쓸지, 어떤 기능이 꼭 필요할지 질문하면서 좁혀줘."
+      ],
       "related": [
         {
           "id": "songpro-idea",
@@ -709,6 +775,9 @@
         "references/sp-finishing-a-development-branch/references/original-en.md"
       ],
       "example": "검토를 마친 변경의 테스트 상태와 배포 시 주의점을 정리해 PR 설명 초안을 써줘.",
+      "examples": [
+        "검토를 마친 변경의 테스트 상태와 배포 시 주의점을 정리해 PR 설명 초안을 써줘."
+      ],
       "related": [
         {
           "id": "dev-review",
@@ -733,6 +802,9 @@
         "scripts/dividend.py"
       ],
       "example": "이 보유 내역을 바탕으로 예상 배당금과 지급일을 월별로 정리해줘. 출처를 확인하지 못한 금액은 표시해줘.",
+      "examples": [
+        "이 보유 내역을 바탕으로 예상 배당금과 지급일을 월별로 정리해줘. 출처를 확인하지 못한 금액은 표시해줘."
+      ],
       "related": [
         {
           "id": "portfolio-check",
@@ -761,6 +833,9 @@
         "references/evidence-check.md"
       ],
       "example": "세탁기 두 모델을 주 4회씩 5년 쓸 때 드는 비용을 계산하고, 계산에 쓴 값이 공식 자료와 맞는지 확인해줘.",
+      "examples": [
+        "세탁기 두 모델을 주 4회씩 5년 쓸 때 드는 비용을 계산하고, 계산에 쓴 값이 공식 자료와 맞는지 확인해줘."
+      ],
       "related": [
         {
           "id": "decide-purchase",
@@ -786,6 +861,9 @@
         "scripts/fieldtrip.py"
       ],
       "example": "이 신청표에서 학생별 남은 체험학습 일수와 기한이 지난 보고서를 찾아줘.",
+      "examples": [
+        "이 신청표에서 학생별 남은 체험학습 일수와 기한이 지난 보고서를 찾아줘."
+      ],
       "related": [
         {
           "id": "songpro-hakbumo",
@@ -809,6 +887,9 @@
         "scripts/organize_files.py"
       ],
       "example": "이 사진 폴더를 날짜별로 나눌 계획과 중복 후보만 먼저 보여줘.",
+      "examples": [
+        "이 사진 폴더를 날짜별로 나눌 계획과 중복 후보만 먼저 보여줘."
+      ],
       "related": [
         {
           "id": "automation-advisor",
@@ -832,6 +913,9 @@
         "scripts/fs_tool.py"
       ],
       "example": "첨부한 3년치 재무제표로 매출 성장률, 영업이익률, 잉여현금흐름을 계산해줘.",
+      "examples": [
+        "첨부한 3년치 재무제표로 매출 성장률, 영업이익률, 잉여현금흐름을 계산해줘."
+      ],
       "related": [
         {
           "id": "songpro-tuja",
@@ -860,6 +944,9 @@
         "scripts/spending_tool.py"
       ],
       "example": "최근 석 달 카드 내역에서 중복 구독과 줄이기 쉬운 반복 지출을 찾아줘.",
+      "examples": [
+        "최근 석 달 카드 내역에서 중복 구독과 줄이기 쉬운 반복 지출을 찾아줘."
+      ],
       "related": [
         {
           "id": "decide-purchase",
@@ -885,6 +972,9 @@
         "scripts/form_tool.py"
       ],
       "example": "응답 CSV와 참가 명단을 대조해 중복 응답을 정리하고 미응답자 표를 만들어줘.",
+      "examples": [
+        "응답 CSV와 참가 명단을 대조해 중복 응답을 정리하고 미응답자 표를 만들어줘."
+      ],
       "related": [
         {
           "id": "questionnaire",
@@ -1422,8 +1512,16 @@
         "references/upstream/harness/skills/game-anything/references/product-rules.md",
         "references/upstream/harness/skills/game-anything/references/working-rules.md"
       ],
-      "example": "다음 달 일본 여행 전에 식당·편의점에서 쓰는 일본어를 퇴근 후 10분씩 익히는 게임으로 만들어줘. 맞게 주문하면 그 메뉴가 나오고 틀리면 엉뚱한 음식이 나오게, 휴대폰에서 할 거야.",
+      "example": "초등 3학년 아이가 한 주 용돈 1만 원을 간식·저축·나눔으로 나눠 쓰면, 고른 만큼 저금통 마을이 자라는 게임으로 만들어줘. 집에서 태블릿으로 10분씩 할 거야.",
+      "examples": [
+        "초등 3학년 아이가 한 주 용돈 1만 원을 간식·저축·나눔으로 나눠 쓰면, 고른 만큼 저금통 마을이 자라는 게임으로 만들어줘. 집에서 태블릿으로 10분씩 할 거야.",
+        "다음 달 일본 여행 전에 식당·편의점에서 쓰는 일본어를 퇴근 후 10분씩 익히는 게임으로 만들어줘. 맞게 주문하면 그 메뉴가 나오고 틀리면 엉뚱한 음식이 나오게, 휴대폰에서 할 거야."
+      ],
       "related": [
+        {
+          "id": "find-spending-leaks",
+          "reason": "실제 우리 집 지출에서 용돈 게임 규칙에 쓸 항목과 금액을 뽑을 때"
+        },
         {
           "id": "plan-trip",
           "reason": "여행 일정과 들를 곳에 맞춰 게임에 넣을 장면을 고를 때"
@@ -1447,6 +1545,9 @@
         "scripts/insurance.py"
       ],
       "example": "가족 보험 요약표에서 겹치는 보장과 월 보험료를 정리해줘.",
+      "examples": [
+        "가족 보험 요약표에서 겹치는 보장과 월 보험료를 정리해줘."
+      ],
       "related": [
         {
           "id": "find-spending-leaks",
@@ -1471,6 +1572,9 @@
         "scripts/item_analysis.py"
       ],
       "example": "응답표와 정답표로 정답률과 변별도를 계산해줘. 특정 오답에 응답이 몰린 문항도 찾아줘.",
+      "examples": [
+        "응답표와 정답표로 정답률과 변별도를 계산해줘. 특정 오답에 응답이 몰린 문항도 찾아줘."
+      ],
       "related": [
         {
           "id": "performance-assessment",
@@ -1504,6 +1608,9 @@
         "references/redesign-lesson/references/templates.md"
       ],
       "example": "40분 토론 수업에서 모둠마다 몇 명만 발표해. 모든 학생에게 말할 기회가 돌아가도록 수업을 다시 짜줘.",
+      "examples": [
+        "40분 토론 수업에서 모둠마다 몇 명만 발표해. 모든 학생에게 말할 기회가 돌아가도록 수업을 다시 짜줘."
+      ],
       "related": [
         {
           "id": "transform-learning-material",
@@ -1527,6 +1634,9 @@
         "scripts/fin_calc.py"
       ],
       "example": "3억 원 30년 대출에서 금리 4.2%와 4.5%의 월 상환액과 총이자를 비교해줘.",
+      "examples": [
+        "3억 원 30년 대출에서 금리 4.2%와 4.5%의 월 상환액과 총이자를 비교해줘."
+      ],
       "related": [
         {
           "id": "find-spending-leaks",
@@ -1551,6 +1661,9 @@
         "scripts/hwpx_tool.py"
       ],
       "example": "첨부한 HWPX 양식의 표 구조와 글꼴을 유지하면서 행사 계획 항목만 채워줘.",
+      "examples": [
+        "첨부한 HWPX 양식의 표 구조와 글꼴을 유지하면서 행사 계획 항목만 채워줘."
+      ],
       "related": [
         {
           "id": "songpro-gyehoek",
@@ -1576,6 +1689,9 @@
         "scripts/fx_tax.py"
       ],
       "example": "첨부한 해외주식 거래내역으로 매수 내역과 환율을 대조하고 해당 연도 양도세를 추정해줘.",
+      "examples": [
+        "첨부한 해외주식 거래내역으로 매수 내역과 환율을 대조하고 해당 연도 양도세를 추정해줘."
+      ],
       "related": [
         {
           "id": "portfolio-check",
@@ -1606,6 +1722,9 @@
         "scripts/assess_tool.py"
       ],
       "example": "과학 발표의 근거, 설명, 협업을 평가하는 20점짜리 루브릭을 만들고 채점 예시도 넣어줘.",
+      "examples": [
+        "과학 발표의 근거, 설명, 협업을 평가하는 20점짜리 루브릭을 만들고 채점 예시도 넣어줘."
+      ],
       "related": [
         {
           "id": "lesson-design",
@@ -1641,6 +1760,9 @@
         "scripts/trip_check.py"
       ],
       "example": "초등학생과 부산으로 1박 2일 여행을 가. 60만 원 안에서 일정을 짜고 비 오는 날 갈 곳도 골라줘.",
+      "examples": [
+        "초등학생과 부산으로 1박 2일 여행을 가. 60만 원 안에서 일정을 짜고 비 오는 날 갈 곳도 골라줘."
+      ],
       "related": [
         {
           "id": "calendar-ics-maker",
@@ -1672,6 +1794,9 @@
         "scripts/portfolio.py"
       ],
       "example": "내 보유 내역을 보고 종목별 집중도를 계산해줘. QQQ와 SPY는 최신 구성종목 자료로 얼마나 겹치는지도 알려줘.",
+      "examples": [
+        "내 보유 내역을 보고 종목별 집중도를 계산해줘. QQQ와 SPY는 최신 구성종목 자료로 얼마나 겹치는지도 알려줘."
+      ],
       "related": [
         {
           "id": "dividend-calendar",
@@ -1698,6 +1823,9 @@
         "references/templates.md"
       ],
       "example": "합의한 앱 기능을 사용자 스토리, 예외 상황, 완료 기준이 들어간 명세로 정리해줘.",
+      "examples": [
+        "합의한 앱 기능을 사용자 스토리, 예외 상황, 완료 기준이 들어간 명세로 정리해줘."
+      ],
       "related": [
         {
           "id": "dev-shape",
@@ -1723,6 +1851,9 @@
         "references/templates.md"
       ],
       "example": "태블릿 상태와 구성품을 적어 뒀어. 중고로 얼마에 올리면 좋을지 가격대를 알려주고 판매 글도 써줘.",
+      "examples": [
+        "태블릿 상태와 구성품을 적어 뒀어. 중고로 얼마에 올리면 좋을지 가격대를 알려주고 판매 글도 써줘."
+      ],
       "related": [
         {
           "id": "file-organizer",
@@ -1748,6 +1879,9 @@
         "references/dev-to-questionnaire/references/original-en.md"
       ],
       "example": "학부모 공개수업에서 좋았던 점과 다음에 바꿀 점을 알 수 있게 만족도 설문 문항 다섯 개를 만들어줘.",
+      "examples": [
+        "학부모 공개수업에서 좋았던 점과 다음에 바꿀 점을 알 수 있게 만족도 설문 문항 다섯 개를 만들어줘."
+      ],
       "related": [
         {
           "id": "form-response-organizer",
@@ -1774,6 +1908,9 @@
         "scripts/budget.py"
       ],
       "example": "이 예산·집행표를 비교해 사업별 잔액과 마감 전 월별 집행액을 보여줘.",
+      "examples": [
+        "이 예산·집행표를 비교해 사업별 잔액과 마감 전 월별 집행액을 보여줘."
+      ],
       "related": [
         {
           "id": "songpro-gyehoek",
@@ -1799,6 +1936,9 @@
         "scripts/seats.py"
       ],
       "example": "24명을 4인 모둠으로 나누고, 3번과 7번은 다른 모둠에 배정해줘.",
+      "examples": [
+        "24명을 4인 모둠으로 나누고, 3번과 7번은 다른 모둠에 배정해줘."
+      ],
       "related": [
         {
           "id": "lesson-design",
@@ -1822,6 +1962,9 @@
         "references/templates.md"
       ],
       "example": "학교 업무와 생활에 쓸 수 있는 스킬을 분야별로 보여줘.",
+      "examples": [
+        "학교 업무와 생활에 쓸 수 있는 스킬을 분야별로 보여줘."
+      ],
       "related": [
         {
           "id": "dev-flow",
@@ -1845,6 +1988,9 @@
         "references/templates.md"
       ],
       "example": "이 신청 폼 코드에서 API 키 노출과 불필요한 개인정보 수집이 있는지 점검해줘.",
+      "examples": [
+        "이 신청 폼 코드에서 API 키 노출과 불필요한 개인정보 수집이 있는지 점검해줘."
+      ],
       "related": [
         {
           "id": "dev-review",
@@ -1868,6 +2014,9 @@
         "references/templates.md"
       ],
       "example": "이 안내문의 행사 날짜, 장소, 신청 방법이 원본 공문과 맞는지 확인해줘.",
+      "examples": [
+        "이 안내문의 행사 날짜, 장소, 신청 방법이 원본 공문과 맞는지 확인해줘."
+      ],
       "related": [
         {
           "id": "songpro-munche",
@@ -1895,6 +2044,9 @@
         "references/templates.md"
       ],
       "example": "예산 40만 원으로 학급 독서 행사 결재용 계획서를 써줘.",
+      "examples": [
+        "예산 40만 원으로 학급 독서 행사 결재용 계획서를 써줘."
+      ],
       "related": [
         {
           "id": "school-budget",
@@ -1922,6 +2074,9 @@
         "references/templates.md"
       ],
       "example": "금요일 현장체험학습에 물과 모자를 챙겨 오라는 문자를 짧게 써줘.",
+      "examples": [
+        "금요일 현장체험학습에 물과 모자를 챙겨 오라는 문자를 짧게 써줘."
+      ],
       "related": [
         {
           "id": "songpro-gyehoek",
@@ -1952,6 +2107,9 @@
         "scripts/count_neis_bytes.py"
       ],
       "example": "이 과학 탐구 관찰 메모를 보고 학생별 세특 초안을 500바이트 이내로 써줘.",
+      "examples": [
+        "이 과학 탐구 관찰 메모를 보고 학생별 세특 초안을 500바이트 이내로 써줘."
+      ],
       "related": [
         {
           "id": "performance-assessment",
@@ -1975,6 +2133,9 @@
         "references/templates.md"
       ],
       "example": "학부모가 상담 시간을 예약하는 앱을 구상 중이야. 실제로 쓸 사람이 있을지, 처음에 어떤 기능이 꼭 필요한지 봐줘.",
+      "examples": [
+        "학부모가 상담 시간을 예약하는 앱을 구상 중이야. 실제로 쓸 사람이 있을지, 처음에 어떤 기능이 꼭 필요한지 봐줘."
+      ],
       "related": [
         {
           "id": "critique",
@@ -1998,6 +2159,9 @@
         "references/templates.md"
       ],
       "example": "과학고와 일반고를 고민하는 학생의 선택 기준과 상담 질문을 정리해줘.",
+      "examples": [
+        "과학고와 일반고를 고민하는 학생의 선택 기준과 상담 질문을 정리해줘."
+      ],
       "related": [
         {
           "id": "songpro-jinro",
@@ -2021,6 +2185,9 @@
         "references/templates.md"
       ],
       "example": "그림 그리기와 과학을 좋아하는 6학년 학생이 해 볼 만한 진로 탐색 활동을 세 가지 추천해줘.",
+      "examples": [
+        "그림 그리기와 과학을 좋아하는 6학년 학생이 해 볼 만한 진로 탐색 활동을 세 가지 추천해줘."
+      ],
       "related": [
         {
           "id": "questionnaire",
@@ -2063,6 +2230,9 @@
         "scripts/check_page.js"
       ],
       "example": "독서기록 앱을 소개하는 랜딩페이지를 만들어줘. 앱의 기능과 실제로 쓰는 장면을 보여 주고 시작 버튼도 넣어줘.",
+      "examples": [
+        "독서기록 앱을 소개하는 랜딩페이지를 만들어줘. 앱의 기능과 실제로 쓰는 장면을 보여 주고 시작 버튼도 넣어줘."
+      ],
       "related": [
         {
           "id": "ui-ux-design",
@@ -2086,6 +2256,9 @@
         "references/templates.md"
       ],
       "example": "이 대화에서 목표, 결정한 내용, 남은 질문을 추려서 새 채팅에 붙여넣을 프롬프트로 정리해줘.",
+      "examples": [
+        "이 대화에서 목표, 결정한 내용, 남은 질문을 추려서 새 채팅에 붙여넣을 프롬프트로 정리해줘."
+      ],
       "related": [
         {
           "id": "summarize-meeting-decisions",
@@ -2113,6 +2286,9 @@
         "references/humanize-rules.md"
       ],
       "example": "이 행사 결과보고서를 핵심 수치를 유지하면서 결재용 개조식으로 바꿔줘.",
+      "examples": [
+        "이 행사 결과보고서를 핵심 수치를 유지하면서 결재용 개조식으로 바꿔줘."
+      ],
       "related": [
         {
           "id": "songpro-geomto",
@@ -2136,6 +2312,9 @@
         "references/templates.md"
       ],
       "example": "공모전, 교재 마감, 다음 달 연수가 겹쳤어. 우선순위와 마일스톤을 정리해줘.",
+      "examples": [
+        "공모전, 교재 마감, 다음 달 연수가 겹쳤어. 우선순위와 마일스톤을 정리해줘."
+      ],
       "related": [
         {
           "id": "build-work-checklist",
@@ -2163,6 +2342,9 @@
         "references/templates.md"
       ],
       "example": "수업 중 자리를 자주 뜨는 학생과 학부모를 만날 예정이야. 상담에서 물어볼 질문과 함께 정할 약속을 준비해줘.",
+      "examples": [
+        "수업 중 자리를 자주 뜨는 학생과 학부모를 만날 예정이야. 상담에서 물어볼 질문과 함께 정할 약속을 준비해줘."
+      ],
       "related": [
         {
           "id": "songpro-hakbumo",
@@ -2188,6 +2370,9 @@
         "scripts/grade_tool.py"
       ],
       "example": "이 성적표에서 반 전체가 어려워한 영역을 찾아 2주 보충 계획을 짜줘.",
+      "examples": [
+        "이 성적표에서 반 전체가 어려워한 영역을 찾아 2주 보충 계획을 짜줘."
+      ],
       "related": [
         {
           "id": "item-analysis",
@@ -2211,6 +2396,9 @@
         "references/templates.md"
       ],
       "example": "이 연수 원고를 발표 자료 5장으로 만들어줘. 한 장에는 핵심 메시지 하나만 담아줘.",
+      "examples": [
+        "이 연수 원고를 발표 자료 5장으로 만들어줘. 한 장에는 핵심 메시지 하나만 담아줘."
+      ],
       "related": [
         {
           "id": "ui-ux-design",
@@ -2234,6 +2422,9 @@
         "references/templates.md"
       ],
       "example": "이 회사의 돈 버는 구조와 경쟁 우위를 공시 근거로 분석해줘.",
+      "examples": [
+        "이 회사의 돈 버는 구조와 경쟁 우위를 공시 근거로 분석해줘."
+      ],
       "related": [
         {
           "id": "financial-statement-analyzer",
@@ -2259,6 +2450,9 @@
         "references/templates.md"
       ],
       "example": "이 회의 메모에서 확정한 일과 미결 사항을 나누고 담당자와 기한을 표시해줘.",
+      "examples": [
+        "이 회의 메모에서 확정한 일과 미결 사항을 나누고 담당자와 기한을 표시해줘."
+      ],
       "related": [
         {
           "id": "build-work-checklist",
@@ -2284,6 +2478,9 @@
         "scripts/timetable_check.py"
       ],
       "example": "첨부한 시간표에서 교사나 특별실이 같은 시간에 중복 배정된 곳과 시수가 부족한 과목을 찾아줘.",
+      "examples": [
+        "첨부한 시간표에서 교사나 특별실이 같은 시간에 중복 배정된 곳과 시수가 부족한 과목을 찾아줘."
+      ],
       "related": [
         {
           "id": "build-work-checklist",
@@ -2309,6 +2506,9 @@
         "references/templates.md"
       ],
       "example": "이 기사로 초등 5학년 활동지와 확인 퀴즈 네 문항을 만들어줘.",
+      "examples": [
+        "이 기사로 초등 5학년 활동지와 확인 퀴즈 네 문항을 만들어줘."
+      ],
       "related": [
         {
           "id": "lesson-design",
@@ -2333,6 +2533,9 @@
         "scripts/settle.py"
       ],
       "example": "넷이 여행을 갔어. 숙소는 넷이 함께 썼고 택시는 두 명만 탔어. 누가 누구에게 얼마를 보내야 하는지 표로 정리해줘.",
+      "examples": [
+        "넷이 여행을 갔어. 숙소는 넷이 함께 썼고 택시는 두 명만 탔어. 누가 누구에게 얼마를 보내야 하는지 표로 정리해줘."
+      ],
       "related": [
         {
           "id": "plan-trip",
@@ -2365,6 +2568,9 @@
         "references/themes.md"
       ],
       "example": "모바일 가입 흐름을 단순하게 정리하고 화면 테마를 골라 적용해줘.",
+      "examples": [
+        "모바일 가입 흐름을 단순하게 정리하고 화면 테마를 골라 적용해줘."
+      ],
       "related": [
         {
           "id": "component-builder",
@@ -2389,6 +2595,9 @@
         "scripts/yearend.py"
       ],
       "example": "총급여, 원천징수액, 공제 항목을 정리한 표로 올해 환급액을 추정해줘. IRP에 추가 납입할 때도 비교해줘.",
+      "examples": [
+        "총급여, 원천징수액, 공제 항목을 정리한 표로 올해 환급액을 추정해줘. IRP에 추가 납입할 때도 비교해줘."
+      ],
       "related": [
         {
           "id": "expert-mode",

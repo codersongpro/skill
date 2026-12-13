@@ -91,13 +91,16 @@ def aliases(meta):
 def usage_details(source, active_names):
     """Read the short example and related skills from the skill's usage section."""
     _, heading, section = source.read_text(encoding="utf-8").partition("\n## 사용 예시와 연결 스킬\n")
-    lines = re.split(r"^#{1,2} ", section, maxsplit=1, flags=re.M)[0].strip().splitlines()
-    if not heading or not lines or not lines[0].startswith("> ") or not lines[0][2:].strip():
+    lines = list(filter(str.strip, re.split(r"^#{1,2} ", section, maxsplit=1, flags=re.M)[0].strip().splitlines()))
+    examples = []
+    while lines and lines[0].startswith("> "):  # 인용문 하나가 예시 하나 (여러 개 가능)
+        examples.append(lines.pop(0)[2:].strip())
+    if not heading or not examples or not all(examples):
         raise ValueError(f"{source}: '사용 예시와 연결 스킬' 아래에 인용문 예시가 필요합니다.")
 
     related = []
     seen = {source.parent.name}
-    for line in filter(str.strip, lines[1:]):
+    for line in lines:
         match = re.fullmatch(r"- `([a-z0-9-]+)` — (\S.*)", line)
         if not match or match[1] not in active_names or match[1] in seen:
             raise ValueError(f"{source}: 잘못된 연결 스킬 항목: {line}")
@@ -105,7 +108,7 @@ def usage_details(source, active_names):
         seen.add(match[1])
     if not related:
         raise ValueError(f"{source}: 연결할 스킬과 사용 상황을 하나 이상 적어 주세요.")
-    return {"example": lines[0][2:], "related": related}
+    return {"example": examples[0], "examples": examples, "related": related}
 
 
 def write_zip_entry(archive, name, data, executable=False):

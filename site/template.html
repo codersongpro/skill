@@ -925,11 +925,14 @@ function renderChips() {
 function renderUsage(skill) {
   const usage = el("details", "refs skill-usage");
   usage.open = Boolean(sharedSkill);
-  const copy = el("button", "example-copy");
-  copy.innerHTML = '<span><svg width="14" height="14" aria-hidden="true"><use href="#i-copy"/></svg>복사</span>';
-  copy.type = "button";
-  copy.setAttribute("aria-label", skill.call + " 예시 복사");
-  copy.addEventListener("click", () => copyExample(skill.id, skill.example));
+  const examples = (skill.examples || [skill.example]).flatMap((text, i, all) => {
+    const copy = el("button", "example-copy");
+    copy.innerHTML = '<span><svg width="14" height="14" aria-hidden="true"><use href="#i-copy"/></svg>복사</span>';
+    copy.type = "button";
+    copy.setAttribute("aria-label", skill.call + (all.length > 1 ? " 예시 " + (i + 1) : " 예시") + " 복사");
+    copy.addEventListener("click", () => copyExample(skill.id, text));
+    return [el("blockquote", null, text), copy];
+  });
   const related = el("ul");
   for (const item of skill.related) {
     const row = el("li");
@@ -939,7 +942,7 @@ function renderUsage(skill) {
     related.appendChild(row);
   }
   usage.append(el("summary", null, "예시와 관련 스킬"),
-    el("blockquote", null, skill.example), copy, related);
+    ...examples, related);
   return usage;
 }
 
