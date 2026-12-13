@@ -4,6 +4,7 @@
 스킬마다 og 메타 태그가 든 작은 정적 페이지를 두고 본 페이지(?skill=<id>#skills)로 넘긴다.
 글꼴: scripts/fonts/ 의 Pretendard (SIL OFL 1.1, OFL-Pretendard.txt).
 """
+import hashlib
 import html
 import shutil
 from pathlib import Path
@@ -83,6 +84,46 @@ def thumbnail(row, path):
     img.save(path, "JPEG", quality=88, optimize=True)
 
 
+def cover(rows, path):
+    """사이트 대표 썸네일(site/og.jpg). 분류와 스킬 수는 빌드할 때 카탈로그에서 센다."""
+    img = Image.new("RGB", (W, H), BG)
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle((PAD, 70, PAD + 52, 122), radius=12, fill=PANEL)
+    d.text((PAD + 26, 96), "S", font=font("ExtraBold", 34), fill=YELLOW, anchor="mm")
+    d.text((PAD + 70, 96), "송프로 스킬", font=font("SemiBold", 28), fill=WHITE, anchor="lm")
+    count = f"스킬 {len(rows)}개"
+    nf = font("ExtraBold", 26)
+    nw = d.textlength(count, font=nf)
+    d.rounded_rectangle((W - PAD - nw - 44, 72, W - PAD, 120), radius=24, fill=YELLOW)
+    d.text((W - PAD - nw / 2 - 22, 96), count, font=nf, fill=BG, anchor="mm")
+    # 제목: 사이트 첫 화면과 같은 문구
+    hf = font("ExtraBold", 84)
+    hl = "학교와 일상"
+    hw = d.textlength(hl, font=hf)
+    d.rectangle((PAD, 168 + 84 * 0.78, PAD + hw, 168 + 84 * 1.0), fill=OLIVE)
+    d.text((PAD, 168), hl + "에서", font=hf, fill=WHITE)
+    d.text((PAD, 268), "쓰는 AI 스킬", font=hf, fill=WHITE)
+    d.text((PAD, 392), "학생부 문장부터 여행 계획까지, 평소 쓰는 AI에 붙여넣어 바로 씁니다", font=font("SemiBold", 30), fill=SOFT)
+    # 분류 칩
+    cf = font("SemiBold", 20)
+    counts = {}
+    for r in rows:
+        counts[r["group"]] = counts.get(r["group"], 0) + 1
+    x, y = PAD, 452
+    for group, n in counts.items():
+        label = f"{group} {n}"
+        w = d.textlength(label, font=cf) + 26
+        if x + w > W - PAD:  # 넘치면 다음 줄
+            x, y = PAD, y + 48
+        d.rounded_rectangle((x, y, x + w, y + 38), radius=19, outline=OLIVE, width=2)
+        d.text((x + w / 2, y + 19), label, font=cf, fill=SOFT, anchor="mm")
+        x += w + 8
+    d.text((PAD, H - 50), "Claude · ChatGPT · Gemini에서 바로 쓰는 AI 스킬", font=font("SemiBold", 24), fill=MUTED, anchor="ls")
+    d.text((W - PAD, H - 50), "skill.songpro.app", font=font("ExtraBold", 28), fill=YELLOW, anchor="rs")
+    img.save(path, "JPEG", quality=88, optimize=True)
+    return hashlib.md5(path.read_bytes()).hexdigest()[:8]
+
+
 def page(row):
     e = lambda s: html.escape(s, quote=True)
     target = f"/?skill={row['id']}#skills"
@@ -125,4 +166,9 @@ def build(rows):
     for row in rows:
         thumbnail(row, ROOT / f"site/og/{row['id']}.jpg")
         (ROOT / f"site/s/{row['id']}.html").write_text(page(row), encoding="utf-8")
-    print(f"site/s·site/og: 스킬 공유 페이지·썸네일 {len(rows)}개")
+    # 대표 썸네일: 내용이 바뀌면 주소(?v=)도 바뀌어 카카오톡 등이 새 이미지를 받는다
+    version = cover(rows, ROOT / "site/og.jpg")
+    for page_file in (ROOT / "site").glob("*.html"):
+        text = page_file.read_text(encoding="utf-8")
+        page_file.write_text(text.replace(f"{SITE}/og.jpg\"", f"{SITE}/og.jpg?v={version}\""), encoding="utf-8")
+    print(f"site/s·site/og: 스킬 공유 페이지·썸네일 {len(rows)}개, 대표 썸네일 v={version}")
