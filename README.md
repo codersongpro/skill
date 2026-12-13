@@ -44,7 +44,7 @@ https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-munche/
 
 | 묶음 | 담긴 스킬 | Claude 웹·앱 (zip) | ChatGPT·Gemini (파일 1개) | Claude Code |
 |---|---|---|---|---|
-| 교사 업무 | 학생부·상담·자리배치·체험학습·학교예산·평가·공문·학습게임 22개 | [받기](https://skill.songpro.app/dl/songpro-school.zip) | [받기](https://skill.songpro.app/dl/songpro-school.md) | `songpro-school` |
+| 교사 업무 | 학생부·상담·자리배치·체험학습·학교예산·평가·공문·게임화 22개 | [받기](https://skill.songpro.app/dl/songpro-school.zip) | [받기](https://skill.songpro.app/dl/songpro-school.md) | `songpro-school` |
 | 문서·발표 | 보고서·슬라이드·문체·전문가 분석·비판·쉽게말해 12개 | [받기](https://skill.songpro.app/dl/songpro-docs.zip) | [받기](https://skill.songpro.app/dl/songpro-docs.md) | `songpro-docs` |
 | 생활 | 여행·보험·장보기·가계부·일정 13개 | [받기](https://skill.songpro.app/dl/songpro-life.zip) | [받기](https://skill.songpro.app/dl/songpro-life.md) | `songpro-life` |
 | 투자·재무 | 포트폴리오·세금·연말정산 7개 | [받기](https://skill.songpro.app/dl/songpro-invest.zip) | [받기](https://skill.songpro.app/dl/songpro-invest.md) | `songpro-invest` |

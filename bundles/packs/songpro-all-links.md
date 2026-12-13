@@ -17,7 +17,7 @@
 | 수업자료변환 | 자료를 활동지·퀴즈·토론 질문·수준별 과제로 | [transform-learning-material](https://raw.githubusercontent.com/codersongpro/skill/main/skills/transform-learning-material/SKILL.md) |
 | 수행평가·평가문항검수 | 수행평가·루브릭 설계, 문항 검수, 채점 분포 점검(코드) | [performance-assessment](https://raw.githubusercontent.com/codersongpro/skill/main/skills/performance-assessment/SKILL.md) |
 | 문항분석 | 응답표로 정답률·변별도·매력 오답·정답 키 오류 계산(코드) | [item-analysis](https://raw.githubusercontent.com/codersongpro/skill/main/skills/item-analysis/SKILL.md) |
-| 게임제작·학습게임 | 배우는 내용이 규칙이 되는 브라우저 학습 게임 제작·검증 | [game-anything](https://raw.githubusercontent.com/codersongpro/skill/main/skills/game-anything/SKILL.md) |
+| 게임제작·게임화 | 배우는 내용이 규칙이 되는 브라우저 학습 게임 제작·검증 | [game-anything](https://raw.githubusercontent.com/codersongpro/skill/main/skills/game-anything/SKILL.md) |
 | 계획서·학교계획서 | 결재용 계획서(일정·역할·예산·기대효과) | [songpro-gyehoek](https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-gyehoek/SKILL.md) |
 | 업무체크리스트·공문업무추출 | 공문에서 할 일·기한 추출, 순서·완료 기준 실행표 | [build-work-checklist](https://raw.githubusercontent.com/codersongpro/skill/main/skills/build-work-checklist/SKILL.md) |
 | 회의결정정리 | 회의 메모에서 결정·미결·담당 구분 | [summarize-meeting-decisions](https://raw.githubusercontent.com/codersongpro/skill/main/skills/summarize-meeting-decisions/SKILL.md) |
