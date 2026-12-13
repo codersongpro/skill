@@ -1422,15 +1422,15 @@
         "references/upstream/harness/skills/game-anything/references/product-rules.md",
         "references/upstream/harness/skills/game-anything/references/working-rules.md"
       ],
-      "example": "초등 5학년 과학 '용해와 용액'을 태블릿에서 10분 안에 해볼 수 있는 게임으로 만들어줘. 학생들에게는 오프라인 파일로 나눠줄 거야.",
+      "example": "초등 3학년 아이가 한 주 용돈 1만 원을 간식·저축·나눔으로 나눠 쓰면, 고른 만큼 저금통 마을이 자라는 게임으로 만들어줘. 집에서 태블릿으로 10분씩 할 거야.",
       "related": [
         {
-          "id": "lesson-design",
-          "reason": "만든 게임을 수업 흐름 속 어느 활동에 넣을지 설계할 때"
+          "id": "find-spending-leaks",
+          "reason": "실제 우리 집 지출에서 게임 규칙에 쓸 항목과 금액을 뽑을 때"
         },
         {
-          "id": "songpro-boan",
-          "reason": "학생 링크로 배포하기 전에 개인정보·외부 전송 위험을 점검할 때"
+          "id": "coordinate-family-schedule",
+          "reason": "가족이 함께 플레이할 시간과 집안 규칙을 정할 때"
         }
       ]
     },
