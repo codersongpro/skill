@@ -2586,6 +2586,7 @@
       "files": [
         "SKILL.md",
         "references/design-examples.md",
+        "references/design-plugins.md",
         "references/frontend-design.md",
         "references/humanize-korean.md",
         "references/licenses/Apache-2.0.txt",

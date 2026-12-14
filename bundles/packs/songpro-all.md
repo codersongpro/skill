@@ -8959,6 +8959,7 @@ description: "랜딩페이지 제작: 직접 만든 앱·도구, 연수·행사�
 - `references/frontend-design.md`: 레이아웃·타이포를 정할 때 읽는다. 크림 배경+세리프 제목+테라코타 포인트 조합은 쓰지 않는다.
 - `references/design-examples.md`: 실제로 써 본 디자인 방향 예시 세 가지(클린 블루, 웜 스톤, 터미널 네온)의 색 변수와 섹션 흐름. 참고용이다.
 - `references/theme-factory.md`, `references/themes/`, `references/theme-showcase.pdf`: 색 조합 아이디어를 얻을 때 본다. 폰트는 가져오지 않는다(서버용 영문 폰트라 한글 웹에 맞지 않음).
+- `references/design-plugins.md`: 로컬 Claude Code·Codex에서 쓰는 디자인 플러그인 5종(Astryx, Hallmark, 21st MCP, Hairline, Unslop)의 조건·설치 명령·요청 문장. 아래 절차의 `[플러그인]` 표시 단계에서 읽는다.
 - `references/security-check.md`: 신청 폼, 외부 API, 개인정보가 얽히면 읽고 점검한다.
 - `references/licenses/`: 포함된 자료의 출처와 라이선스.
 
@@ -8974,6 +8975,8 @@ description: "랜딩페이지 제작: 직접 만든 앱·도구, 연수·행사�
 4. 참고 자료: 앱 URL, 기획서, PRD, 행사 계획서, 포스터, 스크린샷
 5. 원하는 느낌이 있나: 맡기기 / 참고 사이트 URL / 키워드(예: 따뜻한, 미니멀, 레트로)
 
+[플러그인] 실행 환경 확인: 지금 로컬 Claude Code·Codex(맥, Node.js 22.20+)에서 작업 중이면 `references/design-plugins.md`의 디자인 플러그인을 쓸지 함께 묻는다(선택지: 쓰지 않음 / Hallmark+Unslop만(추천) / 필요한 것 모두). 채팅창·휴대폰 환경이면 묻지 않고 건너뛴다. 설치는 명령을 보여 주고 승인을 받은 뒤에만 한다.
+
 앱 URL을 받으면 브라우저로 열어 기능, 화면, 단축키, 사용 순서를 직접 확인한다. 기능을 추측으로 지어내지 않는다.
 
 ## 2. 디자인 고르기
@@ -8988,6 +8991,7 @@ description: "랜딩페이지 제작: 직접 만든 앱·도구, 연수·행사�
    - 사용자가 참고 사이트나 키워드를 줬으면 그것이 가장 우선이다.
 2. 성격 읽기: 누가 보는지(교사·학생·학부모·공무원·개발자), 어떤 자리에서 보는지(교실 TV, 업무 PC, 휴대폰), 어떤 기분이어야 하는지(믿음직함, 신남, 차분함, 전문성)를 한 줄로 적는다.
 3. 방향 후보 2~3개 떠올리기: 각각 색 팔레트, 폰트 조합, 레이아웃 밀도, 움직임을 짧게 정한다. `references/frontend-design.md`, `references/design-examples.md`, `references/themes/`를 아이디어로만 쓴다.
+   - [플러그인] Hallmark를 쓰기로 했으면 `/hallmark [사이트 설명]`으로 받은 테마 3개를 후보로 삼고, 아래 '지킬 것'으로 거른다. npm 프로젝트로 만들기로 했으면 Astryx 테마도 후보에 넣는다.
 4. 하나 고르기: 2번의 성격에 가장 잘 맞고 앱 화면과 이어지는 안을 고른다. 사용자에게는 고른 방향과 이유를 한두 줄로 알리고 바로 만든다. 사용자가 고르고 싶다고 했을 때만 후보를 보여 준다.
 5. 디자인 토큰으로 정리: `:root`에 색·모서리·그림자·여백·폰트 변수를 먼저 정하고 그 변수로만 스타일을 쓴다.
 
@@ -9024,6 +9028,12 @@ description: "랜딩페이지 제작: 직접 만든 앱·도구, 연수·행사�
 - 소리가 나는 요소는 기본 꺼짐, 켜기 토글을 둔다
 - 버튼·링크에 focus 스타일
 
+[플러그인] 쓰기로 한 도구만 이 단계에서 쓴다(명령·요청 문장은 `references/design-plugins.md`).
+- 가격표·FAQ·후기처럼 특정 섹션 부품이 필요하면 21st MCP에서 찾아 가져온다(무료 하루 2회 복사).
+- 사진·스크린샷이 없는 히어로나 사용 순서 도식은 Hairline(`/hairline-create`)으로 선 그림을 만든다.
+- Astryx는 npm 프로젝트일 때만 쓰고, 그 경우 HTML 한 파일 대신 빌드 결과물을 전달한다.
+- 가져온 부품·그림도 위 디자인 토큰과 글씨 원칙(본문 16px+, 보조 14px+, 대비 4.5:1)에 맞게 고친다.
+
 보안·개인정보
 - 페이지 안에서 신청 정보를 저장하지 않는다. 신청은 구글폼 같은 외부 링크로
 - API 키, 개인 휴대폰 번호는 넣지 않는다. 문의는 공식 메일이나 폼으로
@@ -9057,6 +9067,8 @@ Playwright가 없으면 `npm i -D playwright && npx playwright install chromium`
 - 소개하는 앱과 나란히 띄워 색과 느낌이 이어지는지
 - 모든 CTA 링크가 실제 주소로 가는지
 - 문구를 `references/humanize-korean.md` 기준으로 마지막 점검
+
+[플러그인] Unslop을 설치했으면 자동 점검을 통과한 뒤 `/unslop 이 화면`으로 AI 흔적과 9가지 항목(간격·색·아이콘·문구·글꼴·배치·세부·그림·움직임)을 다듬는다. 고친 뒤 문체 원칙과 `humanize-korean.md`로 문구를 다시 확인하고, `check_page.js`를 한 번 더 돌린다.
 
 ## 6. 전달
 
@@ -9151,6 +9163,145 @@ Playwright가 없으면 `npm i -D playwright && npx playwright install chromium`
 - 모서리: 태그 6px, 카드 12~16px, 칩 999px
 - 흐름: 상단 바 → 히어로(프롬프트+이름+역할 타이핑) → 철학 → 스택 → 지금 만드는 것 → 결과물 → 방명록·FAQ → 문의 → 푸터
 
+
+
+---
+
+<!-- 참고 파일: references/design-plugins.md -->
+## 📎 참고 파일: `references/design-plugins.md`
+
+# 디자인 플러그인 5종 (선택 사용)
+
+랜딩 제작 절차의 특정 단계에서 꺼내 쓰는 외부 디자인 도구다. 쓸 수 있는 환경일 때만 쓰고, 없으면 이 스킬의 기본 절차대로 진행한다.
+
+- 정리 기준일: 2026-12-10. 명령어·요금은 바뀔 수 있으니 설치 전에 각 공식 링크에서 다시 확인한다.
+- 출처: 각 도구 공식 사이트·저장소를 기준으로 정리했다.
+- 각 도구의 저작권과 라이선스는 해당 제작사·저장소를 따른다. 이 파일은 설치·사용 순서만 요약한다.
+
+## 쓸 수 있는 조건 (먼저 확인)
+
+| 항목 | 조건 |
+|---|---|
+| 실행 환경 | 컴퓨터에 설치한 코딩 에이전트: Claude Code(5개 모두), Codex(5개 모두 공식 설치법 있음). Claude 채팅창·ChatGPT·휴대폰에서는 안 된다. Gemini CLI는 공식 문서에 없다 |
+| 운영체제 | 공식 안내는 macOS 기준. Windows는 다섯 도구 모두 공식 문서에 없다(시도는 가능하나 보장 안 됨) |
+| 준비물 | Node.js. Astryx는 22.13 이상, `npx skills` 설치 도구는 22.20 이상 |
+| 비용 | Astryx·Hallmark·Hairline·Unslop 무료 공개. 21st는 로그인 필요, 검색 무료, 무료 플랜은 하루 2회 복사(무제한은 Builder 요금제부터) |
+| 설치 위치 | 터미널에서 랜딩페이지를 만들 폴더로 이동한 뒤 설치. 설치 후 에이전트를 껐다가 같은 폴더에서 다시 연다 |
+
+조건이 맞지 않으면 이 파일은 건너뛰고, 사용자에게 "디자인 플러그인은 로컬 Claude Code·Codex에서만 동작해 기본 절차로 진행한다"고 한 줄로 알린다.
+
+## 절차별로 쓰는 도구
+
+| 랜딩 절차 단계 | 도구 | 하는 일 | 언제 쓰나 |
+|---|---|---|---|
+| 2. 디자인 고르기 | ② Hallmark | 종이·글꼴·색까지 정한 테마 50개 중 3개를 추천하고 하나로 화면을 만든다 | 빈 화면에서 시작하고 참고 앱·포스터가 없을 때. 후보 3개를 "방향 후보 2~3개"로 쓴다 |
+| 2. 디자인 고르기 / 4. 만들기 | ① Astryx (Meta, Beta) | 메타 디자인 시스템의 화면 부품 190여 개와 테마를 꺼내 쓴다 | npm 프로젝트(React 등)로 만들 때만. HTML 파일 하나로 만들면 쓰지 않는다 |
+| 4. 만들기 | ③ 21st MCP | 버튼·가격표·메뉴 등 화면 부품 1만 2천여 개를 검색해 가져온다 | 가격표·FAQ·후기처럼 특정 섹션 부품이 필요할 때. 하루 2회 복사 제한을 감안해 꼭 필요한 섹션에만 |
+| 4. 만들기 | ④ Hairline | 마우스에 반응해 기울고 도는 선 그림 33종 + 같은 규칙으로 새 그림을 그리는 스킬 | 히어로 그림, 사용 순서·신청 과정 도식이 필요하고 사진·스크린샷이 없을 때 |
+| 5. 확인 | ⑤ Unslop | 다 만든 화면에서 AI 흔적을 먼저 찾고 간격·색·아이콘·문구·글꼴·배치·세부·그림·움직임 9가지를 차례로 고친다 | `check_page.js` 자동 점검을 통과한 뒤 마지막 다듬기 |
+
+5개를 다 깔 필요는 없다. 빈 화면에서 시작하면 Hallmark, 다 만든 화면을 다듬으려면 Unslop 하나부터 쓴다.
+
+## 설치 명령과 요청 문장
+
+설치는 사용자 컴퓨터에 외부 패키지를 들이는 일이다. 에이전트가 임의로 설치하지 않고, 쓸 도구와 아래 명령을 보여 준 뒤 사용자 승인을 받고 실행한다.
+
+### ① Astryx — astryx.atmeta.com
+
+Claude Code
+```
+npm install @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex
+npm install -D @astryxdesign/cli
+npx @astryxdesign/cli init --agent claude
+```
+Codex
+```
+npx @astryxdesign/cli init --agent codex
+```
+요청 문장
+```
+Astryx로 [소개할 대상] 랜딩페이지를 만들어 줘. [대상]에 어울리는 Astryx 테마도 골라서 적용해 줘.
+```
+- 요청에 「파일 하나로」를 붙이면 Astryx를 건너뛰고 직접 짜 버린다. Astryx를 쓸 때는 빼고 요청한다.
+- 결과가 npm 프로젝트가 되므로 이 스킬 4단계의 "HTML 파일 하나" 원칙 대신 빌드 결과물(`dist/` 등)을 전달·배포한다.
+
+### ② Hallmark — usehallmark.com
+
+Claude Code
+```
+npx skills add nutlope/hallmark -g --agent claude-code
+```
+Codex
+```
+npx skills add nutlope/hallmark -g --agent codex
+```
+요청 문장 (Codex는 `/hallmark` 대신 `$hallmark`)
+```
+/hallmark [만들 사이트 설명, 예: 학급 독서기록 앱 소개 페이지]
+```
+- 추천받은 테마 3개는 2단계 "방향 후보"로 다루고, 이 스킬의 금지 조합(크림+세리프+테라코타, 보라 그라데이션+유리 카드)과 대비 기준으로 거른다.
+- 테마의 영문 폰트는 한글 폰트 원칙에 맞게 바꾼다.
+
+### ③ 21st MCP — 21st.dev/mcp
+
+Claude Code
+```
+npx @21st-dev/cli@latest init --client claude
+```
+Codex
+```
+npx @21st-dev/cli@latest init --client codex
+```
+요청 문장
+```
+21st에서 [가격표] 부품 찾아서 내 페이지에 넣어 줘
+```
+- 처음 쓸 때 로그인 창이 뜬다. 로그인은 사용자가 직접 한다.
+- 가져온 부품은 이 스킬의 디자인 토큰(`:root` 변수)과 글씨 원칙(본문 16px+, 보조 14px+)에 맞게 고친다.
+
+### ④ Hairline — hairline.lucasmarkes.com
+
+Claude Code
+```
+npx skills add lucasmarkes/hairline --agent claude-code
+```
+Codex
+```
+npx skills add lucasmarkes/hairline --agent codex
+```
+요청 문장
+```
+/hairline-create [그리고 싶은 것, 예: 교사가 앱으로 공문을 정리하는 과정]
+```
+- 움직이는 그림이므로 `prefers-reduced-motion`이면 멈추게 한다. 장식용이면 `aria-hidden="true"`.
+
+### ⑤ Unslop — github.com/heydamir/unslop
+
+Claude Code
+```
+claude plugin install unslop --marketplace heydamir/unslop
+```
+예전 버전 Claude Code
+```
+claude plugin marketplace add heydamir/unslop
+claude plugin install unslop@heydamir
+```
+Codex
+```
+$skill-installer install https://github.com/heydamir/unslop/tree/main/skills/unslop
+```
+요청 문장
+```
+/unslop 이 화면
+```
+- Unslop이 문구를 고치면 이 스킬의 문체 원칙과 `humanize-korean.md`로 다시 확인한다. 내용·수치·고유명사는 바꾸지 않는다.
+- 고친 뒤 `check_page.js`를 한 번 더 돌린다.
+
+## 문제 해결
+
+- 설치했는데 에이전트가 도구를 모른다: 에이전트를 끄고 같은 폴더에서 다시 연다.
+- Windows에서 설치가 실패한다: 공식 지원 범위 밖이다. 해당 도구 없이 기본 절차로 진행한다.
+- 21st 복사 한도를 넘었다: 그 섹션은 직접 만든다.
 
 
 ---
