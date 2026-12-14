@@ -751,7 +751,7 @@ const AIS = {
   chatgpt: { name: "ChatGPT", sub: "새 채팅", ph: "무엇이든 물어보세요" },
   gemini: { name: "Gemini", sub: "새 채팅", ph: "Gemini에게 물어보기" }
 };
-// 새로 추가된 스킬(fresh: true)과 기존 스킬이 번갈아 나오고, AI는 Claude → ChatGPT → Gemini 순서로 돈다
+// 새로 추가된 스킬(fresh: true)·여러 스킬을 잇는 워크플로(skill 배열)·기존 스킬이 섞여 나오고, AI는 Claude → ChatGPT → Gemini 순서로 돈다
 const SCENES = [
   { ai: "claude", fresh: true,
     ask: "만화쇼츠 4학년 과학 '물의 상태 변화' 60초로 만들어줘",
@@ -771,43 +771,55 @@ const SCENES = [
     reply: ["컨셉 카드 3장을 만들었습니다. 추천은 1번입니다.",
             ["핸들을 꺾은 만큼 실제 회전 반경으로 도는 차", "뒷바퀴가 지나갈 길을 바닥에 미리 그려 줌", "연석·옆 차에 닿으면 긁힌 자국이 남음"]],
     meta: "위에서 내려다본 화면 · 터치 핸들 · 고르시면 제작 시작" },
-  { ai: "claude",
+  { ai: "claude", flow: true,
+    ask: "계획서 → 학부모 → 캘린더변환, 6월 운동회 준비 한 번에 해줘",
+    skill: ["songpro-gyehoek", "songpro-hakbumo", "calendar-ics-maker"], label: "워크플로 · 계획서 → 학부모 → 캘린더변환",
+    reply: ["세 스킬을 차례로 적용했습니다.",
+            ["① 계획서: 목적·일정·역할·예산 운영계획 초안", "② 학부모: ①에서 복장·준비물만 뽑아 가정통신문", "③ 캘린더변환: 리허설·당일 일정을 .ics 파일로"]],
+    meta: "앞 단계 결과를 다음 단계로 넘김 · 결재 전 최종 검토" },
+  { ai: "chatgpt",
     ask: "여행계획 제주 3박 4일, 4인 가족 150만 원 일정 점검해줘",
     skill: "plan-trip", label: "여행계획 스킬 적용",
     reply: ["예산 안에 들어옵니다. 1인당 37만 원, 남는 돈 1만 6천 원.",
             ["3일차 이동 3시간 35분 → 비자림을 4일차로", "비자림 17:40 도착 · 18시 마감 주의", "예약할 곳 7곳: 렌터카·숙소·우도 배"]],
     meta: "일정표 캘린더(.ics) 파일 함께 저장" },
-  { ai: "chatgpt", fresh: true,
+  { ai: "gemini", fresh: true,
     ask: "픽셀아트 비 오는 밤 캠핑장, 6초 반복 GIF로",
     skill: "pixelcore", label: "픽셀아트 스킬 적용",
     reply: ["그리기 전에 기획서를 숫자로 정했습니다.",
             ["화면 320×180 · 깊이 평면 4겹", "주광: 텐트 안 랜턴 불빛 · 젖은 풀밭에 반사", "움직임: 빗줄기, 타프 끝 빗방울, 흔들리는 랜턴"]],
     meta: "6초 루프 · 끊김 없이 반복 · 3배 확대 저장" },
-  { ai: "gemini",
+  { ai: "claude",
     ask: "자리배치 우리 반 24명, 3번·7번 떨어뜨려서 짝 정해줘",
     skill: "seat-planner", label: "자리배치 스킬 적용",
     reply: ["짝 자리표를 만들었습니다. 조건을 모두 지켰습니다.",
             ["3번·7번: 짝·앞뒤·옆자리 모두 떨어짐", "앞자리 필요 2명: 1~2줄 배치", "지난달과 같은 짝: 없음"]],
     meta: "번호만 표시 · 재현 번호 7" },
-  { ai: "claude", fresh: true,
+  { ai: "chatgpt", fresh: true,
     ask: "쉽게말해 방금 연말정산 설명 너무 어려워",
     skill: "bro", label: "쉽게말해 스킬 적용",
     reply: ["한마디로, 1년 동안 미리 낸 세금을 다시 맞춰 보는 거예요.",
             ["더 냈으면 돌려받고", "덜 냈으면 조금 더 내요"], "할 일은 하나, 회사에 낼 자료만 챙기면 돼요."],
     meta: "전문 용어 빼고 · 앞 답변보다 짧게" },
-  { ai: "chatgpt",
+  { ai: "gemini",
     ask: "보험정리 가족 보험 증권 6개, 겹치는 거 찾아줘",
     skill: "insurance-organizer", label: "보험정리 스킬 적용",
     reply: ["월 보험료 16만 9천 원 · 갱신형 26%",
             ["일상생활배상책임 2개 → 중복 보상 안 됨", "배우자: 암·뇌혈관 진단비 표에 없음", "실손 2030년 만기 → 갱신 조건 확인"]],
     meta: "상품 추천 없이 보장만 비교" },
-  { ai: "gemini", fresh: true,
+  { ai: "claude", fresh: true,
     ask: "릴레이 작업하던 것 Codex로 넘겨",
     skill: "dev-relay", label: "릴레이 스킬 적용",
     reply: ["체크포인트를 저장하고 작업 브랜치에 올렸습니다.",
             ["HANDOFF.md: 목표·결정·다음 행동 기록", "테스트 통과 · 미해결 1건 따로 표시", "Codex에 붙여넣을 시작 문장 준비"]],
     meta: "브랜치·체크포인트 커밋을 함께 전달" },
-  { ai: "claude",
+  { ai: "chatgpt", flow: true,
+    ask: "여행계획 → 경비정산 → 만화쇼츠, 친구 넷이 간 강릉 여행",
+    skill: ["plan-trip", "trip-expense-settlement", "cartoon-shorts"], label: "워크플로 · 여행계획 → 경비정산 → 만화쇼츠",
+    reply: ["떠나기 전부터 다녀온 뒤까지 이어서 정리했습니다.",
+            ["① 여행계획: 1박 2일 일정 · 예약할 곳 6곳", "② 경비정산: 영수증 14장 → 송금 3번으로 끝", "③ 만화쇼츠: 여행 이야기 60초 대본·장면 목록"]],
+    meta: "단계마다 확인받고 다음 스킬로" },
+  { ai: "gemini",
     ask: "학교예산 우리 부서 집행 내역으로 남은 돈 정리해줘",
     skill: "school-budget", label: "학교예산 스킬 적용",
     reply: ["집행률 66% · 잔액 611만 원 · 매달 204만 원 집행 필요",
@@ -844,8 +856,14 @@ async function play(i) {
   cur_.remove(); await wait(REDUCE ? 0 : 350); if (!alive()) return;
 
   // 2) 스킬을 불러와 적용한다
-  const chip = mk("div", "m-chip"); chip.append(mk("span", "spin"), mk("span", null, "스킬 불러오는 중 "), mk("code", null, s.skill + ".md"));
-  body.appendChild(chip); await wait(REDUCE ? 0 : 1100); if (!alive()) return;
+  // 워크플로(skill 배열)는 스킬을 한 단계씩 불러온다
+  const steps = [].concat(s.skill), file = mk("code");
+  const chip = mk("div", "m-chip"); chip.append(mk("span", "spin"), mk("span", null, "스킬 불러오는 중 "), file);
+  body.appendChild(chip);
+  for (const [k, id] of steps.entries()) {
+    file.textContent = (steps.length > 1 ? (k + 1) + "/" + steps.length + " " : "") + id + ".md";
+    await wait(REDUCE ? 0 : steps.length > 1 ? 750 : 1100); if (!alive()) return;
+  }
   chip.classList.add("done"); chip.replaceChildren(mk("span", null, "✓ " + s.label));
 
   // 3) 답이 한 줄씩 나온다
