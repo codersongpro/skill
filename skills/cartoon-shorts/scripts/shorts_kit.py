@@ -175,10 +175,10 @@ def draw_caption(img, text, font, color="#ffe21a", outline="#1a1008", bottom=0.1
 
 
 # ---------- 카메라 (그림 장면) ----------
-def _cover(img, w, h, extra):
-    """화면을 꽉 채우고 extra 배만큼 여유를 둔 크기로 맞춘다 (검은 띠 방지)."""
+def _cover(img, w, h, extra, mode="RGB"):
+    """화면을 꽉 채우고 extra 배만큼 여유를 둔 크기로 맞춘다 (검은 띠 방지). 오린 인물은 mode="RGBA"."""
     s = max(w / img.width, h / img.height) * extra
-    return img.convert("RGB").resize((math.ceil(img.width * s), math.ceil(img.height * s)), Image.LANCZOS)
+    return img.convert(mode).resize((math.ceil(img.width * s), math.ceil(img.height * s)), Image.LANCZOS)
 
 
 def _ease(t):
@@ -192,8 +192,10 @@ MOVES = {  # (시작 확대, 끝 확대, x 이동, y 이동) — 이동은 여�
 }
 
 
-def camera_frame(src, w, h, t, move="push", breath=0.01, shake=0.0, punch=0.0, idx=0):
+def camera_frame(src, w, h, t, move="push", breath=0.01, shake=0.0, punch=0.0, idx=0, depth=1.0):
+    """depth > 1 이면 같은 카메라 움직임을 더 크게 받는다 (오린 인물이 배경보다 가까워 보이게)."""
     z0, z1, mx, my = MOVES.get(move, MOVES["push"])
+    z0, z1, mx, my = 1 + (z0 - 1) * depth, 1 + (z1 - 1) * depth, mx * depth, my * depth
     e = _ease(t)
     z = max(1.0, (z0 + (z1 - z0) * e) * (1 + breath * math.sin(t * math.pi * 2)) * (1 + punch))
     bw = min(src.width, src.height * w / h)             # 화면 비율 그대로 가장 큰 상자
@@ -241,12 +243,32 @@ def _init_job(job):
     _JOB["font"] = load_font(job["cap"].get("size", 84), job["cap"].get("font"))
 
 
-def _source(path):
+def _source(path, mode="RGB"):
     c = _JOB["cache"]
-    if path not in c:
+    if (path, mode) not in c:
         w, h = _JOB["size"]
-        c[path] = _cover(Image.open(_JOB["base"] / path), w, h, 1.15)
-    return c[path]
+        c[path, mode] = _cover(Image.open(_JOB["base"] / path), w, h, 1.15, mode)
+    return c[path, mode]
+
+
+def smoke(frame, t, x=0.5, y=0.3, amount=1.0, seed=0):
+    """굴뚝 연기·김: 한 점에서 계속 피어올라 커지며 옅어지는 덩어리. x, y는 화면 비율 위치."""
+    w, h = frame.size
+    layer = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    r = np.random.default_rng(seed)
+    life, n = 2.4, max(1, int(10 * amount))
+    for k in range(n):
+        drift, size, born = r.uniform(-0.06, 0.06), r.uniform(0.05, 0.09), k * life / n
+        a = ((t - born) % life) / life                  # 0에서 태어나 1에서 사라진다
+        px = (x + drift * a + 0.015 * math.sin(a * 6 + k)) * w
+        py = (y - 0.22 * a) * h
+        rad = w * size * (0.4 + a)
+        alpha = int(170 * amount * (1 - a) * min(1, a * 6))
+        d.ellipse((px - rad, py - rad, px + rad, py + rad), fill=(236, 230, 220, max(0, min(255, alpha))))
+    layer = layer.filter(ImageFilter.GaussianBlur(w * 0.012))
+    out = frame.convert("RGBA"); out.alpha_composite(layer)
+    return out.convert("RGB")
 
 
 def _frame(i):
@@ -257,14 +279,23 @@ def _frame(i):
         files = _JOB["files"]
         frame = Image.open(files[min(i, len(files) - 1)]).convert("RGB").resize((w, h))
     else:                                               # 모드 B: 그림 파일 + 카메라
-        image, punch = shot["image"], 0.0
+        image, cut, punch = shot["image"], shot.get("cutout"), 0.0
         for s in sorted(shot.get("swaps", []), key=lambda s: s["t"]):
             if t >= s["t"]:
-                image = s["image"]
+                image, cut = s.get("image", image), s.get("cutout", cut)
                 k = (t - s["t"]) * fps
                 punch = 0.04 * math.exp(-k / 3) if k < 12 else 0.0   # 바뀌는 순간 살짝 당겼다 놓기
-        frame = camera_frame(_source(image), w, h, i / max(n - 1, 1), shot.get("move", "push"),
-                             shot.get("breath", 0.01), shot.get("shake", 0.0), punch, i)
+        args = (w, h, i / max(n - 1, 1), shot.get("move", "push"))
+        breath, shake = shot.get("breath", 0.01), shot.get("shake", 0.0)
+        if cut:   # 오린 인물: 배경(빈자리를 메운 그림) 위에 더 크게 움직이고 혼자 숨 쉰다
+            frame = camera_frame(_source(image), *args, 0.0, shake, punch, i).convert("RGBA")
+            frame.alpha_composite(camera_frame(_source(cut, "RGBA"), *args, breath, shake, punch, i,
+                                               shot.get("depth", 1.5)))
+            frame = frame.convert("RGB")
+        else:
+            frame = camera_frame(_source(image), *args, breath, shake, punch, i)
+    for k, s in enumerate(shot.get("smoke", [])):
+        frame = smoke(frame, t, s.get("x", 0.5), s.get("y", 0.3), s.get("amount", 1.0), k)
     if not _JOB["first"] and i < 5 and shot.get("transition", "zoom-blur") == "zoom-blur":
         k = 1 - i / 5                                   # 4~5프레임 흐리게 확 당기는 전환
         frame = camera_frame(frame.filter(ImageFilter.GaussianBlur(14 * k)), w, h, 0, "push", 0, 0, 0.12 * k)

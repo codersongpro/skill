@@ -1438,6 +1438,18 @@ metadata:
 
 모드 C(채팅)는 1~3단계와 [그림 AI 프롬프트](https://raw.githubusercontent.com/codersongpro/skill/main/skills/cartoon-shorts/references/image-prompts.md), 편집 지시문까지만 만든다. 결과에 "영상은 렌더하지 않음"이라고 밝힌다.
 
+### 그림 AI로 만들 때: 3단계로 시작하기 (모드 B)
+
+그림을 더 곱게 만들고 싶으면 아래 세 단계를 같은 대화에서 이어 간다. 사용자가 단계를 건너뛰어 그림 폴더부터 주면 1단계 승인 항목(대본·샷 리스트)이 있는지 먼저 확인한다.
+
+| 단계 | 사용자가 할 일 | 내가 할 일 |
+|---|---|---|
+| STEP 1 기획 | 이야기·길이·목소리를 정하고 단계마다 승인 | 위 표의 1~3단계(대본·제목 → 디자인 시트 → 샷 리스트) |
+| STEP 2 그림 | 그림 AI로 장면을 한 장씩 그려 한 폴더에 모음 | 샷마다 [그림 AI 프롬프트](https://raw.githubusercontent.com/codersongpro/skill/main/skills/cartoon-shorts/references/image-prompts.md) 작성, 기준 그림 → 나머지 장면 → 표정·자세 변형 순서 안내 |
+| STEP 3 보완 문장 | 그림 폴더 위치와 보완 문장([그림 AI 프롬프트](https://raw.githubusercontent.com/codersongpro/skill/main/skills/cartoon-shorts/references/image-prompts.md)의 STEP 3)을 보냄 | 그림은 다시 그리지 않고 움직임만 코드로: 인물 오려 내기·시차·숨쉬기·표정 바꾸기·흔들림·연기·전환·자막 |
+
+STEP 3을 받으면 "모든 그림을 코드로 그린다"는 모드 A 원칙은 이번 영상에 쓰지 않는다고 한 줄로 밝힌다. 그림 파일 이름·장 수가 샷 리스트와 맞는지 먼저 대조하고, 빠진 장면은 렌더 전에 알린다.
+
 ## 지킬 원칙
 
 - **오리지널만**: 이야기마다 새 인물과 무대를 디자인한다. 기존 채널·애니·게임 캐릭터를 베끼지 않고, 살아 있는 실제 인물은 그리지 않는다. 역사 인물은 캐리커처로 그려도 되며, 그렸다고 결과에 밝힌다.
@@ -1519,17 +1531,52 @@ metadata:
 - 국기·문자·간판이 섞여 나오면 `[TEXT]` 줄에 그 대상을 콕 집어 더한다(예: `No flags, no signboards.`).
 - 그림 AI 서비스의 이용 약관(상업 이용, 생성물 표시)을 확인하라고 안내한다.
 
-## 모드 B 보완 지시 (클로드 코드에 보낼 문장)
+## 인물 오려 내기 준비
 
-코드로 그리기 지시가 앞에 있었다면 먼저 그 부분을 이번에는 쓰지 않는다고 밝힌다. 그 뒤 아래 내용을 [렌더](https://raw.githubusercontent.com/codersongpro/skill/main/skills/cartoon-shorts/references/render.md) 형식의 `plan.json`으로 옮긴다.
+인물이 배경보다 더 움직여 거리감이 나려면 장면마다 두 장이 필요하다. 두 그림은 가로·세로 픽셀 크기가 같아야 겹쳐진다.
 
-1. 장면 그림은 코드로 다시 그리지 않고 받은 파일을 쓴다. 움직임만 코드로 만든다.
-2. 장면마다 카메라가 천천히 계속 움직인다(`move`). 인물은 숨 쉬듯 아주 조금 커졌다 작아진다(`breath`).
-3. 카메라가 그림 밖으로 나가 검은 띠가 생기지 않게 한다(도구가 자동으로 묶는다).
-4. 표정·자세가 바뀌는 순간에는 바뀐 그림으로 딱 바꾸고 화면을 살짝 당겼다 놓는다(`swaps`).
-5. 부딪힘·폭발·기차 같은 장면은 화면을 잘게 흔든다(`shake`).
-6. 장면이 바뀔 때는 4~5프레임 흐리게 당기는 전환(`transition: "zoom-blur"`, 기본값).
-7. 자막은 대본 시간에 맞춘다(`captions`).
+| 파일 | 만드는 법 |
+|---|---|
+| 배경판 `s01_bg.png` | 장면 그림을 참고 그림으로 올리고 `[EDITS] Keep everything the same. Remove only the character and fill the empty area with the background behind them.` 클로드 코드에서 직접 메울 때는 OpenCV 인페인팅(`cv2.inpaint`)을 쓴다 |
+| 오린 인물 `s01_cut.png` | 장면 그림에서 배경을 지운 투명 PNG. 캔바·그림 AI의 배경 제거, 또는 클로드 코드에서 `rembg`(설치 전에 용량과 목적을 알린다) |
+
+오려 내기가 어렵거나 결과가 지저분하면 그 장면은 한 장 그림으로 두고 카메라 움직임만 준다. 억지로 오린 가장자리가 더 티 난다.
+
+## STEP 3 보완 문장
+
+STEP 1을 진행한 같은 대화에서, 그림 파일을 한 폴더에 넣고 그 위치를 적은 뒤 아래 문장을 보낸다. `[ ]` 안만 내 장면에 맞게 바꾼다. 사용자가 요청하면 이 문장을 장면 이름까지 채워서 준다.
+
+```text
+이번 영상은 그림을 코드로 그리지 말고, [그림 폴더 위치]에 있는 내 그림 파일을 써. 앞에서 정한 "코드로만 그린다"는 규칙은 이번에는 빼.
+장면 그림 [4]장: [한낮 운동장, 물방울 얼굴, 끓는 주전자, 물방울과 구름]
+표정·자세만 바꾼 그림 [2]장: [놀란 물방울, 손 흔드는 구름]
+움직임만 코드로 만들어 줘.
+1. 인물이 있는 장면은 인물을 오려 내고, 빈자리는 주변 배경으로 자연스럽게 메워. 오린 가장자리가 지저분하면 그 장면은 한 장 그대로 써.
+2. 카메라는 장면마다 멈추지 않고 천천히 움직여. 인물은 배경보다 조금 더 움직여 거리감을 주고, 숨 쉬듯 아주 조금 커졌다 작아지게 해. 화면 가장자리에 검은 띠가 생기면 안 돼.
+3. 표정이나 자세가 바뀌는 순간에는 바뀐 그림으로 딱 바꾸고, 그때 화면을 살짝 당겼다 놓아.
+4. [끓는 주전자] 장면은 화면을 잘게 흔들고, [주둥이에서 나오는 김]을 코드로 그려 계속 피어오르게 해.
+5. 장면이 바뀔 때는 4~5프레임 동안 흐려지며 확 당기는 전환을 써.
+6. 자막은 [앞에서 만든 영상과 같은 시간·모양으로 / 대본 시간에 맞춰 위 자막 규칙대로].
+```
+
+- 첫 줄이 필요한 이유: 앞 단계에 "코드로만 그린다"는 원칙이 있어서, 그림 파일을 쓰라는 말과 부딪히지 않게 한다.
+- 6번: STEP 1에서 이미 영상을 한 번 렌더했다면 앞의 것, 처음부터 그림 파일로 만든다면 뒤의 것을 고른다.
+- 4번은 흔들림·연기가 필요한 장면이 없으면 지운다. 연기 대신 김, 먼지, 불티를 적어도 된다.
+
+## 보완 문장 → plan.json
+
+보완 문장을 받으면 [렌더](https://raw.githubusercontent.com/codersongpro/skill/main/skills/cartoon-shorts/references/render.md) 형식으로 옮긴다.
+
+| 보완 문장 | plan.json |
+|---|---|
+| 1 인물 오려 내기 | 배경판은 `image`, 오린 인물은 `cutout` |
+| 2 카메라·거리감·숨쉬기·검은 띠 방지 | `move`, `depth`(인물이 더 움직이는 정도, 기본 1.5), `breath`. 검은 띠는 도구가 막는다 |
+| 3 표정·자세 바꾸기 | `swaps`의 `image` 또는 `cutout` |
+| 4 흔들림·연기 | `shake`, `smoke`(위치 `x`, `y`는 화면 비율) |
+| 5 전환 | `transition: "zoom-blur"`(기본) |
+| 6 자막 | `captions` |
+
+렌더 뒤 1초·중간·마지막 프레임을 뽑아 검은 띠, 오린 가장자리, 자막이 얼굴을 가리는지 확인하고 결과에 적는다.
 
 
 ---
@@ -1565,7 +1612,10 @@ python3 scripts/shorts_kit.py render plan.json output.mp4
     {"image": "scenes/s01_face.png", "duration": 2.3, "move": "push", "breath": 0.01,
      "swaps": [{"t": 1.2, "image": "scenes/s01b_shocked.png"}],
      "captions": [{"t": 0.0, "d": 0.9, "text": "기차가"}, {"t": 0.9, "d": 1.2, "text": "들어온다"}]},
-    {"image": "scenes/s02_train.png", "duration": 2.4, "move": "pan-left", "shake": 1.0},
+    {"image": "scenes/s02_train.png", "duration": 2.4, "move": "pan-left", "shake": 1.0,
+     "smoke": [{"x": 0.62, "y": 0.28, "amount": 1.0}]},
+    {"image": "scenes/s03_bg.png", "cutout": "scenes/s03_cut.png", "depth": 1.5, "duration": 2.3, "move": "push",
+     "swaps": [{"t": 1.1, "cutout": "scenes/s03b_cut.png"}]},
     {"frames": "frames/s03", "duration": 2.5, "transition": "none"}
   ]
 }
@@ -1577,7 +1627,10 @@ python3 scripts/shorts_kit.py render plan.json output.mp4
 | `move` | `push`(밀고 들어가기), `pull`(빠지기), `pan-left`, `pan-right`, `rise`, `orbit` |
 | `breath` | 숨 쉬듯 커졌다 작아지는 정도. 0.005~0.02 |
 | `shake` | 화면 흔들림. 0.5(약하게)~2(강하게) |
-| `swaps` | 표정·자세가 바뀌는 순간. 바뀔 때 화면을 살짝 당겼다 놓는다 |
+| `swaps` | 표정·자세가 바뀌는 순간. `image`(배경·한 장 그림) 또는 `cutout`(오린 인물)을 바꾼다. 바뀔 때 화면을 살짝 당겼다 놓는다 |
+| `cutout` | 배경을 지운 인물 투명 PNG. `image`(인물 자리를 메운 배경판)와 픽셀 크기가 같아야 한다. 숨쉬기는 인물에만 준다 |
+| `depth` | 오린 인물이 배경보다 더 움직이는 정도. 1.2~2.0, 기본 1.5 |
+| `smoke` | 연기·김 목록. `x`, `y`는 피어오르는 자리(화면 비율 0~1), `amount`는 0.5~1.5 |
 | `transition` | `zoom-blur`(기본, 첫 샷 제외) 또는 `none` |
 | `frames` | 모드 A: 코드로 그린 PNG 프레임 폴더(이름순). 카메라는 그림 코드에서 처리 |
 | `caption.font` | 한글 글꼴 경로. 비우면 맑은 고딕·애플 SD 고딕·Noto CJK·나눔고딕 순으로 찾는다 |

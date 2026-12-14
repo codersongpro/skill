@@ -26,7 +26,10 @@ python3 scripts/shorts_kit.py render plan.json output.mp4
     {"image": "scenes/s01_face.png", "duration": 2.3, "move": "push", "breath": 0.01,
      "swaps": [{"t": 1.2, "image": "scenes/s01b_shocked.png"}],
      "captions": [{"t": 0.0, "d": 0.9, "text": "기차가"}, {"t": 0.9, "d": 1.2, "text": "들어온다"}]},
-    {"image": "scenes/s02_train.png", "duration": 2.4, "move": "pan-left", "shake": 1.0},
+    {"image": "scenes/s02_train.png", "duration": 2.4, "move": "pan-left", "shake": 1.0,
+     "smoke": [{"x": 0.62, "y": 0.28, "amount": 1.0}]},
+    {"image": "scenes/s03_bg.png", "cutout": "scenes/s03_cut.png", "depth": 1.5, "duration": 2.3, "move": "push",
+     "swaps": [{"t": 1.1, "cutout": "scenes/s03b_cut.png"}]},
     {"frames": "frames/s03", "duration": 2.5, "transition": "none"}
   ]
 }
@@ -38,7 +41,10 @@ python3 scripts/shorts_kit.py render plan.json output.mp4
 | `move` | `push`(밀고 들어가기), `pull`(빠지기), `pan-left`, `pan-right`, `rise`, `orbit` |
 | `breath` | 숨 쉬듯 커졌다 작아지는 정도. 0.005~0.02 |
 | `shake` | 화면 흔들림. 0.5(약하게)~2(강하게) |
-| `swaps` | 표정·자세가 바뀌는 순간. 바뀔 때 화면을 살짝 당겼다 놓는다 |
+| `swaps` | 표정·자세가 바뀌는 순간. `image`(배경·한 장 그림) 또는 `cutout`(오린 인물)을 바꾼다. 바뀔 때 화면을 살짝 당겼다 놓는다 |
+| `cutout` | 배경을 지운 인물 투명 PNG. `image`(인물 자리를 메운 배경판)와 픽셀 크기가 같아야 한다. 숨쉬기는 인물에만 준다 |
+| `depth` | 오린 인물이 배경보다 더 움직이는 정도. 1.2~2.0, 기본 1.5 |
+| `smoke` | 연기·김 목록. `x`, `y`는 피어오르는 자리(화면 비율 0~1), `amount`는 0.5~1.5 |
 | `transition` | `zoom-blur`(기본, 첫 샷 제외) 또는 `none` |
 | `frames` | 모드 A: 코드로 그린 PNG 프레임 폴더(이름순). 카메라는 그림 코드에서 처리 |
 | `caption.font` | 한글 글꼴 경로. 비우면 맑은 고딕·애플 SD 고딕·Noto CJK·나눔고딕 순으로 찾는다 |
