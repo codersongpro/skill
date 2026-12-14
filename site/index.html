@@ -155,8 +155,9 @@ section{padding:88px 0}
 .sec-head h2{font-size:clamp(30px,3.8vw,42px);font-weight:800}
 .sec-head p{margin-top:14px;color:var(--text-2);font-size:18px}
 
-/* 쓰는 장면 */
-.scenes{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+/* 새로 들어온 스킬 */
+.scenes{display:grid;grid-template-columns:repeat(var(--cols,4),1fr);gap:16px}
+.scene .when b{color:var(--ink);background:var(--hl);padding:1px 8px;border-radius:999px;margin-right:6px;font-size:14px}
 .scene{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:24px;display:flex;flex-direction:column;gap:10px;box-shadow:var(--shadow)}
 .scene .when{font-size:16px;font-weight:700;color:var(--text-3)}
 .scene h3{font-size:20px;font-weight:800}
@@ -358,7 +359,7 @@ footer{background:#0e0f12;color:var(--on-night-2);padding:40px 0;font-size:16px}
       <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
     </button>
     <ul class="menu" id="menu">
-      <li><a href="#scenes">쓰는 장면</a></li>
+      <li id="nav-new" hidden><a href="#scenes">새 스킬</a></li>
       <li><a href="#how">바로 쓰기</a></li>
       <li><a href="#install">설치</a></li>
       <li><a href="#skills">스킬 찾기</a></li>
@@ -405,47 +406,15 @@ footer{background:#0e0f12;color:var(--on-night-2);padding:40px 0;font-size:16px}
   </div>
 </div>
 
-<section id="scenes">
+<section id="scenes" hidden>
   <div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow">쓰는 장면</p>
-      <h2>바로 꺼내 쓰는 네 가지</h2>
-      <p>예시를 복사해 채팅창에 붙여넣고, 필요한 부분만 바꿔 보세요.</p>
+      <p class="eyebrow">새로 추가</p>
+      <h2>새로 들어온 스킬</h2>
+      <p>최근 30일 안에 추가된 스킬입니다. 예시를 복사해 채팅창에 붙여넣고, 필요한 부분만 바꿔 보세요.</p>
     </div>
-    <div class="scenes">
-      <article class="scene">
-        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z M14 3v5h5 M9 13h7 M9 17h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
-        <p class="when">생기부 마감 주간</p>
-        <h3>관찰 메모를 세특 문장으로</h3>
-        <p>관찰 메모로 세특 초안을 쓰고 NEIS 바이트 수를 확인합니다.</p>
-        <p class="say"><b>학생부</b> <span data-scene-request>이 과학 탐구 관찰 메모로 세특 문장을 500바이트 이내로 써줘.</span></p>
-        <button class="example-copy" type="button" data-scene-skill="songpro-haksaengbu" aria-label="학생부 예시 복사"><span><svg width="14" height="14" aria-hidden="true"><use href="#i-copy"/></svg>복사</span></button>
-      </article>
-      <article class="scene">
-        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H8l-4 4z M8 9h8 M8 12h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
-        <p class="when">학부모에게 안내할 때</p>
-        <h3>준비물 안내를 문자 한 통으로</h3>
-        <p>무엇을 언제까지 챙겨야 하는지 짧은 문자로 알립니다.</p>
-        <p class="say"><b>학부모</b> <span data-scene-request>금요일 현장체험학습에 물, 모자, 도시락을 챙겨 오라는 문자를 짧게 써줘.</span></p>
-        <button class="example-copy" type="button" data-scene-skill="songpro-hakbumo" aria-label="학부모 예시 복사"><span><svg width="14" height="14" aria-hidden="true"><use href="#i-copy"/></svg>복사</span></button>
-      </article>
-      <article class="scene">
-        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14v13H5z M9 8V5a3 3 0 0 1 6 0v3 M9 13v4 M15 13v4" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
-        <p class="when">가족과 주말여행 갈 때</p>
-        <h3>아이와 여유 있게 떠나는 여행</h3>
-        <p>이동 시간과 예산을 따져 보고, 비가 올 때 갈 곳도 골라 둡니다.</p>
-        <p class="say"><b>여행계획</b> <span data-scene-request>초등학생을 포함한 가족 4명이 부산으로 1박 2일 여행을 가. 60만 원 안에서 일정을 짜고 비 오는 날 갈 곳도 골라줘.</span></p>
-        <button class="example-copy" type="button" data-scene-skill="plan-trip" aria-label="여행계획 예시 복사"><span><svg width="14" height="14" aria-hidden="true"><use href="#i-copy"/></svg>복사</span></button>
-      </article>
-      <article class="scene">
-        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m15 15 5 5 M8 10.5l2 2 3-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
-        <p class="when">가전제품을 바꿀 때</p>
-        <h3>우리 집에 맞는 세탁기 고르기</h3>
-        <p>우리 집에 설치할 수 있는지 살피고 사양과 사용 후기를 비교합니다.</p>
-        <p class="say"><b>선택</b> <span data-scene-request>A사 [모델명]과 B사 [모델명] 세탁기를 비교해줘. 설치 공간은 가로 70cm, 깊이 75cm, 높이 100cm야. 문을 열고 호스를 연결할 여유까지 확인해줘. 공식 사양(용량·에너지 효율·소음)과 사용 후기의 장단점을 표로 정리하고 우리 집에 맞는 모델을 추천해줘.</span></p>
-        <button class="example-copy" type="button" data-scene-skill="choose" aria-label="세탁기 비교 예시 복사"><span><svg width="14" height="14" aria-hidden="true"><use href="#i-copy"/></svg>복사</span></button>
-      </article>
-    </div>
+    <div class="scenes" id="new-scenes"></div>
+    <div style="text-align:center;margin-top:20px"><a class="btn btn-line" href="#skills" id="new-all">새로 추가된 스킬 카드 보기</a></div>
   </div>
 </section>
 
@@ -732,12 +701,6 @@ async function copyExample(id, example) {
   toast(await copyText(prompt) ? "예시를 복사했어요." : "복사하지 못했어요. 예시 문장을 직접 선택해 주세요.");
 }
 
-document.querySelectorAll("[data-scene-skill]").forEach(button => {
-  button.addEventListener("click", () => {
-    const request = button.closest(".scene").querySelector("[data-scene-request]").textContent;
-    return copyExample(button.dataset.sceneSkill, request);
-  });
-});
 
 /* 코드 블록 복사 버튼 */
 /* 설치 묶음 고르기: 고른 묶음에 맞춰 받기 버튼·명령을 바꾼다 */
@@ -1076,6 +1039,35 @@ more.addEventListener("click", () => {
 });
 q.addEventListener("input", () => { clearSharedSkill(); showAll = false; render(); });
 renderChips(); render();
+
+/* 새로 들어온 스킬: RECENT 를 카드로 보여 준다. 30일이 지나 없으면 섹션과 메뉴를 숨긴 채 둔다 */
+function renderNewScenes() {
+  if (!RECENT.length) return;
+  const box = $("#new-scenes");
+  box.style.setProperty("--cols", RECENT.length <= 4 ? RECENT.length : 3);
+  RECENT.forEach(s => {
+    const [, m, d] = s.added.split("-");
+    const card = el("article", "scene");
+    const ico = el("div", "ico");
+    ico.innerHTML = '<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>';
+    const when = el("p", "when");
+    when.append(el("b", null, Number(m) + "." + Number(d)), document.createTextNode(s.group));
+    const example = (s.examples || [s.example])[0];
+    const say = el("p", "say");
+    say.append(el("b", null, s.call), document.createTextNode(" " + example));
+    const copy = el("button", "example-copy"); copy.type = "button";
+    copy.innerHTML = '<span><svg width="14" height="14" aria-hidden="true"><use href="#i-copy"/></svg>복사</span>';
+    copy.setAttribute("aria-label", s.call + " 예시 복사");
+    copy.addEventListener("click", () => copyExample(s.id, example));
+    card.append(ico, when, el("h3", null, s.call), el("p", null, s.what), say, copy);
+    box.appendChild(card);
+  });
+  $("#new-all").textContent = "새로 추가된 " + RECENT.length + "개 카드 보기";
+  $("#new-all").addEventListener("click", () => chips.querySelectorAll(".chip").forEach(c => { if (c.firstChild.textContent === NEW_LABEL) c.click(); }));
+  $("#scenes").hidden = false;
+  $("#nav-new").hidden = false;
+}
+renderNewScenes();
 </script>
 </body>
 </html>
