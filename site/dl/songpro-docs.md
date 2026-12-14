@@ -1406,8 +1406,6 @@ metadata:
 
 송프로판 제작·편집: 송동석 (Songpro) · [공식 출처](https://skill.songpro.app/?skill=cartoon-shorts#skills)
 
-참고한 공개 자료: @treyscalez가 X에 무료로 공개한 만화 쇼츠 프롬프트([원문](https://x.com/treyscalez/status/2126041304421323256))와 이를 정리한 AI TREND의 [만화 쇼츠 안내](https://aitrend-library.pages.dev/g/claude-cartoon-shorts/)(2026-12-04 기준). 이 스킬은 두 자료의 문장을 옮기지 않았다. 방법만 참고해 어떤 주제에도 쓸 수 있게 새로 썼고, 그림체 프리셋과 렌더 도구(`scripts/shorts_kit.py`)를 더했다.
-
 ## 무엇을 하나
 
 주제 하나를 받아 "가장 이상하거나 결정적인 순간"에서 시작하는 짧은 이야기로 바꾼다. 그 이야기를 계속 움직이는 세로 만화 영상으로 만든다. 정보를 나열하는 영상이 아니라, 인물이 연기하고 소품이 보이며 카메라가 쉬지 않는 영상이다.
