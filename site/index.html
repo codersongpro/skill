@@ -228,6 +228,7 @@ section{padding:88px 0}
 .example-copy span{display:inline-flex;align-items:center;gap:5px;padding:4px 8px;border-radius:6px;background:var(--bg)}
 .example-copy:hover span,.example-copy:focus-visible span{background:var(--hl-soft)}
 .example-copy svg{flex:none}
+a.example-copy{text-decoration:none}
 @media (pointer:coarse){.example-copy{min-height:44px}}
 .btn-line[hidden]{display:none}
 .refs{margin-top:4px;border-top:1px dashed var(--line-2);padding-top:6px}
@@ -411,7 +412,7 @@ footer{background:#0e0f12;color:var(--on-night-2);padding:40px 0;font-size:16px}
     <div class="sec-head">
       <p class="eyebrow">새로 추가</p>
       <h2>새로 들어온 스킬</h2>
-      <p>최근 30일 안에 추가된 스킬입니다. 예시를 복사해 채팅창에 붙여넣고, 필요한 부분만 바꿔 보세요.</p>
+      <p>최근 30일 안에 추가된 스킬입니다. 바로가기를 누르면 스킬 카드에서 프롬프트 복사와 예시를 볼 수 있어요.</p>
     </div>
     <div class="scenes" id="new-scenes"></div>
     <div style="text-align:center;margin-top:20px"><a class="btn btn-line" href="#skills" id="new-all">새로 추가된 스킬 카드 보기</a></div>
@@ -1109,11 +1110,19 @@ function renderNewScenes() {
     const example = (s.examples || [s.example])[0];
     const say = el("p", "say");
     say.append(el("b", null, s.call), document.createTextNode(" " + example));
-    const copy = el("button", "example-copy"); copy.type = "button";
-    copy.innerHTML = '<span><svg width="14" height="14" aria-hidden="true"><use href="#i-copy"/></svg>복사</span>';
-    copy.setAttribute("aria-label", s.call + " 예시 복사");
-    copy.addEventListener("click", () => copyExample(s.id, example));
-    card.append(ico, when, el("h3", null, s.call), el("p", null, s.what), say, copy);
+    // 바로가기: 아래 '스킬 찾기'에서 이 스킬 카드만 펼쳐 보여 준다 (새로고침 없이, 주소는 공유 링크와 같게)
+    const go = el("a", "example-copy");
+    go.href = "?skill=" + encodeURIComponent(s.id) + "#skills";
+    go.innerHTML = '<span>바로가기 →</span>';
+    go.setAttribute("aria-label", s.call + " 스킬 카드로 바로가기");
+    go.addEventListener("click", e => {
+      e.preventDefault();
+      sharedSkill = s; sharedLegacy = null; q.value = "";
+      history.replaceState(null, "", go.href);
+      render();
+      $("#skills").scrollIntoView({ behavior: REDUCE ? "auto" : "smooth" });
+    });
+    card.append(ico, when, el("h3", null, s.call), el("p", null, s.what), say, go);
     box.appendChild(card);
   });
   $("#new-all").textContent = "새로 추가된 " + RECENT.length + "개 카드 보기";
