@@ -1,0 +1,62 @@
+name: Build standalone cinematic skill (temporary)
+on:
+  push:
+    branches: ["claude/cinematic-solo-build-20261226"]
+permissions:
+  contents: write
+jobs:
+  build:
+    if: github.ref == 'refs/heads/claude/cinematic-solo-build-20261226'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Rebuild and verify public skill distribution
+        shell: bash
+        run: |
+          set -euo pipefail
+          base='153afddf3f9b72f289785c9e6d140399452ad6c5'
+          target='claude/cinematic-solo-20261226'
+          test "$(git rev-parse origin/main)" = "$base"
+          if git ls-remote --exit-code --heads origin "$target"; then
+            echo "Target branch exists; refusing overwrite"
+            exit 1
+          fi
+          tmp_dir="$(mktemp -d)"
+          cp skills/songpro-slide/SKILL.md "$tmp_dir/slide.md"
+          cp skills/songpro-slide/references/cinematic.md "$tmp_dir/cinematic.md"
+          cp skills/skill-catalog/SKILL.md "$tmp_dir/catalog.md"
+          git switch -c "$target" "$base"
+          cp "$tmp_dir/slide.md" skills/songpro-slide/SKILL.md
+          cp "$tmp_dir/cinematic.md" skills/songpro-slide/references/cinematic.md
+          cp "$tmp_dir/catalog.md" skills/skill-catalog/SKILL.md
+          python -m pip install -r scripts/requirements.txt
+          python scripts/build.py
+          python -m unittest discover -s tests
+          git diff --check
+          python - <<'PY'
+          import json, pathlib, subprocess, zipfile
+          index=json.loads(pathlib.Path('skills.json').read_text())
+          skill=next(s for s in index['skills'] if s['name']=='songpro-slide')
+          assert '하나' in skill['description']
+          assert 'AI 하나로 제작' in pathlib.Path('site/index.html').read_text()
+          with zipfile.ZipFile('dist/songpro-slide.zip') as z:
+              ref=z.read('songpro-slide/references/cinematic.md').decode()
+              assert '단일 플랫폼 완결' in ref and '실제 MP4 미제작' in ref
+          changes=subprocess.check_output(['git','status','--porcelain'],text=True)
+          allowed=('skills/songpro-slide/','skills/skill-catalog/','bundles/','dist/','site/','skills.json','SKILLS.md','.claude-plugin/marketplace.json','docs/demo.svg')
+          for line in changes.splitlines():
+              path=line[3:]
+              assert path.startswith(allowed), path
+              assert path != 'site/vercel.json', path
+          print(changes)
+          PY
+          git add -A
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Support standalone cinematic presentations in ChatGPT, Claude, Gemini'
+          python scripts/build.py
+          test -z "$(git status --porcelain)"
+          git push origin "HEAD:refs/heads/$target"
