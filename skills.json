@@ -2771,18 +2771,20 @@
     {
       "name": "songpro-slide",
       "category": "송프로 업무 스킬 (교사·교육)",
-      "description": "슬라이드제작: 원고·메모, 주제와 연수 조건, 기존 슬라이드 캡처를 반복 없이 간결하고 AI 문체 없는 Claude 슬라이드로 만들 때 사용합니다. Canva 제작 요청은 canva-create를 씁니다.",
+      "description": "슬라이드제작: 원고·메모, 연수·수업·발표 조건, 기존 슬라이드 캡처를 간결한 슬라이드로 만들 때 사용합니다. 시네마틱·3D 애니메이션·모션그래픽·영상형 발표는 정적 슬라이드를 대체하는 실제 재생 영상 모드입니다. 일반 Canva 제작 요청은 canva-create를 씁니다.",
       "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/songpro-slide/SKILL.md",
       "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-slide.md",
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/songpro-slide.zip",
       "files": [
         "SKILL.md",
+        "references/cinematic.md",
         "references/templates.md"
       ],
       "example": "이 연수 원고를 발표 자료 5장으로 만들어줘. 한 장에는 핵심 메시지 하나만 담아줘.",
       "examples": [
         "이 연수 원고를 발표 자료 5장으로 만들어줘. 한 장에는 핵심 메시지 하나만 담아줘.",
-        "부모님 결혼 40주년 가족 모임에서 띄울 추억 슬라이드 6장 구성을 짜줘. 사진 자리와 장마다 한 줄 문구까지."
+        "부모님 결혼 40주년 가족 모임에서 띄울 추억 슬라이드 6장 구성을 짜줘. 사진 자리와 장마다 한 줄 문구까지.",
+        "슬라이드제작 시네마틱 모드로 EduNote 소개 5장: 인물 없이 실제 수치·3D 애니메이션을 장면별 영상으로 제작해 줘."
       ],
       "related": [
         {
