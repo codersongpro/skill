@@ -1,0 +1,44 @@
+name: Build cinematic skill distribution (temporary)
+on:
+  push:
+    branches: ["claude/cinematic-build-20261226"]
+  create:
+permissions:
+  contents: write
+jobs:
+  build:
+    if: github.ref == 'refs/heads/claude/cinematic-build-20261226'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build verified distribution on isolated branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          base='d85eb78ce20c696330793b9716943b2ee5f3b006'
+          target='claude/cinematic-v2-20261226'
+          test "$(git rev-parse origin/main)" = "$base"
+          if git ls-remote --exit-code --heads origin "$target"; then
+            echo "Target branch exists; refusing to overwrite"
+            exit 1
+          fi
+          tmp_dir="$(mktemp -d)"
+          cp skills/songpro-slide/SKILL.md "$tmp_dir/SKILL.md"
+          cp skills/songpro-slide/references/cinematic.md "$tmp_dir/cinematic.md"
+          git switch -c "$target" "$base"
+          cp "$tmp_dir/SKILL.md" skills/songpro-slide/SKILL.md
+          cp "$tmp_dir/cinematic.md" skills/songpro-slide/references/cinematic.md
+          python -m pip install -r scripts/requirements.txt
+          python scripts/build.py
+          python -m unittest discover -s tests
+          git diff --check
+          git add skills/songpro-slide/SKILL.md skills/songpro-slide/references/cinematic.md SKILLS.md skills.json bundles/songpro-slide.md bundles/packs/songpro-all.md bundles/packs/songpro-docs.md dist/songpro-slide.zip dist/packs/songpro-all.zip dist/packs/songpro-docs.zip site/dl/songpro-all.md site/dl/songpro-all.zip site/dl/songpro-docs.md site/dl/songpro-docs.zip site/index.html
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Add cinematic 3D video presentation mode'
+          python scripts/build.py
+          test -z "$(git status --porcelain)"
+          git push origin "HEAD:refs/heads/$target"
