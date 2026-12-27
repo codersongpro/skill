@@ -2777,8 +2777,15 @@
       "zip": "https://github.com/codersongpro/skill/raw/main/dist/songpro-slide.zip",
       "files": [
         "SKILL.md",
+        "assets/presenter/chapters.js",
+        "assets/presenter/index.html",
+        "assets/presenter/player.js",
+        "assets/presenter/presenter.html",
+        "references/cinematic-production.md",
         "references/cinematic.md",
-        "references/templates.md"
+        "references/templates.md",
+        "scripts/test_presenter.cjs",
+        "scripts/verify_cinematic.py"
       ],
       "example": "이 연수 원고를 발표 자료 5장으로 만들어줘. 한 장에는 핵심 메시지 하나만 담아줘.",
       "examples": [
