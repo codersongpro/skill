@@ -77,7 +77,8 @@ description: "스킬: '/스킬', '스킬', '스킬 목록', '무슨 스킬 있�
 | 쉽게말해 | 방금 한 답변을 용어 없이 쉽고 짧게 다시 말하기 | bro |
 | 문체·AI문체제거 | 문서 종류별 문체, 개조식, AI 티·번역투 제거 | songpro-munche |
 | 검토 | 자료의 사실·논리·누락 점검 | songpro-geomto |
-| 슬라이드제작 | 일반 슬라이드·시네마틱 3D 영상 발표 (AI 하나로 제작) | songpro-slide |
+| 슬라이드제작 | 일반 슬라이드·시네마틱 요청 연결 | songpro-slide |
+| 시네마틱 | Blender 기반 3D 영상 발표·수업, 영화형 프레젠터 (ChatGPT·Claude·Gemini) | cinematic |
 | 만화쇼츠 | 어떤 주제든 세로 손그림 만화 쇼츠 기획·영상 렌더 | cartoon-shorts |
 | 강의원고제작 | 연수 강의원고와 Canva 슬라이드 | canva-create |
 | 프로젝트 | 목표·범위·마일스톤·다음 행동 정리 | songpro-project |

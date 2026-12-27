@@ -1,6 +1,6 @@
 # 스킬 목록
 
-총 70개. 요청과 가장 가까운 스킬의 **본문**을 먼저 열고, 선택한 단계에 필요한 자료를 이어서 읽으세요. 번들은 오프라인에서 본문과 참고 자료를 함께 쓸 때 받습니다.
+총 71개. 요청과 가장 가까운 스킬의 **본문**을 먼저 열고, 선택한 단계에 필요한 자료를 이어서 읽으세요. 번들은 오프라인에서 본문과 참고 자료를 함께 쓸 때 받습니다.
 
 > 이 파일은 `python3 scripts/build.py` 로 자동 생성됩니다. 직접 고치지 마세요.
 
@@ -26,6 +26,7 @@
 |---|---|---|
 | [`bro`](skills/bro/SKILL.md) | 쉽게말해: 바로 앞 답변을 전문 용어 없이 사람끼리 말하듯 더 쉽고 짧게 다시 말한다. '쉽게 말해줘', '무슨 말이야?', '한 줄로', '용어 빼고 다시', '/bro', '/쉽게말해'처럼 방금 한 설명을 다시 풀어 달라는 요청에만 쓴다. 새 글을 문서 문체로 다듬는 일은 so… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/bro.md) |
 | [`cartoon-shorts`](skills/cartoon-shorts/SKILL.md) | 만화쇼츠: 어떤 주제든(수업 개념, 역사·실화, 전설, '만약에' 이야기, 학교·행사·앱 홍보, AI·기술 해설) 60~90초 세로 손그림 만화 쇼츠로 만든다. 이야기 아이디어 → 대본·제목 → 인물·무대 디자인 시트 → 샷 리스트를 단계마다 승인받고, 클로드 코드에서는 파이썬·f… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/cartoon-shorts.md) |
+| [`cinematic`](skills/cinematic/SKILL.md) | 시네마틱: 발표·수업 자료를 정적인 PPT 대신 실제 영화형 3D 모션그래픽과 장면별 영상으로 제작합니다. 숫자·그래프 애니메이션, 고품질 Blender 에셋, 움직이는 환경, 카메라·음향, 프레젠터 및 웹 배포가 필요한 요청에 사용합니다. ChatGPT·Claude·Gemini에… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/cinematic.md) |
 | [`component-builder`](skills/component-builder/SKILL.md) | 프론트엔드 컴포넌트(버튼·카드·모달·폼·표·탭·사이드바·단계형 마법사)를 만들거나 중복 UI를 공통 컴포넌트로 분리·정리한다. '버튼 통일해줘', '모달 만들어줘', '카드 컴포넌트로 빼줘', '입력 폼 만들어줘', '화면마다 디자인이 달라', '단계별 안내 화면(마법사) 설계' … | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/component-builder.md) |
 | [`critique`](skills/critique/SKILL.md) | 비판: 초안·글·아이디어·앱을 논증, 판단의 전제, 사실관계, 개념 이해의 네 갈래로 따로 반박한다. '비판', '/비판', '@비판', '네 갈래로 공격해 줘', '칭찬 빼고 반박만'처럼 오류와 반례만 요청할 때 사용한다. | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/critique.md) |
 | [`expert-mode`](skills/expert-mode/SKILL.md) | 전문가, /전문가, @전문가, 전문가 모드, 최고 전문가처럼, 원자료 기반 심층 분석, 더 크게 말고 더 깊게, 철저하게 검증해 달라는 요청에 사용한다. 분야를 가리지 않고 조사·분석·기획·제작·검토·의사결정의 전문성과 검증 가능성을 높이고 싶을 때 적용한다. Use when th… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/expert-mode.md) |
@@ -71,7 +72,7 @@
 | [`songpro-project`](skills/songpro-project/SKILL.md) | 앱 개발, 보고서·공모전, 연수·워크숍, 교재 집필, 행사 준비 같은 프로젝트를 목표, 범위, 산출물, 마일스톤, 결정 사항, 리스크 중심으로 구조화하고 다음 행동을 정한다. '일이 너무 많아 정리해줘', '우선순위 잡아줘', '로드맵', '마감까지 뭐부터 해야 해', '진행 상황… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-project.md) |
 | [`songpro-sangdam`](skills/songpro-sangdam/SKILL.md) | 상담: 학생·학부모 상담(대면·전화·상담주간, 진로·성적·생활·교우관계)을 준비하고 말할 순서·질문·합의안·진행 대본·상담일지를 만든다. '상담 준비', '학부모님과 면담하는데 뭐라고 말하지', '전화 상담 대본', '상담일지 정리', '합의할 내용' 요청이면 호출어가 없어도 이 … | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-sangdam.md) |
 | [`songpro-seongjeok`](skills/songpro-seongjeok/SKILL.md) | 성적·평가 결과(단원평가, 성취기준 도달도, 수행평가, 지필고사, 성취도, 등급, 모의고사, 성적 엑셀·CSV)를 해석해 원인을 진단하고 과목별 우선순위, 학습 계획, 시험 대비 루틴, 학부모 안내 문장으로 바꾼다. 학급 전체 결과 분석(부진 학생 파악, 문항별 오답률)도 포함한다… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-seongjeok.md) |
-| [`songpro-slide`](skills/songpro-slide/SKILL.md) | 슬라이드제작: 원고·메모, 연수·수업·발표 조건, 기존 슬라이드 캡처를 간결한 슬라이드로 만들 때 사용합니다. 시네마틱·3D 애니메이션·모션그래픽·영상형 발표는 Gemini·Claude·ChatGPT 중 하나에서 실제 재생 영상으로 제작합니다. 일반 Canva 제작 요청은 canv… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-slide.md) |
+| [`songpro-slide`](skills/songpro-slide/SKILL.md) | 슬라이드제작: 원고·메모, 연수·수업·발표 조건, 기존 슬라이드 캡처를 간결한 슬라이드로 만들 때 사용합니다. 시네마틱·3D 애니메이션·모션그래픽·영상형 발표는 독립 cinematic 스킬로 연결하며, 설치되지 않은 환경은 내장 호환 지침을 적용합니다. 일반 Canva 제작 요청은… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-slide.md) |
 | [`songpro-tuja`](skills/songpro-tuja/SKILL.md) | 주식·ETF·산업을 산업 구조, 해자, 현금흐름, 밸류에이션, 시나리오로 분석해 관심 후보를 추리고 판단 근거를 정리한다. '투자 추천', '이 종목 어때', '살만한 거 찾아줘', 'AI 관련주 후보', '내 포트폴리오 점검', 'A랑 B 중 뭐가 나아'처럼 호출어가 없어도 투자… | [bundle](https://raw.githubusercontent.com/codersongpro/skill/main/bundles/songpro-tuja.md) |
 
 ## 투자·재무
