@@ -16,6 +16,7 @@ AI Product Builder · Educator · Data Analyst
 | 송동석(Songpro)이 권리를 보유한 스킬, 문서, 코드 | 이 문서의 이용 조건. 이전에 공개한 부분은 2항 참고 |
 | Superpowers, Matt Pocock Skills, im-not-ai, Karpathy Guidelines 등에서 가져오거나 번역·재구성한 부분 | **MIT License**. 대상은 [외부 저작물 고지](THIRD_PARTY_NOTICES.md)와 배포본별 고지 참고 |
 | `songpro-landing`의 Anthropic 디자인·테마 참고 자료 (`frontend-design.md`, `theme-factory.md`, `themes/`) | **Apache License 2.0**. 원문은 [외부 저작물 고지](THIRD_PARTY_NOTICES.md) 참고 |
+| `impeccable`의 원본 스킬·런처·참고 자료 (`references/upstream/`)와 이를 번역·재구성한 부분 | **Apache License 2.0** (`ios.md`·`android.md` 원 저작물은 **MIT License**). 원문은 [외부 저작물 고지](THIRD_PARTY_NOTICES.md) 참고 |
 | 홈페이지에서 불러오는 Pretendard 글꼴 | **SIL Open Font License 1.1**. 원문은 [외부 저작물 고지](THIRD_PARTY_NOTICES.md) 참고 |
 
 ## 2. 이전에 공개한 버전

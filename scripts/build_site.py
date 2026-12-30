@@ -54,6 +54,9 @@ REF_LABELS = {
     "hwpx_tool.py": "HWPX 양식 채우기 도구",
     "check_page.js": "랜딩페이지 자동 점검 도구",
     "theme-showcase.pdf": "색 테마 견본 PDF",
+    "platforms.md": "Claude·Gemini·ChatGPT 설치·실행",
+    "craft-floor-ko.md": "UI 품질 하한선·AI 슬롭 금지",
+    "commands-ko.md": "23개 명령 실행·채점 가이드",
 }
 DIR_LABELS = {"themes": "색 테마"}
 

@@ -1,6 +1,6 @@
 {
   "repo": "codersongpro/skill",
-  "count": 71,
+  "count": 72,
   "skills": [
     {
       "name": "automation-advisor",
@@ -1639,6 +1639,127 @@
         {
           "id": "ui-ux-design",
           "reason": "터치 조작감과 화면 흐름을 게임답게 다듬을 때"
+        }
+      ]
+    },
+    {
+      "name": "impeccable",
+      "category": "글쓰기·기획·도구",
+      "description": "임페커블: 웹사이트·랜딩페이지·대시보드·앱 UI·컴포넌트·iOS/Android 화면을 설계·리디자인하고 critique(40점 UX 비평)·audit(20점 기술 감사)·polish·bolder·quieter·distill·harden·animate·typeset·layout·clarify·adapt·optimize 등 23개 명령으로 AI 티(슬롭)를 걷어내며 완성도를 높인다. Claude·Gemini·ChatGPT(Codex) 모든 환경에서 동작한다. 테마 24종 추천이나 슬라이드·문서 시각 디자인은 ui-ux-design, 백엔드 전용 작업은 대상이 아니다. 호출어: 임페커블, UI다듬기, /임페커블, /UI다듬기, /impeccable, impeccable.",
+      "aliases": [
+        "/임페커블",
+        "@임페커블",
+        "임페커블",
+        "UI다듬기",
+        "/UI다듬기",
+        "@UI다듬기",
+        "/impeccable",
+        "@impeccable",
+        "$impeccable",
+        "impeccable"
+      ],
+      "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/impeccable/SKILL.md",
+      "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/impeccable.md",
+      "zip": "https://github.com/codersongpro/skill/raw/main/dist/impeccable.zip",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "references/commands-ko.md",
+        "references/craft-floor-ko.md",
+        "references/platforms.md",
+        "references/upstream/LICENSE",
+        "references/upstream/NOTICE.md",
+        "references/upstream/SKILL.md",
+        "references/upstream/agents/impeccable_asset_producer.toml",
+        "references/upstream/agents/impeccable_documenter.toml",
+        "references/upstream/agents/impeccable_finish_reviewer.toml",
+        "references/upstream/agents/impeccable_manual_edit_applier.toml",
+        "references/upstream/agents/impeccable_motion_reviewer.toml",
+        "references/upstream/agents/openai.yaml",
+        "references/upstream/reference/adapt.md",
+        "references/upstream/reference/adapt.native.md",
+        "references/upstream/reference/android.md",
+        "references/upstream/reference/animate.md",
+        "references/upstream/reference/audit.md",
+        "references/upstream/reference/audit.native.md",
+        "references/upstream/reference/bolder.md",
+        "references/upstream/reference/clarify.md",
+        "references/upstream/reference/colorize.md",
+        "references/upstream/reference/component-review.md",
+        "references/upstream/reference/craft-floor.md",
+        "references/upstream/reference/craft.md",
+        "references/upstream/reference/critique-rubric.md",
+        "references/upstream/reference/critique.md",
+        "references/upstream/reference/degraded/asset-producer.md",
+        "references/upstream/reference/degraded/documenter.md",
+        "references/upstream/reference/degraded/finish-reviewer.md",
+        "references/upstream/reference/degraded/manual-edit-applier.md",
+        "references/upstream/reference/degraded/motion-reviewer.md",
+        "references/upstream/reference/delight.md",
+        "references/upstream/reference/distill.md",
+        "references/upstream/reference/doctor.md",
+        "references/upstream/reference/document.md",
+        "references/upstream/reference/extract.md",
+        "references/upstream/reference/generate.md",
+        "references/upstream/reference/harden.md",
+        "references/upstream/reference/hooks.md",
+        "references/upstream/reference/init.md",
+        "references/upstream/reference/ios.md",
+        "references/upstream/reference/layout.md",
+        "references/upstream/reference/live-setup.md",
+        "references/upstream/reference/live.md",
+        "references/upstream/reference/mode-operate.md",
+        "references/upstream/reference/mode-persuade.md",
+        "references/upstream/reference/mode-read.md",
+        "references/upstream/reference/new-work-comp.md",
+        "references/upstream/reference/new-work-world.md",
+        "references/upstream/reference/new-work.md",
+        "references/upstream/reference/onboard.md",
+        "references/upstream/reference/operate.md",
+        "references/upstream/reference/optimize.md",
+        "references/upstream/reference/overdrive.md",
+        "references/upstream/reference/polish.md",
+        "references/upstream/reference/quieter.md",
+        "references/upstream/reference/region-map.md",
+        "references/upstream/reference/routing.md",
+        "references/upstream/reference/shape.md",
+        "references/upstream/reference/typeset.md",
+        "references/upstream/reference/visualize.md",
+        "references/upstream/scripts/VERSION",
+        "references/upstream/scripts/command-metadata.json",
+        "references/upstream/scripts/data/font-index-failures.json",
+        "references/upstream/scripts/data/font-index.json",
+        "references/upstream/scripts/engine-checksums.txt",
+        "references/upstream/scripts/impeccable",
+        "references/upstream/scripts/impeccable.cmd",
+        "references/upstream/scripts/live-browser-dom.js",
+        "references/upstream/scripts/live-browser-ignores.js",
+        "references/upstream/scripts/live-browser-session.js",
+        "references/upstream/scripts/live-browser.js",
+        "references/upstream/scripts/modern-screenshot.umd.js"
+      ],
+      "example": "임페커블 critique로 내가 만든 학급 출결 대시보드 화면을 비평해줘. AI가 만든 티가 나는 부분과 40점 만점 건강도 점수, 먼저 고칠 항목을 짚어줘.",
+      "examples": [
+        "임페커블 critique로 내가 만든 학급 출결 대시보드 화면을 비평해줘. AI가 만든 티가 나는 부분과 40점 만점 건강도 점수, 먼저 고칠 항목을 짚어줘.",
+        "임페커블로 이 요금제 페이지를 polish 해줘. 기존 브랜드 색과 가격은 유지하면서 모바일 터치 타깃, 명도 대비, 빈 상태와 키보드 포커스까지 마감해줘.",
+        "UI다듬기: 우리 동아리 독서 기록 웹앱을 새로 리디자인하고 싶어. 코드 쓰기 전에 3가지 시각 방향 후보부터 보여줘."
+      ],
+      "related": [
+        {
+          "id": "ui-ux-design",
+          "reason": "웹·앱 외에 슬라이드·문서의 시각 체계를 잡거나 24개 테마 조합을 먼저 고를 때"
+        },
+        {
+          "id": "component-builder",
+          "reason": "확정된 디자인 시스템을 버튼·모달·폼·단계형 마법사 공통 부품으로 구현할 때"
+        },
+        {
+          "id": "songpro-landing",
+          "reason": "연수·행사·앱을 소개하는 한국어 단일 파일 랜딩페이지를 처음부터 제작할 때"
+        },
+        {
+          "id": "dev-review",
+          "reason": "UI 마감과 별개로 전체 코드 변경의 명세 일치와 테스트를 완료 전 검증할 때"
         }
       ]
     },

@@ -42,6 +42,7 @@ class PublishedSkillsTests(unittest.TestCase):
             "dev-build": ("MIT-superpowers.txt", "MIT-mattpocock-skills.txt", "MIT-andrej-karpathy-skills.txt"),
             "sp-test-driven-development": ("MIT-superpowers.txt",),
             "songpro-landing": ("MIT-im-not-ai.txt", "Apache-2.0-anthropic-skills.txt"),
+            "impeccable": ("Apache-2.0-impeccable.txt",),
         }
         for name, licenses in examples.items():
             with self.subTest(skill=name):
@@ -221,6 +222,31 @@ class PublishedSkillsTests(unittest.TestCase):
         with ZipFile(io.BytesIO(first)) as archive:
             self.assertEqual(archive.getinfo("demo/SKILL.md").date_time, (1980, 1, 1, 0, 0, 0))
             self.assertEqual(archive.read("demo/SKILL.md").decode(), "본문")
+
+    def test_impeccable_cross_platform_bundle_and_zip(self):
+        bundle = (ROOT / "bundles/impeccable.md").read_text(encoding="utf-8")
+        for ref in ("references/platforms.md", "references/craft-floor-ko.md", "references/commands-ko.md"):
+            self.assertIn(f"참고 파일: `{ref}`", bundle)
+        for upstream in ("references/upstream/SKILL.md", "references/upstream/scripts/impeccable"):
+            self.assertIn(f"{build.RAW}/skills/impeccable/{upstream}", bundle)
+        self.assertIn("Paul Bakaus", bundle)
+        self.assertIn("Apache License", bundle)
+
+        with ZipFile(ROOT / "dist/impeccable.zip") as archive:
+            names = set(archive.namelist())
+            for expected in (
+                "impeccable/SKILL.md",
+                "impeccable/agents/openai.yaml",
+                "impeccable/references/platforms.md",
+                "impeccable/references/craft-floor-ko.md",
+                "impeccable/references/commands-ko.md",
+                "impeccable/references/upstream/LICENSE",
+                "impeccable/references/upstream/NOTICE.md",
+                "impeccable/references/upstream/scripts/impeccable",
+            ):
+                self.assertIn(expected, names)
+            launcher_info = archive.getinfo("impeccable/references/upstream/scripts/impeccable")
+            self.assertEqual(launcher_info.external_attr >> 16, 0o100755)
 
 
 class SkillScriptTests(unittest.TestCase):

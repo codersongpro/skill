@@ -131,6 +131,7 @@ https://raw.githubusercontent.com/codersongpro/skill/main/bundles/[스킬이름]
 | 버그 원인 찾기 | 체계적디버깅 | `dev-debug` |
 | UI 컴포넌트 | 컴포넌트제작 | `component-builder` |
 | 앱·랜딩페이지 UX/UI 또는 슬라이드·문서 시각 디자인 | 디자인 | `ui-ux-design` |
+| 만든 웹·앱 화면 비평·감사·마감, AI 티 제거 | 임페커블 | `impeccable` |
 | 과한 수정 막기 | 코딩원칙 | `dev-build` |
 | 배포 전 보안 점검 | 보안 | `songpro-boan` |
 | 끝났다고 하기 전 확인 | 완료전검증 | `dev-review` |
