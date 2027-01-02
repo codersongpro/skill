@@ -1,6 +1,6 @@
 {
   "repo": "codersongpro/skill",
-  "count": 72,
+  "count": 73,
   "skills": [
     {
       "name": "automation-advisor",
@@ -1639,6 +1639,53 @@
         {
           "id": "ui-ux-design",
           "reason": "터치 조작감과 화면 흐름을 게임답게 다듬을 때"
+        }
+      ]
+    },
+    {
+      "name": "game-design",
+      "category": "글쓰기·기획·도구",
+      "description": "게임디자인: 사용자와 인터뷰·브레인스토밍하며 게임과 그래픽 중심 앱의 전체 뼈대를 설계하고 제작한다. 스토리·장르·플레이타임·온라인 구성을 정한 뒤 게임 이름으로 캐릭터 스타일을 비교하고, 퀴즈 원정대 수준의 2D·도트, Blender 3D 오브젝트, 어울리는 사운드를 제작·통합·검증한다. 게임 아이디어를 같이 정하자, 캐릭터 스타일 추천, 그래픽 앱을 기획부터 만들어줘, 2D·3D 게임 디자인 요청이면 호출어가 없어도 쓴다. 호출어: 게임디자인, 게임 디자인, 그래픽앱기획, /게임디자인.",
+      "aliases": [
+        "게임디자인",
+        "게임 디자인",
+        "그래픽앱기획",
+        "/게임디자인"
+      ],
+      "skill_md": "https://raw.githubusercontent.com/codersongpro/skill/main/skills/game-design/SKILL.md",
+      "bundle": "https://raw.githubusercontent.com/codersongpro/skill/main/bundles/game-design.md",
+      "zip": "https://github.com/codersongpro/skill/raw/main/dist/game-design.zip",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/quality/bubblequest.webp",
+        "assets/quality/explorers.webp",
+        "assets/quality/ghostmaze.webp",
+        "references/character-styles.md",
+        "references/quiz-expedition.md",
+        "references/visual-quality.md"
+      ],
+      "example": "가족과 친구가 같이 즐길 게임을 만들고 싶어요. 스토리·장르·플레이타임부터 인터뷰하면서 같이 정해 주세요.",
+      "examples": [
+        "가족과 친구가 같이 즐길 게임을 만들고 싶어요. 스토리·장르·플레이타임부터 인터뷰하면서 같이 정해 주세요.",
+        "캐릭터가 나오는 앱을 기획부터 만들어 주세요. 퀴즈 원정대·던파·와우·디아블로를 예로 스타일을 비교하고 그래픽과 소리도 제작해 주세요."
+      ],
+      "related": [
+        {
+          "id": "ui-ux-design",
+          "reason": "합의한 그래픽 방향을 앱의 화면 흐름과 UI에 구체적으로 적용할 때"
+        },
+        {
+          "id": "pixelcore",
+          "reason": "도트 스프라이트·타일·애니메이션을 실제 게임 에셋으로 제작할 때"
+        },
+        {
+          "id": "game-anything",
+          "reason": "학습 내용을 게임의 규칙으로 연결하는 브라우저 학습 게임이 필요할 때"
+        },
+        {
+          "id": "dev-build",
+          "reason": "합의한 제품 기획을 기존 코드에 구현하고 동작을 검증할 때"
         }
       ]
     },

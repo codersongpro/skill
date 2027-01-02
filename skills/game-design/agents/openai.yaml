@@ -1,0 +1,6 @@
+interface:
+  display_name: "게임·그래픽 앱 디자인"
+  short_description: "인터뷰와 기획부터 고품질 그래픽·Blender·사운드 제작까지"
+  default_prompt: "Use $game-design to interview me and design a game or graphical app, then create polished graphics and sound."
+policy:
+  allow_implicit_invocation: true

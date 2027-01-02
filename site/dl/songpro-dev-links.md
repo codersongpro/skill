@@ -7,6 +7,7 @@
 
 | 부르는 말 | 하는 일 | 본문 |
 |---|---|---|
+| 게임디자인·그래픽앱기획 | 인터뷰 기획부터 2D·Blender 3D·사운드 제작까지 | [game-design](https://raw.githubusercontent.com/codersongpro/skill/main/skills/game-design/SKILL.md) |
 | 개발길잡이 | 지금 단계 판단 후 다음 스킬 안내, 이슈 우선순위, 맥락점검 | [dev-flow](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-flow/SKILL.md) |
 | 아이디어검토 | 만들기 전 질문 라운드로 결정 확정, 용어 정리, 프로토타입 설계 | [dev-shape](https://raw.githubusercontent.com/codersongpro/skill/main/skills/dev-shape/SKILL.md) |
 | PRD·명세 | 인터뷰로 PRD·개발 명세(사용자 이야기·완료 기준) | [prd](https://raw.githubusercontent.com/codersongpro/skill/main/skills/prd/SKILL.md) |
